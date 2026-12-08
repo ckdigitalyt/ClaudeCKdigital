@@ -16,3 +16,12 @@
 ## Iteration 3
 - Lint (eslint + typescript-eslint), no-hardcode guard ✔, live contract ✔ (87 rows, 93.1 % recognised status + numeric F), Lighthouse mobile 100/100/100 on `/` and `/login` (local), smoke script.
 - Open: production deploy + smoke (needs Vercel login and passcode), GitHub repo.
+
+## Iteration 4 — production
+- Vercel login (device flow), project `singularity-signals` linked; `SHEET_ID`, `SESSION_SECRET`, `ACCESS_CODE` set as Production env vars (never written to disk).
+- Fix: middleware crashed on Vercel's Node runtime (loaded as CJS) → `runtime: 'edge'`.
+- Fix: API functions crashed the same way → pre-bundled by esbuild into self-contained `api/*.mjs`.
+- Deploys blocked because commit author wasn't a Vercel team member → deploy commits authored as the owner (user-approved).
+- Production smoke: 13/13 (gate, noindex, login, freshness 0 s, anonymous + tampered cookie refused, data fidelity 10/10 API and 10/10 rendered UI). Lighthouse production 100/100/100 on `/` and `/login`.
+- Observed: Vercel CDN returns `x-vercel-cache: MISS` for the authed API, so freshness/caching comes from the function's 60 s in-memory cache; no CDN leak possible.
+- Open: private GitHub repo `singularity-signals` (session GitHub access cannot create repos — waiting on user); `git bundle` created as fallback.
