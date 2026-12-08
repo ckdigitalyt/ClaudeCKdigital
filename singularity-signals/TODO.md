@@ -4,4 +4,4 @@
 - [x] Iter 3: lint, guard, live contract, Lighthouse, smoke script
 - [x] Deploy, smoke test (13/13)
 - [x] GitHub repo ckdigitalyt/singularity-signals pushed (main)
-- [ ] Vercel ↔ GitHub link: user must grant the Vercel GitHub app access to the repo (CLI connect failed: no access)
+- [x] Vercel ↔ GitHub linked: pushes to main deploy automatically
