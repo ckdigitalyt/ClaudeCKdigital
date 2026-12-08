@@ -57,7 +57,7 @@ def build_outline(llm, topic: str, cfg) -> dict:
     """Two small calls (free endpoints truncate long answers): story core, then packaging."""
     sc = cfg["script"]
     target_words = cfg["video"]["target_minutes"] * 60 * sc["words_per_second"]
-    n_chapters = max(4, min(9, round(target_words / 150)))
+    n_chapters = max(4, min(8, round(target_words / 220)))
     prompt = f"""
 Plan a ~{cfg['video']['target_minutes']}-minute Bengali narrated story video.
 TOPIC: {topic}
@@ -73,12 +73,24 @@ Return compact JSON with keys:
 - "era_en": e.g. "Bengal, 1850s"; "setting_en": one short English sentence
 - "characters": 2-3 recurring characters, each {{"name_bn", "name_en", "visual_en"}}; visual_en is a fixed
   English visual description (age, build, face, hair, clothing colours) of max 25 words
-- "chapters": list of {{"title_bn": 2-5 word Bengali title, "summary_en": max 2 short sentences,
-  "beats_en": 4-6 story beats of max 12 words each}}
+- "chapters": list of {{"title_bn": 2-5 word Bengali title, "summary_en": max 2 short sentences}}
 """
     o = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.9,
                      validate=lambda x: _check_core(x, n_chapters))
     o["topic"] = topic
+    beats_prompt = f"""
+Story plan for "{o['title_bn']}" ({o.get('era_en')}):
+{json.dumps([c['summary_en'] for c in o['chapters']], ensure_ascii=False)}
+For EACH of the {len(o['chapters'])} chapters, list 4-5 concrete, vivid story beats (max 10 English words each)
+with period detail and rising tension. Return JSON: {{"beats": [["beat", ...], ...]}} (one list per chapter).
+"""
+
+    def ok_beats(x):
+        assert isinstance(x.get("beats"), list) and len(x["beats"]) >= len(o["chapters"]) - 1
+
+    beats = llm.complete(beats_prompt, SYSTEM, json_mode=True, temperature=0.8, validate=ok_beats)["beats"]
+    for c, b in zip(o["chapters"], beats):
+        c["beats_en"] = b if isinstance(b, list) else [str(b)]
     pk_prompt = f"""
 Video title: {o['title_bn']}
 Story: {json.dumps([c['summary_en'] for c in o['chapters']], ensure_ascii=False)}
@@ -107,6 +119,7 @@ def _character_sheet(outline) -> str:
 
 
 SCENES_PER_CALL = 4  # keyless endpoints truncate at ~1500 tokens; Bengali is token-heavy
+SCENES_PER_CALL_LONG = 12  # Gemini/Groq: a whole chapter per call = better continuity
 
 
 def write_chapter(llm, outline, idx: int, cfg, previous_tail: str) -> list[dict]:
@@ -119,11 +132,12 @@ def write_chapter(llm, outline, idx: int, cfg, previous_tail: str) -> list[dict]
     ch = chapters[idx]
     beats = ch.get("beats_en") or [ch["summary_en"]]
     is_first, is_last = idx == 0, idx == len(chapters) - 1
-    n_parts = math.ceil(n_scenes / SCENES_PER_CALL)
+    per_call = SCENES_PER_CALL_LONG if llm.long_output else SCENES_PER_CALL
+    n_parts = math.ceil(n_scenes / per_call)
     scenes: list[dict] = []
     tail = previous_tail
     for part in range(n_parts):
-        k = min(SCENES_PER_CALL, n_scenes - part * SCENES_PER_CALL)
+        k = min(per_call, n_scenes - part * per_call)
         b0 = round(part * len(beats) / n_parts)
         b1 = max(b0 + 1, round((part + 1) * len(beats) / n_parts))
         part_beats = beats[b0:b1]
@@ -140,13 +154,16 @@ CHARACTERS (keep names/looks consistent):
 {_character_sheet(outline)}
 CHAPTER {idx + 1}/{len(chapters)} "{ch['title_bn']}": {ch['summary_en']}
 Cover these beats now: {json.dumps(part_beats, ensure_ascii=False)}
-Story so far ended with: "{tail[-400:]}"
+Story so far (most recent part) – do NOT repeat anything already told, move the story forward:
+"{tail[-1400:]}"
 {extra}
 
 Write exactly {k} consecutive scenes continuing the story.
 narration_bn: {sc['scene_words_min']}-{sc['scene_words_max']} Bengali words (1-3 sentences), pure Bengali
 script (no English words/Latin letters, numbers in Bengali), spoken storytelling style with sensory
-detail, every sentence ends with । ! or ?, no quotation marks, no labels.
+detail, every sentence ends with । ! or ?, no quotation marks, no labels. Do NOT describe the
+characters' looks in the narration (looks belong only in image prompts); never repeat a moment
+or image that was already narrated.
 image_prompt_en: one English sentence (max 45 words) of exactly what is visible: subject, action,
 place, time of day, weather, framing (close-up / medium / wide). When a character appears, include
 their visual description instead of only the name. Period-accurate and culturally specific so the
@@ -158,7 +175,7 @@ Return JSON: {{"scenes": [{{"narration_bn": "...", "image_prompt_en": "...", "ca
                            validate=lambda x, k=k: _check_scenes(x, max(1, k - 1)))
         new = obj["scenes"][:k + 1]
         scenes.extend(new)
-        tail = " ".join(s["narration_bn"] for s in new[-2:])
+        tail = (tail + " " + " ".join(s["narration_bn"] for s in new))[-1400:]
     return scenes
 
 
@@ -255,10 +272,21 @@ Only list scenes that genuinely need rewriting (max 8). Keep every text field un
     return llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.2, validate=ok)
 
 
+def _as_id(v):
+    try:
+        return int(str(v).strip().lstrip("[").rstrip("]"))
+    except (TypeError, ValueError):
+        return None
+
+
 def revise(llm, script, issues: list[dict]) -> int:
+    """Rewrite flagged scenes. An empty narration_bn deletes a scene (used to merge repetitive runs)."""
     by_id = {s["id"]: s for s in script["scenes"]}
-    targets = [i for i in issues if isinstance(i.get("scene"), int) and i["scene"] in by_id
-               and not by_id[i["scene"]].get("outro")]
+    targets = []
+    for i in issues:
+        sid = _as_id(i.get("scene"))
+        if sid in by_id and not by_id[sid].get("outro"):
+            targets.append({**i, "scene": sid})
     if not targets:
         return 0
     if len(targets) > SCENES_PER_CALL:  # keep each answer short enough for free endpoints
@@ -270,23 +298,36 @@ def revise(llm, script, issues: list[dict]) -> int:
 Full script for context:
 {context}
 
-Rewrite ONLY these scenes according to the editor's notes, keeping continuity with neighbouring
-scenes, similar length, pure Bengali script, spoken storytelling style, sentences ending in । ! or ?:
+Rewrite ONLY the scenes listed below according to the editor's notes. Keep continuity with
+neighbouring scenes, similar length, pure Bengali script, spoken storytelling style, sentences ending
+in । ! or ?. If a note says scenes are repetitive and should be merged, rewrite the listed scene to
+carry the merged content and return an empty narration_bn for any listed scene that becomes redundant.
 {asks}
 
 Return JSON: {{"scenes": [{{"id": number, "narration_bn": "..."}}]}}
 """
+    wanted = {t["scene"] for t in targets}
 
     def ok(o):
-        assert isinstance(o.get("scenes"), list) and o["scenes"]
-        for s in o["scenes"]:
-            assert s.get("id") in by_id and tu.bengali_ratio(s.get("narration_bn", "")) > 0.9
+        assert isinstance(o.get("scenes"), list) and o["scenes"], "no scenes list"
+        good = [x for x in o["scenes"] if _as_id(x.get("id")) in wanted and
+                (x.get("narration_bn", "") == "" or tu.bengali_ratio(x["narration_bn"]) > 0.9)]
+        assert good, "no valid rewritten scene"
 
     obj = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.7, validate=ok)
-    for s in obj["scenes"]:
-        by_id[s["id"]]["narration_bn"] = tu.clean_narration(s["narration_bn"])
-        by_id[s["id"]]["revised"] = by_id[s["id"]].get("revised", 0) + 1
-    return len(obj["scenes"])
+    n = 0
+    for x in obj["scenes"]:
+        sid = _as_id(x.get("id"))
+        if sid not in wanted:
+            continue
+        text = x.get("narration_bn", "")
+        if text and tu.bengali_ratio(text) <= 0.9:
+            continue
+        by_id[sid]["narration_bn"] = tu.clean_narration(text) if text else ""
+        by_id[sid]["revised"] = by_id[sid].get("revised", 0) + 1
+        n += 1
+    script["scenes"] = [x for x in script["scenes"] if x["narration_bn"]]
+    return n
 
 
 def expand(llm, script, cfg, missing_words: int) -> None:
@@ -321,13 +362,13 @@ descriptions. Return JSON: {{"scenes": [{{"narration_bn": "...", "image_prompt_e
 def generate_script(llm, topic: str, cfg) -> dict:
     outline = build_outline(llm, topic, cfg)
     log.info("outline: %s (%d chapters)", outline["title_bn"], len(outline["chapters"]))
-    scenes, tail = [], "(start of video)"
+    scenes, tail = [], ""
     for i in range(len(outline["chapters"])):
         chs = write_chapter(llm, outline, i, cfg, tail)
         for s in chs:
             s["chapter"] = i
         scenes.extend(chs)
-        tail = " ".join(s["narration_bn"] for s in chs[-2:])
+        tail = (tail + " " + " ".join(s["narration_bn"] for s in chs))[-1400:]
         log.info("chapter %d: %d scenes", i + 1, len(chs))
     script = {**outline, "scenes": scenes}
     normalise_scenes(script, cfg)

@@ -55,37 +55,52 @@ def stage_script(llm, cfg, work: Path, topic: str | None, report: dict) -> dict:
         _save(script, work)
     sc = cfg["script"]
     history = report.setdefault("script_rounds", [])
+    best = None  # (score, scenes) – revisions must not make the script worse
     while not script.get("script_locked"):
-        script["critique"] = scr.critique(llm, script)
+        try:
+            script["critique"] = scr.critique(llm, script)
+        except Exception as e:  # noqa: BLE001 - the editor is advisory; never crash the run
+            log.warning("critique failed: %s", e)
+            script["critique"] = {"overall": 0, "issues": [], "summary": f"critique unavailable: {e}"}
+        score = float(script["critique"].get("overall", 0) or 0)
+        if best is None or score > best[0]:
+            best = (score, json.loads(json.dumps(script["scenes"])), script["critique"])
         findings = qa.check_script(script, cfg)
-        history.append({"round": script["revision_rounds"], "score": script["critique"].get("overall"),
-                        "scores": script["critique"].get("scores"),
-                        "failing": [f.check for f in _fails(findings)]})
-        log.info("script round %d: editor %.1f, failing %s", script["revision_rounds"],
-                 float(script["critique"].get("overall", 0)), [f.check for f in _fails(findings)])
         fails = _fails(findings)
+        history.append({"round": script["revision_rounds"], "score": score,
+                        "scores": script["critique"].get("scores"), "failing": [f.check for f in fails]})
+        log.info("script round %d: editor %.1f (best %.1f), failing %s", script["revision_rounds"], score,
+                 best[0], [f.check for f in fails])
         if not fails or script["revision_rounds"] >= sc["max_revision_rounds"]:
             break
-        targets = []
-        for f in fails:
-            if f.action == "expand":
-                missing = cfg["video"]["target_minutes"] * 60 * sc["words_per_second"] - scr.total_words(script)
-                scr.expand(llm, script, cfg, int(missing))
+        try:
+            targets = []
+            for f in fails:
+                if f.action == "expand":
+                    missing = cfg["video"]["target_minutes"] * 60 * sc["words_per_second"] - scr.total_words(script)
+                    scr.expand(llm, script, cfg, int(missing))
+                    scr.normalise_scenes(script, cfg)
+                elif f.action == "revise":
+                    targets.extend(f.targets)
+            if targets:
+                seen, uniq = set(), []
+                for t in targets:
+                    if t.get("scene") not in seen:
+                        seen.add(t.get("scene"))
+                        uniq.append(t)
+                n = scr.revise(llm, script, uniq[:12])
+                log.info("revised %d scenes", n)
                 scr.normalise_scenes(script, cfg)
-            elif f.action == "revise":
-                targets.extend(f.targets)
-        if targets:
-            # de-duplicate by scene and cap per round
-            seen, uniq = set(), []
-            for t in targets:
-                if t.get("scene") not in seen:
-                    seen.add(t.get("scene"))
-                    uniq.append(t)
-            n = scr.revise(llm, script, uniq[:14])
-            log.info("revised %d scenes", n)
-            scr.normalise_scenes(script, cfg)
+        except Exception as e:  # noqa: BLE001
+            log.warning("revision round failed (%s); keeping best version so far", e)
+            script["revision_rounds"] = sc["max_revision_rounds"]
+            continue
         script["revision_rounds"] += 1
         _save(script, work)
+    if best and float(script["critique"].get("overall", 0) or 0) < best[0]:
+        log.info("reverting to best-scoring script version (%.1f)", best[0])
+        script["scenes"], script["critique"] = best[1], best[2]
+        scr.normalise_scenes(script, cfg)
     if not any(s.get("outro") for s in script["scenes"]):
         scr.add_outro(script, cfg)
         scr.normalise_scenes(script, cfg)
@@ -181,6 +196,17 @@ def stage_render(script, cfg, work: Path, report: dict) -> tuple[Path, dict, lis
         regen = {i for f in fails if f.action == "regen_images" for i in f.targets}
         if regen:
             stage_images(script, cfg, work, report, force_ids=regen)
+            continue
+        remix = [f for f in fails if f.action == "remix"]
+        if remix:  # move the music gain so the bed lands ~20 dB under the voice, then re-mix only
+            measured = remix[0].targets[0]
+            cfg["music"]["volume_db"] += measured - 20
+            log.info("music bed %.1f dB under voice -> music gain now %.1f dB", measured, cfg["music"]["volume_db"])
+            audio = build_audio(tl, cfg, work, music)
+            mux(video, audio, final)
+            findings = qa.check_video(final, tl, cfg)
+            if not _fails(findings):
+                break
             continue
         if any(f.action == "renorm" for f in fails):
             # one more normalisation pass on the final mix usually lands within ±1 LU

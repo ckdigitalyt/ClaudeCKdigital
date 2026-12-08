@@ -87,3 +87,12 @@ def wrap_two_lines(text: str, max_chars: int) -> str:
         if diff < best_diff:
             best, best_diff = f"{a}\n{b}", diff
     return best
+
+
+def overlap(a: str, b: str) -> float:
+    """Overlap coefficient of Bengali words + word bigrams (detects paraphrased repetition)."""
+    def feats(t):
+        w = re.findall(r"[\u0980-\u09FF]+", t)
+        return set(w) | set(zip(w, w[1:]))
+    A, B = feats(a), feats(b)
+    return len(A & B) / max(1, min(len(A), len(B)))

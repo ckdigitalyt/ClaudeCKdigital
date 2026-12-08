@@ -65,6 +65,8 @@ class LLM:
         self.cfg = cfg["llm"]
         self.session = requests.Session()
         self.calls = []  # (provider, seconds) for the report
+        # long answers are only safe with a keyed provider (keyless endpoints truncate ~1500 tokens)
+        self.long_output = any(os.environ.get(k) for k in ("GEMINI_API_KEY", "GROQ_API_KEY", "POLLINATIONS_TOKEN"))
 
     # -- providers ---------------------------------------------------------
     def _gemini(self, system, prompt, temperature, json_mode, max_tokens):

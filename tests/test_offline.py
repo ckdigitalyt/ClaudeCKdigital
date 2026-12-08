@@ -106,3 +106,31 @@ def test_tiny_render_end_to_end(tmp_path):
     srt = write_srt(tl, script, tmp_path / "c.srt").read_text(encoding="utf-8")
     assert "-->" in srt and "নৌকা" in srt
     json.dumps(tl)
+
+
+def test_auto_exposure_lifts_dark_images():
+    from bvg.images import auto_exposure, image_stats
+    dark = Image.fromarray((np.random.default_rng(2).random((360, 640, 3)) * 60).astype(np.uint8))
+    assert image_stats(auto_exposure(dark))["mean"] > image_stats(dark)["mean"] + 25
+
+
+def test_retry_after_parsing():
+    import requests
+    from bvg.images import _retry_after
+    r = requests.Response()
+    r.status_code, r._content = 402, b'{"message":"Free limit reached. Retry after 33s"}'
+    assert _retry_after(requests.HTTPError(response=r)) == 34
+    r.status_code = 500
+    assert _retry_after(requests.HTTPError(response=r)) is None
+
+
+def test_metadata_builder_and_checks():
+    from bvg.pipeline import build_metadata
+    cfg = load_config()
+    script = {"title_bn": "পরীক্ষা <শিরোনাম>", "description_bn": "বর্ণনা।", "tags": ["বাংলা", "history"],
+              "hashtags": ["সেকালেরবাংলা"]}
+    tl = {"chapters": [{"title_bn": "এক", "start": 0}, {"title_bn": "দুই", "start": 65},
+                       {"title_bn": "তিন", "start": 130}]}
+    meta = build_metadata(script, tl, cfg)
+    assert "00:00 এক" in meta["description"] and "01:05 দুই" in meta["description"]
+    assert all(f.ok for f in qa.check_metadata(meta) if f.severity == "fail")

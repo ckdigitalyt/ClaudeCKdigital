@@ -40,7 +40,7 @@ tts:
 images:
   # Providers are tried in order; ones whose credentials are missing are skipped.
   providers: [pollinations_key, cloudflare, huggingface, pollinations_free]
-  style_prefix: "Vibrant colourful digital comic book illustration, graphic novel art with bold ink outlines"
+  style_prefix: "Vibrant colourful digital comic book illustration of Bengali South Asian people with brown skin, graphic novel art with bold ink outlines"
   style: >-
     bright rich saturated colours, cinematic lighting, expressive Indian faces, period clothing
     (dhoti, kurta, saree, gamchha), painterly detailed background, highly detailed,
@@ -51,7 +51,7 @@ images:
 
 music:
   enabled: true
-  volume_db: -21                # music level under narration (before ducking)
+  volume_db: -17                # music bed gain; QA measures the bed and auto-corrects to ~20 dB under the voice
   library_dir: assets/music     # drop royalty-free .mp3/.wav here to use instead of the synth score
 
 audio:

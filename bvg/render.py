@@ -119,7 +119,8 @@ def build_timeline(script: dict, cfg, workdir: Path) -> dict:
             chapters.append({"title_bn": script["chapters"][s["chapter"]]["title_bn"],
                              "start": 0.0 if not chapters else s["vis_start"]})
     tl = {"W": W, "H": H, "fps": v["fps"], "xf": xf, "total": total, "scenes": scenes, "cues": cues,
-          "cards": cards, "chapters": chapters, "vignette": v.get("vignette", True)}
+          "cards": cards, "chapters": chapters, "vignette": v.get("vignette", True),
+          "has_music": bool(cfg["music"].get("enabled", True))}
     (workdir / "timeline.json").write_text(json.dumps(tl, ensure_ascii=False, indent=1))
     return tl
 
@@ -317,7 +318,7 @@ def build_audio(tl: dict, cfg, workdir: Path, music: Path | None) -> Path:
     if music:
         fc = (f"[0:a]{voice_chain},asplit=2[v][sc];"
               f"[1:a]volume={cfg['music']['volume_db']}dB[m];"
-              "[m][sc]sidechaincompress=threshold=0.015:ratio=6:attack=30:release=900[md];"
+              "[m][sc]sidechaincompress=threshold=0.03:ratio=3:attack=40:release=600[md];"
               "[v][md]amix=inputs=2:duration=first:normalize=0[out]")
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(narr), "-i", str(music),
                "-filter_complex", fc, "-map", "[out]", "-ar", "48000", str(premix)]

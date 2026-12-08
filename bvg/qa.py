@@ -54,6 +54,18 @@ def check_script(script, cfg) -> list[Finding]:
                   targets=[{"scene": i, "problem": "repeats an earlier sentence",
                             "instruction": "replace with new information that advances the story"}
                            for i in dup_ids]))
+    sim_targets = []
+    sc_list = [s for s in script["scenes"] if not s.get("outro")]
+    for i, s in enumerate(sc_list):
+        for prev in sc_list[max(0, i - 8):i]:
+            v = tu.overlap(s["narration_bn"], prev["narration_bn"])
+            if v >= 0.22:
+                sim_targets.append({"scene": s["id"], "problem": f"repeats scene {prev['id']} (overlap {v:.2f})",
+                                    "instruction": "replace with NEW story content that moves forward, or return "
+                                                   "an empty narration_bn to delete this redundant scene"})
+                break
+    out.append(_f("script", "no_near_repeats", not sim_targets,
+                  f"near-repeat scenes {[t['scene'] for t in sim_targets]}", action="revise", targets=sim_targets))
     long_ = [s["id"] for s in script["scenes"] if tu.word_count(s["narration_bn"]) > sc["scene_words_max"] * 1.6]
     out.append(_f("script", "scene_length", not long_, f"over-long scenes {long_}", severity="warn"))
     missing = [s["id"] for s in script["scenes"] if not s.get("image_prompt_en")]
@@ -170,10 +182,39 @@ def check_video(path: Path, tl: dict, cfg) -> list[Finding]:
     sil = [x for x in sil if 1.0 < x < dur - 4]
     out.append(_f("audio", "no_dead_air", not sil, f"silences at {sil}", severity="warn"))
 
+    # music bed balance (voice vs music-only moments)
+    if tl.get("has_music"):
+        bal = music_balance(path, tl)
+        if bal is not None:
+            out.append(_f("audio", "music_balance", 16 <= bal <= 26,
+                          f"music bed {bal:.1f} dB under the voice (want 16-26)", action="remix",
+                          targets=[round(bal, 1)]))
     # subtitles fit the frame
     wide = [c["text"] for c in tl["cues"] if Image.open(c["path"]).width > v["width"] * 0.92]
     out.append(_f("video", "subtitle_fit", not wide, f"{len(wide)} subtitles too wide", severity="warn"))
     return out
+
+
+def music_balance(path: Path, tl: dict) -> float | None:
+    """dB difference between narration and the music-only tail/pauses."""
+    import subprocess
+
+    import numpy as np
+
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", "16000",
+                          "-f", "s16le", "-"], capture_output=True).stdout
+    x = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+    sr = 16000
+
+    def db(y):
+        return 20 * np.log10(np.sqrt((y ** 2).mean()) + 1e-9) if len(y) else None
+
+    sc = tl["scenes"]
+    speech = [db(x[int((q["start"] + 0.4) * sr):int((q["end"] - 0.3) * sr)]) for q in sc if q["end"] - q["start"] > 1.5]
+    tail = db(x[int((sc[-1]["end"] + 0.3) * sr):int((tl["total"] - 1.7) * sr)])
+    if not speech or tail is None:
+        return None
+    return float(np.median(speech) - tail)
 
 
 def check_thumbnail(path: Path) -> list[Finding]:
