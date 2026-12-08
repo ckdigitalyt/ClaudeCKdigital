@@ -3,7 +3,7 @@ import tseslint from 'typescript-eslint';
 import globals from 'globals';
 
 export default tseslint.config(
-  { ignores: ['public', 'dist', 'node_modules', 'coverage', 'test-results', 'playwright-report', '.vercel', 'screenshots'] },
+  { ignores: ['api', 'public', 'dist', 'node_modules', 'coverage', 'test-results', 'playwright-report', '.vercel', 'screenshots'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

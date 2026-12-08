@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "tsc -p tsconfig.json --noEmit && vite build",
+    "build": "node scripts/build-api.mjs && tsc -p tsconfig.json --noEmit && vite build",
     "serve": "tsx scripts/serve.ts",
     "lint": "eslint .",
     "typecheck": "tsc -p tsconfig.json --noEmit",
@@ -17,7 +17,8 @@
     "test:e2e": "npm run build && playwright test",
     "test:guard": "tsx scripts/no-hardcode-guard.ts",
     "test:lighthouse": "node scripts/lighthouse.mjs",
-    "smoke": "tsx scripts/smoke.ts"
+    "smoke": "tsx scripts/smoke.ts",
+    "build:api": "node scripts/build-api.mjs"
   },
   "dependencies": {
     "@vercel/functions": "^3.12.2",
@@ -32,6 +33,7 @@
     "@types/node": "^26.6.11",
     "@types/papaparse": "^5.5.2",
     "@vitest/coverage-v8": "^5.1.2",
+    "esbuild": "^0.28.2",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "lighthouse": "^13.7.0",

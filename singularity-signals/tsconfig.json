@@ -17,5 +17,5 @@
     "types": ["node"],
     "noEmit": true
   },
-  "include": ["src", "config", "api", "middleware.ts", "scripts", "tests", "vite.config.mts", "playwright.config.ts"]
+  "include": ["src", "config", "server-entries", "middleware.ts", "scripts", "tests", "vite.config.mts", "playwright.config.ts"]
 }
