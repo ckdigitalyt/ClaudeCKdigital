@@ -105,11 +105,38 @@ def stage_tts(script, cfg, work: Path, report: dict):
             break
         log.info("re-synthesising scenes %s", sorted(redo))
         for s in script["scenes"]:
-            if s["id"] in redo:
-                for p in adir.glob(f"scene_{s['id']:03d}_*"):
-                    p.unlink()
+            if s["id"] in redo and s.get("audio"):
+                Path(s["audio"]["wav"]).unlink(missing_ok=True)
+                Path(s["audio"]["wav"]).with_suffix(".json").unlink(missing_ok=True)
         synthesize(script, cfg, adir, only_ids=redo)
     report["audio_findings"] = [f.to_dict() for f in qa.check_audio_scenes(script, cfg)]
+    _save(script, work)
+
+
+def narration_seconds(script, cfg) -> float:
+    return sum(s["audio"]["duration"] for s in script["scenes"]) + \
+        cfg["video"]["scene_gap_seconds"] * len(script["scenes"])
+
+
+def stage_length(llm, script, cfg, work: Path, report: dict):
+    """Measure the real narration length and grow the story until it reaches the target."""
+    target = cfg["video"]["target_minutes"] * 60
+    for rnd in range(8):
+        total = narration_seconds(script, cfg)
+        words = scr.total_words(script)
+        wps = words / max(1.0, sum(s["audio"]["duration"] for s in script["scenes"]))
+        report.setdefault("length_rounds", []).append({"seconds": round(total), "words": words,
+                                                        "measured_wps": round(wps, 2)})
+        log.info("narration %.1f min (target %.1f), measured %.2f words/s", total / 60, target / 60, wps)
+        if total >= 0.9 * target:
+            break
+        outro = [s for s in script["scenes"] if s.get("outro")]
+        script["scenes"] = [s for s in script["scenes"] if not s.get("outro")]
+        scr.expand(llm, script, cfg, int((target - total) * wps))
+        script["scenes"].extend(outro)
+        scr.normalise_scenes(script, cfg)
+        _save(script, work)
+        synthesize(script, cfg, work / "audio")  # cached clips are reused
     _save(script, work)
 
 
@@ -227,6 +254,7 @@ def run(cfg, topic: str | None = None, workdir: str | None = None, do_upload: bo
     script = stage_script(llm, cfg, work, topic, report)
     report.update(topic=script["topic"], title=script["title_bn"])
     stage_tts(script, cfg, work, report)
+    stage_length(llm, script, cfg, work, report)
     stage_images(script, cfg, work, report)
     final, tl, video_findings = stage_render(script, cfg, work, report)
     thumb = make_thumbnail(script, cfg, work)

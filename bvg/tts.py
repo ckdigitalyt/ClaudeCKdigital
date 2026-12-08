@@ -69,7 +69,8 @@ async def _synth_scene(scene, cfg, outdir: Path, sem: asyncio.Semaphore):
     tcfg = cfg["tts"]
     text = scene["narration_bn"]
     key = hashlib.sha1(f"{text}|{tcfg['voice']}|{tcfg['rate']}|{tcfg['pitch']}".encode()).hexdigest()[:16]
-    wav, meta = outdir / f"scene_{scene['id']:03d}_{key}.wav", outdir / f"scene_{scene['id']:03d}_{key}.json"
+    # content-addressed cache: survives scene renumbering when the script is expanded
+    wav, meta = outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
     if wav.exists() and meta.exists():
         return json.loads(meta.read_text())
     mp3 = wav.with_suffix(".mp3")

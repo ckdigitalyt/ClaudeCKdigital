@@ -16,11 +16,22 @@ def make_background(script, cfg, workdir: Path) -> Path:
     out = workdir / "thumb_bg.jpg"
     prompt = build_prompt({"image_prompt_en": script.get("thumbnail_prompt_en") or
                            script["scenes"][0]["image_prompt_en"]}, script, cfg)
-    prompt += ", close-up faces, extremely dramatic, high contrast, saturated colours"
-    res = generate_one(prompt, out, cfg, base_seed=4242, avoid_hashes=[])
-    if res["provider"] == "placeholder":  # fall back to the most vivid scene image
-        best = max(script["scenes"], key=lambda s: s["image"]["stats"]["sat"] * s["image"]["stats"]["std"])
-        return Path(best["image"]["path"])
+    prompt += ", close-up worried faces in the foreground, extremely dramatic, bright saturated colours"
+
+    def score(st):  # bright, colourful, contrasty, sharp images make better thumbnails
+        return st["sat"] * st["std"] * min(st["mean"], 140) * min(st["sharpness"], 400) ** 0.3
+
+    candidates = []
+    for k in range(3):  # best of three
+        cand = workdir / f"thumb_bg_{k}.jpg"
+        res = generate_one(prompt, cand, cfg, base_seed=4242 + 977 * k, avoid_hashes=[])
+        if res["provider"] != "placeholder":
+            candidates.append((score(res["stats"]), cand))
+    for s in script["scenes"]:  # vivid scene images compete too
+        if s.get("image") and s["image"]["provider"] != "placeholder":
+            candidates.append((score(s["image"]["stats"]) * 0.8, Path(s["image"]["path"])))
+    best = max(candidates, key=lambda c: c[0])[1]
+    Image.open(best).save(out, quality=95)
     return out
 
 

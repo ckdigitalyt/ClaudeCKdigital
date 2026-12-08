@@ -1,7 +1,7 @@
 # Seed topics: immersive stories of everyday life and journeys in old Bengal
-# (the same genre as "কলকাতা থেকে ঢাকা নৌকায়: ডাকাত আর ঝড়").
+# (same genre as the reference video, but original premises: the reference's own story is not reused).
 # The bot takes the first unused topic; when all are used it asks the LLM for new ones.
-- "Kolkata to Dhaka by country boat in the 1850s: a 12-day river journey, dacoits and Padma storms"
+- "Barisal to Calcutta on a paddle steamer in the 1890s: a monsoon voyage, a missing passenger and the river pirates of the Sundarbans"
 - "A pilgrimage on foot from a Bengal village to Puri in the 1800s: bandits, inns and the Jagannath road"
 - "The first railway journey in Bengal (Howrah to Hooghly, 1854): how villagers reacted to the iron horse"
 - "A day in the life of a Dhaka muslin weaver in the 1700s and why the craft vanished"

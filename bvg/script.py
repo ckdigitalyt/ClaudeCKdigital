@@ -68,8 +68,8 @@ detail (food, clothing, money, transport, customs, dangers); the final chapter r
 and reflects on how that world has vanished. Use exactly {n_chapters} chapters.
 
 Return compact JSON with keys:
-- "title_bn": YouTube title in Bengali, max 80 characters, curiosity-driven, formatted like
-  "কলকাতা থেকে ঢাকা নৌকায়: ডাকাত আর ঝড় | সেকালের বাংলার ১২ দিনের যাত্রা"
+- "title_bn": YouTube title in Bengali, max 80 characters, curiosity-driven, in the pattern
+  "<journey or subject>: <danger or hook> | সেকালের বাংলার <promise>"
 - "era_en": e.g. "Bengal, 1850s"; "setting_en": one short English sentence
 - "characters": 2-3 recurring characters, each {{"name_bn", "name_en", "visual_en"}}; visual_en is a fixed
   English visual description (age, build, face, hair, clothing colours) of max 25 words
@@ -149,7 +149,9 @@ script (no English words/Latin letters, numbers in Bengali), spoken storytelling
 detail, every sentence ends with । ! or ?, no quotation marks, no labels.
 image_prompt_en: one English sentence (max 45 words) of exactly what is visible: subject, action,
 place, time of day, weather, framing (close-up / medium / wide). When a character appears, include
-their visual description instead of only the name. Period-accurate; no text in image.
+their visual description instead of only the name. Period-accurate and culturally specific so the
+image model does not default to Europe: e.g. 'Bengali wooden country boat (nouka) with a curved hull and
+a thatched bamboo cabin', 'mud-walled thatched hut', 'brick ghat steps'. No text in image.
 Return JSON: {{"scenes": [{{"narration_bn": "...", "image_prompt_en": "...", "camera": one of {CAMERAS}}}]}}
 """
         obj = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.85,

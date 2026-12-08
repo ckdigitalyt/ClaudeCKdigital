@@ -13,7 +13,9 @@ import base64
 import hashlib
 import io
 import logging
+import json
 import os
+import re
 import time
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -110,17 +112,18 @@ def strip_frame(img: Image.Image) -> Image.Image:
     a = np.asarray(img.convert("L"), dtype=np.float32)
     h, w = a.shape
 
-    def edge(profile, n):
-        # walk inwards while the row/col looks like flat border (low variance or very different mean)
-        inner = np.median(profile[n // 4: 3 * n // 4])
+    def edge(means, stds, n):
+        # walk inwards while the row/col looks like border: flat (low std) or far from the interior tone
+        inner = np.median(means[n // 4: 3 * n // 4])
         i = 0
-        while i < n * 0.08 and (abs(profile[i] - inner) > 25):
+        while i < n * 0.12 and (abs(means[i] - inner) > 25 or stds[i] < 12):
             i += 1
         return i
 
-    rows, cols = a.mean(axis=1), a.mean(axis=0)
-    top, left = edge(rows, h), edge(cols, w)
-    bottom, right = edge(rows[::-1], h), edge(cols[::-1], w)
+    rm, rs = a.mean(axis=1), a.std(axis=1)
+    cm, cs = a.mean(axis=0), a.std(axis=0)
+    top, left = edge(rm, rs, h), edge(cm, cs, w)
+    bottom, right = edge(rm[::-1], rs[::-1], h), edge(cm[::-1], cs[::-1], w)
     m = 0.05  # the keyless frame is textured and 2-5% thick: always shave it
     top, left = max(top, int(h * m)), max(left, int(w * m))
     right = max(right, int(w * m))
@@ -147,12 +150,27 @@ def comic_stylize(img: Image.Image) -> Image.Image:
     lines = cv2.GaussianBlur(lines, (3, 3), 0).astype(np.float32) / 255.0
     ink = (smooth.astype(np.float32) * (1.0 - 0.55 * lines[..., None])).clip(0, 255).astype(np.uint8)
     out = Image.fromarray(cv2.cvtColor(ink, cv2.COLOR_BGR2RGB))
-    out = ImageEnhance.Color(out).enhance(1.25)
+    out = ImageEnhance.Color(out).enhance(1.35)
     out = ImageEnhance.Contrast(out).enhance(1.08)
     return out
 
 
+def auto_exposure(img: Image.Image, target_mean: float = 112.0) -> Image.Image:
+    """Lift dark/murky generations: gamma toward a target mean, then gentle local contrast."""
+    a = np.asarray(img).astype(np.float32) / 255.0
+    lum = (0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]).mean()
+    if lum < target_mean / 255.0 * 0.85:
+        gamma = np.log(target_mean / 255.0) / np.log(max(lum, 0.05))
+        gamma = float(np.clip(gamma, 0.55, 1.0))
+        a = a ** gamma
+    out = (a * 255).clip(0, 255).astype(np.uint8)
+    lab = cv2.cvtColor(out, cv2.COLOR_RGB2LAB)
+    lab[..., 0] = cv2.createCLAHE(clipLimit=1.6, tileGridSize=(8, 8)).apply(lab[..., 0])
+    return Image.fromarray(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB))
+
+
 def finish(img: Image.Image, stylize: bool) -> Image.Image:
+    img = auto_exposure(img)
     if stylize:
         img = comic_stylize(img)
     img = cover(img, WORK_W, WORK_H)
@@ -206,8 +224,21 @@ def check_image(img: Image.Image) -> list[str]:
 
 # ---------------------------------------------------------------------------
 def build_prompt(scene, script, cfg) -> str:
+    """Style goes FIRST: diffusion models weight early tokens most, and the reference look is
+    a bright comic illustration, not a dark photo."""
     era = script.get("era_en", "19th century Bengal")
-    return f"{scene['image_prompt_en']}. Setting: {era}. Style: {cfg['images']['style']}"
+    lead = cfg["images"].get("style_prefix", "Colourful comic book illustration, graphic novel art")
+    return f"{lead}: {scene['image_prompt_en']} Setting: {era}, Bengal. {cfg['images']['style']}"
+
+
+def _retry_after(exc) -> int | None:
+    """Seconds to wait if the error is a rate limit (HTTP 402 free-limit / 429)."""
+    resp = getattr(exc, "response", None)
+    if resp is None or resp.status_code not in (402, 429):
+        return None
+    hdr = resp.headers.get("retry-after", "")
+    m = re.search(r"(\d+)", hdr) or re.search(r"[Rr]etry after (\d+)", resp.text or "")
+    return int(m.group(1)) + 1 if m else 20
 
 
 def generate_one(prompt: str, out: Path, cfg, base_seed: int, avoid_hashes: list[int]) -> dict:
@@ -219,16 +250,25 @@ def generate_one(prompt: str, out: Path, cfg, base_seed: int, avoid_hashes: list
             fn = PROVIDERS.get(name)
             if fn is None:
                 continue
-            try:
-                img = fn(prompt, seed, cfg)
-            except Exception as e:  # noqa: BLE001
-                wait = 15 if "429" in str(e) else 3
-                tried.append(f"{name}: {str(e)[:120]}")
-                log.warning("image provider %s failed (attempt %d): %s", name, attempt + 1, str(e)[:160])
-                time.sleep(wait)
-                continue
-            if img is None:
-                continue  # provider not configured
+            img, waits = None, 0
+            while True:
+                try:
+                    img = fn(prompt, seed, cfg)
+                    break
+                except Exception as e:  # noqa: BLE001
+                    wait = _retry_after(e)
+                    if wait is not None and waits < 40:  # rate limit: wait as told, not a failure
+                        waits += 1
+                        log.info("image provider %s rate-limited, waiting %ss", name, wait)
+                        time.sleep(min(wait, 90))
+                        continue
+                    tried.append(f"{name}: {str(e)[:120]}")
+                    log.warning("image provider %s failed (attempt %d): %s", name, attempt + 1, str(e)[:160])
+                    time.sleep(3)
+                    img = False
+                    break
+            if img is None or img is False:
+                continue  # provider not configured / failed -> next provider
             stylize = icfg.get("stylize_free_tier", True) and name == "pollinations_free"
             img = finish(img, stylize)
             problems = check_image(img)
@@ -260,8 +300,15 @@ def generate_images(script, cfg, outdir: Path, only_ids: set[int] | None = None)
     def job(scene):
         prompt = build_prompt(scene, script, cfg)
         seed = int(hashlib.sha1(prompt.encode()).hexdigest()[:8], 16) % 10_000_000 + scene.get("regen", 0) * 101
-        out = outdir / f"scene_{scene['id']:03d}.jpg"
+        key = hashlib.sha1(f"{prompt}|{seed}".encode()).hexdigest()
+        out = outdir / f"img_{key[:16]}.jpg"  # content-addressed: survives scene renumbering
+        meta = out.with_suffix(".json")
+        if out.exists() and meta.exists():
+            cached = json.loads(meta.read_text())
+            if cached.get("key") == key and cached.get("provider") != "placeholder":
+                return cached
         res = generate_one(prompt, out, cfg, seed, existing)
+        meta.write_text(json.dumps({**res, "key": key}))
         existing.append(res["hash"])
         log.info("image %03d via %s %s", scene["id"], res["provider"], res["problems"] or "")
         return res

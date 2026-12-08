@@ -159,7 +159,9 @@ def title_card(title: str, subtitle: str | None, width: int, seed: int = 0) -> I
     """Parchment banner with the video title (used in the first seconds of the video)."""
     max_w = int(width * 0.62)
     f = fit_font(title, max_w, 92, 40)
-    tw = int(line_width(title, f))
+    d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
+    tb = d0.textbbox((0, 0), title, font=f, language="bn")
+    tw = int(tb[2] - tb[0])
     th = f.size + 30
     sub_f = font(str(SUB_FONT), 44)
     sw = int(line_width(subtitle, sub_f)) if subtitle else 0
@@ -167,7 +169,7 @@ def title_card(title: str, subtitle: str | None, width: int, seed: int = 0) -> I
     h = th + (sub_f.size + 40 if subtitle else 0) + 70
     card = parchment(w, h, seed)
     d = ImageDraw.Draw(card)
-    d.text(((w - tw) // 2, 30), title, font=f, fill=INK, language="bn")
+    d.text(((w - tw) // 2 - tb[0], 30), title, font=f, fill=INK, language="bn")
     if subtitle:
         rb = ribbon(sw + 90, sub_f.size + 34)
         ImageDraw.Draw(rb).text((45, 8), subtitle, font=sub_f, fill=(255, 255, 255), language="bn")
