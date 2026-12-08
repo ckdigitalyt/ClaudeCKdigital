@@ -1,0 +1,75 @@
+# ---------------------------------------------------------------------------
+# Bengali Story-Video Generator: configuration
+# Every value can be overridden with an environment variable named
+# BVG_<SECTION>_<KEY>, e.g. BVG_VIDEO_TARGET_MINUTES=12
+# ---------------------------------------------------------------------------
+
+channel:
+  name: "সেকালের বাংলা"            # shown on the end card; change to your channel name
+  language: bn
+  subscribe_line: "এমন আরও অজানা ইতিহাসের গল্প শুনতে চ্যানেলটি সাবস্ক্রাইব করুন, আর বেল আইকনটি চেপে রাখুন।"
+
+video:
+  target_minutes: 10            # narration length goal (QA tolerance below)
+  min_minutes: 6
+  max_minutes: 16
+  width: 1920
+  height: 1080
+  fps: 30
+  crossfade_seconds: 0.7
+  scene_gap_seconds: 0.35       # silence between scenes
+  burn_subtitles: true
+  chapter_cards: true
+  vignette: true
+  crf: 20
+  x264_preset: veryfast
+  workers: 0                    # 0 = number of CPU cores
+
+script:
+  words_per_second: 1.45        # measured speaking rate of bn edge-tts voices
+  scene_words_min: 14
+  scene_words_max: 34
+  min_quality_score: 8.0        # LLM critic score (0-10) required to accept a script
+  max_revision_rounds: 3
+
+tts:
+  voice: bn-BD-PradeepNeural    # alternatives: bn-IN-BashkarNeural, bn-BD-NabanitaNeural, bn-IN-TanishaaNeural
+  rate: "-4%"
+  pitch: "-2Hz"
+
+images:
+  # Providers are tried in order; ones whose credentials are missing are skipped.
+  providers: [pollinations_key, cloudflare, huggingface, pollinations_free]
+  style: >-
+    detailed digital comic book illustration, graphic novel art, bold clean ink outlines,
+    rich vibrant colors, dramatic cinematic lighting, expressive faces, painterly background,
+    19th century Bengal, highly detailed, no text, no letters, no watermark
+  negative: "text, letters, watermark, logo, signature, blurry, deformed, extra fingers, modern clothes, photo"
+  max_attempts: 4
+  stylize_free_tier: true       # apply comic-ink filter to the lower-quality keyless images
+
+music:
+  enabled: true
+  volume_db: -21                # music level under narration (before ducking)
+  library_dir: assets/music     # drop royalty-free .mp3/.wav here to use instead of the synth score
+
+audio:
+  target_lufs: -14
+  true_peak: -1.5
+
+youtube:
+  upload: true
+  privacy: public               # public | unlisted | private (unverified API projects are forced to private)
+  publish_hour_local: null      # e.g. 19 to schedule at 19:00 in timezone below (video uploaded private + publishAt)
+  timezone: Asia/Dhaka
+  category_id: "27"             # 27 = Education, 24 = Entertainment
+  made_for_kids: false
+  contains_synthetic_media: true
+  upload_captions: true
+
+llm:
+  # Tried in order; missing keys are skipped. pollinations needs no key.
+  providers: [gemini, groq, pollinations]
+  gemini_model: gemini-2.5-flash
+  groq_model: llama-3.3-70b-versatile
+  pollinations_model: openai
