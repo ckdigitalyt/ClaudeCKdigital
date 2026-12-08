@@ -6,7 +6,7 @@ import { gate } from './src/server/gate';
  * so cached HTML and API responses are never served without a valid session.
  */
 export const config = {
-  matcher: ['/((?!assets/|login|robots\\.txt|favicon\\.svg).*)'],
+  matcher: ['/((?!assets/|login|robots\\.txt|favicon\\.svg|theme-init\\.js).*)'],
 };
 
 export default async function middleware(request: Request): Promise<Response> {

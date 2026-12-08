@@ -9,6 +9,7 @@ export function isPublicPath(pathname: string): boolean {
     pathname === '/api/logout' ||
     pathname === '/robots.txt' ||
     pathname === '/favicon.svg' ||
+    pathname === '/theme-init.js' ||
     pathname.startsWith('/assets/')
   );
 }

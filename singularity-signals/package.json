@@ -16,7 +16,7 @@
     "test:live": "tsx scripts/live-contract.ts",
     "test:e2e": "npm run build && playwright test",
     "test:guard": "tsx scripts/no-hardcode-guard.ts",
-    "test:lighthouse": "tsx scripts/lighthouse.ts",
+    "test:lighthouse": "node scripts/lighthouse.mjs",
     "smoke": "tsx scripts/smoke.ts"
   },
   "dependencies": {

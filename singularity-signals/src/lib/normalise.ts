@@ -1,8 +1,8 @@
 import { STATUSES, RECOGNISE_DE_RISK } from '../../config/rules';
 import type { Cell, Money, StatusCell } from './types';
 
-const MINUS = /[−‒–—﹣－]/g;
-const SPACES = /[\s  ]+/g;
+const MINUS = /[\u2212\u2012\u2013\u2014\uFE63\uFF0D]/g;
+const SPACES = /[\s\u00A0\u202F]+/g;
 
 /** Trim and collapse whitespace (incl. non-breaking spaces). */
 export function cleanText(s: string | null | undefined): string {
