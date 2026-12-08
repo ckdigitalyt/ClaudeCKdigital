@@ -7,6 +7,7 @@ import { gate } from './src/server/gate';
  */
 export const config = {
   matcher: ['/((?!assets/|login|robots\\.txt|favicon\\.svg|theme-init\\.js).*)'],
+  runtime: 'edge',
 };
 
 export default async function middleware(request: Request): Promise<Response> {
