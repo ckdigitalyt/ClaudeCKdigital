@@ -134,3 +134,16 @@ def test_metadata_builder_and_checks():
     meta = build_metadata(script, tl, cfg)
     assert "00:00 এক" in meta["description"] and "01:05 দুই" in meta["description"]
     assert all(f.ok for f in qa.check_metadata(meta) if f.severity == "fail")
+
+
+def test_drop_repeats_removes_paraphrased_scene():
+    from bvg.pipeline import drop_repeats
+    cfg = load_config()
+    a = "কুয়াশার আড়ালে স্টিমারের ধোঁয়া মিলিয়ে গেল, আর নদীপথটি যেন স্মৃতির ভেতর সরে গেল।"
+    b = "পেছনে কুয়াশার আড়ালে স্টিমারের ধোঁয়া মিলিয়ে গেল, নদীপথটি স্মৃতির ভেতর সরে গেল চিরকালের মতো।"
+    c = "হাটের দিনে গ্রামের মানুষ ধান, পাট আর মাছ নিয়ে নৌকায় চেপে বসল, চারদিকে হইচই।"
+    script = {"scenes": [{"chapter": 0, "narration_bn": t, "image_prompt_en": "x"} for t in (a, c, b)]}
+    scr.normalise_scenes(script, cfg)
+    report = {}
+    drop_repeats(script, cfg, report)
+    assert [s["narration_bn"] for s in script["scenes"]] == [a, c] and report["removed_repeats"]

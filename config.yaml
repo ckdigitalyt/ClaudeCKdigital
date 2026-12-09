@@ -40,12 +40,14 @@ tts:
 images:
   # Providers are tried in order; ones whose credentials are missing are skipped.
   providers: [pollinations_key, cloudflare, huggingface, pollinations_free]
-  style_prefix: "Vibrant colourful digital comic book illustration of Bengali South Asian people with brown skin, graphic novel art with bold ink outlines"
-  style: >-
-    bright rich saturated colours, cinematic lighting, expressive Indian faces, period clothing
-    (dhoti, kurta, saree, gamchha), painterly detailed background, highly detailed,
-    full-bleed single image, no panel borders, no frame, no speech bubbles, no text, no watermark
-  negative: "text, letters, speech bubble, panel border, frame, watermark, logo, blurry, deformed face, extra fingers, modern clothes, European ship, photo"
+  # Prompts are kept compact and scene-first: weak free models truncate long prompts.
+  style_prefix: "Colourful comic book illustration, bold ink outlines"
+  style: "dramatic story moment, wide cinematic composition, vibrant colours, painterly detail, single full-bleed image, no text"
+  negative: >-
+    text, letters, speech bubble, multiple panels, collage, frame, watermark, logo, blurry, deformed face,
+    extra fingers, modern clothes, t-shirt, tank top, crop top, face mask, glasses, cars, electric poles,
+    European ship, kissing, romance, nudity, cleavage
+  vision_check: true            # verify every image with a vision LLM when GEMINI_API_KEY is set
   max_attempts: 4
   stylize_free_tier: false      # extra ink filter; off because the style-first prompt already gives the look
 

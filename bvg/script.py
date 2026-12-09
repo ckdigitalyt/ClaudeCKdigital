@@ -71,8 +71,8 @@ Return compact JSON with keys:
 - "title_bn": YouTube title in Bengali, max 80 characters, curiosity-driven, in the pattern
   "<journey or subject>: <danger or hook> | সেকালের বাংলার <promise>"
 - "era_en": e.g. "Bengal, 1850s"; "setting_en": one short English sentence
-- "characters": 2-3 recurring characters, each {{"name_bn", "name_en", "visual_en"}}; visual_en is a fixed
-  English visual description (age, build, face, hair, clothing colours) of max 25 words
+- "characters": 2-3 recurring characters, each {{"name_bn", "name_en", "visual_en"}}; visual_en is a short
+  fixed English description of max 10 words (role + clothing colours, e.g. "middle-aged farmer, white dhoti, ochre shawl")
 - "chapters": list of {{"title_bn": 2-5 word Bengali title, "summary_en": max 2 short sentences}}
 """
     o = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.9,
@@ -164,11 +164,12 @@ script (no English words/Latin letters, numbers in Bengali), spoken storytelling
 detail, every sentence ends with । ! or ?, no quotation marks, no labels. Do NOT describe the
 characters' looks in the narration (looks belong only in image prompts); never repeat a moment
 or image that was already narrated.
-image_prompt_en: one English sentence (max 45 words) of exactly what is visible: subject, action,
-place, time of day, weather, framing (close-up / medium / wide). When a character appears, include
-their visual description instead of only the name. Period-accurate and culturally specific so the
-image model does not default to Europe: e.g. 'Bengali wooden country boat (nouka) with a curved hull and
-a thatched bamboo cabin', 'mud-walled thatched hut', 'brick ghat steps'. No text in image.
+image_prompt_en: one English sentence (max 35 words) that STARTS with the place and the action
+(e.g. "Night ambush on a forest road: bandits with torches leap from a bamboo grove..."), then time of day
+and weather. Mention characters only briefly by role + 3-5 clothing words (e.g. "a farmer in white dhoti"),
+never a portrait description. Prefer wide or medium story shots; close-ups rarely. Period-accurate and
+culturally specific (e.g. "Bengali wooden country boat with a thatched bamboo cabin", "mud-walled thatched
+hut", "brick ghat steps"). No text in image.
 Return JSON: {{"scenes": [{{"narration_bn": "...", "image_prompt_en": "...", "camera": one of {CAMERAS}}}]}}
 """
         obj = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.85,
@@ -377,3 +378,47 @@ def generate_script(llm, topic: str, cfg) -> dict:
 
 def total_words(script) -> int:
     return sum(tu.word_count(s["narration_bn"]) for s in script["scenes"])
+
+
+PROMPTS_PER_CALL = 8
+
+
+def refine_image_prompts(llm, script) -> int:
+    """Rewrite every image prompt into the scene-led format that free image models follow well
+    (portrait-led prompts turn into posed catalogue pictures). Short English output, so batches
+    fit keyless endpoints."""
+    chars = _character_sheet(script)
+    scenes = [s for s in script["scenes"] if not s.get("prompt_refined")]
+    done = 0
+    for i in range(0, len(scenes), PROMPTS_PER_CALL):
+        batch = scenes[i:i + PROMPTS_PER_CALL]
+        items = "\n".join(f'{s["id"]}: narration="{s["narration_bn"]}" | old prompt="{s["image_prompt_en"]}"'
+                          for s in batch)
+        prompt = f"""
+Era: {script.get('era_en')}. Characters: {chars}
+Rewrite each image prompt for a free text-to-image model, max 35 English words each:
+START with the place and the action/moment from the narration, then time of day/weather; mention
+characters only by role + 3-5 clothing words (no faces, ages or body descriptions); prefer wide or medium
+story shots; culturally specific 19th-century Bengal details; nothing modern; no text.
+{items}
+Return JSON: {{"prompts": [{{"id": number, "image_prompt_en": "..."}}]}}
+"""
+
+        def ok(o):
+            assert isinstance(o.get("prompts"), list) and o["prompts"]
+
+        try:
+            obj = llm.complete(prompt, SYSTEM, json_mode=True, temperature=0.4, validate=ok)
+        except Exception as e:  # noqa: BLE001 - keep the original prompts if the refiner fails
+            log.warning("prompt refinement failed for batch %d: %s", i // PROMPTS_PER_CALL, e)
+            continue
+        by_id = {s["id"]: s for s in batch}
+        for p in obj["prompts"]:
+            sid = _as_id(p.get("id"))
+            text = (p.get("image_prompt_en") or "").strip()
+            if sid in by_id and 5 <= len(text.split()) <= 60:
+                by_id[sid]["image_prompt_en"] = text
+                by_id[sid]["prompt_refined"] = True
+                by_id[sid].pop("image", None)  # force a new illustration for the new prompt
+                done += 1
+    return done

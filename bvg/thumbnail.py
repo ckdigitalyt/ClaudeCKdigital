@@ -18,18 +18,35 @@ def make_background(script, cfg, workdir: Path) -> Path:
                            script["scenes"][0]["image_prompt_en"]}, script, cfg)
     prompt += ", close-up worried faces in the foreground, extremely dramatic, bright saturated colours"
 
-    def score(st):  # bright, colourful, contrasty, sharp images make better thumbnails
-        return st["sat"] * st["std"] * min(st["mean"], 140) * min(st["sharpness"], 400) ** 0.3
+    import cv2
+    import numpy as np
+
+    faces_model = None
+    if hasattr(cv2, "CascadeClassifier"):  # OpenCV 4.x only; 5.x removed Haar cascades
+        faces_model = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+
+    def score(st, path):
+        """Vivid + contrasty + sharp, strongly rewarding big clear faces (they drive clicks)."""
+        base = st["sat"] * st["std"] * min(st["mean"], 140) * min(st["sharpness"], 400) ** 0.3
+        if faces_model is None:
+            return base
+        g = cv2.cvtColor(np.asarray(Image.open(path).convert("RGB").resize((640, 360))), cv2.COLOR_RGB2GRAY)
+        faces = faces_model.detectMultiScale(g, 1.1, 5, minSize=(40, 40))
+        area = sum(w * h for _, _, w, h in faces) / (640 * 360)
+        return base * (1 + min(area, 0.25) * 6)
 
     candidates = []
     for k in range(3):  # best of three
         cand = workdir / f"thumb_bg_{k}.jpg"
         res = generate_one(prompt, cand, cfg, base_seed=4242 + 977 * k, avoid_hashes=[])
         if res["provider"] != "placeholder":
-            candidates.append((score(res["stats"]), cand))
-    for s in script["scenes"]:  # vivid scene images compete too
-        if s.get("image") and s["image"]["provider"] != "placeholder":
-            candidates.append((score(s["image"]["stats"]) * 0.8, Path(s["image"]["path"])))
+            candidates.append((score(res["stats"], cand), cand))
+    if not candidates:  # scene images only as a fallback: they are not composed as thumbnails
+        for s in script["scenes"]:
+            if s.get("image") and s["image"]["provider"] != "placeholder" and not s["image"].get("vision_problems"):
+                candidates.append((score(s["image"]["stats"], s["image"]["path"]), Path(s["image"]["path"])))
+    if not candidates:
+        candidates = [(0, Path(script["scenes"][0]["image"]["path"]))]
     best = max(candidates, key=lambda c: c[0])[1]
     Image.open(best).save(out, quality=95)
     return out

@@ -116,7 +116,7 @@ def check_images(script, cfg) -> list[Finding]:
             continue
         if im["provider"] == "placeholder":
             placeholder.append(s["id"])
-        probs = check_image(Image.open(im["path"]).convert("RGB"))
+        probs = check_image(Image.open(im["path"]).convert("RGB")) + im.get("vision_problems", [])
         if probs:
             failing.append(s["id"])
         hashes.append((s["id"], im["hash"]))

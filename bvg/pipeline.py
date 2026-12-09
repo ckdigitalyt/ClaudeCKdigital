@@ -42,6 +42,43 @@ def _slug(text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+def drop_repeats(script, cfg, report: dict) -> None:
+    """Remove scenes that still paraphrase an earlier one after the editor loop."""
+    for _ in range(4):
+        f = next(x for x in qa.check_script(script, cfg) if x.check == "no_near_repeats")
+        if f.ok:
+            return
+        drop = {t["scene"] for t in f.targets}
+        log.info("removing near-repeat scenes the editor could not fix: %s", sorted(drop))
+        report.setdefault("removed_repeats", []).append(sorted(drop))
+        script["scenes"] = [s for s in script["scenes"] if s["id"] not in drop]
+        scr.normalise_scenes(script, cfg)
+
+
+def fix_latin(llm, script, cfg, report: dict) -> None:
+    """Rewrite scenes that still contain English/Latin words into pure Bengali (delete if impossible)."""
+    from . import textutil as tu
+
+    for s in list(script["scenes"]):
+        if tu.bengali_ratio(s["narration_bn"]) >= 0.97:
+            continue
+        prompt = ("Rewrite this Bengali narration so it is written ENTIRELY in Bengali script: replace every "
+                  "English/Latin word with its natural Bengali equivalent, keep meaning and length.\n"
+                  f"{s['narration_bn']}\nReturn JSON: {{\"narration_bn\": \"...\"}}")
+
+        def ok(o):
+            assert tu.bengali_ratio(o.get("narration_bn", "")) >= 0.97
+
+        try:
+            s["narration_bn"] = tu.clean_narration(
+                llm.complete(prompt, scr.SYSTEM, json_mode=True, temperature=0.2, validate=ok)["narration_bn"])
+            report.setdefault("latin_fixed", []).append(s["id"])
+        except Exception as e:  # noqa: BLE001
+            log.warning("could not fix Latin text in scene %s (%s); removing it", s["id"], e)
+            script["scenes"].remove(s)
+    scr.normalise_scenes(script, cfg)
+
+
 def stage_script(llm, cfg, work: Path, topic: str | None, report: dict) -> dict:
     path = work / "script.json"
     if path.exists():
@@ -101,9 +138,16 @@ def stage_script(llm, cfg, work: Path, topic: str | None, report: dict) -> dict:
         log.info("reverting to best-scoring script version (%.1f)", best[0])
         script["scenes"], script["critique"] = best[1], best[2]
         scr.normalise_scenes(script, cfg)
+    # last-resort repairs (the length gate later adds fresh scenes if this shortens the video)
+    fix_latin(llm, script, cfg, report)
+    drop_repeats(script, cfg, report)
     if not any(s.get("outro") for s in script["scenes"]):
         scr.add_outro(script, cfg)
         scr.normalise_scenes(script, cfg)
+    if not script.get("prompts_refined"):
+        n = scr.refine_image_prompts(llm, script)
+        log.info("refined %d image prompts", n)
+        script["prompts_refined"] = True
     script["script_locked"] = True
     _save(script, work)
     report["script_findings"] = [f.to_dict() for f in qa.check_script(script, cfg)]
@@ -150,6 +194,7 @@ def stage_length(llm, script, cfg, work: Path, report: dict):
         scr.expand(llm, script, cfg, int((target - total) * wps))
         script["scenes"].extend(outro)
         scr.normalise_scenes(script, cfg)
+        drop_repeats(script, cfg, report)
         _save(script, work)
         synthesize(script, cfg, work / "audio")  # cached clips are reused
     _save(script, work)
@@ -162,6 +207,13 @@ def stage_images(script, cfg, work: Path, report: dict, force_ids: set[int] | No
     if todo:
         generate_images(script, cfg, idir, only_ids=todo)
         _save(script, work)
+    if cfg["images"].get("vision_check", True):
+        from .images import vision_check
+        era = script.get("era_en", "19th century Bengal")
+        for s in script["scenes"]:
+            if s["image"]["provider"] != "placeholder" and "vision_checked" not in s["image"]:
+                s["image"]["vision_problems"] = vision_check(s["image"]["path"], s["image_prompt_en"], era)
+                s["image"]["vision_checked"] = True
     for rnd in range(2):
         findings = qa.check_images(script, cfg)
         redo = {i for f in findings if not f.ok and f.action == "regen_images" and f.severity == "fail"
@@ -181,9 +233,18 @@ def stage_render(script, cfg, work: Path, report: dict) -> tuple[Path, dict, lis
     final = work / "final.mp4"
     findings = []
     tl = None
+    import hashlib
+
     for attempt in range(3):
         tl = build_timeline(script, cfg, work)
-        video = render_video(tl, cfg, work)
+        key = hashlib.sha1(json.dumps([tl["scenes"], [c["text"] for c in tl["cues"]], cfg["video"]],
+                                      sort_keys=True, default=str).encode()).hexdigest()
+        keyfile, video = work / "render.key", work / "video_only.mp4"
+        if video.exists() and keyfile.exists() and keyfile.read_text() == key:
+            log.info("timeline unchanged – reusing rendered video")
+        else:
+            video = render_video(tl, cfg, work)
+            keyfile.write_text(key)
         music = make_music(tl["total"], work, cfg, seed=hash(script["title_bn"]) % 1000)
         audio = build_audio(tl, cfg, work, music)
         mux(video, audio, final)

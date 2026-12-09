@@ -16,9 +16,11 @@ thumbnail.
             ┌──────▼───────┐  outline → chapters → ~45 scenes (Bengali narration + English image prompt)
  2 SCRIPT   │ script.py    │  LLM editor scores hook/story/language/accuracy/pacing (0-10)
             │  ↺ critique  │  ↺ rewrite flagged scenes / expand if short, until score ≥ 8 (max 3 rounds)
-            └──────┬───────┘  deterministic checks: pure Bengali, no repeats, length, prompts
+            └──────┬───────┘  deterministic checks: pure Bengali, exact + paraphrased repeats, length
+                              (best-scoring version is kept if a revision makes things worse)
             ┌──────▼───────┐  edge-tts neural voice (bn-BD-PradeepNeural), one clip per scene,
  3 VOICE    │ tts.py       │  sentence timings for subtitles; ↺ re-synthesise bad clips; gTTS fallback
+            │  ↺ length    │  measures real narration time; ↺ adds scenes until the target length
             └──────┬───────┘
             ┌──────▼───────┐  FLUX via Pollinations / Cloudflare / HF (first free provider that works)
  4 IMAGES   │ images.py    │  watermark/frame removal, comic-ink stylisation, 2304×1296 masters
@@ -29,7 +31,8 @@ thumbnail.
             │ music.py     │  synthesised tanpura score (no Content ID risk) ducked under the voice,
             │              │  two-pass loudness normalisation to -14 LUFS / -1.5 dBTP
             │  ↺ video QA  │  ↺ resolution, fps, codecs, A/V sync, black frames, freezes, loudness,
-            └──────┬───────┘     peaks, dead air, subtitle fit → regenerate images / re-normalise
+            └──────┬───────┘     peaks, dead air, music bed 16-26 dB under voice, subtitle fit
+                                 → regenerate images / re-normalise / re-mix music automatically
             ┌──────▼───────┐
  6 PACKAGE  │ thumbnail.py │  1280×720 parchment headline + red highlight word + ribbon + corner scroll
             │ pipeline.py  │  title, description with chapter timestamps, tags, AI disclosure, SRT
@@ -51,8 +54,23 @@ thumbnail.
 | Hosting/scheduling | GitHub Actions cron | – |
 | Upload | YouTube Data API v3 (free quota) | – |
 
-**Quality note:** with no keys at all the pipeline works, but the keyless image model is noticeably
-weaker. A free Pollinations or Cloudflare key plus a free Gemini key make the biggest difference.
+**Quality note:** with no keys at all the pipeline works end to end. The keyless services are the
+weak point:
+
+* The keyless image model ("sana") sometimes draws anachronisms or off-culture faces.
+* The keyless LLM is rate-limited and cuts answers off after about 1,500 tokens, so scripts come out
+  serviceable rather than excellent.
+
+Two free keys fix most of this:
+
+* `GEMINI_API_KEY` gives better Bengali writing, whole-chapter generation, and a **vision QA** pass
+  that rejects off-scene, anachronistic or inappropriate images.
+* `POLLINATIONS_TOKEN` or Cloudflare gives FLUX images.
+
+**GitHub Actions minutes:** this repository is private, and the free plan includes 2,000 minutes a
+month. A keyless run takes about 60 minutes on GitHub's 2-core runner, which is about 1,800 minutes
+a month, too close to the limit. With a Gemini key a run takes about 25 minutes, or about 750 minutes
+a month.
 
 ## Setup (one time, about 20 minutes)
 
@@ -86,6 +104,8 @@ python -m pytest -q                          # offline tests incl. a tiny full r
 python -m bvg run --workdir output/test      # make a video (add --upload to publish)
 python -m bvg run --topic "Life of a Sundarbans honey collector in the 1880s" --minutes 8
 ```
+
+Expect about 45-60 minutes per video with no keys at all: the keyless LLM allows one reply every 45 s. With `GEMINI_API_KEY` the script stage takes about 2 minutes, and the whole run about 15-20 minutes.
 
 Re-running with the same `--workdir` resumes. The script, voice clips and images are cached.
 

@@ -90,7 +90,8 @@ def p_huggingface(prompt, seed, cfg):
 
 def p_pollinations_free(prompt, seed, cfg):
     url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:1500])
-    params = {"width": 1280, "height": 720, "seed": seed, "nologo": "true", "model": "flux"}
+    params = {"width": 1280, "height": 720, "seed": seed, "nologo": "true", "model": "flux",
+              "negative_prompt": " ".join(cfg["images"]["negative"].split())}
     r = requests.get(url, params=params, timeout=180)
     img = _get_image(r)
     return strip_frame(img)
@@ -224,11 +225,44 @@ def check_image(img: Image.Image) -> list[str]:
 
 # ---------------------------------------------------------------------------
 def build_prompt(scene, script, cfg) -> str:
-    """Style goes FIRST: diffusion models weight early tokens most, and the reference look is
-    a bright comic illustration, not a dark photo."""
+    """Compact, scene-first prompt (free models truncate long prompts, so the scene must come early)."""
     era = script.get("era_en", "19th century Bengal")
-    lead = cfg["images"].get("style_prefix", "Colourful comic book illustration, graphic novel art")
-    return f"{lead}: {scene['image_prompt_en']} Setting: {era}, Bengal. {cfg['images']['style']}"
+    scene_txt = " ".join(scene["image_prompt_en"].split()[:42]).rstrip(".")
+    lead = cfg["images"].get("style_prefix", "Colourful comic book illustration")
+    return f"{lead}: {scene_txt}. {era}, Bengal, Bengali people in period clothing. {cfg['images']['style']}"
+
+
+def vision_check(path: str, scene_text: str, era: str) -> list[str]:
+    """Ask a free vision model (Gemini) whether the image fits the scene. [] = OK or unavailable."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return []
+    img = Image.open(path).convert("RGB")
+    img.thumbnail((768, 768))
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=85)
+    prompt = (f"This illustration is for a story set in {era}. Intended scene: {scene_text}\n"
+              "Answer JSON {\"ok\": true/false, \"problems\": [..]}. ok=false only for real problems: clearly "
+              "modern objects or clothing, wrong culture (e.g. European/East-Asian setting), romance or nudity, "
+              "text/watermarks, collage of panels, badly deformed faces, or content unrelated to the scene.")
+    body = {"contents": [{"parts": [{"text": prompt}, {"inline_data": {"mime_type": "image/jpeg",
+                                                                        "data": base64.b64encode(buf.getvalue()).decode()}}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+    for attempt in range(3):
+        try:
+            r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+                              headers={"x-goog-api-key": key}, json=body, timeout=90)
+            if r.status_code == 429:
+                time.sleep(20)
+                continue
+            r.raise_for_status()
+            txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            obj = json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
+            return [] if obj.get("ok", True) else [f"vision: {p}" for p in obj.get("problems", ["mismatch"])][:3]
+        except Exception as e:  # noqa: BLE001 - advisory check; never block on API trouble
+            log.warning("vision check failed: %s", e)
+            time.sleep(3)
+    return []
 
 
 def _retry_after(exc) -> int | None:
