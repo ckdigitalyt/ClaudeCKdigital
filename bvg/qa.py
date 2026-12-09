@@ -95,7 +95,7 @@ def check_audio_scenes(script, cfg) -> list[Finding]:
             slow.append(s["id"])
         elif cps > 22:
             fast.append(s["id"])
-        if a.get("engine") != "edge":
+        if a.get("engine") == "gtts":
             fallback.append(s["id"])
     out.append(_f("audio", "scene_audio_present", not bad, f"missing/short audio {bad}", action="retts", targets=bad))
     out.append(_f("audio", "speech_rate", not (slow or fast), f"too slow {slow}, too fast {fast}",

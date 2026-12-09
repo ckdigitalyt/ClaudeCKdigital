@@ -1,116 +1,293 @@
-"""Narration with Microsoft Edge neural voices (edge-tts, free), gTTS as fallback.
+"""Bengali narration through a chain of TTS engines; one engine voices the whole video.
 
-Each scene is synthesised separately so scene timing is exact; sentence boundary
-events give accurate subtitle timing.
+Engines, best first (each is skipped when its key or package is missing):
+  google_chirp - Google Cloud TTS Chirp 3 HD (bn-IN), GOOGLE_TTS_API_KEY. 1M chars/month free; a billing
+                 account must be attached to the Cloud project.
+  gemini       - Gemini TTS, GEMINI_TTS_API_KEY (needs a paid-tier key: the free quota is too small)
+  vits         - SYSPIN/IISc studio-recorded Bengali VITS voice (MIT), runs locally on CPU, no key
+  edge         - Microsoft Edge neural voices (edge-tts), no key
+  gtts         - Google Translate TTS, last resort
+
+Scenes are synthesised sentence by sentence, so subtitle timing is exact for every engine.
+If an engine fails on any scene, the WHOLE video is re-voiced with the next engine:
+a video never mixes voices.
 """
 from __future__ import annotations
 
 import asyncio
+import base64
 import hashlib
 import json
 import logging
+import os
+import re
 import subprocess
+import unicodedata
+import wave
+from functools import lru_cache
 from pathlib import Path
 
+import numpy as np
+import requests
+
 from . import textutil as tu
-from .media import probe_duration
 
 log = logging.getLogger("bvg.tts")
+SR = 48000
+SENTENCE_PAUSE = 0.22
 
 
-async def _edge(text, voice, rate, pitch, mp3: Path):
+class EngineUnavailable(RuntimeError):
+    pass
+
+
+# ---------------------------------------------------------------------------
+# Bengali text normalisation (numbers -> words, punctuation the voices know)
+# ---------------------------------------------------------------------------
+_ONES = ("শূন্য এক দুই তিন চার পাঁচ ছয় সাত আট নয় দশ এগারো বারো তেরো চোদ্দ পনেরো ষোলো সতেরো আঠারো উনিশ "
+         "কুড়ি একুশ বাইশ তেইশ চব্বিশ পঁচিশ ছাব্বিশ সাতাশ আঠাশ উনত্রিশ ত্রিশ একত্রিশ বত্রিশ তেত্রিশ চৌত্রিশ "
+         "পঁয়ত্রিশ ছত্রিশ সাঁইত্রিশ আটত্রিশ উনচল্লিশ চল্লিশ একচল্লিশ বিয়াল্লিশ তেতাল্লিশ চুয়াল্লিশ পঁয়তাল্লিশ "
+         "ছেচল্লিশ সাতচল্লিশ আটচল্লিশ উনপঞ্চাশ পঞ্চাশ একান্ন বাহান্ন তিপ্পান্ন চুয়ান্ন পঞ্চান্ন ছাপ্পান্ন সাতান্ন "
+         "আটান্ন উনষাট ষাট একষট্টি বাষট্টি তেষট্টি চৌষট্টি পঁয়ষট্টি ছেষট্টি সাতষট্টি আটষট্টি উনসত্তর সত্তর "
+         "একাত্তর বাহাত্তর তিয়াত্তর চুয়াত্তর পঁচাত্তর ছিয়াত্তর সাতাত্তর আটাত্তর উনআশি আশি একাশি বিরাশি তিরাশি "
+         "চুরাশি পঁচাশি ছিয়াশি সাতাশি আটাশি উননব্বই নব্বই একানব্বই বিরানব্বই তিরানব্বই চুরানব্বই পঁচানব্বই "
+         "ছিয়ানব্বই সাতানব্বই আটানব্বই নিরানব্বই").split()
+
+
+def number_to_bengali(n: int) -> str:
+    if n < 100:
+        return _ONES[n]
+    if 1100 <= n <= 1999 and n % 100:  # years: ১৮৫৭ -> আঠারোশো সাতান্ন
+        return f"{_ONES[n // 100]}শো {_ONES[n % 100]}"
+    parts = []
+    for div, word in ((10_000_000, "কোটি"), (100_000, "লাখ"), (1000, "হাজার"), (100, "শো")):
+        if n >= div:
+            q, n = divmod(n, div)
+            parts.append(f"{number_to_bengali(q)}{'' if word == 'শো' else ' '}{word}")
+    if n:
+        parts.append(_ONES[n])
+    return " ".join(parts)
+
+
+def normalise_for_tts(text: str) -> str:
+    text = unicodedata.normalize("NFC", text)
+    text = text.translate(str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789"))
+    text = re.sub(r"\d+", lambda m: number_to_bengali(int(m.group())) if len(m.group()) < 9 else m.group(), text)
+    text = text.replace(" —", "—").replace("—", ", ").replace("–", ", ").replace("…", "। ").replace("...", "। ")
+    text = re.sub(r"[\"“”‘’`*#_]", "", text)
+    text = re.sub(r"\s+,", ",", text)
+    text = re.sub(r",\s*,", ",", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+# ---------------------------------------------------------------------------
+# audio helpers
+# ---------------------------------------------------------------------------
+def _to_float(path: Path) -> np.ndarray:
+    """Decode any audio file to mono float32 at 48 kHz, trimming leading/trailing silence."""
+    pcm = subprocess.run(
+        ["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(SR),
+         "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+         "-f", "s16le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+
+
+def _write_wav(path: Path, data: np.ndarray, sr: int = SR):
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes((np.clip(data, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+def _pcm_to_file(raw: bytes, sr: int, path: Path):
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(raw)
+
+
+# ---------------------------------------------------------------------------
+# engines: each takes (sentence, cfg, tmp_path) and writes an audio file there
+# ---------------------------------------------------------------------------
+def e_google_chirp(text, cfg, out: Path):
+    key = os.environ.get("GOOGLE_TTS_API_KEY")
+    if not key:
+        raise EngineUnavailable("GOOGLE_TTS_API_KEY not set")
+    t = cfg["tts"]
+    body = {"input": {"text": text},
+            "voice": {"languageCode": "bn-IN", "name": t.get("chirp_voice", "bn-IN-Chirp3-HD-Charon")},
+            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000,
+                            "speakingRate": t.get("chirp_rate", 0.95)}}
+    for attempt in range(4):
+        r = requests.post(f"https://texttospeech.googleapis.com/v1/text:synthesize?key={key}", json=body, timeout=120)
+        if r.status_code in (429, 500, 503):
+            import time
+            time.sleep(5 * (attempt + 1))
+            continue
+        if r.status_code == 400 and "speakingRate" in r.text:
+            body["audioConfig"].pop("speakingRate", None)
+            continue
+        r.raise_for_status()
+        out.write_bytes(base64.b64decode(r.json()["audioContent"]))  # WAV with header
+        return
+    raise RuntimeError(f"google tts failed: {r.status_code} {r.text[:200]}")
+
+
+def e_gemini(text, cfg, out: Path):
+    # separate secret on purpose: GEMINI_API_KEY (used for the script) has a tiny free TTS quota,
+    # and a daily video needs ~200 TTS calls, so only use Gemini TTS when a key is given for it.
+    key = os.environ.get("GEMINI_TTS_API_KEY")
+    if not key:
+        raise EngineUnavailable("GEMINI_TTS_API_KEY not set")
+    t = cfg["tts"]
+    prompt = (f"{t.get('gemini_style', 'Narrate in a warm, deep, cinematic Bengali storytelling voice')}: {text}")
+    body = {"contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {
+                                     "voiceName": t.get("gemini_voice", "Charon")}}}}}
+    import time
+    for attempt in range(4):
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/"
+                          f"{t.get('gemini_model', 'gemini-2.5-flash-preview-tts')}:generateContent",
+                          headers={"x-goog-api-key": key}, json=body, timeout=180)
+        if r.status_code in (429, 500, 503):
+            time.sleep(15 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
+        rate = int(re.search(r"rate=(\d+)", part.get("mimeType", "")).group(1)) if "rate=" in part.get("mimeType", "") else 24000
+        _pcm_to_file(base64.b64decode(part["data"]), rate, out)
+        return
+    raise RuntimeError(f"gemini tts failed: {r.status_code} {r.text[:200]}")
+
+
+@lru_cache(maxsize=2)
+def _vits_model(repo: str):
+    try:
+        from huggingface_hub import hf_hub_download
+        from TTS.utils.synthesizer import Synthesizer
+    except ImportError as e:
+        raise EngineUnavailable(f"coqui-tts / huggingface_hub not installed: {e}") from e
+    ckpt_name = "best_model.pth"
+    try:
+        ckpt = hf_hub_download(repo, ckpt_name)
+    except Exception:  # noqa: BLE001 - some repos name it differently
+        ckpt = hf_hub_download(repo, "pytorch_model.pth")
+    conf = hf_hub_download(repo, "config.json")
+    syn = Synthesizer(tts_checkpoint=ckpt, tts_config_path=conf, use_cuda=False)
+    vocab = set(syn.tts_config.characters.characters) | set(syn.tts_config.characters.punctuations) | {" "}
+    return syn, vocab
+
+
+def e_vits(text, cfg, out: Path):
+    t = cfg["tts"]
+    syn, vocab = _vits_model(t.get("vits_repo", "SYSPIN/vits_Bengali_Male"))
+    clean = "".join(c for c in text if c in vocab)  # never let the model silently drop letters mid-word
+    m = syn.tts_model
+    # slightly slower and a bit more expressive than the training defaults: better for storytelling
+    m.length_scale = t.get("vits_length_scale", 1.06)
+    m.inference_noise_scale = t.get("vits_noise_scale", 0.6)
+    m.inference_noise_scale_dp = t.get("vits_noise_scale_dp", 0.8)
+    wav = syn.tts(clean, split_sentences=False)
+    _write_wav(out, np.asarray(wav, np.float32), syn.output_sample_rate)
+
+
+def e_edge(text, cfg, out: Path):
     import edge_tts
 
-    comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="SentenceBoundary")
-    bounds = []
-    with open(mp3, "wb") as f:
-        async for ch in comm.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-            elif ch["type"] in ("SentenceBoundary", "WordBoundary"):
-                bounds.append({
-                    "start": ch["offset"] / 1e7,
-                    "end": (ch["offset"] + ch["duration"]) / 1e7,
-                    "text": ch["text"],
-                })
-    return bounds
+    t = cfg["tts"]
+
+    async def run():
+        await edge_tts.Communicate(text, t.get("edge_voice", "bn-IN-BashkarNeural"),
+                                   rate=t.get("edge_rate", "-4%"), pitch=t.get("edge_pitch", "+0Hz")).save(str(out))
+
+    for attempt in range(4):
+        try:
+            asyncio.run(run())
+            if out.stat().st_size > 1500:
+                return
+        except Exception as e:  # noqa: BLE001
+            log.warning("edge-tts attempt %d: %s", attempt + 1, e)
+    raise RuntimeError("edge-tts failed")
 
 
-def _gtts(text, mp3: Path):
+def e_gtts(text, cfg, out: Path):
     from gtts import gTTS
 
-    gTTS(text=text, lang="bn").save(str(mp3))
-    return []
+    gTTS(text=text, lang="bn").save(str(out))
 
 
-def _to_wav(src: Path, dst: Path):
-    subprocess.run(
-        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ac", "1", "-ar", "48000",
-         "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,"
-                "silenceremove=start_periods=1:start_threshold=-50dB,areverse",
-         str(dst)],
-        check=True,
-    )
+ENGINES = {"google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits, "edge": e_edge, "gtts": e_gtts}
 
 
-def _estimate_bounds(text: str, duration: float):
-    """Proportional sentence timing when the engine gives no boundaries."""
-    sents = tu.sentences(text) or [text]
-    total = sum(len(s) for s in sents)
-    t, out = 0.0, []
-    for s in sents:
-        d = duration * len(s) / total
-        out.append({"start": t, "end": t + d, "text": s})
-        t += d
-    return out
+# ---------------------------------------------------------------------------
+def _voice_id(engine: str, cfg) -> str:
+    t = cfg["tts"]
+    return {"google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
+            "vits": f"{t.get('vits_repo', '')}:{t.get('vits_length_scale', 1.06)}",
+            "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 
 
-async def _synth_scene(scene, cfg, outdir: Path, sem: asyncio.Semaphore):
-    tcfg = cfg["tts"]
+def _synth_scene(scene, engine: str, cfg, outdir: Path) -> dict:
     text = scene["narration_bn"]
-    key = hashlib.sha1(f"{text}|{tcfg['voice']}|{tcfg['rate']}|{tcfg['pitch']}".encode()).hexdigest()[:16]
-    # content-addressed cache: survives scene renumbering when the script is expanded
+    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{text}".encode()).hexdigest()[:16]
     wav, meta = outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
     if wav.exists() and meta.exists():
         return json.loads(meta.read_text())
-    mp3 = wav.with_suffix(".mp3")
-    engine, bounds = "edge", []
-    async with sem:
-        for attempt in range(4):
-            try:
-                bounds = await _edge(text, tcfg["voice"], tcfg["rate"], tcfg["pitch"], mp3)
-                if mp3.stat().st_size < 2000:
-                    raise RuntimeError("edge-tts returned no audio")
+    pieces, bounds, t = [], [], 0.0
+    pause = np.zeros(int(SENTENCE_PAUSE * SR), np.float32)
+    for k, sent in enumerate(tu.sentences(text) or [text]):
+        spoken = normalise_for_tts(sent)
+        if not re.search(r"[ঀ-৿]", spoken):
+            continue
+        tmp = outdir / f"tmp_{key}_{k}.audio"
+        for attempt in range(4):  # VITS sampling occasionally collapses to silence/garble: just resample
+            ENGINES[engine](spoken, cfg, tmp)
+            audio = _to_float(tmp)
+            tmp.unlink(missing_ok=True)
+            cps = len(spoken) / max(len(audio) / SR, 1e-3)
+            if len(audio) >= SR * 0.3 and 5 <= cps <= 28:
                 break
-            except Exception as e:  # noqa: BLE001
-                log.warning("edge-tts scene %s attempt %d: %s", scene["id"], attempt + 1, e)
-                await asyncio.sleep(3 * (attempt + 1))
+            log.info("%s: implausible audio for sentence %d (%.2fs, %.0f chars/s), retrying",
+                     engine, k, len(audio) / SR, cps)
         else:
-            engine = "gtts"
-            await asyncio.to_thread(_gtts, text, mp3)
-    await asyncio.to_thread(_to_wav, mp3, wav)
-    raw_dur = probe_duration(mp3)
-    dur = probe_duration(wav)
-    # silenceremove trims leading silence: shift boundaries accordingly
-    lead = max(0.0, (bounds[0]["start"] if bounds else 0.0))
-    lead = min(lead, max(0.0, raw_dur - dur))
-    bounds = [{**b, "start": max(0.0, b["start"] - lead), "end": min(dur, b["end"] - lead)} for b in bounds]
-    if not bounds:
-        bounds = _estimate_bounds(text, dur)
-    info = {"wav": str(wav), "duration": dur, "engine": engine, "sentences": bounds}
+            raise RuntimeError(f"{engine}: no usable audio for sentence {k}")
+        if pieces:
+            pieces.append(pause)
+            t += SENTENCE_PAUSE
+        d = len(audio) / SR
+        pieces.append(audio)
+        bounds.append({"start": round(t, 3), "end": round(t + d, 3), "text": sent})
+        t += d
+    data = np.concatenate(pieces)
+    _write_wav(wav, data)
+    info = {"wav": str(wav), "duration": len(data) / SR, "engine": engine, "sentences": bounds}
     meta.write_text(json.dumps(info, ensure_ascii=False))
-    mp3.unlink(missing_ok=True)
     return info
 
 
 def synthesize(script, cfg, outdir: Path, only_ids: set[int] | None = None):
+    """Voice every scene with the first engine that can do ALL of them (consistent voice)."""
     outdir.mkdir(parents=True, exist_ok=True)
-
-    async def run():
-        sem = asyncio.Semaphore(4)
-        scenes = [s for s in script["scenes"] if only_ids is None or s["id"] in only_ids]
-        results = await asyncio.gather(*[_synth_scene(s, cfg, outdir, sem) for s in scenes])
-        for s, r in zip(scenes, results):
-            s["audio"] = r
-
-    asyncio.run(run())
+    chain = cfg["tts"].get("engines", ["vits", "edge", "gtts"])
+    if script.get("tts_engine") in chain:  # keep the voice already used for this video
+        chain = chain[chain.index(script["tts_engine"]):]
+    for engine in chain:
+        if engine not in ENGINES:
+            continue
+        scenes = [s for s in script["scenes"] if only_ids is None or s["id"] in only_ids
+                  or s.get("audio", {}).get("engine") != engine]
+        try:
+            for s in scenes:
+                s["audio"] = _synth_scene(s, engine, cfg, outdir)
+            script["tts_engine"] = engine
+            log.info("narration voiced with %s (%d scenes synthesised/cached)", engine, len(scenes))
+            return
+        except EngineUnavailable as e:
+            log.info("TTS engine %s unavailable: %s", engine, e)
+        except Exception as e:  # noqa: BLE001
+            log.warning("TTS engine %s failed (%s) – re-voicing the whole video with the next engine", engine, e)
+    raise RuntimeError("no TTS engine could voice the script")

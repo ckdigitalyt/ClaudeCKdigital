@@ -18,8 +18,9 @@ thumbnail.
             │  ↺ critique  │  ↺ rewrite flagged scenes / expand if short, until score ≥ 8 (max 3 rounds)
             └──────┬───────┘  deterministic checks: pure Bengali, exact + paraphrased repeats, length
                               (best-scoring version is kept if a revision makes things worse)
-            ┌──────▼───────┐  edge-tts neural voice (bn-BD-PradeepNeural), one clip per scene,
- 3 VOICE    │ tts.py       │  sentence timings for subtitles; ↺ re-synthesise bad clips; gTTS fallback
+            ┌──────▼───────┐  engine chain, one voice per video: Google Chirp 3 HD → Gemini TTS (keys)
+ 3 VOICE    │ tts.py       │  → SYSPIN studio VITS (local, keyless) → Edge Bashkar → gTTS; per-sentence
+            │              │  synthesis = exact subtitle timing; numbers → Bengali words; ↺ re-synth bad clips
             │  ↺ length    │  measures real narration time; ↺ adds scenes until the target length
             └──────┬───────┘
             ┌──────▼───────┐  FLUX via Pollinations / Cloudflare / HF (first free provider that works)
@@ -47,7 +48,7 @@ thumbnail.
 | Purpose | Default (no key) | Better free option (add the GitHub secret) |
 |---|---|---|
 | Script LLM | Pollinations text API | `GEMINI_API_KEY` (Google AI Studio free tier, best Bengali), `GROQ_API_KEY` |
-| Narration | Microsoft Edge neural TTS (`edge-tts`) | – |
+| Narration | SYSPIN/IISc studio Bengali VITS voice, run locally (MIT); Edge `bn-IN-BashkarNeural` as fallback | `GOOGLE_TTS_API_KEY` (Google Cloud TTS **Chirp 3 HD**, 1M chars/month free, needs billing attached): clearly the best-sounding option; `GEMINI_TTS_API_KEY` (Gemini TTS, paid-tier key) |
 | Images | Pollinations keyless (watermark cropped off, lower quality) | `POLLINATIONS_TOKEN` (free account at enter.pollinations.ai), or `CF_ACCOUNT_ID` + `CF_API_TOKEN` (Cloudflare Workers AI free quota), `HF_TOKEN` |
 | Music | built-in synthesiser | royalty-free tracks in `assets/music/` |
 | Rendering | FFmpeg + OpenCV + Pillow/raqm | – |
@@ -108,6 +109,19 @@ python -m bvg run --topic "Life of a Sundarbans honey collector in the 1880s" --
 Expect about 45-60 minutes per video with no keys at all: the keyless LLM allows one reply every 45 s. With `GEMINI_API_KEY` the script stage takes about 2 minutes, and the whole run about 15-20 minutes.
 
 Re-running with the same `--workdir` resumes. The script, voice clips and images are cached.
+`python -m bvg run --workdir DIR --revoice` re-generates only the narration with the current TTS chain
+and re-renders the video (script and images unchanged).
+
+### Better narration (recommended)
+
+No free *keyless* Bengali voice is dramatically better than the others. In ASR round-trip tests on 12
+passages (character error rate, lower is better): Edge Bashkar 8.5 %, Edge Tanishaa 8.6 %, Edge Pradeep
+9.1 %, SYSPIN VITS male 10.1 %. SYSPIN is the default because it is a studio recording of a native
+speaker with more natural storytelling prosody, not the robotic Edge timbre. For a clear step up, create a
+Google Cloud project, enable the *Cloud Text-to-Speech API*, attach a billing account (the first 1M
+Chirp 3 HD characters each month are free, and one 10-minute video uses about 15k), create an API key
+restricted to that API, and save it as the `GOOGLE_TTS_API_KEY` secret. The pipeline then uses it
+automatically. Pick the voice with `tts.chirp_voice` in `config.yaml`.
 
 ## Repository layout
 

@@ -329,7 +329,8 @@ def write_report(work: Path, report: dict):
 
 
 # ---------------------------------------------------------------------------
-def run(cfg, topic: str | None = None, workdir: str | None = None, do_upload: bool = False) -> dict:
+def run(cfg, topic: str | None = None, workdir: str | None = None, do_upload: bool = False,
+        revoice: bool = False) -> dict:
     llm = LLM(cfg)
     if workdir:
         work = Path(workdir)
@@ -340,8 +341,13 @@ def run(cfg, topic: str | None = None, workdir: str | None = None, do_upload: bo
 
     script = stage_script(llm, cfg, work, topic, report)
     report.update(topic=script["topic"], title=script["title_bn"])
+    if revoice:  # new narration for an existing video: keep script and images, redo voice + render
+        script.pop("tts_engine", None)
+        for s in script["scenes"]:
+            s.pop("audio", None)
     stage_tts(script, cfg, work, report)
-    stage_length(llm, script, cfg, work, report)
+    if not revoice:
+        stage_length(llm, script, cfg, work, report)
     stage_images(script, cfg, work, report)
     final, tl, video_findings = stage_render(script, cfg, work, report)
     thumb = make_thumbnail(script, cfg, work)

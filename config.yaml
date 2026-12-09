@@ -33,9 +33,17 @@ script:
   max_revision_rounds: 3
 
 tts:
-  voice: bn-BD-PradeepNeural    # alternatives: bn-IN-BashkarNeural, bn-BD-NabanitaNeural, bn-IN-TanishaaNeural
-  rate: "-4%"
-  pitch: "-2Hz"
+  # tried in order; the first engine that can voice EVERY scene is used for the whole video.
+  # google_chirp / gemini need GOOGLE_TTS_API_KEY / GEMINI_TTS_API_KEY (secrets) and are skipped without them.
+  engines: [google_chirp, gemini, vits, edge, gtts]
+  chirp_voice: bn-IN-Chirp3-HD-Charon
+  chirp_rate: 0.95
+  gemini_model: gemini-2.5-flash-preview-tts
+  gemini_voice: Charon
+  vits_repo: SYSPIN/vits_Bengali_Male     # IISc studio-recorded native speaker, MIT licence, CPU
+  vits_length_scale: 1.06
+  edge_voice: bn-IN-BashkarNeural          # best Edge voice in ASR round-trip tests
+  edge_rate: "-4%"
 
 images:
   # Providers are tried in order; ones whose credentials are missing are skipped.
