@@ -34,7 +34,6 @@ from . import textutil as tu
 
 log = logging.getLogger("bvg.tts")
 SR = 48000
-SENTENCE_PAUSE = 0.22
 
 
 class EngineUnavailable(RuntimeError):
@@ -73,9 +72,9 @@ def normalise_for_tts(text: str) -> str:
     text = unicodedata.normalize("NFC", text)
     text = text.translate(str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789"))
     text = re.sub(r"\d+", lambda m: number_to_bengali(int(m.group())) if len(m.group()) < 9 else m.group(), text)
-    text = text.replace(" —", "—").replace("—", ", ").replace("–", ", ").replace("…", "। ").replace("...", "। ")
+    text = text.replace(" —", "—").replace("—", "; ").replace("–", ", ").replace("…", "। ").replace("...", "। ")
     text = re.sub(r"[\"“”‘’`*#_]", "", text)
-    text = re.sub(r"\s+,", ",", text)
+    text = re.sub(r"\s+([,;])", r"\1", text)
     text = re.sub(r",\s*,", ",", text)
     return re.sub(r"\s+", " ", text).strip()
 
@@ -188,7 +187,7 @@ def e_vits(text, cfg, out: Path):
     clean = "".join(c for c in text if c in vocab)  # never let the model silently drop letters mid-word
     m = syn.tts_model
     # slightly slower and a bit more expressive than the training defaults: better for storytelling
-    m.length_scale = t.get("vits_length_scale", 1.06)
+    m.length_scale = t.get("vits_length_scale", 1.1)
     m.inference_noise_scale = t.get("vits_noise_scale", 0.6)
     m.inference_noise_scale_dp = t.get("vits_noise_scale_dp", 0.8)
     wav = syn.tts(clean, split_sentences=False)
@@ -227,41 +226,84 @@ ENGINES = {"google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits, "
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
     return {"google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
-            "vits": f"{t.get('vits_repo', '')}:{t.get('vits_length_scale', 1.06)}",
+            "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
+
+
+def _pacing(cfg) -> dict:
+    """Storytelling pauses (seconds). Natural-prosody engines (Chirp/Gemini) pause at commas by themselves;
+    VITS barely does (~0.1 s), so for it clauses are voiced separately with a real hold between them."""
+    p = {"sentence": 0.65, "question": 0.8, "clause": 0.3, "semicolon": 0.42, "min_clause_words": 3,
+         "split_clauses": ["vits", "gtts"]}
+    p.update(cfg["tts"].get("pauses", {}))
+    return p
+
+
+def _phrases(spoken: str, engine: str, pc: dict) -> list[str]:
+    """Split a sentence at , ; : into clauses (punctuation kept, so the voice keeps a rising 'continuing' tone)."""
+    if engine not in pc["split_clauses"]:
+        return [spoken]
+    parts = [x for x in re.split(r"(?<=[,;:])\s+", spoken) if x.strip()]
+    out: list[str] = []
+    for x in parts:  # don't strand one- or two-word fragments: glue them to the neighbour
+        if out and (len(out[-1].split()) < pc["min_clause_words"] or len(x.split()) < pc["min_clause_words"]):
+            out[-1] = f"{out[-1]} {x}"
+        else:
+            out.append(x)
+    return out
+
+
+def _gap_after(text: str, pc: dict, end_of_sentence: bool) -> float:
+    last = text.rstrip()[-1:] if text.strip() else ""
+    if end_of_sentence:
+        return pc["question"] if last in "?!" else pc["sentence"]
+    return pc["semicolon"] if last in ";:" else pc["clause"]
+
+
+def _voice(engine, spoken, cfg, tmp: Path, label: str) -> np.ndarray:
+    for attempt in range(4):  # VITS sampling occasionally collapses to silence/garble: just resample
+        ENGINES[engine](spoken, cfg, tmp)
+        audio = _to_float(tmp)
+        tmp.unlink(missing_ok=True)
+        cps = len(spoken) / max(len(audio) / SR, 1e-3)
+        if len(audio) >= SR * 0.25 and 5 <= cps <= 28:
+            fade = min(len(audio) // 4, int(0.012 * SR))  # no clicks at the trimmed edges
+            audio = audio.copy()
+            audio[:fade] *= np.linspace(0, 1, fade)
+            audio[-fade:] *= np.linspace(1, 0, fade)
+            return audio
+        log.info("%s: implausible audio for %s (%.2fs, %.0f chars/s), retrying", engine, label, len(audio) / SR, cps)
+    raise RuntimeError(f"{engine}: no usable audio for {label}")
 
 
 def _synth_scene(scene, engine: str, cfg, outdir: Path) -> dict:
     text = scene["narration_bn"]
-    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{text}".encode()).hexdigest()[:16]
+    pc = _pacing(cfg)
+    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|{normalise_for_tts(text)}"
+                       .encode()).hexdigest()[:16]
     wav, meta = outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
     if wav.exists() and meta.exists():
         return json.loads(meta.read_text())
     pieces, bounds, t = [], [], 0.0
-    pause = np.zeros(int(SENTENCE_PAUSE * SR), np.float32)
-    for k, sent in enumerate(tu.sentences(text) or [text]):
-        spoken = normalise_for_tts(sent)
-        if not re.search(r"[ঀ-৿]", spoken):
-            continue
-        tmp = outdir / f"tmp_{key}_{k}.audio"
-        for attempt in range(4):  # VITS sampling occasionally collapses to silence/garble: just resample
-            ENGINES[engine](spoken, cfg, tmp)
-            audio = _to_float(tmp)
-            tmp.unlink(missing_ok=True)
-            cps = len(spoken) / max(len(audio) / SR, 1e-3)
-            if len(audio) >= SR * 0.3 and 5 <= cps <= 28:
-                break
-            log.info("%s: implausible audio for sentence %d (%.2fs, %.0f chars/s), retrying",
-                     engine, k, len(audio) / SR, cps)
+    sents = [x for x in (tu.sentences(text) or [text]) if re.search(r"[\u0980-\u09FF]", normalise_for_tts(x))]
+    for k, sent in enumerate(sents):
+        start = t
+        phrases = _phrases(normalise_for_tts(sent), engine, pc)
+        for j, ph in enumerate(phrases):
+            audio = _voice(engine, ph, cfg, outdir / f"tmp_{key}_{k}_{j}.audio", f"sentence {k}.{j}")
+            pieces.append(audio)
+            t += len(audio) / SR
+            last_of_sentence = j == len(phrases) - 1
+            if last_of_sentence and k == len(sents) - 1:
+                break  # the scene gap in the timeline follows
+            gap = _gap_after(sent if last_of_sentence else ph, pc, last_of_sentence)
+            if last_of_sentence:
+                bounds.append({"start": round(start, 3), "end": round(t, 3), "text": sent})
+            pieces.append(np.zeros(int(gap * SR), np.float32))
+            t += gap
         else:
-            raise RuntimeError(f"{engine}: no usable audio for sentence {k}")
-        if pieces:
-            pieces.append(pause)
-            t += SENTENCE_PAUSE
-        d = len(audio) / SR
-        pieces.append(audio)
-        bounds.append({"start": round(t, 3), "end": round(t + d, 3), "text": sent})
-        t += d
+            continue
+        bounds.append({"start": round(start, 3), "end": round(t, 3), "text": sent})
     data = np.concatenate(pieces)
     _write_wav(wav, data)
     info = {"wav": str(wav), "duration": len(data) / SR, "engine": engine, "sentences": bounds}

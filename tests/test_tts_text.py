@@ -9,5 +9,5 @@ def test_numbers():
 
 
 def test_normalise():
-    assert normalise_for_tts("১৮৫৭ সালে — সিপাহি") == "আঠারোশো সাতান্ন সালে, সিপাহি"
-    assert normalise_for_tts("উঠল—যেন “কেউ”") == "উঠল, যেন কেউ"
+    assert normalise_for_tts("১৮৫৭ সালে — সিপাহি") == "আঠারোশো সাতান্ন সালে; সিপাহি"
+    assert normalise_for_tts("উঠল—যেন “কেউ”") == "উঠল; যেন কেউ"

@@ -17,7 +17,7 @@ video:
   height: 1080
   fps: 30
   crossfade_seconds: 0.7
-  scene_gap_seconds: 0.35       # silence between scenes
+  scene_gap_seconds: 1.0        # silence between scenes (a paragraph break for the narrator)
   burn_subtitles: true
   chapter_cards: true
   vignette: true
@@ -41,9 +41,14 @@ tts:
   gemini_model: gemini-2.5-flash-preview-tts
   gemini_voice: Charon
   vits_repo: SYSPIN/vits_Bengali_Male     # IISc studio-recorded native speaker, MIT licence, CPU
-  vits_length_scale: 1.06
+  vits_length_scale: 1.1                 # >1 = slower, more deliberate storytelling pace
   edge_voice: bn-IN-BashkarNeural          # best Edge voice in ASR round-trip tests
   edge_rate: "-4%"
+  pauses:                                  # narrator holds, in seconds
+    sentence: 0.65                         # after ।
+    question: 0.8                          # after ? and !
+    clause: 0.3                            # after a comma (VITS voices clauses separately to get this hold)
+    semicolon: 0.42                        # after ; : and —
 
 images:
   # Providers are tried in order; ones whose credentials are missing are skipped.
