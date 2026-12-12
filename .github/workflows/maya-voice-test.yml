@@ -1,20 +1,22 @@
-# Deploys the Maya 2 narration function to Modal and re-voices a saved narration with it.
+# Re-voices a saved narration with Maya 2 on a free Kaggle GPU (bvg/maya_kaggle.py).
 # The result (narration.mp3, timing.json) and the logs are pushed to the branch "voice-test-results",
 # also when a step fails, so the outcome can be read without access to the Actions UI.
 name: Maya voice test
 on:
   push:
-    paths: ["tools/voice_test/**", "bvg/modal_maya.py", ".github/workflows/maya-voice-test.yml"]
+    paths: ["tools/voice_test/**", "bvg/maya_kaggle.py", "bvg/maya_kaggle_kernel.py", ".github/workflows/maya-voice-test.yml"]
   workflow_dispatch:
 permissions:
   contents: write
 jobs:
   voice:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     env:
-      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
-      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      MAYA_KAGGLE_DIR: /tmp/kaggle_run
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
@@ -26,23 +28,23 @@ jobs:
       - name: Check secrets
         run: |
           {
-            echo "MODAL_TOKEN_ID set: $([ -n "$MODAL_TOKEN_ID" ] && echo yes || echo NO) (length ${#MODAL_TOKEN_ID}, starts ${MODAL_TOKEN_ID:0:3})"
-            echo "MODAL_TOKEN_SECRET set: $([ -n "$MODAL_TOKEN_SECRET" ] && echo yes || echo NO) (length ${#MODAL_TOKEN_SECRET}, starts ${MODAL_TOKEN_SECRET:0:3})"
+            echo "KAGGLE_API_TOKEN set: $([ -n "$KAGGLE_API_TOKEN" ] && echo yes || echo no) (length ${#KAGGLE_API_TOKEN})"
+            echo "KAGGLE_USERNAME set: $([ -n "$KAGGLE_USERNAME" ] && echo yes || echo no)"
+            echo "KAGGLE_KEY set: $([ -n "$KAGGLE_KEY" ] && echo yes || echo no) (length ${#KAGGLE_KEY})"
           } | tee /tmp/pub/logs/0_secrets.txt
-          [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ]
+          [ -n "$KAGGLE_API_TOKEN" ] || { [ -n "$KAGGLE_USERNAME" ] && [ -n "$KAGGLE_KEY" ]; }
       - name: Install
         run: |
           set -o pipefail
-          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install modal requests numpy pyyaml) 2>&1 | tail -40 | tee /tmp/pub/logs/1_install.txt
-      - name: Deploy Maya 2 on Modal
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install "kaggle>=1.7" requests numpy pyyaml) 2>&1 | tail -40 | tee /tmp/pub/logs/1_install.txt
+      - name: Voice run 3 narration on Kaggle
         run: |
           set -o pipefail
-          modal deploy bvg/modal_maya.py 2>&1 | tee /tmp/pub/logs/2_deploy.txt
-      - name: Voice run 3 narration
-        run: |
-          set -o pipefail
-          python tools/voice_test/run_voice.py tools/voice_test/run3_narration.json result maya_modal 2>&1 | tee /tmp/pub/logs/3_voice.txt
+          python tools/voice_test/run_voice.py tools/voice_test/run3_narration.json result maya_kaggle 2>&1 | tee /tmp/pub/logs/3_voice.txt
           cp result/narration.mp3 result/timing.json /tmp/pub/
+      - name: Collect Kaggle logs
+        if: always()
+        run: cp /tmp/kaggle_run/output/*.txt /tmp/kaggle_run/output/*.log /tmp/pub/logs/ 2>/dev/null || true
       - name: Publish result and logs to branch voice-test-results
         if: always()
         run: |

@@ -18,7 +18,7 @@ thumbnail.
             │  ↺ critique  │  ↺ rewrite flagged scenes / expand if short, until score ≥ 8 (max 3 rounds)
             └──────┬───────┘  deterministic checks: pure Bengali, exact + paraphrased repeats, length
                               (best-scoring version is kept if a revision makes things worse)
-            ┌──────▼───────┐  engine chain, one voice per video: Maya 2 "Siddhant" on a Modal GPU → Chirp 3 HD
+            ┌──────▼───────┐  engine chain, one voice per video: Maya 2 "Siddhant" on a Kaggle GPU → Chirp 3 HD
  3 VOICE    │ tts.py       │  / Gemini (keys) → SYSPIN VITS (local, keyless) → Edge → gTTS; per-sentence
             │              │  synthesis = exact subtitle timing; numbers → Bengali words; ↺ re-synth bad clips
             │  ↺ length    │  measures real narration time; ↺ adds scenes until the target length
@@ -112,20 +112,28 @@ Re-running with the same `--workdir` resumes. The script, voice clips and images
 `python -m bvg run --workdir DIR --revoice` re-generates only the narration with the current TTS chain
 and re-renders the video (script and images unchanged).
 
-### Narration voice: Maya 2 on Modal (default when its secrets are set)
+### Narration voice: Maya 2 on a free Kaggle GPU (default when its secret is set)
 
 The most natural Kolkata-style (Indian Bengali) voice we found is **Maya 2 Native** (maya-research, Oct 2026,
-Apache-2.0), voice **Siddhant**. It needs a GPU, so it runs on [Modal](https://modal.com): the free Starter
-plan includes monthly compute credit, and one 10-minute video uses a few GPU-minutes.
+Apache-2.0), voice **Siddhant**. It needs a GPU. Without a credit card, the GPU comes from
+[Kaggle](https://www.kaggle.com): about 30 free GPU hours a week, and a phone-verified account is enough.
+Each day the workflow pushes every sentence of the video into one private Kaggle script
+(`bvg/maya_kaggle_kernel.py`), waits for it, and downloads the audio (`bvg/maya_kaggle.py`). The script runs
+Maya on its plain-PyTorch paths because the Kaggle T4 lacks the newer-GPU features its fast kernels use.
 
-1. Create a Modal account and an API token (Settings → API Tokens).
-2. Add the two parts as repository secrets `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET`.
-3. That's it: the daily workflow deploys `bvg/modal_maya.py` and voices every video with it. If Modal is
-   unavailable the pipeline falls back to the local SYSPIN voice.
+1. Create a Kaggle account and verify your phone number (Settings → Phone verification). Without
+   this, Kaggle scripts get no GPU and no internet.
+2. Settings → API → **Generate New Token** gives you a token.
+3. Add it as the repository secret `KAGGLE_API_TOKEN`. With a legacy `kaggle.json`, add
+   `KAGGLE_USERNAME` + `KAGGLE_KEY` instead.
 
-Change the voice with `tts.maya_voice` (Bengali-trained: Siddhant, Anirban, Vasant, Satvik, Nakul, Malini,
-Vaidehi, Jahnavi, Ahana, Charvi). `.github/workflows/maya-voice-test.yml` re-voices a saved narration on
-Modal and publishes the MP3 to the `voice-test-results` branch.
+If Kaggle is unavailable, the chain tries Maya on [Modal](https://modal.com) next (`maya_modal`, secrets
+`MODAL_TOKEN_ID`/`MODAL_TOKEN_SECRET`; its GPUs need a payment method on the account). After that it falls
+back to the local SYSPIN voice.
+
+Change the voice with `tts.maya_voice`. The Bengali-trained voices are Siddhant, Anirban, Vasant, Satvik,
+Nakul, Malini, Vaidehi, Jahnavi, Ahana and Charvi. `.github/workflows/maya-voice-test.yml` re-voices a saved
+narration on Kaggle and publishes the MP3 and logs to the `voice-test-results` branch.
 
 ### Other narration options
 

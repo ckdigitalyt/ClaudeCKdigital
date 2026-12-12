@@ -1,6 +1,7 @@
 """Bengali narration through a chain of TTS engines; one engine voices the whole video.
 
 Engines, best first (each is skipped when its key or package is missing):
+  maya_kaggle  - Maya 2 Native on a free Kaggle T4 GPU (no credit card), KAGGLE_API_TOKEN; see bvg/maya_kaggle.py.
   maya_modal   - Maya 2 Native (Apache-2.0, Indian Bengali voices) on a Modal GPU, MODAL_TOKEN_ID/SECRET;
                  deploy bvg/modal_maya.py first. Most natural Kolkata-style narration we tested.
   google_chirp - Google Cloud TTS Chirp 3 HD (bn-IN), GOOGLE_TTS_API_KEY. 1M chars/month free; a billing
@@ -221,11 +222,12 @@ def e_gtts(text, cfg, out: Path):
     gTTS(text=text, lang="bn").save(str(out))
 
 
-# --- Maya 2 Native on a Modal GPU (see bvg/modal_maya.py); every sentence of a video goes in ONE call ---
-_PREFETCH: dict[str, bytes] = {}  # spoken text -> int16 mono PCM @ 24 kHz
+# --- Maya 2 Native on a remote GPU: every sentence of a video goes in ONE batch ---
+#   maya_kaggle: free Kaggle T4 (bvg/maya_kaggle.py), no credit card; maya_modal: Modal (bvg/modal_maya.py)
+_PREFETCH: dict[tuple[str, str], list[bytes]] = {}  # (engine, spoken text) -> takes of int16 mono PCM @ 24 kHz
 
 
-def _maya_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, bytes]:
+def _maya_modal_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, list[bytes]]:
     if not (os.environ.get("MODAL_TOKEN_ID") and os.environ.get("MODAL_TOKEN_SECRET")):
         raise EngineUnavailable("MODAL_TOKEN_ID / MODAL_TOKEN_SECRET not set")
     try:
@@ -236,33 +238,56 @@ def _maya_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, bytes]:
     maya = modal.Cls.from_name(t.get("maya_app", "bvg-maya-tts"), "Maya")()
     log.info("Maya 2 (%s) on Modal: %d sentences", t.get("maya_voice", "Siddhant"), len(texts))
     pcm = maya.synth.remote(texts, voice=t.get("maya_voice", "Siddhant"), lang="bn", seed=seed)
-    return dict(zip(texts, pcm))
+    return {x: [p] for x, p in zip(texts, pcm)}
 
 
-def _maya_prefetch(texts: list[str], cfg):
-    todo = [x for x in dict.fromkeys(texts) if x not in _PREFETCH]
-    if todo:
-        _PREFETCH.update(_maya_remote(todo, cfg))
+def _maya_kaggle_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, list[bytes]]:
+    from . import maya_kaggle as mk
+
+    t = cfg["tts"]
+    try:  # two takes per sentence: a retry of an implausible clip uses the spare instead of another GPU run
+        return mk.synth(texts, voice=t.get("maya_voice", "Siddhant"), seed=seed, takes=int(t.get("maya_takes", 2)),
+                        slug=t.get("maya_kaggle_slug", "bvg-maya-tts"), wait_minutes=int(t.get("maya_kaggle_wait_minutes", 180)))
+    except mk.KaggleUnavailable as e:
+        raise EngineUnavailable(str(e)) from e
 
 
-def e_maya_modal(text, cfg, out: Path):
-    raw = _PREFETCH.pop(text, None)  # popped: a retry of an implausible clip is generated afresh
-    if raw is None:
-        raw = _maya_remote([text], cfg, seed=int.from_bytes(os.urandom(2), "big"))[text]
-    if not raw:
-        raise RuntimeError("maya: empty audio")
-    _pcm_to_file(raw, 24000, out)
+_MAYA_REMOTE = {"maya_modal": _maya_modal_remote, "maya_kaggle": _maya_kaggle_remote}
 
 
-ENGINES = {"maya_modal": e_maya_modal, "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
+def _maya_prefetch_for(engine):
+    def prefetch(texts: list[str], cfg):
+        todo = [x for x in dict.fromkeys(texts) if (engine, x) not in _PREFETCH]
+        if todo:
+            for x, takes in _MAYA_REMOTE[engine](todo, cfg).items():
+                _PREFETCH[(engine, x)] = list(takes)
+    return prefetch
+
+
+def _maya_engine(engine):
+    def synth_one(text, cfg, out: Path):
+        takes = _PREFETCH.get((engine, text))
+        if takes:
+            raw = takes.pop(0) if len(takes) > 1 else takes[0]  # a retry gets the next take
+        elif engine == "maya_modal":  # Modal answers in seconds: regenerate with a fresh seed
+            raw = _maya_modal_remote([text], cfg, seed=int.from_bytes(os.urandom(2), "big"))[text][0]
+        else:
+            raise RuntimeError(f"{engine}: sentence missing from the batch")
+        if not raw:
+            raise RuntimeError(f"{engine}: empty audio")
+        _pcm_to_file(raw, 24000, out)
+    return synth_one
+
+
+ENGINES = {"maya_kaggle": _maya_engine("maya_kaggle"), "maya_modal": _maya_engine("maya_modal"), "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
            "edge": e_edge, "gtts": e_gtts}
-BATCH_PREFETCH = {"maya_modal": _maya_prefetch}
+BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 
 
 # ---------------------------------------------------------------------------
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
-    return {"maya_modal": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
+    return {"maya_modal": t.get("maya_voice", "Siddhant"), "maya_kaggle": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
             "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 

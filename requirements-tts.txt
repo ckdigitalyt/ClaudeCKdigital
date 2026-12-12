@@ -3,3 +3,4 @@
 coqui-tts[codec]>=0.27
 huggingface_hub>=0.24
 modal>=1.0          # client for the Maya 2 GPU narration (bvg/modal_maya.py)
+kaggle>=1.7

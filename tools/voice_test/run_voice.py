@@ -16,7 +16,7 @@ from bvg.tts import synthesize  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 src, out = Path(sys.argv[1]), Path(sys.argv[2])
-engine = sys.argv[3] if len(sys.argv) > 3 else "maya_modal"
+engine = sys.argv[3] if len(sys.argv) > 3 else "maya_kaggle"
 cfg = load_config(None)
 cfg["tts"]["engines"] = [engine]
 script = json.loads(src.read_text())
