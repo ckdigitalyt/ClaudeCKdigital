@@ -34,13 +34,14 @@ script:
 
 tts:
   # tried in order; the first engine that can voice EVERY scene is used for the whole video.
-  # maya_kaggle needs KAGGLE_API_TOKEN (free Kaggle GPU, no card); maya_modal needs MODAL_TOKEN_ID + MODAL_TOKEN_SECRET; google_chirp / gemini need GOOGLE_TTS_API_KEY /
+  # maya_cpu needs only the Maya venv (MAYA_PYTHON, set up by the workflow); maya_kaggle needs KAGGLE_API_TOKEN (free Kaggle GPU, no card); maya_modal needs MODAL_TOKEN_ID + MODAL_TOKEN_SECRET; google_chirp / gemini need GOOGLE_TTS_API_KEY /
   # GEMINI_TTS_API_KEY (secrets). Each is skipped without its secret.
-  engines: [maya_kaggle, maya_modal, google_chirp, gemini, vits, edge, gtts]
+  engines: [maya_cpu, maya_kaggle, maya_modal, google_chirp, gemini, vits, edge, gtts]
   maya_voice: Siddhant                    # Maya 2 Native: adult male, clear, professional (Indian Bengali)
   maya_app: bvg-maya-tts                  # Modal app name (bvg/modal_maya.py)
   maya_kaggle_slug: bvg-maya-tts          # private Kaggle script that runs Maya (bvg/maya_kaggle.py)
   maya_kaggle_wait_minutes: 180
+  maya_cpu_batch: 8                       # sentences decoded together on CPU
   maya_takes: 2                           # takes per sentence on Kaggle (a spare for implausible clips)
   chirp_voice: bn-IN-Chirp3-HD-Charon
   chirp_rate: 0.95

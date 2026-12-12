@@ -112,24 +112,25 @@ Re-running with the same `--workdir` resumes. The script, voice clips and images
 `python -m bvg run --workdir DIR --revoice` re-generates only the narration with the current TTS chain
 and re-renders the video (script and images unchanged).
 
-### Narration voice: Maya 2 on a free Kaggle GPU (default when its secret is set)
+### Narration voice: Maya 2 "Siddhant"
 
 The most natural Kolkata-style (Indian Bengali) voice we found is **Maya 2 Native** (maya-research, Oct 2026,
-Apache-2.0), voice **Siddhant**. It needs a GPU. Without a credit card, the GPU comes from
-[Kaggle](https://www.kaggle.com): about 30 free GPU hours a week, and a phone-verified account is enough.
-Each day the workflow pushes every sentence of the video into one private Kaggle script
-(`bvg/maya_kaggle_kernel.py`), waits for it, and downloads the audio (`bvg/maya_kaggle.py`). The script runs
-Maya on its plain-PyTorch paths because the Kaggle T4 lacks the newer-GPU features its fast kernels use.
+Apache-2.0), voice **Siddhant**. The chain tries three ways to run it:
 
-1. Create a Kaggle account and verify your phone number (Settings → Phone verification). Without
-   this, Kaggle scripts get no GPU and no internet.
-2. Settings → API → **Generate New Token** gives you a token.
-3. Add it as the repository secret `KAGGLE_API_TOKEN`. With a legacy `kaggle.json`, add
-   `KAGGLE_USERNAME` + `KAGGLE_KEY` instead.
+1. **`maya_cpu`, on the runner's own CPU: no GPU, account or key.** `bvg/maya_cpu.py` runs the model in plain
+   PyTorch (Maya's serving engine is CUDA-only), using the engine's sampling and stop rules and 8 sentences
+   per batch. On 4 cores it takes about 2× real time, so an 11-minute narration takes about 25 minutes, and
+   it needs about 14 GB of RAM. The workflow installs it into its own venv (`MAYA_PYTHON`). Standard GitHub
+   runners for **public** repositories have 4 cores and 16 GB of RAM, with free unlimited minutes. Runners
+   for **private** repositories have 2 cores and 7 GB of RAM, which is too little, and their free minutes
+   are 2,000 a month.
+2. **`maya_kaggle`, on a free Kaggle T4 GPU: no credit card.** It needs a phone-verified Kaggle account and
+   the secret `KAGGLE_API_TOKEN` (Kaggle → Settings → API → Generate New Token). Every sentence of the video
+   goes into one private Kaggle script run (`bvg/maya_kaggle.py`, `bvg/maya_kaggle_kernel.py`).
+3. **`maya_modal`**: Maya on [Modal](https://modal.com). It needs the secrets
+   `MODAL_TOKEN_ID`/`MODAL_TOKEN_SECRET`, and Modal's GPUs need a payment method on the account.
 
-If Kaggle is unavailable, the chain tries Maya on [Modal](https://modal.com) next (`maya_modal`, secrets
-`MODAL_TOKEN_ID`/`MODAL_TOKEN_SECRET`; its GPUs need a payment method on the account). After that it falls
-back to the local SYSPIN voice.
+If none of the three works, the video falls back to the local SYSPIN voice.
 
 Change the voice with `tts.maya_voice`. The Bengali-trained voices are Siddhant, Anirban, Vasant, Satvik,
 Nakul, Malini, Vaidehi, Jahnavi, Ahana and Charvi. `.github/workflows/maya-voice-test.yml` re-voices a saved

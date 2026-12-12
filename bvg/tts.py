@@ -1,6 +1,8 @@
 """Bengali narration through a chain of TTS engines; one engine voices the whole video.
 
 Engines, best first (each is skipped when its key or package is missing):
+  maya_cpu     - Maya 2 Native on this machine's CPU (bvg/maya_cpu.py; MAYA_PYTHON = its venv). No key, no GPU;
+                 about 2x real time on 4 cores.
   maya_kaggle  - Maya 2 Native on a free Kaggle T4 GPU (no credit card), KAGGLE_API_TOKEN; see bvg/maya_kaggle.py.
   maya_modal   - Maya 2 Native (Apache-2.0, Indian Bengali voices) on a Modal GPU, MODAL_TOKEN_ID/SECRET;
                  deploy bvg/modal_maya.py first. Most natural Kolkata-style narration we tested.
@@ -252,7 +254,31 @@ def _maya_kaggle_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, list[
         raise EngineUnavailable(str(e)) from e
 
 
-_MAYA_REMOTE = {"maya_modal": _maya_modal_remote, "maya_kaggle": _maya_kaggle_remote}
+def _maya_cpu_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, list[bytes]]:
+    """Maya on this machine's CPU (bvg/maya_cpu.py) in its own venv: MAYA_PYTHON, else this interpreter."""
+    import sys
+    import tempfile
+
+    py = os.environ.get("MAYA_PYTHON") or sys.executable
+    root = Path(__file__).resolve().parents[1]
+    chk = subprocess.run([py, "-c", "import maya3, torch, transformers"], capture_output=True, text=True, cwd=root)
+    if chk.returncode:
+        raise EngineUnavailable(f"maya3 not installed for {py}")
+    t = cfg["tts"]
+    with tempfile.TemporaryDirectory(prefix="maya_cpu_") as d:
+        job = Path(d) / "job.json"
+        job.write_text(json.dumps({"texts": texts, "voice": t.get("maya_voice", "Siddhant"), "seed": seed,
+                                   "batch": int(t.get("maya_cpu_batch", 8))}, ensure_ascii=False))
+        log.info("Maya 2 (%s) on CPU: %d sentences", t.get("maya_voice", "Siddhant"), len(texts))
+        subprocess.run([py, "-m", "bvg.maya_cpu", str(job), str(Path(d) / "out")], check=True, cwd=root)
+        res = {}
+        for i, x in enumerate(texts):
+            with wave.open(str(Path(d) / "out" / f"{i}.wav")) as w:  # 16-bit mono 24 kHz
+                res[x] = [w.readframes(w.getnframes())]
+        return res
+
+
+_MAYA_REMOTE = {"maya_cpu": _maya_cpu_remote, "maya_modal": _maya_modal_remote, "maya_kaggle": _maya_kaggle_remote}
 
 
 def _maya_prefetch_for(engine):
@@ -269,8 +295,8 @@ def _maya_engine(engine):
         takes = _PREFETCH.get((engine, text))
         if takes:
             raw = takes.pop(0) if len(takes) > 1 else takes[0]  # a retry gets the next take
-        elif engine == "maya_modal":  # Modal answers in seconds: regenerate with a fresh seed
-            raw = _maya_modal_remote([text], cfg, seed=int.from_bytes(os.urandom(2), "big"))[text][0]
+        elif engine in ("maya_modal", "maya_cpu"):  # regenerate this sentence alone with a fresh seed
+            raw = _MAYA_REMOTE[engine]([text], cfg, seed=int.from_bytes(os.urandom(2), "big"))[text][0]
         else:
             raise RuntimeError(f"{engine}: sentence missing from the batch")
         if not raw:
@@ -279,7 +305,7 @@ def _maya_engine(engine):
     return synth_one
 
 
-ENGINES = {"maya_kaggle": _maya_engine("maya_kaggle"), "maya_modal": _maya_engine("maya_modal"), "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
+ENGINES = {"maya_cpu": _maya_engine("maya_cpu"), "maya_kaggle": _maya_engine("maya_kaggle"), "maya_modal": _maya_engine("maya_modal"), "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
            "edge": e_edge, "gtts": e_gtts}
 BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 
@@ -287,7 +313,7 @@ BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 # ---------------------------------------------------------------------------
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
-    return {"maya_modal": t.get("maya_voice", "Siddhant"), "maya_kaggle": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
+    return {"maya_cpu": t.get("maya_voice", "Siddhant"), "maya_modal": t.get("maya_voice", "Siddhant"), "maya_kaggle": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
             "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 

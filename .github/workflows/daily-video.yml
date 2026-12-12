@@ -27,7 +27,7 @@ permissions:
 jobs:
   make-video:
     runs-on: ubuntu-latest
-    timeout-minutes: 300  # the free Kaggle GPU narration can queue/install for a while
+    timeout-minutes: 330  # Maya on CPU: about 2x real time for the narration
     steps:
       - uses: actions/checkout@v4
 
@@ -49,21 +49,22 @@ jobs:
           pip install -r requirements-tts.txt
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow lacks raqm'; print('raqm OK')"
 
-      - name: Deploy Maya 2 narration (Modal GPU)
-        env:
-          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
-          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      - name: Maya 2 narration on CPU (own venv; no GPU, no key)
         run: |
-          if [ -n "$MODAL_TOKEN_ID" ]; then modal deploy bvg/modal_maya.py || echo "::warning::Modal deploy failed, local voice will be used"; else echo "no Modal secrets: local voice"; fi
+          python -m venv /opt/maya
+          /opt/maya/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          /opt/maya/bin/pip install -q "transformers==5.6.2" "tokenizers>=0.22,<0.23" numpy scipy soundfile \
+            speechbrain==1.1.2 "huggingface_hub>=1.0" safetensors pyyaml
+          /opt/maya/bin/pip install -q --no-deps "maya3 @ git+https://github.com/MayaResearch/maya2-native@c6b376868e268551d065c4206193e96257bef4a1"
+          echo "MAYA_PYTHON=/opt/maya/bin/python" >> "$GITHUB_ENV"
+          free -g; nproc
 
-      - name: Cache the local Bengali voice model
+      - name: Cache the voice models (SYSPIN VITS, Maya 2)
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: hf-syspin-vits-bn-male-v1
+          key: hf-voices-syspin-maya2-v1
+          restore-keys: hf-syspin-vits-bn-male-v1
 
       - name: Offline tests
         run: python -m pytest -q
