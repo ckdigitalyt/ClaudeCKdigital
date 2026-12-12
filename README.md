@@ -18,8 +18,8 @@ thumbnail.
             │  ↺ critique  │  ↺ rewrite flagged scenes / expand if short, until score ≥ 8 (max 3 rounds)
             └──────┬───────┘  deterministic checks: pure Bengali, exact + paraphrased repeats, length
                               (best-scoring version is kept if a revision makes things worse)
-            ┌──────▼───────┐  engine chain, one voice per video: Google Chirp 3 HD → Gemini TTS (keys)
- 3 VOICE    │ tts.py       │  → SYSPIN studio VITS (local, keyless) → Edge Bashkar → gTTS; per-sentence
+            ┌──────▼───────┐  engine chain, one voice per video: Maya 2 "Siddhant" on a Modal GPU → Chirp 3 HD
+ 3 VOICE    │ tts.py       │  / Gemini (keys) → SYSPIN VITS (local, keyless) → Edge → gTTS; per-sentence
             │              │  synthesis = exact subtitle timing; numbers → Bengali words; ↺ re-synth bad clips
             │  ↺ length    │  measures real narration time; ↺ adds scenes until the target length
             └──────┬───────┘
@@ -112,7 +112,22 @@ Re-running with the same `--workdir` resumes. The script, voice clips and images
 `python -m bvg run --workdir DIR --revoice` re-generates only the narration with the current TTS chain
 and re-renders the video (script and images unchanged).
 
-### Better narration (recommended)
+### Narration voice: Maya 2 on Modal (default when its secrets are set)
+
+The most natural Kolkata-style (Indian Bengali) voice we found is **Maya 2 Native** (maya-research, Oct 2026,
+Apache-2.0), voice **Siddhant**. It needs a GPU, so it runs on [Modal](https://modal.com): the free Starter
+plan includes monthly compute credit, and one 10-minute video uses a few GPU-minutes.
+
+1. Create a Modal account and an API token (Settings → API Tokens).
+2. Add the two parts as repository secrets `MODAL_TOKEN_ID` and `MODAL_TOKEN_SECRET`.
+3. That's it: the daily workflow deploys `bvg/modal_maya.py` and voices every video with it. If Modal is
+   unavailable the pipeline falls back to the local SYSPIN voice.
+
+Change the voice with `tts.maya_voice` (Bengali-trained: Siddhant, Anirban, Vasant, Satvik, Nakul, Malini,
+Vaidehi, Jahnavi, Ahana, Charvi). `.github/workflows/maya-voice-test.yml` re-voices a saved narration on
+Modal and publishes the MP3 to the `voice-test-results` branch.
+
+### Other narration options
 
 No free *keyless* Bengali voice is dramatically better than the others. In ASR round-trip tests on 12
 passages (character error rate, lower is better): Edge Bashkar 8.5 %, Edge Tanishaa 8.6 %, Edge Pradeep

@@ -1,6 +1,8 @@
 """Bengali narration through a chain of TTS engines; one engine voices the whole video.
 
 Engines, best first (each is skipped when its key or package is missing):
+  maya_modal   - Maya 2 Native (Apache-2.0, Indian Bengali voices) on a Modal GPU, MODAL_TOKEN_ID/SECRET;
+                 deploy bvg/modal_maya.py first. Most natural Kolkata-style narration we tested.
   google_chirp - Google Cloud TTS Chirp 3 HD (bn-IN), GOOGLE_TTS_API_KEY. 1M chars/month free; a billing
                  account must be attached to the Cloud project.
   gemini       - Gemini TTS, GEMINI_TTS_API_KEY (needs a paid-tier key: the free quota is too small)
@@ -219,13 +221,48 @@ def e_gtts(text, cfg, out: Path):
     gTTS(text=text, lang="bn").save(str(out))
 
 
-ENGINES = {"google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits, "edge": e_edge, "gtts": e_gtts}
+# --- Maya 2 Native on a Modal GPU (see bvg/modal_maya.py); every sentence of a video goes in ONE call ---
+_PREFETCH: dict[str, bytes] = {}  # spoken text -> int16 mono PCM @ 24 kHz
+
+
+def _maya_remote(texts: list[str], cfg, seed: int = 7) -> dict[str, bytes]:
+    if not (os.environ.get("MODAL_TOKEN_ID") and os.environ.get("MODAL_TOKEN_SECRET")):
+        raise EngineUnavailable("MODAL_TOKEN_ID / MODAL_TOKEN_SECRET not set")
+    try:
+        import modal
+    except ImportError as e:
+        raise EngineUnavailable("modal package not installed") from e
+    t = cfg["tts"]
+    maya = modal.Cls.from_name(t.get("maya_app", "bvg-maya-tts"), "Maya")()
+    log.info("Maya 2 (%s) on Modal: %d sentences", t.get("maya_voice", "Siddhant"), len(texts))
+    pcm = maya.synth.remote(texts, voice=t.get("maya_voice", "Siddhant"), lang="bn", seed=seed)
+    return dict(zip(texts, pcm))
+
+
+def _maya_prefetch(texts: list[str], cfg):
+    todo = [x for x in dict.fromkeys(texts) if x not in _PREFETCH]
+    if todo:
+        _PREFETCH.update(_maya_remote(todo, cfg))
+
+
+def e_maya_modal(text, cfg, out: Path):
+    raw = _PREFETCH.pop(text, None)  # popped: a retry of an implausible clip is generated afresh
+    if raw is None:
+        raw = _maya_remote([text], cfg, seed=int.from_bytes(os.urandom(2), "big"))[text]
+    if not raw:
+        raise RuntimeError("maya: empty audio")
+    _pcm_to_file(raw, 24000, out)
+
+
+ENGINES = {"maya_modal": e_maya_modal, "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
+           "edge": e_edge, "gtts": e_gtts}
+BATCH_PREFETCH = {"maya_modal": _maya_prefetch}
 
 
 # ---------------------------------------------------------------------------
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
-    return {"google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
+    return {"maya_modal": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
             "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 
@@ -276,19 +313,31 @@ def _voice(engine, spoken, cfg, tmp: Path, label: str) -> np.ndarray:
     raise RuntimeError(f"{engine}: no usable audio for {label}")
 
 
-def _synth_scene(scene, engine: str, cfg, outdir: Path) -> dict:
-    text = scene["narration_bn"]
+def _scene_files(scene, engine: str, cfg, outdir: Path) -> tuple[str, Path, Path]:
     pc = _pacing(cfg)
-    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|{normalise_for_tts(text)}"
-                       .encode()).hexdigest()[:16]
-    wav, meta = outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
+    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|"
+                       f"{normalise_for_tts(scene['narration_bn'])}".encode()).hexdigest()[:16]
+    return key, outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
+
+
+def _scene_phrases(scene, engine: str, cfg) -> list[list[str]]:
+    """Per sentence: (original sentence, [spoken phrases])."""
+    pc = _pacing(cfg)
+    text = scene["narration_bn"]
+    sents = [x for x in (tu.sentences(text) or [text]) if re.search(r"[\u0980-\u09FF]", normalise_for_tts(x))]
+    return [(x, _phrases(normalise_for_tts(x), engine, pc)) for x in sents]
+
+
+def _synth_scene(scene, engine: str, cfg, outdir: Path) -> dict:
+    pc = _pacing(cfg)
+    key, wav, meta = _scene_files(scene, engine, cfg, outdir)
     if wav.exists() and meta.exists():
         return json.loads(meta.read_text())
     pieces, bounds, t = [], [], 0.0
-    sents = [x for x in (tu.sentences(text) or [text]) if re.search(r"[\u0980-\u09FF]", normalise_for_tts(x))]
-    for k, sent in enumerate(sents):
+    sp = _scene_phrases(scene, engine, cfg)
+    sents = [x for x, _ in sp]
+    for k, (sent, phrases) in enumerate(sp):
         start = t
-        phrases = _phrases(normalise_for_tts(sent), engine, pc)
         for j, ph in enumerate(phrases):
             audio = _voice(engine, ph, cfg, outdir / f"tmp_{key}_{k}_{j}.audio", f"sentence {k}.{j}")
             pieces.append(audio)
@@ -323,6 +372,11 @@ def synthesize(script, cfg, outdir: Path, only_ids: set[int] | None = None):
         scenes = [s for s in script["scenes"] if only_ids is None or s["id"] in only_ids
                   or s.get("audio", {}).get("engine") != engine]
         try:
+            if engine in BATCH_PREFETCH:  # remote GPU engines: one call for every uncached sentence
+                todo = [ph for sc in scenes if not _scene_files(sc, engine, cfg, outdir)[1].exists()
+                        for _, phs in _scene_phrases(sc, engine, cfg) for ph in phs]
+                if todo:
+                    BATCH_PREFETCH[engine](todo, cfg)
             for s in scenes:
                 s["audio"] = _synth_scene(s, engine, cfg, outdir)
             script["tts_engine"] = engine

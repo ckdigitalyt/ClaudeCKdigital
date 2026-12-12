@@ -34,8 +34,11 @@ script:
 
 tts:
   # tried in order; the first engine that can voice EVERY scene is used for the whole video.
-  # google_chirp / gemini need GOOGLE_TTS_API_KEY / GEMINI_TTS_API_KEY (secrets) and are skipped without them.
-  engines: [google_chirp, gemini, vits, edge, gtts]
+  # maya_modal needs MODAL_TOKEN_ID + MODAL_TOKEN_SECRET; google_chirp / gemini need GOOGLE_TTS_API_KEY /
+  # GEMINI_TTS_API_KEY (secrets). Each is skipped without its secret.
+  engines: [maya_modal, google_chirp, gemini, vits, edge, gtts]
+  maya_voice: Siddhant                    # Maya 2 Native: adult male, clear, professional (Indian Bengali)
+  maya_app: bvg-maya-tts                  # Modal app name (bvg/modal_maya.py)
   chirp_voice: bn-IN-Chirp3-HD-Charon
   chirp_rate: 0.95
   gemini_model: gemini-2.5-flash-preview-tts

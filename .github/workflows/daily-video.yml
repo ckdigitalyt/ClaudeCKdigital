@@ -49,6 +49,13 @@ jobs:
           pip install -r requirements-tts.txt
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow lacks raqm'; print('raqm OK')"
 
+      - name: Deploy Maya 2 narration (Modal GPU)
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          if [ -n "$MODAL_TOKEN_ID" ]; then modal deploy bvg/modal_maya.py || echo "::warning::Modal deploy failed, local voice will be used"; else echo "no Modal secrets: local voice"; fi
+
       - name: Cache the local Bengali voice model
         uses: actions/cache@v4
         with:
@@ -63,6 +70,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
