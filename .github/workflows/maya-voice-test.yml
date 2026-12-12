@@ -1,5 +1,6 @@
 # Deploys the Maya 2 narration function to Modal and re-voices a saved narration with it.
-# The result (narration.mp3 + timing.json) is pushed to the branch "voice-test-results".
+# The result (narration.mp3, timing.json) and the logs are pushed to the branch "voice-test-results",
+# also when a step fails, so the outcome can be read without access to the Actions UI.
 name: Maya voice test
 on:
   push:
@@ -14,28 +15,40 @@ jobs:
     env:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Prepare
+        run: mkdir -p /tmp/pub/logs
       - name: Check secrets
         run: |
-          if [ -z "$MODAL_TOKEN_ID" ] || [ -z "$MODAL_TOKEN_SECRET" ]; then
-            echo "::error::Add MODAL_TOKEN_ID and MODAL_TOKEN_SECRET as repository secrets"; exit 1; fi
+          {
+            echo "MODAL_TOKEN_ID set: $([ -n "$MODAL_TOKEN_ID" ] && echo yes || echo NO) (length ${#MODAL_TOKEN_ID}, starts ${MODAL_TOKEN_ID:0:3})"
+            echo "MODAL_TOKEN_SECRET set: $([ -n "$MODAL_TOKEN_SECRET" ] && echo yes || echo NO) (length ${#MODAL_TOKEN_SECRET}, starts ${MODAL_TOKEN_SECRET:0:3})"
+          } | tee /tmp/pub/logs/0_secrets.txt
+          [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ]
       - name: Install
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -q modal requests numpy pyyaml
+          set -o pipefail
+          (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install modal requests numpy pyyaml) 2>&1 | tail -40 | tee /tmp/pub/logs/1_install.txt
       - name: Deploy Maya 2 on Modal
-        run: modal deploy bvg/modal_maya.py
-      - name: Voice run 3 narration
-        run: python tools/voice_test/run_voice.py tools/voice_test/run3_narration.json result maya_modal
-      - name: Publish result to branch voice-test-results
         run: |
-          mkdir -p /tmp/pub && cp result/narration.mp3 result/timing.json /tmp/pub/
+          set -o pipefail
+          modal deploy bvg/modal_maya.py 2>&1 | tee /tmp/pub/logs/2_deploy.txt
+      - name: Voice run 3 narration
+        run: |
+          set -o pipefail
+          python tools/voice_test/run_voice.py tools/voice_test/run3_narration.json result maya_modal 2>&1 | tee /tmp/pub/logs/3_voice.txt
+          cp result/narration.mp3 result/timing.json /tmp/pub/
+      - name: Publish result and logs to branch voice-test-results
+        if: always()
+        run: |
+          echo "job status: ${{ job.status }}, commit ${GITHUB_SHA}" > /tmp/pub/logs/status.txt
           cd /tmp/pub && git init -q -b voice-test-results
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add . && git commit -q -m "Maya voice test for ${GITHUB_SHA::7}"
+          git add . && git commit -q -m "Maya voice test for ${GITHUB_SHA::7}: ${{ job.status }}"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" voice-test-results
