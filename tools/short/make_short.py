@@ -1,0 +1,353 @@
+"""Vertical (9:16) story Short from narration + still images, rendered with eased zoom/pan only.
+
+    python tools/short/make_short.py SPEC.json OUT.mp4
+
+SPEC (see tools/short/dadur_diary.json):
+  audio      narration file; phrases are timed against it
+  title      persistent hook title at the top
+  phrases    [{"t0", "t1", "text"}]: spoken phrases (from silence detection), shown as word-highlight captions
+  shots      [{"img", "t0", "t1", "move": push|pull|pan_up|pan_down|pan_left|pan_right|punch, "focus": [x, y],
+               "grade": none|sepia|bw_photo, "bg": image under a bw_photo}]
+  overlays   [{"text", "t0", "t1", "style": stamp|endcard}]
+  flash      [t, ...] white flash + bass hit; tail: seconds after the narration for the end card
+Sound: synthesised rain ambience, a low suspense drone, heartbeat build and a riser into each flash
+(everything generated here: no third-party audio).
+"""
+from __future__ import annotations
+
+import json
+import math
+import subprocess
+import sys
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
+
+ROOT = Path(__file__).resolve().parents[2]
+FONTS = ROOT / "assets/fonts"
+W, H, FPS, SR = 1080, 1920, 30, 48000
+XFADE = 0.22
+YELLOW = (255, 214, 64)
+
+
+def font(name, size, var=None):
+    f = ImageFont.truetype(str(FONTS / name), size, layout_engine=ImageFont.Layout.RAQM)
+    if var:
+        try:
+            f.set_variation_by_name(var)
+        except Exception:  # noqa: BLE001
+            pass
+    return f
+
+
+# ----------------------------------------------------------------------------- images
+def load_shot(sh) -> Image.Image:
+    img = Image.open(ROOT / sh["img"]).convert("RGB")
+    img = img.crop((0, 0, img.width, int(img.height * 0.955)))  # generator watermark strip at the bottom
+    grade = sh.get("grade", "none")
+    if grade == "sepia":
+        g = ImageOps.grayscale(img)
+        img = ImageOps.colorize(g, black=(38, 24, 12), white=(250, 226, 180), mid=(150, 108, 64))
+        img = ImageEnhance.Contrast(img).enhance(1.08)
+    base = cover(img, int(W * 1.22), int(H * 1.22))
+    if grade == "bw_photo":  # faded B&W print with a white border, tilted, on another image
+        bg = cover(Image.open(ROOT / sh["bg"]).convert("RGB"), int(W * 1.22), int(H * 1.22))
+        bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(6))).enhance(0.55)
+        p = ImageOps.grayscale(img).convert("RGB")
+        p = ImageEnhance.Contrast(p).enhance(0.82)
+        p = Image.blend(p, Image.new("RGB", p.size, (235, 225, 205)), 0.18)
+        pw = int(base.width * 0.56)
+        p = p.resize((pw, int(pw * p.height / p.width)), Image.LANCZOS)
+        rng = np.random.default_rng(3)  # scratches + dust
+        d = ImageDraw.Draw(p)
+        for _ in range(60):
+            x, y = rng.integers(0, p.width), rng.integers(0, p.height)
+            d.line([(x, y), (x + rng.integers(-3, 4), y + rng.integers(20, 120))], fill=(225, 220, 210), width=1)
+        b = 26
+        card = Image.new("RGB", (p.width + 2 * b, p.height + 2 * b + 60), (238, 232, 218))
+        card.paste(p, (b, b))
+        card = card.rotate(-4, expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0))
+        mask = card.convert("L").point(lambda v: 255 if v > 8 else 0)
+        sh_ = Image.new("L", card.size, 0)
+        sh_.paste(mask, (0, 0))
+        shadow = Image.new("RGB", card.size, (0, 0, 0))
+        x0, y0 = (bg.width - card.width) // 2, (bg.height - card.height) // 2 + int(bg.height * 0.04)
+        bg.paste(shadow, (x0 + 18, y0 + 24), sh_.filter(ImageFilter.GaussianBlur(18)).point(lambda v: v * 0.6))
+        bg.paste(card, (x0, y0), mask)
+        base = bg
+    base = base.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+    return base
+
+
+def cover(img, w, h):
+    s = max(w / img.width, h / img.height)
+    img = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
+    x, y = (img.width - w) // 2, int((img.height - h) * 0.45)
+    return img.crop((x, y, x + w, y + h))
+
+
+def ease(p):
+    return p * p * (3 - 2 * p)
+
+
+def view(sh, base, p):
+    """Crop rectangle (cx, cy, scale) at progress p for the shot's camera move."""
+    fx, fy = sh.get("focus", [0.5, 0.5])
+    e = ease(min(max(p, 0), 1))
+    mv = sh.get("move", "push")
+    z0, z1, dx, dy = 1.0, 1.15, 0.0, 0.0
+    if mv == "pull":
+        z0, z1 = 1.17, 1.0
+    elif mv == "punch":  # quick snap-in, then a slow creep
+        z0, z1 = 1.0, 1.10
+        e = min(1.0, (1 - (1 - min(p / 0.18, 1)) ** 3) * 0.6 + 0.4 * ease(p))
+    elif mv.startswith("pan"):
+        z0 = z1 = 1.12
+        dx = {"pan_left": 0.06, "pan_right": -0.06}.get(mv, 0) * (1 - 2 * e)
+        dy = {"pan_up": 0.05, "pan_down": -0.05}.get(mv, 0) * (1 - 2 * e)
+    z = z0 + (z1 - z0) * e
+    cx = 0.5 + (fx - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dx
+    cy = 0.5 + (fy - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dy
+    return cx, cy, z
+
+
+def render_shot(sh, base, p):
+    cx, cy, z = view(sh, base, p)
+    vw, vh = W / z, H / z  # the base is 1.22x the frame: room to pan at zoom 1
+    x0 = min(max(cx * base.width - vw / 2, 0), base.width - vw)
+    y0 = min(max(cy * base.height - vh / 2, 0), base.height - vh)
+    # affine: output pixel (u, v) -> source (x0 + u * vw/W, y0 + v * vh/H): sub-pixel smooth motion
+    return base.transform((W, H), Image.AFFINE, (vw / W, 0, x0, 0, vh / H, y0), resample=Image.BICUBIC)
+
+
+# ----------------------------------------------------------------------------- text
+def text_img(text, f, fill, stroke=8, stroke_fill=(0, 0, 0)):
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    b = d.textbbox((0, 0), text, font=f, stroke_width=stroke, language="bn")
+    im = Image.new("RGBA", (b[2] - b[0] + 8, b[3] - b[1] + 8), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((4 - b[0], 4 - b[1]), text, font=f, fill=fill, stroke_width=stroke,
+                            stroke_fill=stroke_fill, language="bn")
+    return im
+
+
+def chunks_of(phrases):
+    """Caption chunks of up to 3 words, each word timed in proportion to its length inside its phrase."""
+    out = []
+    for ph in phrases:
+        words = ph["text"].split()
+        lens = [len(w) + 1 for w in words]
+        tot, acc, times = sum(lens), 0, []
+        for L in lens:
+            a = ph["t0"] + (ph["t1"] - ph["t0"]) * acc / tot
+            acc += L
+            times.append((a, ph["t0"] + (ph["t1"] - ph["t0"]) * acc / tot))
+        n = len(words)
+        k = 0
+        while k < n:
+            m = 3 if n - k > 4 else (n - k if n - k <= 3 else 2)
+            idx = list(range(k, k + m))
+            out.append({"words": [words[i] for i in idx], "times": [times[i] for i in idx],
+                        "t0": times[idx[0]][0], "t1": times[idx[-1]][1]})
+            k += m
+    for a, b in zip(out, out[1:]):  # hold each chunk until the next one starts (no flicker in short pauses)
+        if b["t0"] - a["t1"] < 0.9:
+            a["t1"] = b["t0"]
+    return out
+
+
+@lru_cache(maxsize=256)
+def caption_img(words: tuple, active: int):
+    f = font("HindSiliguri-Bold.ttf", 96)
+    parts = [text_img(w, f, YELLOW if i == active else (255, 255, 255), stroke=10) for i, w in enumerate(words)]
+    gap = 26
+    lines, cur, cw = [], [], 0  # wrap to 2 lines when wide
+    for p in parts:
+        if cur and cw + gap + p.width > W - 120:
+            lines.append(cur)
+            cur, cw = [], 0
+        cur.append(p)
+        cw += p.width + (gap if len(cur) > 1 else 0)
+    lines.append(cur)
+    lh = max(p.height for p in parts)
+    im = Image.new("RGBA", (W, lh * len(lines) + 10 * (len(lines) - 1)), (0, 0, 0, 0))
+    for li, ln in enumerate(lines):
+        tw = sum(p.width for p in ln) + gap * (len(ln) - 1)
+        x = (W - tw) // 2
+        for p in ln:
+            im.alpha_composite(p, (x, li * (lh + 10) + (lh - p.height)))
+            x += p.width + gap
+    return im
+
+
+@lru_cache(maxsize=8)
+def title_img(text):
+    f = font("BalooDa2.ttf", 66, "ExtraBold")
+    t = text_img(text, f, (255, 255, 255), stroke=0)
+    pad = 34
+    box = Image.new("RGBA", (t.width + 2 * pad, t.height + pad), (0, 0, 0, 0))
+    ImageDraw.Draw(box).rounded_rectangle((0, 0, box.width - 1, box.height - 1), radius=30, fill=(170, 20, 30, 225))
+    box.alpha_composite(t, (pad, pad // 2))
+    return box
+
+
+@lru_cache(maxsize=16)
+def overlay_img(text, style):
+    if style == "stamp":  # a date, typewriter-like, on the flashback
+        f = font("NotoSerifBengali.ttf", 170)
+        return text_img(text, f, (250, 232, 190), stroke=6, stroke_fill=(40, 24, 10))
+    f = font("BalooDa2.ttf", 84, "ExtraBold")
+    lines = [text_img(x, f, (255, 255, 255) if i == 0 else YELLOW, stroke=9) for i, x in enumerate(text.split("\n"))]
+    im = Image.new("RGBA", (W, sum(l.height for l in lines) + 24 * (len(lines) - 1)), (0, 0, 0, 0))
+    y = 0
+    for l in lines:
+        im.alpha_composite(l, ((W - l.width) // 2, y))
+        y += l.height + 24
+    return im
+
+
+def vignette():
+    y, x = np.mgrid[0:H, 0:W]
+    r = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
+    return np.clip(1.0 - 0.42 * np.clip(r - 0.55, 0, None) ** 1.6, 0.45, 1.0)[..., None].astype(np.float32)
+
+
+# ----------------------------------------------------------------------------- sound design
+def sound(spec, total, voice: Path, out: Path):
+    rng = np.random.default_rng(7)
+    n = int(total * SR)
+    t = np.arange(n) / SR
+    # rain: pink-ish noise, band-limited, with random drop transients
+    wn = rng.standard_normal(n).astype(np.float32)
+    k = np.fft.rfftfreq(n, 1 / SR)
+    spec_ = np.fft.rfft(wn) / np.maximum(k, 40) ** 0.5
+    spec_[(k < 300) | (k > 9000)] *= 0.15
+    rain = np.fft.irfft(spec_, n).astype(np.float32)
+    rain /= np.abs(rain).max() + 1e-9
+    drops = np.zeros(n, np.float32)
+    for i in rng.integers(0, n - 2000, int(total * 9)):
+        drops[i:i + 600] += rng.uniform(0.2, 0.6) * np.exp(-np.arange(600) / 80) * rng.standard_normal(600)
+    amb = 0.11 * rain + 0.05 * drops
+    # suspense drone: D minor pad (D2, A2, F3) with slow swells
+    pad = sum(a * np.sin(2 * np.pi * f * t + 0.3 * np.sin(2 * np.pi * 0.07 * t * (i + 1)))
+              for i, (f, a) in enumerate([(73.42, 0.5), (110.0, 0.32), (174.6, 0.18), (146.8, 0.12)]))
+    pad *= (0.65 + 0.35 * np.sin(2 * np.pi * t / 9.0)) * 0.10
+    music = pad.astype(np.float32)
+    # heartbeat build before the reveal, a riser into each flash, then a sub boom
+    for fl in spec.get("flash", []):
+        hb0 = fl - 5.0
+        bt = hb0
+        while bt < fl - 0.35:
+            for off, amp in ((0, 1.0), (0.22, 0.7)):
+                i = int((bt + off) * SR)
+                L = int(0.18 * SR)
+                if 0 <= i < n - L:
+                    tt = np.arange(L) / SR
+                    music[i:i + L] += 0.30 * amp * np.sin(2 * np.pi * 52 * tt) * np.exp(-tt / 0.05)
+            bt += max(0.42, 0.85 - (bt - hb0) * 0.09)
+        i0, i1 = int((fl - 1.8) * SR), int(fl * SR)
+        tt = np.arange(i1 - i0) / SR
+        riser = rng.standard_normal(i1 - i0) * (tt / tt[-1]) ** 2.5
+        riser = np.convolve(riser, np.ones(12) / 12, "same")
+        music[i0:i1] += 0.20 * riser.astype(np.float32)
+        L = int(2.5 * SR)
+        tt = np.arange(L) / SR
+        boom = np.sin(2 * np.pi * (60 * np.exp(-tt * 1.5) + 28) * tt) * np.exp(-tt / 0.8)
+        music[i1:i1 + L] += 0.45 * boom[: n - i1].astype(np.float32)
+        amb[i1:i1 + int(0.9 * SR)] *= np.linspace(0.1, 1, int(0.9 * SR))[: n - i1]
+    bed = np.stack([amb + music, amb * 0.92 + music], 1)
+    bed[: int(0.4 * SR)] *= np.linspace(0, 1, int(0.4 * SR))[:, None]
+    bed[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR))[:, None]
+    tmp = out.with_suffix(".bed.wav")
+    import wave
+    with wave.open(str(tmp), "wb") as w:
+        w.setnchannels(2), w.setsampwidth(2), w.setframerate(SR)
+        w.writeframes((np.clip(bed, -1, 1) * 32767).astype(np.int16).tobytes())
+    # voice up front; bed ducked under it (sidechain), loudness normalised for Shorts (-14 LUFS)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ROOT / spec["audio"]), "-i", str(tmp), "-filter_complex",
+                    "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,apad,asplit=2[v][sc];"
+                    "[1:a][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[b];"
+                    "[v][b]amix=inputs=2:duration=longest:weights='1 0.5':normalize=0,"
+                    f"atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9[a]",
+                    "-map", "[a]", "-ar", str(SR), str(out)], check=True)
+    tmp.unlink()
+
+
+# ----------------------------------------------------------------------------- main
+def main(spec_path, out_path):
+    spec = json.loads(Path(spec_path).read_text())
+    out = Path(out_path)
+    phrases = spec["phrases"]
+    total = phrases[-1]["t1"] + spec.get("tail", 2.0)
+    shots = spec["shots"]
+    for a, b in zip(shots, shots[1:]):
+        a.setdefault("t1", b["t0"])
+    shots[-1]["t1"] = total
+    bases = [load_shot(s) for s in shots]
+    caps = chunks_of(phrases)
+    vig = vignette()
+    rng = np.random.default_rng(1)
+    grain = [rng.normal(0, 2.2, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
+    title = title_img(spec["title"])
+    flashes = spec.get("flash", [])
+    audio = out.with_suffix(".audio.wav")
+    sound(spec, total, ROOT / spec["audio"], audio)
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-i", str(audio), "-c:v", "libx264", "-preset", "medium",
+                           "-crf", "22", "-pix_fmt", "yuv420p", "-profile:v", "high", "-movflags", "+faststart",
+                           "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], stdin=subprocess.PIPE)
+    nf = int(total * FPS)
+    for fi in range(nf):
+        t = fi / FPS
+        i = max(k for k, s in enumerate(shots) if s["t0"] <= t) if t >= shots[0]["t0"] else 0
+        s = shots[i]
+        frame = render_shot(s, bases[i], (t - s["t0"]) / (s["t1"] - s["t0"]))
+        if i > 0 and t - s["t0"] < XFADE and not s.get("cut"):  # short dissolve from the previous shot
+            pv = shots[i - 1]
+            prev = render_shot(pv, bases[i - 1], (t - pv["t0"]) / (pv["t1"] - pv["t0"]))
+            frame = Image.blend(prev, frame, (t - s["t0"]) / XFADE)
+        a = np.asarray(frame, np.float32) * vig
+        g = grain[fi % len(grain)]
+        a += np.repeat(np.repeat(g, 2, 0), 2, 1)
+        for fl in flashes:  # white flash
+            if 0 <= t - fl < 0.35:
+                a = a + (255 - a) * (1 - (t - fl) / 0.35) ** 2
+        img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+        img.alpha_composite(title, ((W - title.width) // 2, 230))
+        for ov in spec.get("overlays", []):
+            if ov["t0"] <= t < ov["t1"]:
+                o = overlay_img(ov["text"], ov.get("style", "endcard"))
+                fade = min(1, (t - ov["t0"]) / 0.25, (ov["t1"] - t) / 0.25)
+                if ov.get("style") == "stamp":
+                    sc = 1.25 - 0.25 * min(1, (t - ov["t0"]) / 0.2)
+                    o = o.resize((int(o.width * sc), int(o.height * sc)), Image.LANCZOS)
+                    pos = ((W - o.width) // 2, int(H * 0.40) - o.height // 2)
+                else:
+                    pos = (0, int(H * 0.64))
+                if fade < 1:
+                    o = o.copy()
+                    o.putalpha(o.getchannel("A").point(lambda v, f=fade: int(v * f)))
+                img.alpha_composite(o, pos)
+        for c in caps:
+            if c["t0"] <= t < c["t1"] and not any(ov["t0"] <= t < ov["t1"] and ov.get("style") == "endcard"
+                                                  for ov in spec.get("overlays", [])):
+                act = next((k for k, (a0, a1) in enumerate(c["times"]) if a0 <= t < a1), len(c["words"]) - 1)
+                ci = caption_img(tuple(c["words"]), act)
+                pop = min(1, (t - c["t0"]) / 0.10)
+                sc = 0.88 + 0.12 * (1 - (1 - pop) ** 2)
+                if sc < 0.999:
+                    ci = ci.resize((int(ci.width * sc), int(ci.height * sc)), Image.BILINEAR)
+                img.alpha_composite(ci, ((W - ci.width) // 2, int(H * 0.705) - ci.height // 2))
+                break
+        ff.stdin.write(img.convert("RGB").tobytes())
+        if fi % 150 == 0:
+            print(f"frame {fi}/{nf}", flush=True)
+    ff.stdin.close()
+    ff.wait()
+    audio.unlink(missing_ok=True)
+    print(out, f"{total:.2f}s")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])
