@@ -1,0 +1,428 @@
+{
+ "format": "landscape",
+ "score": "tanpura",
+ "seed": 3,
+ "audio": "tools/longform/biye_1930_narration.mp3",
+ "title": "প্রায় ১০০ বছর আগের বাঙালি বিয়ে",
+ "title_until": 11.0,
+ "tail": 6.0,
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "RANU": "Ranu, an eighteen-year-old Bengali bride with a round gentle face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair, wearing a red Banarasi silk sari with a gold border, gold jewellery, white sandalwood dots on her forehead and a white shola crown",
+  "AMAL": "Amal, a slim twenty-four-year-old Bengali groom with a gentle face and a thin moustache, wearing a cream silk dhoti and panjabi, a tall conical white shola topor on his head and sandalwood dots on his forehead",
+  "MA": "Ranu's mother, a Bengali woman in her forties with a kind round face, red sindoor in her hair parting and a large red bindi, wearing a white sari with a thick red border, gold bangles and white shell bangles"
+ },
+ "phrases": [
+  {
+   "t0": 0.0,
+   "t1": 6.0,
+   "text": "সেকালে বর আসত পালকিতে চড়ে, আর তত্ত্বে আসত কনের সাজে সাজানো একটা আস্ত রুই মাছ!"
+  },
+  {
+   "t0": 6.8,
+   "t1": 11.04,
+   "text": "চলুন, ফিরে যাই প্রায় একশো বছর আগের এক বাঙালি বিয়েবাড়িতে।"
+  },
+  {
+   "t0": 12.04,
+   "t1": 15.39,
+   "text": "উনিশশো তিরিশ সাল, উত্তর কলকাতার এক পুরনো বাড়ি।"
+  },
+  {
+   "t0": 16.04,
+   "t1": 18.25,
+   "text": "আজ বাড়ির মেয়ে রানুর বিয়ে।"
+  },
+  {
+   "t0": 19.25,
+   "t1": 24.37,
+   "text": "ভোরের আগেই রানুকে খাওয়ানো হল দই আর চিঁড়ে; এর নাম দধিমঙ্গল।"
+  },
+  {
+   "t0": 25.02,
+   "t1": 27.02,
+   "text": "তারপর সারাদিন উপোস।"
+  },
+  {
+   "t0": 28.02,
+   "t1": 30.17,
+   "text": "বেলা বাড়তেই বরের বাড়ি থেকে এল তত্ত্ব।"
+  },
+  {
+   "t0": 30.82,
+   "t1": 35.06,
+   "text": "শাড়ি, মিষ্টি, আর লাল শাড়ি পরানো সেই বিশাল রুই মাছ।"
+  },
+  {
+   "t0": 36.06,
+   "t1": 41.51,
+   "text": "বরের গায়ে ছোঁয়ানো হলুদ মাখানো হল রানুর গায়ে, আর মেয়েরা দিল উলু।"
+  },
+  {
+   "t0": 42.16,
+   "t1": 46.22,
+   "text": "উঠোনে তখন ভিয়েন বসেছে, কড়াইয়ে ফুটছে রসগোল্লা।"
+  },
+  {
+   "t0": 47.22,
+   "t1": 49.94,
+   "text": "সন্ধে নামতেই ভেসে এল সানাইয়ের সুর।"
+  },
+  {
+   "t0": 50.59,
+   "t1": 55.71,
+   "text": "মাথায় হ্যাজাক নিয়ে লোকেরা পথ দেখাচ্ছে, আর পালকিতে আসছেন বর, অমল।"
+  },
+  {
+   "t0": 56.71,
+   "t1": 57.89,
+   "text": "মাথায় সাদা টোপর।"
+  },
+  {
+   "t0": 58.54,
+   "t1": 61.9,
+   "text": "রানুর মা বরণডালা নিয়ে বরণ করলেন জামাইকে।"
+  },
+  {
+   "t0": 62.9,
+   "t1": 64.12,
+   "text": "তারপর সেই মুহূর্ত।"
+  },
+  {
+   "t0": 64.77,
+   "t1": 67.33,
+   "text": "পিঁড়িতে বসা রানুকে তুলে ধরল তার ভাইয়েরা।"
+  },
+  {
+   "t0": 67.98,
+   "t1": 71.74,
+   "text": "পান পাতায় মুখ ঢেকে, বরকে ঘিরে সাতবার ঘোরানো হল।"
+  },
+  {
+   "t0": 72.74,
+   "t1": 74.18,
+   "text": "পান পাতা সরে গেল।"
+  },
+  {
+   "t0": 74.83,
+   "t1": 78.75,
+   "text": "এই প্রথম দুজনের চোখাচোখি; একে বলে শুভদৃষ্টি।"
+  },
+  {
+   "t0": 79.4,
+   "t1": 84.52,
+   "text": "তারপর মালাবদল, মন্ত্র, আর সিঁথিতে সিঁদুর।"
+  },
+  {
+   "t0": 85.52,
+   "t1": 87.6,
+   "text": "রাতে ছাদে বসল ভোজ।"
+  },
+  {
+   "t0": 88.25,
+   "t1": 94.73,
+   "text": "কলাপাতায় গরম লুচি, ছোলার ডাল, মাছের কালিয়া, আর মাটির ভাঁড়ে মিষ্টি দই।"
+  },
+  {
+   "t0": 95.73,
+   "t1": 96.85,
+   "text": "পরদিন বিদায়।"
+  },
+  {
+   "t0": 97.5,
+   "t1": 103.67,
+   "text": "পালকিতে ওঠার আগে রানু পেছন না ফিরে মায়ের আঁচলে ছুড়ে দিল এক মুঠো চাল।"
+  },
+  {
+   "t0": 104.32,
+   "t1": 106.72,
+   "text": "বলল, মা, তোমার ঋণ শোধ করে গেলাম।"
+  },
+  {
+   "t0": 107.72,
+   "t1": 111.4,
+   "text": "পালকি চলে গেল, আর বাড়িটা হঠাৎ চুপ হয়ে গেল।"
+  },
+  {
+   "t0": 112.05,
+   "t1": 115.09,
+   "text": "আপনার বাড়ির বিয়েতে কোন পুরনো নিয়মটা আজও আছে?"
+  },
+  {
+   "t0": 115.89,
+   "t1": 117.25,
+   "text": "কমেন্টে লিখে জানান।"
+  }
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "t0": 0.0,
+   "move": "push",
+   "p": "a wedding procession at dusk in a narrow North Kolkata lane, a decorated wooden palanquin carried by four bearers, men carrying glowing petromax lamps on their heads, shehnai players walking ahead"
+  },
+  {
+   "id": "h02",
+   "t0": 3.2,
+   "move": "push",
+   "p": "a huge rohu fish dressed like a bride in a tiny red sari with a gold border and a nose ring, lying on a big brass platter decorated with flowers, laughing women around it"
+  },
+  {
+   "id": "h03",
+   "t0": 6.8,
+   "move": "pan_right",
+   "p": "an old North Kolkata mansion with green shuttered windows decorated for a wedding, banana plants and mango-leaf garlands at the gate, marigold strings, warm late afternoon light"
+  },
+  {
+   "id": "h04",
+   "t0": 12.04,
+   "move": "push",
+   "p": "the inner courtyard of an old Bengali mansion at dawn with pillared verandas, small oil lamps glowing, women in saris preparing for a wedding"
+  },
+  {
+   "id": "h05",
+   "t0": 16.04,
+   "move": "push",
+   "chars": [
+    "RANU"
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "p": "Ranu sitting on a carved wooden seat in the courtyard, shy smile, wearing a plain yellow cotton sari instead of the bridal sari, no crown, women around her"
+  },
+  {
+   "id": "h06",
+   "t0": 19.25,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "MA"
+   ],
+   "p": "before dawn by lamplight, Ranu in a plain yellow cotton sari and no crown eating curd and flattened rice from a brass bowl, her mother sitting beside her"
+  },
+  {
+   "id": "h07",
+   "t0": 25.02,
+   "move": "pull",
+   "chars": [
+    "RANU"
+   ],
+   "p": "Ranu in a plain yellow cotton sari and no crown sitting quietly by a barred window, soft morning light, thoughtful"
+  },
+  {
+   "id": "h08",
+   "t0": 28.02,
+   "move": "pan_left",
+   "p": "servants carrying decorated brass trays of wedding gifts on their heads through the gate into the courtyard of an old Bengali mansion, women watching from the veranda"
+  },
+  {
+   "id": "h09",
+   "t0": 30.82,
+   "move": "push",
+   "p": "close-up of wedding gift trays: folded silk saris, sweets in clay pots, and a big rohu fish dressed like a bride in a little red sari"
+  },
+  {
+   "id": "h10",
+   "t0": 36.06,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "MA"
+   ],
+   "p": "turmeric ceremony: laughing women smearing yellow turmeric paste on Ranu's arms and cheeks, Ranu in a plain yellow sari and no crown, her mother smiling"
+  },
+  {
+   "id": "h11",
+   "t0": 39.4,
+   "move": "push",
+   "p": "Bengali women in red-bordered saris blowing conch shells and ululating in a courtyard, festive"
+  },
+  {
+   "id": "h12",
+   "t0": 42.16,
+   "move": "pan_right",
+   "p": "traditional sweet-makers in a courtyard corner cooking rasgullas in a giant iron wok over a wood fire, steam rising, firelight glow"
+  },
+  {
+   "id": "h13",
+   "t0": 47.22,
+   "move": "push",
+   "p": "shehnai players in white dhotis playing in a lane at dusk, lamps being lit"
+  },
+  {
+   "id": "h14",
+   "t0": 50.59,
+   "move": "pan_left",
+   "p": "a line of men carrying bright petromax pressure lamps on their heads, lighting a dark North Kolkata lane for a wedding procession"
+  },
+  {
+   "id": "h15",
+   "t0": 53.4,
+   "move": "push",
+   "chars": [
+    "AMAL"
+   ],
+   "p": "Amal sitting inside a decorated wooden palanquin, looking out through its curtain, lamplight on his face"
+  },
+  {
+   "id": "h16",
+   "t0": 56.71,
+   "move": "push",
+   "chars": [
+    "AMAL"
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "p": "portrait of Amal at the doorway of the bride's house, lamplight"
+  },
+  {
+   "id": "h17",
+   "t0": 58.54,
+   "move": "push",
+   "chars": [
+    "MA",
+    "AMAL"
+   ],
+   "p": "Ranu's mother welcoming Amal at the doorway with a brass ceremonial plate holding a lit lamp, paddy and durba grass, touching it to his forehead"
+  },
+  {
+   "id": "h18",
+   "t0": 62.9,
+   "move": "push",
+   "chars": [
+    "RANU"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "p": "Ranu seated on a low wooden plank lifted up by her brothers, her face hidden behind two heart-shaped betel leaves, lamps glowing"
+  },
+  {
+   "id": "h19",
+   "t0": 67.98,
+   "move": "pull",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps"
+  },
+  {
+   "id": "h20",
+   "t0": 72.74,
+   "move": "push",
+   "chars": [
+    "RANU"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "p": "close-up of Ranu slowly lowering two betel leaves from her face and looking up shyly"
+  },
+  {
+   "id": "h21",
+   "t0": 76.2,
+   "move": "push",
+   "chars": [
+    "AMAL"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "p": "close-up of Amal looking at the bride for the first time, gentle smile, lamplight"
+  },
+  {
+   "id": "h22",
+   "t0": 79.4,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "Ranu and Amal exchanging garlands of white flowers, relatives around them"
+  },
+  {
+   "id": "h23",
+   "t0": 82.3,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "Amal applying red sindoor to the parting of Ranu's hair beside a sacred fire, priest chanting"
+  },
+  {
+   "id": "h24",
+   "t0": 85.52,
+   "move": "pan_right",
+   "p": "a wedding feast at night on the roof of an old Kolkata house, rows of guests sitting on the floor eating from banana leaves, servers with brass buckets, lanterns"
+  },
+  {
+   "id": "h25",
+   "t0": 88.25,
+   "move": "push",
+   "p": "close-up of a banana leaf with hot luchi, chickpea dal, fish curry and a clay cup of sweet curd, lantern light"
+  },
+  {
+   "id": "h26",
+   "t0": 95.73,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "MA"
+   ],
+   "p": "morning farewell at the gate of the house, a decorated palanquin waiting, Ranu and her mother and relatives, sad faces"
+  },
+  {
+   "id": "h27",
+   "t0": 97.5,
+   "move": "push",
+   "chars": [
+    "RANU",
+    "MA"
+   ],
+   "p": "Ranu, facing away from her mother, throwing a handful of rice backwards over her shoulder into the end of her mother's sari held out behind her, mother in tears"
+  },
+  {
+   "id": "h28",
+   "t0": 104.32,
+   "move": "push",
+   "chars": [
+    "MA"
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "p": "close-up of Ranu's mother in tears, holding rice in the end of her sari"
+  },
+  {
+   "id": "h29",
+   "t0": 107.72,
+   "move": "pull",
+   "p": "a decorated palanquin carried away down an empty North Kolkata lane in the morning mist"
+  },
+  {
+   "id": "h30",
+   "t0": 112.05,
+   "move": "push",
+   "p": "an empty courtyard of an old Bengali house with scattered marigold petals and a single flickering oil lamp, quiet and melancholic"
+  }
+ ],
+ "overlays": [
+  {
+   "text": "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+   "t0": 118.4,
+   "t1": 124.2,
+   "style": "endcard"
+  }
+ ],
+ "img_dir": "tools/longform/biye_1930"
+}

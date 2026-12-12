@@ -28,6 +28,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont, ImageOps
 ROOT = Path(__file__).resolve().parents[2]
 FONTS = ROOT / "assets/fonts"
 W, H, FPS, SR = 1080, 1920, 30, 48000
+L = {"cap_size": 96, "cap_y": 0.705, "title_y": 230, "stamp_y": 0.40, "end_y": 0.64}
 XFADE = 0.22
 YELLOW = (255, 214, 64)
 
@@ -159,7 +160,7 @@ def chunks_of(phrases):
 
 @lru_cache(maxsize=256)
 def caption_img(words: tuple, active: int):
-    f = font("HindSiliguri-Bold.ttf", 96)
+    f = font("HindSiliguri-Bold.ttf", L["cap_size"])
     parts = [text_img(w, f, YELLOW if i == active else (255, 255, 255), stroke=10) for i, w in enumerate(words)]
     gap = 26
     lines, cur, cw = [], [], 0  # wrap to 2 lines when wide
@@ -234,6 +235,18 @@ def sound(spec, total, voice: Path, out: Path):
               for i, (f, a) in enumerate([(73.42, 0.5), (110.0, 0.32), (174.6, 0.18), (146.8, 0.12)]))
     pad *= (0.65 + 0.35 * np.sin(2 * np.pi * t / 9.0)) * 0.10
     music = pad.astype(np.float32)
+    if spec.get("score") == "tanpura":  # calm Indian drone score (bvg/music.py); no rain
+        sys.path.insert(0, str(ROOT))
+        from bvg.music import synth_score
+        import soundfile as sf
+        tmpm = out.with_suffix(".score.wav")
+        synth_score(total, tmpm, seed=spec.get("seed", 3))
+        sc, _ = sf.read(tmpm, dtype="float32")
+        tmpm.unlink()
+        sc = sc.mean(1) if sc.ndim > 1 else sc
+        music = np.zeros(n, np.float32)
+        music[: min(n, len(sc))] = 0.9 * sc[:n]
+        amb *= 0.0
     # heartbeat build before the reveal, a riser into each flash, then a sub boom
     for fl in spec.get("flash", []):
         hb0 = fl - 5.0
@@ -276,11 +289,18 @@ def sound(spec, total, voice: Path, out: Path):
 
 # ----------------------------------------------------------------------------- main
 def main(spec_path, out_path):
+    global W, H
     spec = json.loads(Path(spec_path).read_text())
+    if spec.get("format") == "landscape":
+        W, H = 1920, 1080
+        L.update({"cap_size": 62, "cap_y": 0.885, "title_y": 60, "stamp_y": 0.42, "end_y": 0.50})
+    L.update(spec.get("layout", {}))
     out = Path(out_path)
     phrases = spec["phrases"]
     total = phrases[-1]["t1"] + spec.get("tail", 2.0)
     shots = spec["shots"]
+    for sh in shots:
+        sh.setdefault("img", f'{spec.get("img_dir", "")}/{sh.get("id")}.jpg')
     for a, b in zip(shots, shots[1:]):
         a.setdefault("t1", b["t0"])
     shots[-1]["t1"] = total
@@ -289,7 +309,7 @@ def main(spec_path, out_path):
     vig = vignette()
     rng = np.random.default_rng(1)
     grain = [rng.normal(0, 2.2, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
-    title = title_img(spec["title"])
+    title = title_img(spec["title"]) if spec.get("title") else None
     flashes = spec.get("flash", [])
     audio = out.with_suffix(".audio.wav")
     sound(spec, total, ROOT / spec["audio"], audio)
@@ -314,7 +334,8 @@ def main(spec_path, out_path):
             if 0 <= t - fl < 0.35:
                 a = a + (255 - a) * (1 - (t - fl) / 0.35) ** 2
         img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
-        img.alpha_composite(title, ((W - title.width) // 2, 230))
+        if title is not None and spec.get("title_until", 1e9) > t:
+            img.alpha_composite(title, ((W - title.width) // 2, L["title_y"]))
         for ov in spec.get("overlays", []):
             if ov["t0"] <= t < ov["t1"]:
                 o = overlay_img(ov["text"], ov.get("style", "endcard"))
@@ -322,9 +343,9 @@ def main(spec_path, out_path):
                 if ov.get("style") == "stamp":
                     sc = 1.25 - 0.25 * min(1, (t - ov["t0"]) / 0.2)
                     o = o.resize((int(o.width * sc), int(o.height * sc)), Image.LANCZOS)
-                    pos = ((W - o.width) // 2, int(H * 0.40) - o.height // 2)
+                    pos = ((W - o.width) // 2, int(H * L["stamp_y"]) - o.height // 2)
                 else:
-                    pos = (0, int(H * 0.64))
+                    pos = (0, int(H * L["end_y"]) - o.height // 2)
                 if fade < 1:
                     o = o.copy()
                     o.putalpha(o.getchannel("A").point(lambda v, f=fade: int(v * f)))
@@ -338,7 +359,7 @@ def main(spec_path, out_path):
                 sc = 0.88 + 0.12 * (1 - (1 - pop) ** 2)
                 if sc < 0.999:
                     ci = ci.resize((int(ci.width * sc), int(ci.height * sc)), Image.BILINEAR)
-                img.alpha_composite(ci, ((W - ci.width) // 2, int(H * 0.705) - ci.height // 2))
+                img.alpha_composite(ci, ((W - ci.width) // 2, int(H * L["cap_y"]) - ci.height // 2))
                 break
         ff.stdin.write(img.convert("RGB").tobytes())
         if fi % 150 == 0:
