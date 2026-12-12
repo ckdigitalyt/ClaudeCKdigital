@@ -287,7 +287,7 @@
     "MA",
     "AMAL"
    ],
-   "p": "Ranu's mother welcoming Amal at the doorway with a brass ceremonial plate holding a lit lamp, paddy and durba grass, touching it to his forehead"
+   "p": "at the doorway of the house, the mother (image 1) in a white sari with a thick red border holds a brass ceremonial plate with a lit lamp, paddy and durba grass and touches it to the forehead of the groom Amal (image 2), who stands facing her in his cream dhoti-panjabi and tall white conical topor. Exactly two main people: the mother and the groom"
   },
   {
    "id": "h18",
@@ -323,7 +323,7 @@
     0.5,
     0.4
    ],
-   "p": "close-up of Ranu slowly lowering two betel leaves from her face and looking up shyly"
+   "p": "close-up of Ranu slowly lowering two heart-shaped betel leaves from her face and looking up shyly; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown"
   },
   {
    "id": "h21",
@@ -356,13 +356,13 @@
     "RANU",
     "AMAL"
    ],
-   "p": "Amal applying red sindoor to the parting of Ranu's hair beside a sacred fire, priest chanting"
+   "p": "the groom Amal in his tall white conical topor applies red sindoor to the parting of Ranu's hair beside a sacred fire; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown"
   },
   {
    "id": "h24",
    "t0": 85.52,
    "move": "pan_right",
-   "p": "a wedding feast at night on the roof of an old Kolkata house, rows of guests sitting on the floor eating from banana leaves, servers with brass buckets, lanterns"
+   "p": "a wedding feast at night on the roof of an old Kolkata house: long rows of guests sitting cross-legged on the floor on mats, eating from banana leaves placed on the floor, no tables and no chairs, servers carrying brass buckets of food, hanging lanterns"
   },
   {
    "id": "h25",
@@ -378,7 +378,7 @@
     "RANU",
     "MA"
    ],
-   "p": "morning farewell at the gate of the house, a decorated palanquin waiting, Ranu and her mother and relatives, sad faces"
+   "p": "morning farewell at the gate of the house, a decorated palanquin waiting; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown; her mother wears a white sari with a thick red border; relatives around them, sad faces"
   },
   {
    "id": "h27",
@@ -401,7 +401,7 @@
     0.5,
     0.35
    ],
-   "p": "close-up of Ranu's mother in tears, holding rice in the end of her sari"
+   "p": "close-up of Ranu's mother looking down with deep sorrow, tearful eyes, a tear rolling down her cheek, not smiling, holding a little rice in the end of her white red-bordered sari against her chest, soft morning light"
   },
   {
    "id": "h29",
@@ -424,5 +424,6 @@
    "style": "endcard"
   }
  ],
- "img_dir": "tools/longform/biye_1930"
+ "img_dir": "tools/longform/biye_1930",
+ "grain": 0.0
 }

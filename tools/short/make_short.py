@@ -245,7 +245,7 @@ def sound(spec, total, voice: Path, out: Path):
         tmpm.unlink()
         sc = sc.mean(1) if sc.ndim > 1 else sc
         music = np.zeros(n, np.float32)
-        music[: min(n, len(sc))] = 0.9 * sc[:n]
+        music[: min(n, len(sc))] = float(spec.get("score_gain", 0.32)) * sc[:n]
         amb *= 0.0
     # heartbeat build before the reveal, a riser into each flash, then a sub boom
     for fl in spec.get("flash", []):
@@ -308,7 +308,7 @@ def main(spec_path, out_path):
     caps = chunks_of(phrases)
     vig = vignette()
     rng = np.random.default_rng(1)
-    grain = [rng.normal(0, 2.2, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
+    grain = [rng.normal(0, float(spec.get("grain", 2.2)), (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     title = title_img(spec["title"]) if spec.get("title") else None
     flashes = spec.get("flash", [])
     audio = out.with_suffix(".audio.wav")
