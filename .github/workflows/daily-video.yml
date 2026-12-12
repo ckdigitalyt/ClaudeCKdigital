@@ -51,13 +51,15 @@ jobs:
 
       - name: Maya 2 narration on CPU (own venv; no GPU, no key)
         run: |
+          free -g; nproc
+          if [ "$(free -g | awk '/Mem:/{print $2}')" -lt 14 ]; then
+            echo "::warning::runner has under 14 GB RAM (private repo?): skipping Maya on CPU"; exit 0; fi
           python -m venv /opt/maya
           /opt/maya/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           /opt/maya/bin/pip install -q "transformers==5.6.2" "tokenizers>=0.22,<0.23" numpy scipy soundfile \
             speechbrain==1.1.2 "huggingface_hub>=1.0" safetensors pyyaml
           /opt/maya/bin/pip install -q --no-deps "maya3 @ git+https://github.com/MayaResearch/maya2-native@c6b376868e268551d065c4206193e96257bef4a1"
           echo "MAYA_PYTHON=/opt/maya/bin/python" >> "$GITHUB_ENV"
-          free -g; nproc
 
       - name: Cache the voice models (SYSPIN VITS, Maya 2)
         uses: actions/cache@v4
