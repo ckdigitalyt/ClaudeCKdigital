@@ -11,6 +11,9 @@ on:
       engine:
         description: maya_cpu or maya_kaggle
         default: maya_cpu
+      narration:
+        description: narration JSON to voice
+        default: tools/voice_test/short_narration.json
 permissions:
   contents: write
 jobs:
@@ -47,10 +50,10 @@ jobs:
              /opt/maya/bin/pip install -q --no-deps "maya3 @ git+https://github.com/MayaResearch/maya2-native@c6b376868e268551d065c4206193e96257bef4a1") 2>&1 | tail -20 | tee -a /tmp/pub/logs/1_install.txt
             echo "MAYA_PYTHON=/opt/maya/bin/python" >> "$GITHUB_ENV"
           fi
-      - name: Voice run 3 narration
+      - name: Voice the narration
         run: |
           set -o pipefail
-          python tools/voice_test/run_voice.py tools/voice_test/run3_narration.json result "$ENGINE" 2>&1 | grep -v Warning | tee /tmp/pub/logs/3_voice.txt
+          python tools/voice_test/run_voice.py "${{ github.event.inputs.narration || 'tools/voice_test/short_narration.json' }}" result "$ENGINE" 2>&1 | grep -v Warning | tee /tmp/pub/logs/3_voice.txt
           cp result/narration.mp3 result/timing.json /tmp/pub/
       - name: Collect Kaggle logs
         if: always()
