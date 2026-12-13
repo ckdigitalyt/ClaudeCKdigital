@@ -3,12 +3,26 @@
  "title_sub": "উত্তর কলকাতা · ১৯৩০",
  "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
  "characters": {
-  "RANU": "Ranu, an eighteen-year-old Bengali bride with a round gentle face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair, wearing a red Banarasi silk sari with a gold border, gold jewellery, white sandalwood dots on her forehead and a white shola crown",
-  "AMAL": "Amal, a slim twenty-four-year-old Bengali groom with a gentle face and a thin moustache, wearing a cream silk dhoti and panjabi, a tall conical white shola topor on his head and sandalwood dots on his forehead",
+  "RANU": "Ranu, an eighteen-year-old Bengali bride with a round gentle face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair, wearing a red Banarasi silk sari with a gold border, a red silk veil over the back of her head, gold jewellery, curved rows of white sandalwood dots above her eyebrows and on her head a white fan-shaped shola mukut crown with white flowers",
+  "AMAL": "Amal, a slim twenty-four-year-old Bengali groom with a gentle face and a thin moustache, wearing a cream silk panjabi, a white dhoti, a gold-bordered cream shawl over one shoulder, white sandalwood dots on his forehead and on his head a tall white conical topor of carved lace-like shola pith",
   "MA": "Ranu's mother, a Bengali woman in her forties with a kind round face, red sindoor in her hair parting and a large red bindi, wearing a white sari with a thick red border, gold bangles and white shell bangles",
   "RANU_DAY": "Ranu, an eighteen-year-old slender Bengali girl with a round gentle youthful face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair in a loose braid, wearing a plain mustard-yellow cotton sari with a thin red border, thin gold bangles, no crown, no heavy jewellery"
  },
  "char_base": {
+  "AMAL": {
+   "from": "AMAL_v1",
+   "props": [
+    "TOPOR"
+   ],
+   "edit": "Replace the plain white cone hat on his head with the topor from image 2, worn on his head like a tall crown, and remove the red flower."
+  },
+  "RANU": {
+   "from": "RANU_v1",
+   "props": [
+    "MUKUT"
+   ],
+   "edit": "Replace the silver jewelled tiara with the white shola mukut from image 2, worn on top of her head over a red silk veil, and add curved rows of small white sandalwood dots above her eyebrows."
+  },
   "RANU_DAY": "RANU"
  },
  "img_dir": "tools/longform/biye_1930",
@@ -23,31 +37,38 @@
    "chapter": "শুরু",
    "shots": [
     {
-     "id": "h18",
-     "p": "Ranu seated on a low wooden plank lifted up by her brothers, her face hidden behind two heart-shaped betel leaves, lamps glowing",
+     "id": "n03",
      "chars": [
       "RANU"
      ],
-     "move": "push",
      "focus": [
       0.5,
-      0.32
+      0.42
      ],
+     "move": "push",
      "zoom": [
       1.0,
-      1.22
+      1.2
      ],
+     "props": [
+      "MUKUT"
+     ],
+     "p": "extreme close-up of Ranu's face: two heart-shaped betel leaves held in her hennaed hands cover the lower half of her face, only her large kohl-lined eyes visible, looking down, white sandalwood dots above her eyebrows, lamplight. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "w": 1.3
     },
     {
      "id": "h19",
-     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps",
+     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "AMAL"
      ],
      "move": "pull",
-     "w": 1
+     "w": 1,
+     "props": [
+      "TOPOR",
+      "MUKUT"
+     ]
     }
    ],
    "sfx": [
@@ -117,16 +138,16 @@
      "w": 1
     },
     {
-     "id": "h07",
-     "p": "Ranu sitting quietly by a barred window, soft morning light, thoughtful",
+     "id": "n01",
      "chars": [
       "RANU_DAY"
      ],
-     "move": "push",
      "focus": [
-      0.45,
-      0.3
+      0.5,
+      0.4
      ],
+     "move": "push",
+     "p": "before dawn, Ranu sitting up on a carved wooden bed under a mosquito net, wide awake and anxious, blue pre-dawn light from a shuttered window, a woman blowing a conch shell on the balcony outside",
      "w": 1.2
     }
    ]
@@ -276,7 +297,7 @@
     },
     {
      "id": "h15",
-     "p": "Amal sitting inside a decorated wooden palanquin, looking out through its curtain, lamplight on his face",
+     "p": "Amal sitting inside a decorated wooden palanquin, looking out through its curtain, lamplight on his face Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "AMAL"
      ],
@@ -285,11 +306,14 @@
       0.5,
       0.4
      ],
-     "w": 1
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
     },
     {
      "id": "h16",
-     "p": "portrait of Amal at the doorway of the bride's house, lamplight",
+     "p": "portrait of Amal at the doorway of the bride's house, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "AMAL"
      ],
@@ -298,20 +322,21 @@
       0.5,
       0.32
      ],
-     "w": 0.8
+     "w": 0.8,
+     "props": [
+      "TOPOR"
+     ]
     },
     {
-     "id": "h03",
-     "p": "an old North Kolkata mansion with green shuttered windows decorated for a wedding, banana plants and mango-leaf garlands at the gate, marigold strings, warm late afternoon light",
+     "id": "n02",
+     "chars": [
+      "RANU"
+     ],
      "move": "push",
-     "focus": [
-      0.3,
-      0.35
+     "props": [
+      "MUKUT"
      ],
-     "zoom": [
-      1.3,
-      1.45
-     ],
+     "p": "inside a dim room at night, three young girls in colourful saris peeking excitedly through the slats of tall green louvered wooden shutters at the lamp-lit lane below; behind them Ranu sits on the floor with eyes lowered, not allowed to look. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "w": 1.2
     }
    ]
@@ -340,27 +365,34 @@
    "shots": [
     {
      "id": "h17",
-     "p": "at the doorway of the house, the mother (image 1) in a white sari with a thick red border holds a brass ceremonial plate with a lit lamp, paddy and durba grass and touches it to the forehead of the groom Amal (image 2), who stands facing her in his cream dhoti-panjabi and tall white conical topor. Exactly two main people: the mother and the groom",
+     "p": "at the doorway of the house, the mother (image 1) in a white sari with a thick red border holds a brass ceremonial plate with a lit lamp, paddy and durba grass and touches it to the forehead of the groom Amal (image 2), who stands facing her in his cream dhoti-panjabi and tall white conical topor. Exactly two main people: the mother and the groom Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "MA",
       "AMAL"
      ],
      "move": "push",
-     "w": 1
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
     },
     {
      "id": "h19",
-     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps",
+     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "AMAL"
      ],
      "move": "pan_right",
-     "w": 1
+     "w": 1,
+     "props": [
+      "TOPOR",
+      "MUKUT"
+     ]
     },
     {
      "id": "h18",
-     "p": "Ranu seated on a low wooden plank lifted up by her brothers, her face hidden behind two heart-shaped betel leaves, lamps glowing",
+     "p": "Ranu seated on a low wooden plank lifted up by her brothers, her face hidden behind two heart-shaped betel leaves, lamps glowing Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU"
      ],
@@ -373,7 +405,10 @@
       1.1,
       1.35
      ],
-     "w": 1.2
+     "w": 1.2,
+     "props": [
+      "MUKUT"
+     ]
     }
    ]
   },
@@ -392,7 +427,7 @@
    "shots": [
     {
      "id": "h20",
-     "p": "close-up of Ranu slowly lowering two heart-shaped betel leaves from her face and looking up shyly; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown",
+     "p": "close-up of Ranu slowly lowering two heart-shaped betel leaves from her face and looking up shyly Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU"
      ],
@@ -405,11 +440,14 @@
       1.0,
       1.25
      ],
-     "w": 1.5
+     "w": 1.5,
+     "props": [
+      "MUKUT"
+     ]
     },
     {
      "id": "h21",
-     "p": "close-up of Amal looking at the bride for the first time, gentle smile, lamplight",
+     "p": "close-up of Amal looking at the bride for the first time, gentle smile, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "AMAL"
      ],
@@ -422,7 +460,10 @@
       1.3,
       1.42
      ],
-     "w": 1
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
     }
    ]
   },
@@ -448,16 +489,20 @@
    "shots": [
     {
      "id": "h22",
-     "p": "Ranu and Amal exchanging garlands of white flowers, relatives around them",
+     "p": "Ranu and Amal exchanging garlands of white flowers, relatives around them Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "AMAL"
      ],
-     "move": "push"
+     "move": "push",
+     "props": [
+      "TOPOR",
+      "MUKUT"
+     ]
     },
     {
      "id": "h23",
-     "p": "the groom Amal in his tall white conical topor applies red sindoor to the parting of Ranu's hair beside a sacred fire; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown",
+     "p": "the groom Amal applies red sindoor to the parting of Ranu's hair beside a sacred fire Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "AMAL"
@@ -466,6 +511,10 @@
      "focus": [
       0.5,
       0.4
+     ],
+     "props": [
+      "TOPOR",
+      "MUKUT"
      ]
     }
    ]
@@ -487,7 +536,7 @@
    "shots": [
     {
      "id": "h24",
-     "p": "a wedding feast at night on the flat terrace roof of an old Kolkata house, surrounded by other old rooftops and a dark night sky; long rows of guests sitting cross-legged on mats eating from banana leaves on the floor, no tables, no chairs, servers carrying brass buckets of food, hanging lanterns, no water, no river, no sea",
+     "p": "night wedding feast on the flat terrace roof of an old North Kolkata house, enclosed by a low plastered parapet wall, under a striped cloth shamiana canopy hung with hurricane lanterns, other old Kolkata rooftops and a temple spire behind; Bengali men in white dhotis and shawls sit cross-legged in long rows on jute mats, eating from banana leaves on the floor, servers in vests carrying brass buckets of food; no tables, no chairs, no water, no river, no sea",
      "move": "pan_right",
      "fade": true,
      "focus": [
@@ -522,14 +571,17 @@
    "shots": [
     {
      "id": "h26",
-     "p": "morning farewell at the gate of the house, a decorated palanquin waiting; Ranu wears her red Banarasi bridal sari with gold border and her white bridal crown; her mother wears a white sari with a thick red border; relatives around them, sad faces",
+     "p": "morning farewell at the gate of the house, a decorated palanquin waiting; her mother wears a white sari with a thick red border; relatives around them, sad faces Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "MA"
      ],
      "move": "push",
      "fade": true,
-     "w": 1
+     "w": 1,
+     "props": [
+      "MUKUT"
+     ]
     },
     {
      "id": "h27",
@@ -544,6 +596,12 @@
       0.4
      ],
      "w": 1.4
+    },
+    {
+     "id": "h29",
+     "p": "a decorated palanquin carried away down an empty North Kolkata lane in the morning mist",
+     "move": "pull",
+     "w": 0.8
     }
    ]
   },
@@ -567,9 +625,16 @@
      "w": 1.3
     },
     {
-     "id": "h29",
-     "p": "a decorated palanquin carried away down an empty North Kolkata lane in the morning mist",
-     "move": "pull",
+     "id": "n04",
+     "chars": [
+      "MA"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push",
+     "p": "Ranu's mother standing alone at the open wooden door of the old house in the morning, watching an empty lane, one hand on the door frame, the end of her white red-bordered sari pressed to her lips, sorrowful, scattered rice and marigold petals at her feet",
      "w": 1
     }
    ]
@@ -610,5 +675,15 @@
    "nostalgia"
   ]
  },
- "score_gain": 0.36
+ "score_gain": 0.36,
+ "props": {
+  "TOPOR": {
+   "img": "tools/longform/props/topor.jpg",
+   "desc": "a Bengali groom's topor, a tall white conical crown of carved lace-like shola pith"
+  },
+  "MUKUT": {
+   "img": "tools/longform/props/mukut.jpg",
+   "desc": "a Bengali bride's shola mukut, a white fan-shaped crown of carved shola pith with white flowers"
+  }
+ }
 }
