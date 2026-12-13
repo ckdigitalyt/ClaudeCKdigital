@@ -14,6 +14,7 @@ jobs:
     env:
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - name: Previous assets
@@ -22,7 +23,7 @@ jobs:
       - name: Generate
         run: |
           [ -n "$CF_ACCOUNT_ID" ] && [ -n "$CF_API_TOKEN" ] || { echo "::error::CF_ACCOUNT_ID / CF_API_TOKEN secrets missing"; exit 1; }
-          pip install -q requests pillow
+          pip install -q requests pillow gradio_client
           for spec in tools/longform/*.json; do
             case "$spec" in *_narration.json) continue;; esac
             name=$(basename "$spec" .json)

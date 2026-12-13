@@ -11,8 +11,11 @@ Needs CF_ACCOUNT_ID and CF_API_TOKEN (a token with the Workers AI permission).
 Props: spec["props"] = {"TOPOR": {"img": "tools/longform/props/topor.jpg", "desc": "..."}}; a shot or a
 character with "props": ["TOPOR"] also gets that object picture as a reference, so costume details that
 text alone gets wrong (the groom's topor, the bride's shola mukut) come out right.
-Shots with no people and no props fall back to NVIDIA's free FLUX.2 klein endpoint when Cloudflare fails
-and NVIDIA_API_KEY is set (text only there, max ~1 MP, upscaled; weaker on complex scenes).
+When Cloudflare's daily allowance runs out, the remaining images go (free) to the official FLUX.2 [klein] 4B
+Hugging Face Space on ZeroGPU when HF_TOKEN is set: same model, reference images supported, max 1024 px wide
+(upscaled), about 8 images a day on a free account. Shots with no people and no props can then fall back to
+NVIDIA's FLUX.2 klein endpoint when NVIDIA_API_KEY is set (text only, ~1 MP; NVIDIA's free tier is for
+development and testing, so leave the key unset for production runs).
 """
 from __future__ import annotations
 
@@ -35,6 +38,9 @@ NV_URL = "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.2-klein-4b"
 def run_nvidia(prompt: str, w: int, h: int) -> Image.Image:
     """Text-to-image on NVIDIA (prompt max 800 chars, ~1 MP); upscaled to w x h."""
     key = os.environ["NVIDIA_API_KEY"]
+    if prompt.startswith("Scene: ") and ". Style: " in prompt:  # NVIDIA weighs the start: put the style first
+        scene, style = prompt[7:].rsplit(". Style: ", 1)
+        prompt = f"{style}. {scene}"
     s = (1_040_000 / (w * h)) ** 0.5
     nw, nh = int(w * s) // 16 * 16, int(h * s) // 16 * 16
     last = None
@@ -55,7 +61,56 @@ def run_nvidia(prompt: str, w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
+HF_SPACE = "black-forest-labs/FLUX.2-klein-4B"
+DEAD: set[str] = set()  # providers whose daily allowance ran out during this run
+
+
+def run_hf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
+    """The official Klein 4B Space on free ZeroGPU (max 1024 a side); upscaled to w x h."""
+    from gradio_client import Client, handle_file
+    s = min(1024 / w, 1024 / h)
+    nw, nh = int(w * s) // 32 * 32, int(h * s) // 32 * 32
+    client = Client(HF_SPACE, token=os.environ["HF_TOKEN"], verbose=False)
+    gallery = [{"image": handle_file(str(r)), "caption": None} for r in refs[:4]] or None
+    last = None
+    for attempt in range(3):
+        try:
+            res, _seed = client.predict(prompt=prompt, input_images=gallery, mode_choice="Distilled (4 steps)", seed=7,
+                                        randomize_seed=False, width=nw, height=nh, num_inference_steps=4,
+                                        guidance_scale=1.0, prompt_upsampling=False, api_name="/infer")
+            path = res.get("path") if isinstance(res, dict) else res
+            return Image.open(path).convert("RGB").resize((w, h), Image.LANCZOS)
+        except Exception as e:  # noqa: BLE001
+            last = str(e)
+            if "quota" in last.lower() or "limit" in last.lower():
+                DEAD.add("hf")
+                break
+        print("  hf retry:", last[:200], flush=True)
+        time.sleep(15 * (attempt + 1))
+    raise RuntimeError(last)
+
+
 def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
+    """Cloudflare first; once its allowance is gone, the HF Space; then NVIDIA for shots without references."""
+    errs = []
+    if "cf" not in DEAD:
+        try:
+            return run_cf(prompt, refs, w, h)
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"cloudflare: {e}")
+    if os.environ.get("HF_TOKEN") and "hf" not in DEAD:
+        print("  trying the Hugging Face Space", flush=True)
+        try:
+            return run_hf(prompt, refs, w, h)
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"hf: {e}")
+    if not refs and os.environ.get("NVIDIA_API_KEY"):
+        print("  trying NVIDIA", flush=True)
+        return run_nvidia(prompt, w, h)
+    raise RuntimeError(" | ".join(errs) or "no provider left")
+
+
+def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     files = {}
     for i, r in enumerate(refs[:4]):
@@ -76,6 +131,9 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
                 if img:
                     return Image.open(io.BytesIO(base64.b64decode(img))).convert("RGB")
             last = f"HTTP {r.status_code}: {r.text[:300]}"
+            if r.status_code == 429 or "4006" in r.text:  # daily neuron allowance used up
+                DEAD.add("cf")
+                break
             if r.status_code in (401, 403):
                 break
         except Exception as e:  # noqa: BLE001
@@ -141,13 +199,7 @@ def main():
             prompt = f"Scene: {sh['p']}. Style: {style}"
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
-            try:
-                run(prompt, refs, 1536, 1024).save(f, quality=94)
-            except Exception:
-                if refs or not os.environ.get("NVIDIA_API_KEY"):
-                    raise
-                print("  Cloudflare failed (daily quota?): trying NVIDIA", flush=True)
-                run_nvidia(f"{style}. {sh['p']}", 1536, 1024).save(f, quality=94)
+            run(prompt, refs, 1536, 1024).save(f, quality=94)
             made += 1
         except Exception as e:  # noqa: BLE001
             print("  FAILED", sh["id"], e, flush=True)

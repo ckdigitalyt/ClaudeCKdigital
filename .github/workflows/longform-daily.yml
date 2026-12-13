@@ -39,7 +39,7 @@ jobs:
 
       - name: Python packages
         run: |
-          pip install -r requirements.txt requests soundfile
+          pip install -r requirements.txt requests soundfile gradio_client
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow lacks raqm'"
 
       - name: Maya 2 voice on CPU (own venv)
@@ -83,6 +83,7 @@ jobs:
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
