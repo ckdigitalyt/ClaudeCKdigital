@@ -79,6 +79,14 @@ def main():
                                                       "category_id": "24", "privacy": "public"}))
     meta = json.loads((out / "meta.json").read_text())
     vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
+    chan = json.loads((LF / "channel.json").read_text()) if (LF / "channel.json").exists() else {}
+    if chan.get("playlist_id"):
+        try:
+            from bvg.upload import _service
+            _service().playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": chan["playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        except Exception as e:  # noqa: BLE001
+            log.warning("could not add to the playlist: %s", e)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"]}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))

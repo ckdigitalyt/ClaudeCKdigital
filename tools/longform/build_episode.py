@@ -153,7 +153,10 @@ def metadata(ep, chapters, out: Path):
     def mmss(x):
         return f"{int(x // 60)}:{int(x % 60):02d}"
     ch = "\n".join(f"{mmss(t)} {name}" for t, name in chapters)
-    meta = {"title": y["title"], "description": y["description"].replace("CHAPTERS", ch), "tags": y["tags"]}
+    sub = ("এমন আরও সেকালের গল্প দেখতে গল্পজানলা সাবস্ক্রাইব করুন: "
+           "https://www.youtube.com/@golpojanla?sub_confirmation=1")
+    meta = {"title": y["title"], "description": y["description"].replace("CHAPTERS", "অধ্যায়:\n" + ch)
+            .replace("SUBSCRIBE", sub), "tags": y["tags"]}
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     return meta
 

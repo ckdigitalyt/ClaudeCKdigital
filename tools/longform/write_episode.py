@@ -50,8 +50,13 @@ RULES = """Rules for the JSON:
   characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
   true on the first shot of a new time of day; "w" relative length.
 - "style": copy the example's style string exactly. "img_dir": "tools/longform/NAME".
-- "youtube": "title" (max 70 characters, curiosity first, then "| " and the topic), "description" with the
-  placeholder CHAPTERS on its own line and an AI disclosure line like the example, "tags" (12-16, Bengali and English).
+- "youtube": "title" (max 70 characters, curiosity question or surprise first, then "| " and the searchable topic).
+  "description" in this order: 2 keyword-rich lines that restate the hook and name the place, year and topic; a
+  bullet list "এই ভিডিওতে যা দেখবেন:" naming the customs, foods or objects shown (the words people search for);
+  the placeholder CHAPTERS on its own line; the comment question; the placeholder SUBSCRIBE on its own line; one
+  English paragraph with romanised Bengali search terms; the AI disclosure line like the example; 5-6 hashtags
+  ending with #গল্পজানলা. "tags": 18-24 tags, under 450 characters in total: Bengali search phrases first, then
+  romanised and English ones, ending with "golpo janla" and "গল্পজানলা".
 - "thumb": {"hero": shot id of the most emotional face, "badge": 2-3 words like "১০০ বছর আগে",
   "lines": [[2-3 big words, "yellow"], [2-3 words, "white"]]}."""
 
