@@ -16,7 +16,8 @@ import time
 
 import requests
 
-SCOPE = "https://www.googleapis.com/auth/youtube"  # upload, thumbnails, captions, playlists
+SCOPE = ("https://www.googleapis.com/auth/youtube "  # upload, thumbnails, playlists
+         "https://www.googleapis.com/auth/youtube.force-ssl")  # captions need this one
 cid, secret = os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"]
 r = requests.post("https://oauth2.googleapis.com/device/code", data={"client_id": cid, "scope": SCOPE}, timeout=30)
 r.raise_for_status()
