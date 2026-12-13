@@ -1,0 +1,181 @@
+"""Build a long-form episode end to end from one episode file.
+
+    python tools/longform/build_episode.py EPISODE.json OUTDIR [--voice-only] [--no-render]
+
+EPISODE.json (see tools/longform/episodes/biye_1930.json):
+  title, title_sub, style, characters, char_base, img_dir, seed
+  scenes: [{id, narration_bn, gap (silence after, s), mood, mood2, mood2_at (0..1 of the scene),
+            sfx: [{kind, at (s from scene start), gain}], place (lower-third text), chapter (chapter name),
+            card (true: the title card plays in this scene's trailing gap),
+            shots: [{id, p, chars, move, focus, zoom, fade, w (relative length)}]}]
+  youtube: {title, description (CHAPTERS placeholder), tags}
+Steps: voice (Maya, bvg.tts) -> narration with per-scene pauses -> phrase timings -> shot timings ->
+score cues -> render (tools/short/make_short.py) -> chapters + metadata. Images come from images_cf.py.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+SR = 48000
+
+
+def voice(ep, out: Path):
+    from bvg.config import load_config
+    from bvg.tts import synthesize
+    cfg = load_config(None)
+    cfg["tts"]["pauses"] = {"sentence": 0.5, "question": 0.6, "clause": 0.22, "semicolon": 0.35}
+    script = {"title": ep["title"], "scenes": [{"id": s["id"], "narration_bn": s["narration_bn"]} for s in ep["scenes"]]}
+    synthesize(script, cfg, out / "clips")
+    (out / "voiced.json").write_text(json.dumps(script, ensure_ascii=False, indent=1))
+    return script
+
+
+def _split(t0, t1, text, max_chars=42):
+    """Split a long sentence at commas / semicolons into subtitle-sized pieces timed by length."""
+    import re
+    if len(text) <= max_chars:
+        return [(t0, t1, text)]
+    bits = [b.strip() for b in re.split(r"(?<=[,;:।?!])\s+", text) if b.strip()]
+    pieces, cur = [], ""
+    for b in bits:  # merge tiny pieces
+        if cur and len(cur) + len(b) + 1 > max_chars:
+            pieces.append(cur)
+            cur = b
+        else:
+            cur = (cur + " " + b).strip()
+    pieces.append(cur)
+    tot = sum(len(x) + 4 for x in pieces)
+    out, acc = [], 0
+    for x in pieces:
+        a = t0 + (t1 - t0) * acc / tot
+        acc += len(x) + 4
+        out.append((a, t0 + (t1 - t0) * acc / tot - (0.12 if x is not pieces[-1] else 0), x))
+    return out
+
+
+def assemble(ep, voiced, out: Path):
+    """Concatenate scene clips with each scene's own pause; return absolute phrase + scene timings."""
+    parts, phrases, scenes, t = [], [], [], 0.0
+    for s, v in zip(ep["scenes"], voiced["scenes"]):
+        a = v["audio"]
+        meta = json.loads(Path(a["wav"]).with_suffix(".json").read_text()) if Path(a["wav"]).with_suffix(".json").exists() else None
+        sents = (meta or {}).get("sentences") or a.get("sentences") or [{"start": 0, "end": a["duration"], "text": s["narration_bn"]}]
+        for b in sents:
+            for p0, p1, txt in _split(b["start"], b["end"], b["text"]):
+                phrases.append({"scene": s["id"], "t0": round(t + p0, 2), "t1": round(t + p1, 2), "text": txt})
+        gap = float(s.get("gap", 0.7))
+        scenes.append({"id": s["id"], "t0": round(t, 2), "speech_end": round(t + a["duration"], 2),
+                       "t1": round(t + a["duration"] + gap, 2)})
+        parts += [a["wav"], gap]
+        t += a["duration"] + gap
+    import numpy as np
+    import soundfile as sf
+    sr, chunks = None, []
+    for p in parts:
+        if isinstance(p, float):
+            chunks.append(np.zeros(int(round(p * sr)), np.float32))
+        else:
+            y, r = sf.read(p, dtype="float32")
+            y = y.mean(1) if y.ndim > 1 else y
+            if sr is None:
+                sr = r
+            assert r == sr, "clips at different sample rates"
+            chunks.append(y)
+    sf.write(out / "narration.wav", np.concatenate(chunks), sr)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(out / "narration.wav"), "-c:a", "libmp3lame",
+                    "-b:a", "160k", str(out / "narration.mp3")], check=True)
+    return phrases, scenes, t
+
+
+def plan(ep, phrases, scenes, total, out: Path):
+    shots, cues, sfx, overlays, chapters = [], [], [], [], []
+    card_t = None
+    for s, st in zip(ep["scenes"], scenes):
+        span = st["t1"] - st["t0"]
+        sh = s["shots"]
+        tot_w = sum(x.get("w", 1.0) for x in sh)
+        t = st["t0"]
+        for x in sh:
+            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w")}
+            d["t0"] = round(t, 2)
+            shots.append(d)
+            t += span * x.get("w", 1.0) / tot_w
+        if s.get("mood2"):
+            m = st["t0"] + span * float(s.get("mood2_at", 0.5))
+            cues += [{"t0": st["t0"], "t1": m, "mood": s["mood"]}, {"t0": m, "t1": st["t1"], "mood": s["mood2"]}]
+        else:
+            cues.append({"t0": st["t0"], "t1": st["t1"], "mood": s.get("mood", "dawn"), "gain": s.get("mood_gain", 1.0)})
+        for f in s.get("sfx", []):
+            sfx.append({**{k: v for k, v in f.items() if k != "at"}, "t": round(st["t0"] + f.get("at", 0), 2)})
+        if s.get("place"):
+            overlays.append({"text": s["place"], "t0": st["t0"] + 0.4, "t1": min(st["t0"] + 4.8, st["t1"]), "style": "place"})
+        if s.get("card"):
+            card_t = [st["speech_end"] + 0.15, st["t1"] - 0.05]
+        if s.get("chapter"):
+            chapters.append((st["t0"] if chapters else 0.0, s["chapter"]))
+    merged = []  # join neighbouring cues with the same mood
+    for c in cues:
+        if merged and merged[-1]["mood"] == c["mood"] and merged[-1].get("gain", 1.0) == c.get("gain", 1.0):
+            merged[-1]["t1"] = c["t1"]
+        else:
+            merged.append(dict(c))
+    tail = float(ep.get("tail", 6.0))
+    merged[-1]["t1"] = total + tail
+    end = ep.get("endcard", "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন")
+    overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
+                     "style": "endcard"})
+    spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
+            "audio": str((out / "narration.mp3").resolve()),
+            "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
+            "caption_style": "subtitle", "tail": tail, "grain": 0.0, "img_dir": ep["img_dir"],
+            "score_gain": ep.get("score_gain", 0.42), "duck_ratio": 4, "duck_release": 600,
+            "phrases": [{k: p[k] for k in ("t0", "t1", "text")} for p in phrases], "shots": shots, "overlays": overlays}
+    (out / "render.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))
+    return spec, chapters
+
+
+def srt(phrases, path: Path):
+    def ts(x):
+        h, r = divmod(x, 3600)
+        m, s = divmod(r, 60)
+        return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s - int(s)) * 1000)):03d}"
+    path.write_text("".join(f"{i + 1}\n{ts(p['t0'])} --> {ts(p['t1'] + 0.2)}\n{p['text']}\n\n" for i, p in enumerate(phrases)))
+
+
+def metadata(ep, chapters, out: Path):
+    y = ep["youtube"]
+
+    def mmss(x):
+        return f"{int(x // 60)}:{int(x % 60):02d}"
+    ch = "\n".join(f"{mmss(t)} {name}" for t, name in chapters)
+    meta = {"title": y["title"], "description": y["description"].replace("CHAPTERS", ch), "tags": y["tags"]}
+    (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    return meta
+
+
+def main():
+    ep_path, out = Path(sys.argv[1]), Path(sys.argv[2])
+    out.mkdir(parents=True, exist_ok=True)
+    ep = json.loads(ep_path.read_text())
+    vj = out / "voiced.json"
+    voiced = json.loads(vj.read_text()) if vj.exists() else voice(ep, out)
+    if "--voice-only" in sys.argv:
+        return
+    phrases, scenes, total = assemble(ep, voiced, out)
+    spec, chapters = plan(ep, phrases, scenes, total, out)
+    srt(phrases, out / "captions.srt")
+    metadata(ep, chapters, out)
+    print(f"narration {total:.1f}s, {len(spec['shots'])} shots, chapters: {chapters}", flush=True)
+    if "--no-render" not in sys.argv:
+        sys.path.insert(0, str(ROOT / "tools/short"))
+        import make_short
+        make_short.main(str(out / "render.json"), str(out / "video.mp4"))
+
+
+if __name__ == "__main__":
+    main()

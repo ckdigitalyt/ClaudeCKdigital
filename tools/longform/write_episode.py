@@ -1,0 +1,101 @@
+"""Write a new episode file with an LLM (Gemini free key, then Groq, then keyless Pollinations).
+
+    python tools/longform/write_episode.py "TOPIC" NAME
+
+Used by daily.py when the hand-written queue is empty: it takes the next unused line of
+tools/longform/topics.txt. The finished episode tools/longform/episodes/biye_1930.json is the example
+it is shown, so new episodes keep the channel's structure: a cold open from the emotional peak, one
+named protagonist, an open question paid off later, period detail, a reflective last line.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+LF = ROOT / "tools/longform"
+MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
+SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll"}
+MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
+
+SYSTEM = """You write scripts for a Bengali YouTube channel of 2-minute illustrated stories about everyday life in
+old Bengal (1900-1960). Each episode follows one fictional family through one day or one event, told by a warm
+male narrator in natural spoken Kolkata Bengali (চলিত ভাষা, not সাধু). Viewers are Bengalis who love nostalgia.
+What makes episodes work:
+- Scene 0 is a cold open from the most emotional or surprising moment, posed as a question or promise that is only
+  paid off near the end. Scene 1 says when and where and invites the viewer back in time.
+- One named protagonist with a clear feeling (anxious, excited, homesick); show the day through their eyes.
+- Concrete, sensory period detail (sounds, food, objects, prices, words people used). Only facts you are sure of
+  for that period and place; never invent dates, famous names or statistics.
+- Short spoken sentences; 225-250 words in total; 13-15 scenes; the peak moment gets a scene of 1-2 short
+  sentences followed by a long pause.
+- The last story scene is a single reflective line; the final scene asks viewers a question to answer in comments.
+Output only JSON in exactly the format of the example."""
+
+RULES = """Rules for the JSON:
+- "characters": 2 or 3 people, NAME in capitals -> one sentence: name, age, face, hair, and exact clothing and
+  colours (this text is the reference for every image, so be specific). If the protagonist changes clothes, add a
+  second entry such as "RANU_DAY" and map it in "char_base" to the first.
+- Every scene: "id", "narration_bn", "gap" (seconds of silence after: 0.7 normal, 1.0-1.5 emotional, 2.0-2.5 after
+  the peak, 3.6 after scene 1 where the title card plays, with "card": true), "mood" (one of mystery, dawn,
+  festive, hush, reveal, farewell, outro; may add "mood2" and "mood2_at"), optional "sfx" (kinds: conch, ulu,
+  bell, crowd, fire, drum_roll, with "at" seconds and "gain" 0.08-0.3), optional "place" (a short lower-third
+  like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
+  chapter at least 3 scenes long).
+- "shots": 2-3 per scene, 28-32 in total, ids "s01", "s02", ... in order. "p" is an English image prompt for that
+  moment: setting, action, light; name each character in it and restate what they wear. "chars" lists the
+  characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
+  true on the first shot of a new time of day; "w" relative length.
+- "style": copy the example's style string exactly. "img_dir": "tools/longform/NAME".
+- "youtube": "title" (max 70 characters, curiosity first, then "| " and the topic), "description" with the
+  placeholder CHAPTERS on its own line and an AI disclosure line like the example, "tags" (12-16, Bengali and English).
+- "thumb": {"hero": shot id of the most emotional face, "badge": 2-3 words like "১০০ বছর আগে",
+  "lines": [[2-3 big words, "yellow"], [2-3 words, "white"]]}."""
+
+
+def validate(ep):
+    assert isinstance(ep, dict) and ep.get("scenes") and ep.get("characters") and ep.get("youtube")
+    words = sum(len(s["narration_bn"].split()) for s in ep["scenes"])
+    assert 190 <= words <= 290, f"{words} words"
+    assert 11 <= len(ep["scenes"]) <= 17
+    ids = set()
+    for s in ep["scenes"]:
+        assert s.get("mood") in MOODS and s.get("shots"), s.get("id")
+        assert re.search(r"[ঀ-৿]", s["narration_bn"])
+        for f in s.get("sfx", []):
+            assert f["kind"] in SFX
+        for sh in s["shots"]:
+            assert sh["id"] not in ids and sh.get("p")
+            ids.add(sh["id"])
+            assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
+            sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
+    assert 20 <= len(ids) <= 40, f"{len(ids)} shots"
+    assert ep["thumb"]["hero"] in ids
+
+
+def write(topic: str, name: str) -> Path:
+    from bvg.config import load_config
+    from bvg.llm import LLM
+    example = json.loads((LF / "episodes/biye_1930.json").read_text())
+    example["thumb"] = {"hero": "h20", "badge": "১০০ বছর আগে", "lines": [["প্রথম দেখা", "yellow"], ["বিয়ের রাতে!", "white"]]}
+    prompt = (f"Example episode (topic: a Bengali wedding around 1930):\n{json.dumps(example, ensure_ascii=False)}\n\n"
+              f"{RULES.replace('NAME', name)}\n\nWrite a new episode on this topic: {topic}\nEpisode name: {name}")
+    ep = LLM(load_config(None)).complete(prompt, SYSTEM, temperature=0.8, json_mode=True, max_tokens=16000,
+                                         validate=validate)
+    ep["style"], ep["img_dir"] = example["style"], f"tools/longform/{name}"
+    ep.setdefault("seed", 3)
+    thumb = ep.pop("thumb")
+    (LF / "episodes" / f"{name}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1))
+    hero = f"tools/longform/{name}/{thumb['hero']}.jpg"
+    bg = f"tools/longform/{name}/{ep['scenes'][1]['shots'][0]['id']}.jpg"
+    (LF / "episodes" / f"{name}_thumb.json").write_text(json.dumps(
+        {"hero": hero, "hero_focus": [0.5, 0.32], "bg": bg, "badge": thumb.get("badge", ""), "lines": thumb["lines"]},
+        ensure_ascii=False))
+    return LF / "episodes" / f"{name}.json"
+
+
+if __name__ == "__main__":
+    print(write(sys.argv[1], sys.argv[2]))

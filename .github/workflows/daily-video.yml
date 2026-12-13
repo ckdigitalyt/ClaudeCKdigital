@@ -1,8 +1,7 @@
 name: Daily Bengali video
 
 on:
-  schedule:
-    - cron: "17 9 * * *"   # 09:17 UTC = 15:17 Dhaka; upload lands in the early evening
+  # the daily slot now belongs to longform-daily.yml (2-minute episodes); run this one by hand
   workflow_dispatch:
     inputs:
       topic:

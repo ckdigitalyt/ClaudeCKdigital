@@ -1,0 +1,89 @@
+"""Daily long-form run: next episode from the queue -> images -> voice -> render -> thumbnail -> YouTube.
+
+    python tools/longform/daily.py [--episode NAME] [--no-upload]
+
+Queue: tools/longform/queue.txt (episode names, one per line, in order); each has
+tools/longform/episodes/NAME.json and NAME_thumb.json. Published episodes are recorded in
+tools/longform/published.json, so each runs once. Images are made with Cloudflare Workers AI (free:
+about 55 images a day); an episode needs about 30.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+LF = ROOT / "tools/longform"
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+log = logging.getLogger("daily")
+
+
+def next_episode() -> str | None:
+    done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    for name in (LF / "queue.txt").read_text().split():
+        if name not in done and (LF / "episodes" / f"{name}.json").exists():
+            return name
+    return None
+
+
+def new_episode() -> str | None:
+    """Queue empty: write one with the LLM from the next unused line of topics.txt ("name | topic")."""
+    from write_episode import write
+    queued = set((LF / "queue.txt").read_text().split())
+    for line in (LF / "topics.txt").read_text().splitlines():
+        if "|" not in line or line.lstrip().startswith("#"):
+            continue
+        name, topic = (x.strip() for x in line.split("|", 1))
+        if name in queued:
+            continue
+        write(topic, name)
+        with open(LF / "queue.txt", "a") as f:
+            f.write(f"\n{name}")
+        return name
+    return None
+
+
+def main():
+    sys.path.insert(0, str(LF))
+    name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else (next_episode() or new_episode())
+    if not name:
+        sys.exit("queue is empty: add episodes to tools/longform/queue.txt")
+    ep_file = LF / "episodes" / f"{name}.json"
+    ep = json.loads(ep_file.read_text())
+    out = ROOT / "output/longform" / name
+    out.mkdir(parents=True, exist_ok=True)
+    log.info("episode %s: %s", name, ep["title"])
+    # 1. images (skips any that exist; retried shots that failed stay missing -> fail loudly below)
+    subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
+    shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"]]
+    missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]
+    if missing:
+        sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
+    # 2-4. voice, render, captions, metadata
+    subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
+    subprocess.run([sys.executable, str(LF / "thumbnail.py"), str(LF / "episodes" / f"{name}_thumb.json"),
+                    str(out / "thumbnail.jpg")], check=True)
+    if "--no-upload" in sys.argv:
+        return
+    from bvg.config import load_config
+    from bvg.upload import credentials_available, upload
+    if not credentials_available():
+        sys.exit("YouTube secrets missing (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN)")
+    cfg = load_config(None)
+    cfg["youtube"].update(ep.get("youtube_settings", {"publish_hour_local": 19, "timezone": "Asia/Kolkata",
+                                                      "category_id": "24", "privacy": "public"}))
+    meta = json.loads((out / "meta.json").read_text())
+    vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
+    pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"]}
+    (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
+    log.info("published https://youtu.be/%s", vid)
+
+
+if __name__ == "__main__":
+    main()

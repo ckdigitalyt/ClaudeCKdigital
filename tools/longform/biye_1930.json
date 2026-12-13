@@ -10,7 +10,8 @@
  "characters": {
   "RANU": "Ranu, an eighteen-year-old Bengali bride with a round gentle face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair, wearing a red Banarasi silk sari with a gold border, gold jewellery, white sandalwood dots on her forehead and a white shola crown",
   "AMAL": "Amal, a slim twenty-four-year-old Bengali groom with a gentle face and a thin moustache, wearing a cream silk dhoti and panjabi, a tall conical white shola topor on his head and sandalwood dots on his forehead",
-  "MA": "Ranu's mother, a Bengali woman in her forties with a kind round face, red sindoor in her hair parting and a large red bindi, wearing a white sari with a thick red border, gold bangles and white shell bangles"
+  "MA": "Ranu's mother, a Bengali woman in her forties with a kind round face, red sindoor in her hair parting and a large red bindi, wearing a white sari with a thick red border, gold bangles and white shell bangles",
+  "RANU_DAY": "Ranu, an eighteen-year-old slender Bengali girl with a round gentle youthful face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair in a loose braid, wearing a plain mustard-yellow cotton sari with a thin red border, thin gold bangles, no crown, no heavy jewellery"
  },
  "phrases": [
   {
@@ -184,32 +185,32 @@
    "t0": 16.04,
    "move": "push",
    "chars": [
-    "RANU"
+    "RANU_DAY"
    ],
    "focus": [
     0.5,
     0.35
    ],
-   "p": "Ranu sitting on a carved wooden seat in the courtyard, shy smile, wearing a plain yellow cotton sari instead of the bridal sari, no crown, women around her"
+   "p": "Ranu sitting on a carved wooden seat in the courtyard, shy smile, wearing her plain yellow cotton sari, women around her"
   },
   {
    "id": "h06",
    "t0": 19.25,
    "move": "push",
    "chars": [
-    "RANU",
+    "RANU_DAY",
     "MA"
    ],
-   "p": "before dawn by lamplight, Ranu in a plain yellow cotton sari and no crown eating curd and flattened rice from a brass bowl, her mother sitting beside her"
+   "p": "before dawn by lamplight, Ranu eating curd and flattened rice from a brass bowl, her mother sitting beside her"
   },
   {
    "id": "h07",
    "t0": 25.02,
    "move": "pull",
    "chars": [
-    "RANU"
+    "RANU_DAY"
    ],
-   "p": "Ranu in a plain yellow cotton sari and no crown sitting quietly by a barred window, soft morning light, thoughtful"
+   "p": "Ranu sitting quietly by a barred window, soft morning light, thoughtful"
   },
   {
    "id": "h08",
@@ -228,10 +229,10 @@
    "t0": 36.06,
    "move": "push",
    "chars": [
-    "RANU",
+    "RANU_DAY",
     "MA"
    ],
-   "p": "turmeric ceremony: laughing women smearing yellow turmeric paste on Ranu's arms and cheeks, Ranu in a plain yellow sari and no crown, her mother smiling"
+   "p": "turmeric ceremony: laughing women smearing yellow turmeric paste on Ranu's arms and cheeks, her mother smiling"
   },
   {
    "id": "h11",
@@ -362,7 +363,7 @@
    "id": "h24",
    "t0": 85.52,
    "move": "pan_right",
-   "p": "a wedding feast at night on the roof of an old Kolkata house: long rows of guests sitting cross-legged on the floor on mats, eating from banana leaves placed on the floor, no tables and no chairs, servers carrying brass buckets of food, hanging lanterns"
+   "p": "a wedding feast at night on the flat terrace roof of an old Kolkata house, surrounded by other old rooftops and a dark night sky; long rows of guests sitting cross-legged on mats eating from banana leaves on the floor, no tables, no chairs, servers carrying brass buckets of food, hanging lanterns, no water, no river, no sea"
   },
   {
    "id": "h25",
@@ -414,6 +415,54 @@
    "t0": 112.05,
    "move": "push",
    "p": "an empty courtyard of an old Bengali house with scattered marigold petals and a single flickering oil lamp, quiet and melancholic"
+  },
+  {
+   "id": "n01",
+   "chars": [
+    "RANU_DAY"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "p": "before dawn, Ranu sitting up on a carved wooden bed under a mosquito net, wide awake and anxious, blue pre-dawn light from a shuttered window, a woman blowing a conch shell visible on the balcony outside",
+   "t0": 0,
+   "move": "push"
+  },
+  {
+   "id": "n02",
+   "chars": [
+    "RANU"
+   ],
+   "p": "inside a dim room at night, three young girls in colourful saris peeking excitedly through the slats of tall green louvered wooden shutters at the lamp-lit lane below; behind them Ranu in her red Banarasi bridal sari and white crown sits on the floor, eyes lowered, not allowed to look",
+   "t0": 0,
+   "move": "push"
+  },
+  {
+   "id": "n03",
+   "chars": [
+    "RANU"
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "p": "extreme close-up of Ranu's face: two heart-shaped betel leaves held in her hennaed hands cover the lower half of her face, only her large kohl-lined eyes visible, eyes looking down, white sandalwood dots on her forehead, white shola crown, lamplight",
+   "t0": 0,
+   "move": "push"
+  },
+  {
+   "id": "n04",
+   "chars": [
+    "MA"
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "p": "Ranu's mother standing alone at the open wooden door of the old house in the morning, watching an empty lane, one hand on the door frame, the end of her white red-bordered sari pressed to her lips, sorrowful, scattered rice and marigold petals at her feet",
+   "t0": 0,
+   "move": "push"
   }
  ],
  "overlays": [
@@ -425,5 +474,8 @@
   }
  ],
  "img_dir": "tools/longform/biye_1930",
- "grain": 0.0
+ "grain": 0.0,
+ "char_base": {
+  "RANU_DAY": "RANU"
+ }
 }

@@ -108,6 +108,8 @@ def view(sh, base, p):
         z0 = z1 = 1.12
         dx = {"pan_left": 0.06, "pan_right": -0.06}.get(mv, 0) * (1 - 2 * e)
         dy = {"pan_up": 0.05, "pan_down": -0.05}.get(mv, 0) * (1 - 2 * e)
+    if "zoom" in sh:  # explicit [start, end] zoom, e.g. to frame out part of an image
+        z0, z1 = sh["zoom"]
     z = z0 + (z1 - z0) * e
     cx = 0.5 + (fx - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dx
     cy = 0.5 + (fy - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dy
@@ -130,6 +132,59 @@ def text_img(text, f, fill, stroke=8, stroke_fill=(0, 0, 0)):
     im = Image.new("RGBA", (b[2] - b[0] + 8, b[3] - b[1] + 8), (0, 0, 0, 0))
     ImageDraw.Draw(im).text((4 - b[0], 4 - b[1]), text, font=f, fill=fill, stroke_width=stroke,
                             stroke_fill=stroke_fill, language="bn")
+    return im
+
+
+@lru_cache(maxsize=256)
+def subtitle_img(text: str):
+    """Film-style subtitle: whole phrase, white on a soft translucent plate, wrapped to two lines."""
+    f = font("HindSiliguri-SemiBold.ttf" if (FONTS / "HindSiliguri-SemiBold.ttf").exists() else "HindSiliguri-Bold.ttf",
+             L["sub_size"])
+    words, lines, cur = text.split(), [], ""
+    d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    for w in words:
+        trial = (cur + " " + w).strip()
+        if cur and d.textlength(trial, font=f, language="bn") > W * 0.70:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    lines.append(cur)
+    if len(lines) > 2:  # rebalance into two lines
+        half = len(words) // 2
+        lines = [" ".join(words[:half]), " ".join(words[half:])]
+    parts = [text_img(x, f, (255, 255, 255), stroke=3, stroke_fill=(20, 12, 6)) for x in lines]
+    pw, ph = max(p.width for p in parts) + 56, sum(p.height for p in parts) + 8 * (len(parts) - 1) + 26
+    im = Image.new("RGBA", (pw, ph), (0, 0, 0, 0))
+    ImageDraw.Draw(im).rounded_rectangle((0, 0, pw - 1, ph - 1), radius=14, fill=(10, 6, 2, 120))
+    y = 13
+    for p in parts:
+        im.alpha_composite(p, ((pw - p.width) // 2, y))
+        y += p.height + 8
+    return im
+
+
+@lru_cache(maxsize=4)
+def titlecard_img(text, sub):
+    """Cinematic title card: big serif-ish title between thin gold rules, small subtitle line."""
+    f = font("BalooDa2.ttf", 118, "ExtraBold")
+    fs = font("HindSiliguri-SemiBold.ttf", 58)
+    gold = (236, 200, 120)
+    t = text_img(text, f, (255, 246, 228), stroke=4, stroke_fill=(30, 18, 8))
+    s2 = text_img(sub, fs, gold, stroke=2, stroke_fill=(30, 18, 8)) if sub else None
+    w = max(t.width, s2.width if s2 else 0) + 120
+    h = t.height + (s2.height + 40 if s2 else 0) + 80
+    im = Image.new("RGBA", (W, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    x0, x1 = (W - w) // 2, (W + w) // 2
+    d.line([(x0, 10), (x1, 10)], fill=gold + (230,), width=3)
+    d.line([(x0, h - 10), (x1, h - 10)], fill=gold + (230,), width=3)
+    for x in (x0, x1):  # small diamonds at the rule ends
+        d.polygon([(x, 2), (x + 8, 10), (x, 18), (x - 8, 10)], fill=gold + (230,))
+        d.polygon([(x, h - 18), (x + 8, h - 10), (x, h - 2), (x - 8, h - 10)], fill=gold + (230,))
+    im.alpha_composite(t, ((W - t.width) // 2, 34))
+    if s2:
+        im.alpha_composite(s2, ((W - s2.width) // 2, 34 + t.height + 22))
     return im
 
 
@@ -195,6 +250,15 @@ def title_img(text):
 
 @lru_cache(maxsize=16)
 def overlay_img(text, style):
+    if style == "place":  # small place / date line, lower left, like a documentary caption
+        f = font("HindSiliguri-SemiBold.ttf", 60)
+        t = text_img(text, f, (255, 242, 214), stroke=3, stroke_fill=(25, 15, 6))
+        im = Image.new("RGBA", (t.width + 48, t.height + 34), (0, 0, 0, 0))
+        d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 0, im.width - 1, im.height - 1), radius=10, fill=(12, 8, 4, 140))
+        d.rectangle((0, 0, 7, im.height - 1), fill=(236, 200, 120, 240))  # gold bar on the left
+        im.alpha_composite(t, (28, 15))
+        return im
     if style == "stamp":  # a date, typewriter-like, on the flashback
         f = font("NotoSerifBengali.ttf", 170)
         return text_img(text, f, (250, 232, 190), stroke=6, stroke_fill=(40, 24, 10))
@@ -247,6 +311,17 @@ def sound(spec, total, voice: Path, out: Path):
         music = np.zeros(n, np.float32)
         music[: min(n, len(sc))] = float(spec.get("score_gain", 0.32)) * sc[:n]
         amb *= 0.0
+    if spec.get("score") == "cues":  # story score with moods + sound effects (bvg/score.py)
+        sys.path.insert(0, str(ROOT))
+        from bvg.score import render_score
+        import soundfile as sf
+        tmpm = out.with_suffix(".score.wav")
+        render_score(spec["cues"], spec.get("sfx", []), total, tmpm, seed=spec.get("seed", 3))
+        sc, _ = sf.read(tmpm, dtype="float32")
+        tmpm.unlink()
+        music = np.zeros((n, 2), np.float32)
+        music[: min(n, len(sc))] = float(spec.get("score_gain", 0.32)) * sc[:n]
+        amb = np.zeros((n, 2), np.float32)
     # heartbeat build before the reveal, a riser into each flash, then a sub boom
     for fl in spec.get("flash", []):
         hb0 = fl - 5.0
@@ -269,7 +344,7 @@ def sound(spec, total, voice: Path, out: Path):
         boom = np.sin(2 * np.pi * (60 * np.exp(-tt * 1.5) + 28) * tt) * np.exp(-tt / 0.8)
         music[i1:i1 + L] += 0.45 * boom[: n - i1].astype(np.float32)
         amb[i1:i1 + int(0.9 * SR)] *= np.linspace(0.1, 1, int(0.9 * SR))[: n - i1]
-    bed = np.stack([amb + music, amb * 0.92 + music], 1)
+    bed = amb + music if music.ndim == 2 else np.stack([amb + music, amb * 0.92 + music], 1)
     bed[: int(0.4 * SR)] *= np.linspace(0, 1, int(0.4 * SR))[:, None]
     bed[-int(1.2 * SR):] *= np.linspace(1, 0, int(1.2 * SR))[:, None]
     tmp = out.with_suffix(".bed.wav")
@@ -280,7 +355,7 @@ def sound(spec, total, voice: Path, out: Path):
     # voice up front; bed ducked under it (sidechain), loudness normalised for Shorts (-14 LUFS)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ROOT / spec["audio"]), "-i", str(tmp), "-filter_complex",
                     "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,apad,asplit=2[v][sc];"
-                    "[1:a][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[b];"
+                    f"[1:a][sc]sidechaincompress=threshold=0.03:ratio={spec.get('duck_ratio', 6)}:attack=20:release={spec.get('duck_release', 400)}[b];"
                     "[v][b]amix=inputs=2:duration=longest:weights='1 0.5':normalize=0,"
                     f"atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9[a]",
                     "-map", "[a]", "-ar", str(SR), str(out)], check=True)
@@ -309,7 +384,10 @@ def main(spec_path, out_path):
     vig = vignette()
     rng = np.random.default_rng(1)
     grain = [rng.normal(0, float(spec.get("grain", 2.2)), (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
-    title = title_img(spec["title"]) if spec.get("title") else None
+    title = title_img(spec["title"]) if spec.get("title") and spec.get("title_style") != "card" else None
+    card = titlecard_img(spec["title"], spec.get("title_sub", "")) if spec.get("title_style") == "card" else None
+    subs = spec.get("caption_style") == "subtitle"
+    L.setdefault("sub_size", 50)
     flashes = spec.get("flash", [])
     audio = out.with_suffix(".audio.wav")
     sound(spec, total, ROOT / spec["audio"], audio)
@@ -328,6 +406,15 @@ def main(spec_path, out_path):
             prev = render_shot(pv, bases[i - 1], (t - pv["t0"]) / (pv["t1"] - pv["t0"]))
             frame = Image.blend(prev, frame, (t - s["t0"]) / XFADE)
         a = np.asarray(frame, np.float32) * vig
+        for k, sx in enumerate(shots):  # dip to black into shots marked "fade" (a change of time / place)
+            if sx.get("fade") and k > 0:
+                d_ = abs(t - sx["t0"])
+                if d_ < 0.55:
+                    a *= (d_ / 0.55) ** 1.5
+        if card is not None:  # darken under the title card
+            c0, c1 = spec["card_t"]
+            if c0 <= t < c1:
+                a *= 1 - 0.38 * min(1, (t - c0) / 0.6, (c1 - t) / 0.6)
         g = grain[fi % len(grain)]
         a += np.repeat(np.repeat(g, 2, 0), 2, 1)
         for fl in flashes:  # white flash
@@ -340,7 +427,9 @@ def main(spec_path, out_path):
             if ov["t0"] <= t < ov["t1"]:
                 o = overlay_img(ov["text"], ov.get("style", "endcard"))
                 fade = min(1, (t - ov["t0"]) / 0.25, (ov["t1"] - t) / 0.25)
-                if ov.get("style") == "stamp":
+                if ov.get("style") == "place":
+                    pos = (70, int(H * 0.80) - o.height)
+                elif ov.get("style") == "stamp":
                     sc = 1.25 - 0.25 * min(1, (t - ov["t0"]) / 0.2)
                     o = o.resize((int(o.width * sc), int(o.height * sc)), Image.LANCZOS)
                     pos = ((W - o.width) // 2, int(H * L["stamp_y"]) - o.height // 2)
@@ -350,7 +439,26 @@ def main(spec_path, out_path):
                     o = o.copy()
                     o.putalpha(o.getchannel("A").point(lambda v, f=fade: int(v * f)))
                 img.alpha_composite(o, pos)
-        for c in caps:
+        if card is not None:
+            c0, c1 = spec["card_t"]
+            if c0 <= t < c1:
+                fade = min(1, (t - c0) / 0.6, (c1 - t) / 0.6)
+                sc = 1.0 + 0.04 * (t - c0) / (c1 - c0)
+                o = card.resize((int(card.width * sc), int(card.height * sc)), Image.BICUBIC)
+                o.putalpha(o.getchannel("A").point(lambda v, f=fade: int(v * f)))
+                img.alpha_composite(o, ((W - o.width) // 2, (H - o.height) // 2))
+        if subs:
+            for ph in phrases:
+                if ph["t0"] - 0.05 <= t < ph["t1"] + 0.25 and not (card is not None and spec["card_t"][0] <= t < spec["card_t"][1]) \
+                        and not any(ov["t0"] <= t < ov["t1"] and ov.get("style") == "endcard" for ov in spec.get("overlays", [])):
+                    si = subtitle_img(ph["text"])
+                    fade = min(1, (t - ph["t0"] + 0.05) / 0.12, (ph["t1"] + 0.25 - t) / 0.12)
+                    if fade < 1:
+                        si = si.copy()
+                        si.putalpha(si.getchannel("A").point(lambda v, f=fade: int(v * f)))
+                    img.alpha_composite(si, ((W - si.width) // 2, int(H * 0.93) - si.height))
+                    break
+        for c in ([] if subs else caps):
             if c["t0"] <= t < c["t1"] and not any(ov["t0"] <= t < ov["t1"] and ov.get("style") == "endcard"
                                                   for ov in spec.get("overlays", [])):
                 act = next((k for k, (a0, a1) in enumerate(c["times"]) if a0 <= t < a1), len(c["words"]) - 1)

@@ -60,6 +60,8 @@ def main():
     force = "--force" in sys.argv
     spec = json.loads(spec_path.read_text())
     style, chars = spec["style"], spec.get("characters", {})
+    if "scenes" in spec:  # episode file: shots live inside the scenes
+        spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", [])]
     (out / "chars").mkdir(parents=True, exist_ok=True)
     made = 0
     for name, desc in chars.items():
@@ -67,8 +69,10 @@ def main():
         if f.exists() and not (force and only and name in only):
             continue
         print("character", name, flush=True)
-        img = run(f"Character reference portrait, upper body, facing the viewer, plain warm ochre background. {desc}. "
-                  f"Style: {style}", [], 768, 768)
+        base = spec.get("char_base", {}).get(name)  # same person in another outfit: build from that portrait
+        lead = f"Image 1 shows the same person; keep her face exactly. " if base else ""
+        img = run(f"{lead}Character reference portrait, upper body, facing the viewer, plain warm ochre background. "
+                  f"{desc}. Style: {style}", [out / "chars" / f"{base}.png"] if base else [], 768, 768)
         img.save(f)
         made += 1
     for sh in spec["shots"]:

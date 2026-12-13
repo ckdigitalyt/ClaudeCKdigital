@@ -2,7 +2,7 @@
 one upload = 1,600 units, thumbnail = 50, caption = 400).
 
 Needs GitHub secrets / env vars: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
-(obtain once with tools/get_youtube_token.py).
+(obtain once with tools/youtube_device_auth.py from a phone, or tools/get_youtube_token.py).
 """
 from __future__ import annotations
 
@@ -31,7 +31,6 @@ def _service():
         client_id=os.environ["YT_CLIENT_ID"],
         client_secret=os.environ["YT_CLIENT_SECRET"],
         token_uri="https://oauth2.googleapis.com/token",
-        scopes=SCOPES,
     )
     return build("youtube", "v3", credentials=creds, cache_discovery=False)
 

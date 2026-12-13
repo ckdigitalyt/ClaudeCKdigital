@@ -1,0 +1,16 @@
+# name | topic   (used in order when tools/longform/queue.txt has no unpublished hand-written episode)
+khejur_ros | A winter dawn in a Nadia village around 1945: a boy follows the gachhi who taps date palms, fresh khejur ros at sunrise and his mother boiling it into nolen gur
+bodo_din_1930 | Christmas (Boro Din) in 1930s Calcutta: a Bengali family's first visit to Park Street lights, a Christmas cake from a Jewish bakery in New Market, a fair and a carol
+poush_parbon | Poush Sankranti in a Bengali joint family around 1950: grandmother and the girls making pithe-puli all night, patishapta, the first rice of the new harvest
+grame_jatra | A travelling jatra troupe arrives in a village around 1940: the whole village sits on mats all night under hazak lamps, a boy who dreams of joining the troupe
+kolkata_first_trip | A village boy's first trip to Calcutta in 1935: the train to Howrah, the old pontoon bridge, a tram ride, New Market and his first ice cream
+pathshala | A day at a village pathshala around 1920: the gurumoshai, writing on palm leaves and slates, reciting multiplication tables in a sing-song, the cane and the mango tree
+durga_puja_1930 | Durga Puja in a North Calcutta zamindar house in 1930: making the idol in the thakurdalan, the dhak, sandhi puja at midnight and the immersion that makes everyone cry
+chithi | Letters in the 1950s: a young wife in a Kolkata joint family waits for the postman with a letter from her husband working in Assam, reading it secretly on the roof
+rannaghor | A day in the kitchen of a big Bengali joint family around 1940: the clay oven, grinding spices on the sil-nora, fourteen dishes for lunch and who eats first
+borsha | The first monsoon rain in a Bengal village around 1950: paper boats, khichuri and ilish fry, the pond overflowing and the smell of wet earth
+cinema_1950 | Going to the cinema in 1950s Calcutta: a family's first show at a big hall, queueing for tickets, the interval snacks and Uttam Kumar on screen
+noukabaich | A boat race (nouka baich) on a river in East Bengal around 1940: two villages, the long boats, drums and songs, and a young oarsman's first race
+haat | A weekly village haat around 1945: a father takes his daughter to buy and sell, bargaining, the sweets stall, a toy flute and the walk home at dusk
+lokkhi_puja | Kojagori Lokkhi Puja night in a Bengali home around 1950: the alpona, the full moon, staying awake so Lokkhi does not pass by, narkel naru
+bijoya | Bijoya Dashami around 1940: the immersion of the idol, then going house to house for pranam, kolakuli and sweets, and the first letters of Bijoya greetings
