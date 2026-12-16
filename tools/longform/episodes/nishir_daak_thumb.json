@@ -1,0 +1,12 @@
+{"badge": "১৯৪২ · গ্রামবাংলা",
+ "variants": [
+  {"art": "tools/longform/nishir_daak/t1.jpg", "focus": [0.5, 0.4], "text_side": "left", "text_w": 0.42,
+   "lines": [["সাড়া", "yellow"], ["দিস না!", "white"]],
+   "title": "মাঝরাতে বাবার গলায় ডাকল কে? | নিশির ডাক · ৮০ বছর আগের গ্রামবাংলা"},
+  {"art": "tools/longform/nishir_daak/t2.jpg", "focus": [0.5, 0.4], "text_side": "left", "text_w": 0.42,
+   "lines": [["দ্বিতীয়", "yellow"], ["ডাক…", "white"]],
+   "title": "নিশি দুবারের বেশি ডাকে না… তারপর? | গ্রামবাংলার ভূতের গল্প"},
+  {"art": "tools/longform/nishir_daak/t3.jpg", "focus": [0.5, 0.4], "text_side": "left", "text_w": 0.44,
+   "lines": [["তিনবার", "yellow"], ["না ডাকলে…", "white"]],
+   "title": "ঠাকুমার এক কথায় সে রাতে বেঁচে গেল বিলু | নিশির ডাকের গল্প"}
+ ]}
