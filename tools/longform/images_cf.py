@@ -11,7 +11,8 @@ Needs CF_ACCOUNT_ID and CF_API_TOKEN (a token with the Workers AI permission).
 Props: spec["props"] = {"TOPOR": {"img": "tools/longform/props/topor.jpg", "desc": "..."}}; a shot or a
 character with "props": ["TOPOR"] also gets that object picture as a reference, so costume details that
 text alone gets wrong (the groom's topor, the bride's shola mukut) come out right.
-When Cloudflare's daily allowance runs out, the remaining images go (free) to the official FLUX.2 [klein] 4B
+When Cloudflare's daily allowance runs out, the remaining images go to Pollinations' FLUX.2 [klein] 4B when
+POLLINATIONS_API_KEY is set (same model, references supported, full size; free-tier pollen), then to the official FLUX.2 [klein] 4B
 Hugging Face Space on ZeroGPU when HF_TOKEN is set: same model, reference images supported, max 1024 px wide
 (upscaled), about 8 images a day on a free account. Shots with no people and no props can then fall back to
 NVIDIA's FLUX.2 klein endpoint when NVIDIA_API_KEY is set (text only, ~1 MP; NVIDIA's free tier is for
@@ -90,14 +91,57 @@ def run_hf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
+def run_poll(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
+    """Pollinations' FLUX.2 klein 4B (OpenAI-style edits endpoint when there are references)."""
+    key = os.environ["POLLINATIONS_API_KEY"]
+    hdr = {"Authorization": f"Bearer {key}"}
+    last = None
+    for attempt in range(4):
+        try:
+            if refs:
+                files = []
+                for r in refs[:4]:
+                    im = Image.open(r).convert("RGB")
+                    im.thumbnail((768, 768))
+                    buf = io.BytesIO()
+                    im.save(buf, "PNG")
+                    files.append(("image[]", (Path(r).stem + ".png", buf.getvalue(), "image/png")))
+                files += [("model", (None, "klein")), ("prompt", (None, prompt)), ("size", (None, f"{w}x{h}"))]
+                r = requests.post("https://gen.pollinations.ai/v1/images/edits", headers=hdr, files=files, timeout=240)
+            else:
+                r = requests.post("https://gen.pollinations.ai/v1/images/generations", headers=hdr, timeout=240,
+                                  json={"model": "klein", "prompt": prompt, "size": f"{w}x{h}"})
+            if r.ok:
+                x = r.json()["data"][0]
+                raw = base64.b64decode(x["b64_json"]) if x.get("b64_json") else requests.get(x["url"], timeout=120).content
+                return Image.open(io.BytesIO(raw)).convert("RGB").resize((w, h), Image.LANCZOS)
+            last = f"HTTP {r.status_code}: {r.text[:200]}"
+            if r.status_code in (401, 402, 403):
+                DEAD.add("poll")
+                break
+        except Exception as e:  # noqa: BLE001
+            last = str(e)
+        print("  pollinations retry:", last, flush=True)
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(last)
+
+
 def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
-    """Cloudflare first; once its allowance is gone, the HF Space; then NVIDIA for shots without references."""
+    """Cloudflare first; once its allowance is gone, Pollinations, then the HF Space; then NVIDIA for shots without references."""
     errs = []
+    if os.environ.get("IMAGES_PROVIDER") == "pollinations":
+        DEAD.add("cf")
     if "cf" not in DEAD:
         try:
             return run_cf(prompt, refs, w, h)
         except Exception as e:  # noqa: BLE001
             errs.append(f"cloudflare: {e}")
+    if os.environ.get("POLLINATIONS_API_KEY") and "poll" not in DEAD:
+        print("  trying Pollinations", flush=True)
+        try:
+            return run_poll(prompt, refs, w, h)
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"pollinations: {e}")
     if os.environ.get("HF_TOKEN") and "hf" not in DEAD:
         print("  trying the Hugging Face Space", flush=True)
         try:

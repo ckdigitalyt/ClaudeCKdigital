@@ -58,7 +58,7 @@
     },
     {
      "id": "h19",
-     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "p": "wide view: exactly one bride: Ranu seated alone on a wooden plank carried by her brothers in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara. There is only one woman wearing a crown in the whole picture.",
      "chars": [
       "RANU",
       "AMAL"
@@ -66,7 +66,6 @@
      "move": "pull",
      "w": 1,
      "props": [
-      "TOPOR",
       "MUKUT"
      ]
     }
@@ -313,7 +312,7 @@
     },
     {
      "id": "h16",
-     "p": "portrait of Amal at the doorway of the bride's house, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "p": "portrait of Amal at the doorway of the bride's house, lamplight, a plain whitewashed wall behind him, no statues or paintings Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "AMAL"
      ],
@@ -378,7 +377,7 @@
     },
     {
      "id": "h19",
-     "p": "wide view: brothers carrying Ranu on a wooden plank in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "p": "wide view: exactly one bride: Ranu seated alone on a wooden plank carried by her brothers in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara. There is only one woman wearing a crown in the whole picture.",
      "chars": [
       "RANU",
       "AMAL"
@@ -386,7 +385,6 @@
      "move": "pan_right",
      "w": 1,
      "props": [
-      "TOPOR",
       "MUKUT"
      ]
     },
@@ -447,7 +445,7 @@
     },
     {
      "id": "h21",
-     "p": "close-up of Amal looking at the bride for the first time, gentle smile, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "p": "close-up of a single man, only one person in the frame: Amal looking at the bride for the first time, gentle smile, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
      "chars": [
       "AMAL"
      ],
@@ -536,7 +534,7 @@
    "shots": [
     {
      "id": "h24",
-     "p": "night wedding feast on the flat terrace roof of an old North Kolkata house, enclosed by a low plastered parapet wall, under a striped cloth shamiana canopy hung with hurricane lanterns, other old Kolkata rooftops and a temple spire behind; Bengali men in white dhotis and shawls sit cross-legged in long rows on jute mats, eating from banana leaves on the floor, servers in vests carrying brass buckets of food; no tables, no chairs, no water, no river, no sea",
+     "p": "night wedding feast on the flat terrace roof of an old North Kolkata house, enclosed by a low plastered parapet wall, under a striped cloth shamiana canopy hung with hurricane lanterns, flat-roofed old North Kolkata houses with wooden-shuttered balconies behind and a Hindu temple shikhara in the distance, no church, no European pitched roofs; Bengali men in white dhotis and shawls sit cross-legged in long rows on jute mats, eating from banana leaves on the floor, servers in vests carrying brass buckets of food; no tables, no chairs, no water, no river, no sea",
      "move": "pan_right",
      "fade": true,
      "focus": [
@@ -571,7 +569,7 @@
    "shots": [
     {
      "id": "h26",
-     "p": "morning farewell at the gate of the house, a decorated palanquin waiting; her mother wears a white sari with a thick red border; relatives around them, sad faces Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "p": "morning farewell at the gate of the house; Ranu appears only once, her mother only once beside her, bareheaded with grey-streaked hair and no crown, a decorated palanquin waiting; her mother wears a white sari with a thick red border; relatives around them, sad faces Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
      "chars": [
       "RANU",
       "MA"
@@ -579,9 +577,7 @@
      "move": "push",
      "fade": true,
      "w": 1,
-     "props": [
-      "MUKUT"
-     ]
+     "props": []
     },
     {
      "id": "h27",
@@ -634,7 +630,7 @@
       0.4
      ],
      "move": "push",
-     "p": "Ranu's mother standing alone at the open wooden door of the old house in the morning, watching an empty lane, one hand on the door frame, the end of her white red-bordered sari pressed to her lips, sorrowful, scattered rice and marigold petals at her feet",
+     "p": "only one woman in the picture: Ranu's mother standing alone at the open wooden door of the old house in the morning, watching an empty lane, one hand on the door frame, the end of her white red-bordered sari pressed to her lips, sorrowful, scattered rice and marigold petals at her feet",
      "w": 1
     }
    ]
