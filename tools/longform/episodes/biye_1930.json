@@ -197,7 +197,7 @@
    "shots": [
     {
      "id": "h08",
-     "p": "servants carrying decorated brass trays of wedding gifts on their heads through the gate into the courtyard of an old Bengali mansion, women watching from the veranda",
+     "p": "Bengali household servants, bareheaded with short black hair, in plain white dhotis and cotton vests, carrying decorated brass trays of wedding gifts (a big fish dressed in a sari, folded saris, sweets) on their heads through the gate into the courtyard of an old Bengali mansion, women in saris watching from the veranda; no turbans, no caps",
      "move": "pan_left",
      "w": 1
     },
@@ -595,7 +595,7 @@
     },
     {
      "id": "h29",
-     "p": "a decorated palanquin carried away down an empty North Kolkata lane in the morning mist",
+     "p": "a decorated wooden bridal palanquin with its red curtains drawn shut, carried on long wooden poles on the shoulders of four bare-chested Bengali bearers in short white dhotis, walking away along a narrow cobbled 1930s North Kolkata lane between old houses in the morning mist, seen from behind; nobody visible inside, no road markings, no tarmac, no horses",
      "move": "pull",
      "w": 0.8
     }
