@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import logging
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -48,6 +49,25 @@ def new_episode() -> str | None:
     return None
 
 
+def make_thumbnails(name: str, out: Path) -> None:
+    """Thumbnails A, B, C (out/thumbs); A goes up with the video, B and C wait in out/packaging.md for a
+    Test & compare in YouTube Studio (it picks the winner by watch time; the API cannot start one)."""
+    spec_file = LF / "episodes" / f"{name}_thumb.json"
+    spec = json.loads(spec_file.read_text())
+    if "variants" in spec:  # drop variants whose painting failed
+        spec["variants"] = [v for v in spec["variants"] if (ROOT / v["art"]).exists()]
+        if not spec["variants"]:
+            sys.exit("no thumbnail painting was generated; re-run tomorrow")
+        spec_file = out / "thumb_spec.json"
+        spec_file.write_text(json.dumps(spec, ensure_ascii=False))
+    subprocess.run([sys.executable, str(LF / "thumbnail.py"), str(spec_file), str(out / "thumbs")], check=True)
+    shutil.copy(out / "thumbs" / "thumb_a.jpg", out / "thumbnail.jpg")
+    notes = ["# Packaging variants (YouTube Studio > video > Test & compare: title and thumbnail)", ""]
+    for i, v in enumerate(spec.get("variants", [])):
+        notes.append(f"{'ABC'[i]}: {v.get('title', '(video title)')}  ->  thumbs/thumb_{'abc'[i]}.jpg")
+    (out / "packaging.md").write_text("\n".join(notes) + "\n")
+
+
 def main():
     sys.path.insert(0, str(LF))
     name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else (next_episode() or new_episode())
@@ -66,8 +86,7 @@ def main():
         sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
     # 2-4. voice, render, captions, metadata
     subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
-    subprocess.run([sys.executable, str(LF / "thumbnail.py"), str(LF / "episodes" / f"{name}_thumb.json"),
-                    str(out / "thumbnail.jpg")], check=True)
+    make_thumbnails(name, out)
     if "--no-upload" in sys.argv:
         return
     from bvg.config import load_config

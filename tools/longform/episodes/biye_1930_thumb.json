@@ -1,2 +1,70 @@
-{"hero": "tools/longform/biye_1930/h20.jpg", "hero_focus": [0.5, 0.3], "bg": "tools/longform/biye_1930/h01.jpg",
- "badge": "১০০ বছর আগে", "lines": [["প্রথম দেখা", "yellow"], ["বিয়ের রাতে!", "white"]]}
+{
+ "badge": "১৯৩০ · কলকাতা",
+ "variants": [
+  {
+   "art": "tools/longform/biye_1930/t1.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ],
+   "text_side": "left",
+   "lines": [
+    [
+     "পাতা",
+     "yellow"
+    ],
+    [
+     "সরালেই…",
+     "white"
+    ]
+   ],
+   "title": "যাকে কোনওদিন দেখেনি, তার সঙ্গেই সারাজীবন! | ১০০ বছর আগের বাঙালি বিয়ে",
+   "text_w": 0.4,
+   "mark": "?",
+   "mark_at": [
+    0.47,
+    0.73
+   ]
+  },
+  {
+   "art": "tools/longform/biye_1930/t2.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text_side": "left",
+   "text_w": 0.4,
+   "lines": [
+    [
+     "প্রথম",
+     "yellow"
+    ],
+    [
+     "দেখা!",
+     "white"
+    ]
+   ],
+   "title": "পান পাতা সরাতেই প্রথম দেখা! | সেকালের বাঙালি বিয়ের শুভদৃষ্টি"
+  },
+  {
+   "art": "tools/longform/biye_1930/t3.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "text_side": "left",
+   "lines": [
+    [
+     "এ ঋণ শোধ",
+     "yellow"
+    ],
+    [
+     "হয় না",
+     "white"
+    ]
+   ],
+   "title": "বিদায়ের সময় মায়ের আঁচলে এক মুঠো চাল কেন? | ১০০ বছর আগের বাঙালি বিয়ে",
+   "text_w": 0.48
+  }
+ ]
+}

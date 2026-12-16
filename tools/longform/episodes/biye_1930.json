@@ -651,7 +651,7 @@
   }
  ],
  "youtube": {
-  "title": "বিয়ের রাতের আগে বরকে দেখেনি কনে! | ১০০ বছর আগের বাঙালি বিয়ে",
+  "title": "যাকে কোনওদিন দেখেনি, তার সঙ্গেই সারাজীবন! | ১০০ বছর আগের বাঙালি বিয়ে",
   "description": "১৯৩০ সালের উত্তর কলকাতা। ভোরের দধিমঙ্গল থেকে পালকি চড়ে বরের আসা, পান পাতা সরিয়ে শুভদৃষ্টি, ছাদে কলাপাতায় ভোজ, আর পরদিন চোখের জলে বিদায়। প্রায় একশো বছর আগের এক বাঙালি বিয়েবাড়ির গল্প, এক কনে রানুর চোখ দিয়ে।\n\nআপনার বাড়ির বিয়েতে কোন পুরনো নিয়ম আজও আছে? কমেন্টে লিখে জানান।\n\nCHAPTERS\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্প সেকালের রীতিনীতির উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#বাঙালিবিয়ে #পুরনোকলকাতা #সেকাল #বাংলাগল্প #শুভদৃষ্টি",
   "tags": [
    "বাঙালি বিয়ে",
@@ -681,5 +681,30 @@
    "img": "tools/longform/props/mukut.jpg",
    "desc": "a Bengali bride's shola mukut, a white fan-shaped crown of carved shola pith with white flowers"
   }
- }
+ },
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "Image 1 is the bride and image 2 the groom. Right half: extreme close-up of the bride, her two hennaed hands holding two heart-shaped betel leaves that cover her face below the eyes, only her wide, nervous, kohl-lined eyes visible above the leaves, glancing sideways toward the left, white fan-shaped shola mukut crown, red veil, warm oil-lamp light on her face. Left side: very dark, the groom seen only as a black shadow silhouette in a tall conical topor, his face hidden in darkness. The left 40 percent of the picture is dark and plain."
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "the moment of shubhodrishti, extreme close-up of the two faces in profile facing each other, the bride on the right lowering two betel leaves from her face, her eyes meeting his for the first time, startled and shy; the groom on the left in his tall white lace topor, gazing at her in wonder; golden oil-lamp glow between their faces, dark background."
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "MA"
+   ],
+   "p": "extreme close-up of the mother on the right side of the frame, tears running down her cheeks, pressing the red border of her white sari to her lips, a few grains of rice caught in the folds of her sari, soft morning light from the side; behind her on the left, out of focus in the dark, an empty decorated palanquin with its red curtains closed going away. The left 40 percent of the picture is dark and plain."
+  }
+ ]
 }

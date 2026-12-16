@@ -62,6 +62,8 @@ def run_nvidia(prompt: str, w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
+THUMB_STYLE = (". Rich hand-painted Indian oil painting, cinematic dramatic lighting, deep shadows, warm saturated "
+               "colours, high contrast, sharp detail on the face")
 HF_SPACE = "black-forest-labs/FLUX.2-klein-4B"
 DEAD: set[str] = set()  # providers whose daily allowance ran out during this run
 
@@ -196,6 +198,8 @@ def main():
     props = spec.get("props", {})
     if "scenes" in spec:  # episode file: shots live inside the scenes
         spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", [])]
+    # thumbnail paintings (t1..t3): made for the feed, 16:9, more dramatic than the story frames
+    spec["shots"] += [{**t, "size": [1600, 896], "thumb": True} for t in spec.get("thumb_art", [])]
     (out / "chars").mkdir(parents=True, exist_ok=True)
     made = 0
     wanted = {c for sh in spec["shots"] if only is None or sh["id"] in only for c in sh.get("chars", [])}
@@ -241,9 +245,11 @@ def main():
                       f"image; clothing as in the reference unless the scene says otherwise. Style: {style}")
         else:
             prompt = f"Scene: {sh['p']}. Style: {style}"
+        if sh.get("thumb"):
+            prompt = prompt.replace("Scene: ", "A YouTube thumbnail painting. ", 1) + THUMB_STYLE
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
-            run(prompt, refs, 1536, 1024).save(f, quality=94)
+            run(prompt, refs, *sh.get("size", [1536, 1024])).save(f, quality=94)
             made += 1
         except Exception as e:  # noqa: BLE001
             print("  FAILED", sh["id"], e, flush=True)

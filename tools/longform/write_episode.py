@@ -50,15 +50,27 @@ RULES = """Rules for the JSON:
   characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
   true on the first shot of a new time of day; "w" relative length.
 - "style": copy the example's style string exactly. "img_dir": "tools/longform/NAME".
-- "youtube": "title" (max 70 characters, curiosity question or surprise first, then "| " and the searchable topic).
+- "youtube": "title" = the title of packaging variant A (below).
   "description" in this order: 2 keyword-rich lines that restate the hook and name the place, year and topic; a
   bullet list "এই ভিডিওতে যা দেখবেন:" naming the customs, foods or objects shown (the words people search for);
   the placeholder CHAPTERS on its own line; the comment question; the placeholder SUBSCRIBE on its own line; one
   English paragraph with romanised Bengali search terms; the AI disclosure line like the example; 5-6 hashtags
   ending with #গল্পজানলা. "tags": 18-24 tags, under 450 characters in total: Bengali search phrases first, then
   romanised and English ones, ending with "golpo janla" and "গল্পজানলা".
-- "thumb": {"hero": shot id of the most emotional face, "badge": 2-3 words like "১০০ বছর আগে",
-  "lines": [[2-3 big words, "yellow"], [2-3 words, "white"]]}."""
+- "packaging": exactly 3 variants (A, B, C) of title + thumbnail, each built on a DIFFERENT emotional moment of
+  the story: A = the central mystery or stakes (what the viewer must stay to find out), B = the peak moment itself,
+  C = the emotional payoff or a surprising custom. Each variant:
+  {"title": ..., "lines": [[1-2 words, "yellow"], [1-3 words, "white"]], "art": {"p": English prompt, "chars": [...]},
+   "mark": "?" or omitted}.
+  Title rules: 35-60 characters before "| "; the hook in the first 3-4 words; concrete stakes about a person
+  ("যাকে কোনওদিন দেখেনি, তার সঙ্গেই সারাজীবন!") or a question the video answers ("... কেন?"); then "| " and the
+  searchable topic with the period ("১০০ বছর আগের বাঙালি বিয়ে"). Never promise anything the story does not show.
+  Thumbnail text rules: 2-5 Bengali words in total, never repeating the title's words; it adds the missing half
+  (title = stakes, thumbnail = the moment, or the reverse); keep each line short so the letters are huge.
+  Art prompt rules: one dominant subject in extreme close-up with a strong readable emotion (fear, awe, tears,
+  shock), placed in the right 55% of the frame, the left 40% dark and plain for text; dramatic warm light, deep
+  shadows, rich saturated colours; restate the characters' clothing; 1-3 characters, named in "chars".
+- "badge": 1-3 words that fix the time and place, like "১৯৩০ · কলকাতা"."""
 
 
 def validate(ep):
@@ -78,27 +90,38 @@ def validate(ep):
             assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
             sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
     assert 20 <= len(ids) <= 40, f"{len(ids)} shots"
-    assert ep["thumb"]["hero"] in ids
+    pk = ep["packaging"]
+    assert len(pk) == 3, "3 packaging variants"
+    for v in pk:
+        head = v["title"].split("|")[0].strip()
+        assert 20 <= len(head) <= 64 and len(v["title"]) <= 100, v["title"]
+        assert 1 <= len(v["lines"]) <= 2 and sum(len(t.split()) for t, _ in v["lines"]) <= 5, v["lines"]
+        assert v["art"]["p"] and all(c in ep["characters"] for c in v["art"].get("chars", [])), v
+    ep["youtube"]["title"] = pk[0]["title"]
 
 
 def write(topic: str, name: str) -> Path:
     from bvg.config import load_config
     from bvg.llm import LLM
     example = json.loads((LF / "episodes/biye_1930.json").read_text())
-    example["thumb"] = {"hero": "h20", "badge": "১০০ বছর আগে", "lines": [["প্রথম দেখা", "yellow"], ["বিয়ের রাতে!", "white"]]}
+    tspec = json.loads((LF / "episodes/biye_1930_thumb.json").read_text())
+    example["badge"] = tspec["badge"]
+    example["packaging"] = [{k: v[k] for k in ("title", "lines", "art", "mark") if k in v} for v in tspec["variants"]]
     prompt = (f"Example episode (topic: a Bengali wedding around 1930):\n{json.dumps(example, ensure_ascii=False)}\n\n"
               f"{RULES.replace('NAME', name)}\n\nWrite a new episode on this topic: {topic}\nEpisode name: {name}")
     ep = LLM(load_config(None)).complete(prompt, SYSTEM, temperature=0.8, json_mode=True, max_tokens=16000,
                                          validate=validate)
     ep["style"], ep["img_dir"] = example["style"], f"tools/longform/{name}"
     ep.setdefault("seed", 3)
-    thumb = ep.pop("thumb")
+    pk, badge = ep.pop("packaging"), ep.pop("badge", "")
+    ep["thumb_art"] = [{"id": f"t{i + 1}", "p": v["art"]["p"], "chars": v["art"].get("chars", [])}
+                       for i, v in enumerate(pk)]
     (LF / "episodes" / f"{name}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1))
-    hero = f"tools/longform/{name}/{thumb['hero']}.jpg"
-    bg = f"tools/longform/{name}/{ep['scenes'][1]['shots'][0]['id']}.jpg"
-    (LF / "episodes" / f"{name}_thumb.json").write_text(json.dumps(
-        {"hero": hero, "hero_focus": [0.5, 0.32], "bg": bg, "badge": thumb.get("badge", ""), "lines": thumb["lines"]},
-        ensure_ascii=False))
+    variants = [{"art": f"tools/longform/{name}/t{i + 1}.jpg", "focus": [0.5, 0.4], "text_side": "left",
+                 "lines": v["lines"], "title": v["title"], **({"mark": v["mark"]} if v.get("mark") else {})}
+                for i, v in enumerate(pk)]
+    (LF / "episodes" / f"{name}_thumb.json").write_text(json.dumps({"badge": badge, "variants": variants},
+                                                                   ensure_ascii=False, indent=1))
     return LF / "episodes" / f"{name}.json"
 
 
