@@ -1,0 +1,482 @@
+{
+ "title": "নিশির ডাক",
+ "title_sub": "বর্ধমানের গ্রাম · ১৯৪২",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "BILU": "Bilu, a thin eleven-year-old Bengali village boy with a round face, big dark eyes, short black hair, wearing a faded maroon cotton half-sleeve shirt, white cotton shorts and a grey woollen chador wrapped around his shoulders, barefoot",
+  "THAKUMA": "Thakuma, Bilu's grandmother, a frail Bengali widow in her seventies with a deeply wrinkled kind face, thin white hair in a small bun, wearing a plain borderless white widow's sari with the end drawn over her head and a brown woollen shawl, no jewellery",
+  "MA": "Bilu's mother, a slim Bengali village woman in her early thirties with an oval face, red sindoor in her hair parting and a red bindi, wearing a dark green cotton sari with a thin red border, a grey shawl, white shell and red bangles",
+  "BABA": "Bilu's father, a lean Bengali farmer in his late thirties with a short black beard and moustache, wearing a knee-length off-white dhoti, a cream cotton fatua and a brown woollen chador over his shoulders, a cloth bundle on one shoulder"
+ },
+ "img_dir": "tools/longform/nishir_daak",
+ "seed": 7,
+ "tail": 6.5,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "মাঝরাতে জানলার বাইরে থেকে কে যেন ডাকল, বিলু, ও বিলু। গলাটা অবিকল বাবার। কিন্তু বাবা তো সে রাতে গ্রামেই ছিলেন না।",
+   "gap": 1.2,
+   "mood": "mystery",
+   "chapter": "শুরু",
+   "shots": [
+    {
+     "id": "s01",
+     "p": "night, a closed wooden window of a mud hut seen from inside, thin moonlight and white winter fog seeping through the cracks between the shutters, a dim kerosene lantern glow on the mud wall, eerie and silent",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "w": 1.1
+    },
+    {
+     "id": "s02",
+     "p": "extreme close-up of Bilu lying awake under a thick patchwork quilt in the dark, eyes wide open with fear, turned toward the window, faint lantern light on his face; Bilu in his faded maroon shirt with a grey woollen chador",
+     "chars": [
+      "BILU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "a misty village lane at midnight under a pale moon, bamboo groves and a banyan tree, an empty dark path disappearing into the fog, no people",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প আশি বছরেরও আগের, বাংলার এক গ্রামের শীতের রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "gap": 3.6,
+   "mood": "mystery",
+   "card": true,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "a small Bengal village at dusk in winter, mud houses with thatched roofs, a pond, bamboo groves and date palms, mist rising from the fields, the last orange light in the sky",
+     "move": "pan_left"
+    },
+    {
+     "id": "s05",
+     "p": "a mud-walled courtyard at dusk with a tulsi plant on a raised platform and a small clay lamp lit at its base, haystacks and a clay oven, blue evening mist",
+     "move": "push",
+     "w": 1.5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো বিয়াল্লিশ, পৌষ মাস। সকালে বাবা ধান বেচতে গেছেন নদীর ওপারে, সদরের হাটে। বলে গেছেন, রাতের মধ্যেই ফিরবেন।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "place": "বর্ধমানের গ্রাম · ১৯৪২",
+   "chapter": "পৌষের দিন",
+   "shots": [
+    {
+     "id": "s06",
+     "p": "morning in a village courtyard, Baba, a bearded farmer, tying sacks of paddy onto a wooden bullock cart with two white bullocks, Ma standing at the doorway of the mud hut watching him; Baba in his off-white dhoti, cream cotton fatua and brown woollen chador, Ma in her dark green sari with a thin red border",
+     "chars": [
+      "BABA",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fade": true
+    },
+    {
+     "id": "s07",
+     "p": "a bullock cart with two white bullocks loaded with sacks of paddy rolling away along a dirt road between flat golden harvested rice fields toward a river, the flat Gangetic plain stretching to a straight horizon line with only a row of trees, no hills, no mountains anywhere, morning haze, Baba walking beside it seen from behind in his off-white dhoti and brown chador",
+     "chars": [
+      "BABA"
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s08",
+     "p": "a wide river in Bengal with a small wooden ferry boat crossing in the morning mist, a far bank with trees and a small market town",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "সন্ধে নামতেই গ্রাম একেবারে চুপ। দূরে শেয়াল ডাকছে, আর দাওয়ায় টিমটিম করছে হ্যারিকেন।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "id": "s09",
+     "p": "a mud hut veranda at night with a hurricane lantern hanging from a bamboo post, its small flame flickering, darkness and fog beyond, crickets",
+     "move": "push",
+     "fade": true
+    },
+    {
+     "id": "s10",
+     "p": "two jackals standing at the edge of a foggy field at night under the moon, a lone palm tree, distant village huts",
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "লেপের ভেতর ঠাকুমা গল্প শোনালেন নিশির। রাতে নিশি ডাকে চেনা মানুষের গলায়। যে সাড়া দেয়, তাকে টেনে নিয়ে যায় অন্ধকারে।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "chapter": "ঠাকুমার গল্প",
+   "shots": [
+    {
+     "id": "s11",
+     "p": "inside a dark mud hut at night, Thakuma and Bilu sitting together under a thick patchwork quilt on a wooden bed, Thakuma whispering a story, Bilu listening with wide eyes, a hurricane lantern on the floor casting long shadows; Thakuma in her borderless white widow's sari over her head and brown shawl, Bilu in his maroon shirt and grey chador",
+     "chars": [
+      "THAKUMA",
+      "BILU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "s12",
+     "p": "a dreamlike misty night path through a bamboo grove, a faint ghostly silhouette of a man standing far away in the fog, calling, his face not visible, moonlight",
+     "move": "push",
+     "w": 1.2
+    },
+    {
+     "id": "s13",
+     "p": "close-up of Thakuma's wrinkled face lit from below by the lantern, eyes serious, one finger raised as she speaks; Thakuma in her borderless white widow's sari over her head",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "মনে রাখিস দাদুভাই, নিশি দুবারের বেশি ডাকতে পারে না। তিনবার না ডাকলে, কিছুতেই সাড়া দিবি না।",
+   "gap": 1.2,
+   "mood": "mystery",
+   "shots": [
+    {
+     "id": "s14",
+     "p": "close-up of Thakuma holding Bilu's small hand in both of her old hands on the quilt, lantern light; Thakuma's white sari and brown shawl, Bilu's maroon sleeve",
+     "chars": [
+      "THAKUMA",
+      "BILU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s15",
+     "p": "Bilu nodding slowly, frightened, pulling the patchwork quilt up to his chin, the lantern flame low; Bilu in his maroon shirt and grey chador",
+     "chars": [
+      "BILU"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "রাত বাড়ল। বাবা ফিরলেন না। মা চুপ করে বসে রইলেন দরজার পাশে।",
+   "gap": 1.0,
+   "mood": "hush",
+   "chapter": "মাঝরাত",
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Ma sitting alone on the floor beside the closed wooden door of the hut at night, worried, her shawl around her, a lantern turned low beside her; Ma in her dark green sari with a thin red border and grey shawl",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "s17",
+     "p": "the outside of a mud hut at night in thick fog, a single dim light through the gaps of the door, the courtyard empty, the moon behind clouds",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "তারপর, ঠিক মাঝরাতে, বাইরে থেকে ভেসে এল, বিলু, ও বিলু।",
+   "gap": 1.5,
+   "mood": "mystery",
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.1,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "the closed wooden window from inside at midnight, fog pressing against it, a faint shadow of a man's head and shoulders visible through the gaps in the shutters, moonlight",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "w": 1.3
+    },
+    {
+     "id": "s19",
+     "p": "Bilu sitting bolt upright in bed in the dark, staring at the window, mouth open in shock, the quilt falling from his shoulders; Bilu in his maroon shirt and grey chador",
+     "chars": [
+      "BILU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বিলুর বুক ধড়ফড় করে উঠল। এ তো বাবার গলা! খাট থেকে নেমে, দরজার দিকে ছুটে গেল সে।",
+   "gap": 0.6,
+   "mood": "mystery",
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Bilu jumping down from the wooden bed and running barefoot across the dark mud floor toward the door, joy and hope on his face, lantern shadows; Bilu in his maroon shirt, white shorts and grey chador",
+     "chars": [
+      "BILU"
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s21",
+     "p": "close-up of a small boy's hand reaching for the wooden bolt of an old door in the dark, fog light through the cracks",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "ঠাকুমা চেপে ধরলেন তার হাত। ঠোঁটে আঙুল।",
+   "gap": 2.2,
+   "mood": "reveal",
+   "shots": [
+    {
+     "id": "s22",
+     "p": "Thakuma grabbing Bilu's wrist at the door in the dark, pressing one finger to her lips, her eyes fierce and afraid, Bilu frozen; Thakuma in her borderless white widow's sari over her head and brown shawl, Bilu in his maroon shirt and grey chador",
+     "chars": [
+      "THAKUMA",
+      "BILU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "আবার ডাক এল। বিলু। দ্বিতীয়বার।",
+   "gap": 2.5,
+   "mood": "hush",
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Thakuma, Ma and Bilu huddled together on the floor in the dark hut, holding each other, all staring at the door, the lantern almost out; Thakuma in white widow's sari, Ma in dark green sari, Bilu in maroon shirt and grey chador",
+     "chars": [
+      "THAKUMA",
+      "MA",
+      "BILU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "তারপর সব চুপ। তৃতীয় ডাক আর আসেনি। সে রাতে কেউ আর চোখের পাতা এক করল না।",
+   "gap": 1.2,
+   "mood": "hush",
+   "shots": [
+    {
+     "id": "s24",
+     "p": "an empty foggy courtyard outside the hut at night under the moon, no one there, only bare footprints in the dew leading away into the bamboo grove",
+     "move": "pull",
+     "w": 1.2
+    },
+    {
+     "id": "s25",
+     "p": "Thakuma sitting awake through the night with Bilu asleep against her shoulder, a string of tulsi prayer beads in her hand, the lantern out and the first grey light at the window; Thakuma in white widow's sari, Bilu in maroon shirt and grey chador, no numbers, no text, no letters anywhere",
+     "chars": [
+      "THAKUMA",
+      "BILU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "ভোর হতেই ফিরলেন বাবা। শেষ খেয়া ফসকে, সারারাত কাটিয়েছেন নদীর ওপারের ঘাটে।",
+   "gap": 0.9,
+   "mood": "dawn",
+   "chapter": "ভোর",
+   "shots": [
+    {
+     "id": "s26",
+     "p": "early winter morning, Baba walking into the village courtyard through the fog with an empty sack on his shoulder, tired, Bilu running to hug him and Ma at the door; Baba in his off-white dhoti, cream fatua and brown chador, Bilu in maroon shirt and grey chador, Ma in dark green sari",
+     "chars": [
+      "BABA",
+      "BILU",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fade": true
+    },
+    {
+     "id": "s27",
+     "p": "a river ghat at dawn with tied wooden ferry boats and an empty bamboo shelter, mist over the water, a pale sun rising",
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "তাহলে কাল রাতে ডেকেছিল কে? ঠাকুমা শুধু বললেন, কিছু প্রশ্নের উত্তর না খোঁজাই ভালো।",
+   "gap": 1.6,
+   "mood": "farewell",
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Thakuma sitting on the veranda in the soft morning sun, looking calmly toward the bamboo grove, Bilu beside her looking up at her face; Thakuma in white widow's sari and brown shawl, Bilu in maroon shirt and grey chador",
+     "chars": [
+      "THAKUMA",
+      "BILU"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "w": 1.3
+    },
+    {
+     "id": "s29",
+     "p": "the bamboo grove at the edge of the village in morning mist, sunlight through the leaves, quiet and still",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "আপনার ঠাকুমা বা দিদিমা কোন গল্প বলে ভয় দেখাতেন? কমেন্টে লিখে জানান।",
+   "gap": 0.8,
+   "mood": "outro",
+   "shots": [
+    {
+     "id": "s30",
+     "p": "a hurricane lantern glowing on the wooden step of a village hut at dusk, a patchwork quilt folded beside it, warm and nostalgic",
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "BILU"
+   ],
+   "p": "Right half: extreme close-up of Bilu's terrified face lit from below by a hurricane lantern, eyes wide open, staring sideways toward the left, mouth slightly open, sweat on his forehead; Bilu in his maroon shirt and grey woollen chador. Left side: a dark closed wooden window with fog seeping through, the faint shadow of a man's head behind the shutters. The left 40 percent of the picture is dark and plain."
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "THAKUMA",
+    "BILU"
+   ],
+   "p": "extreme close-up: Thakuma's wrinkled hand clamped over Bilu's mouth from behind, her other finger pressed to her own lips, her eyes fierce and afraid, Bilu's eyes wide with terror, both on the right side of the frame lit by a dying lantern; Thakuma in her borderless white widow's sari over her head, Bilu in maroon shirt. The left 40 percent of the picture is dark and plain."
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "extreme close-up of Thakuma's old wrinkled face on the right side of the frame, lit from below by a lantern, whispering, one finger raised, her eyes looking straight at the viewer, mysterious and stern; Thakuma in her borderless white widow's sari drawn over her head. Behind her on the left, foggy darkness. The left 40 percent of the picture is dark and plain."
+  }
+ ],
+ "youtube": {
+  "title": "মাঝরাতে বাবার গলায় ডাকল কে? | নিশির ডাক · ৮০ বছর আগের গ্রামবাংলা",
+  "description": "মাঝরাতে জানলার বাইরে থেকে বাবার গলায় কে ডাকল? অথচ বাবা সে রাতে গ্রামেই নেই! ১৯৪২ সালের পৌষ মাসে বর্ধমানের এক গ্রামের শীতের রাতের গল্প, আর ঠাকুমার মুখে শোনা নিশির ডাকের সেই পুরনো বিশ্বাস।\n\nএই ভিডিওতে যা দেখবেন:\n• নিশির ডাক: গ্রামবাংলার এক পুরনো লোকবিশ্বাস\n• ঠাকুমার সাবধানবাণী: তিনবার না ডাকলে সাড়া দিতে নেই\n• হ্যারিকেনের আলো, শেয়ালের ডাক আর কুয়াশার শীতের রাত\n• খেয়াঘাট, গরুর গাড়ি আর সদরের হাট\n\nCHAPTERS\n\nআপনার ঠাকুমা বা দিদিমা কোন গল্প বলে ভয় দেখাতেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nNishir Daak (nishir dak, the night call): an old Bengali folk belief that a spirit calls you at night in the voice of someone you love. A winter night in a Bengal village in 1942, a grandmother's warning and a call at midnight. Bengali horror story, bhuter golpo, thakumar golpo, old Bengal village folklore.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি গ্রামবাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#নিশিরডাক #ভূতেরগল্প #গ্রামবাংলা #লোককথা #সেকালেরগল্প #গল্পজানলা",
+  "tags": [
+   "নিশির ডাক",
+   "নিশি",
+   "ভূতের গল্প",
+   "বাংলা ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ঠাকুমার গল্প",
+   "লোককথা",
+   "বাংলার লোকবিশ্বাস",
+   "শীতের রাতের গল্প",
+   "সেকালের গল্প",
+   "গ্রাম বাংলা",
+   "বাংলা গল্প",
+   "nishir daak",
+   "nishir dak",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "bengali folklore",
+   "old bengal village",
+   "golpo janla",
+   "গল্পজানলা"
+  ]
+ }
+}

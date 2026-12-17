@@ -1,0 +1,42 @@
+# Generates the images of a long-form video spec on Cloudflare Workers AI (consistent characters) and keeps
+# them on the branch "longform-assets" (only missing images are generated; list ids in regen.txt to redo them).
+name: Long-form images
+on:
+  push:
+    paths: ["tools/longform/*.json", "tools/longform/images_cf.py", "tools/longform/regen.txt", ".github/workflows/longform-images.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous assets
+        run: |
+          git fetch origin longform-assets && git worktree add /tmp/assets origin/longform-assets || mkdir -p /tmp/assets
+      - name: Generate
+        run: |
+          [ -n "$CF_ACCOUNT_ID" ] && [ -n "$CF_API_TOKEN" ] || { echo "::error::CF_ACCOUNT_ID / CF_API_TOKEN secrets missing"; exit 1; }
+          pip install -q requests pillow gradio_client
+          for spec in tools/longform/*.json; do
+            case "$spec" in *_narration.json) continue;; esac
+            name=$(basename "$spec" .json)
+            REGEN=$(grep "^$name:" tools/longform/regen.txt 2>/dev/null | cut -d: -f2 | tr -d ' ')
+            if [ -n "$REGEN" ]; then python tools/longform/images_cf.py "$spec" "/tmp/assets/$name" --only "$REGEN" --force
+            else python tools/longform/images_cf.py "$spec" "/tmp/assets/$name"; fi 2>&1 | tee -a /tmp/assets/log.txt
+          done
+      - name: Publish to branch longform-assets
+        if: always()
+        run: |
+          cd /tmp/assets && rm -rf .git && git init -q -b longform-assets
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "long-form images for ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" longform-assets

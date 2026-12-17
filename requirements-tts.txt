@@ -1,0 +1,6 @@
+# local neural Bengali voice (SYSPIN/vits_Bengali_Male via Coqui TTS). Install CPU-only torch first:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+coqui-tts[codec]>=0.27
+huggingface_hub>=0.24
+modal>=1.0          # client for the Maya 2 GPU narration (bvg/modal_maya.py)
+kaggle>=1.7

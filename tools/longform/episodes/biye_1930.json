@@ -1,0 +1,710 @@
+{
+ "title": "প্রায় ১০০ বছর আগের বাঙালি বিয়ে",
+ "title_sub": "উত্তর কলকাতা · ১৯৩০",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "RANU": "Ranu, an eighteen-year-old Bengali bride with a round gentle face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair, wearing a red Banarasi silk sari with a gold border, a red silk veil over the back of her head, gold jewellery, curved rows of white sandalwood dots above her eyebrows and on her head a white fan-shaped shola mukut crown with white flowers",
+  "AMAL": "Amal, a slim twenty-four-year-old Bengali groom with a gentle face and a thin moustache, wearing a cream silk panjabi, a white dhoti, a gold-bordered cream shawl over one shoulder, white sandalwood dots on his forehead and on his head a tall white conical topor of carved lace-like shola pith",
+  "MA": "Ranu's mother, a Bengali woman in her forties with a kind round face, red sindoor in her hair parting and a large red bindi, wearing a white sari with a thick red border, gold bangles and white shell bangles",
+  "RANU_DAY": "Ranu, an eighteen-year-old slender Bengali girl with a round gentle youthful face, large dark kohl-lined eyes, a small gold nose ring and centre-parted black hair in a loose braid, wearing a plain mustard-yellow cotton sari with a thin red border, thin gold bangles, no crown, no heavy jewellery"
+ },
+ "char_base": {
+  "AMAL": {
+   "from": "AMAL_v1",
+   "props": [
+    "TOPOR"
+   ],
+   "edit": "Replace the plain white cone hat on his head with the topor from image 2, worn on his head like a tall crown, and remove the red flower."
+  },
+  "RANU": {
+   "from": "RANU_v1",
+   "props": [
+    "MUKUT"
+   ],
+   "edit": "Replace the silver jewelled tiara with the white shola mukut from image 2, worn on top of her head over a red silk veil, and add curved rows of small white sandalwood dots above her eyebrows."
+  },
+  "RANU_DAY": "RANU"
+ },
+ "img_dir": "tools/longform/biye_1930",
+ "seed": 3,
+ "tail": 6.5,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "পান পাতার আড়ালে কনের মুখ। আর কয়েক মুহূর্ত পরেই, জীবনে প্রথমবার সে দেখবে সেই মানুষটাকে, যার সঙ্গে কাটবে তার সারাটা জীবন।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "chapter": "শুরু",
+   "shots": [
+    {
+     "id": "n03",
+     "chars": [
+      "RANU"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push",
+     "zoom": [
+      1.0,
+      1.2
+     ],
+     "props": [
+      "MUKUT"
+     ],
+     "p": "extreme close-up of Ranu's face: two heart-shaped betel leaves held in her hennaed hands cover the lower half of her face, only her large kohl-lined eyes visible, looking down, white sandalwood dots above her eyebrows, lamplight. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "w": 1.3
+    },
+    {
+     "id": "h19",
+     "p": "wide view: exactly one bride: Ranu seated alone on a wooden plank carried by her brothers in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara. There is only one woman wearing a crown in the whole picture.",
+     "chars": [
+      "RANU",
+      "AMAL"
+     ],
+     "move": "pull",
+     "w": 1,
+     "props": [
+      "MUKUT"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.2,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "প্রায় একশো বছর আগে, বাঙালি বিয়েতে এটাই ছিল নিয়ম। চলুন, ফিরে যাই সেই দিনে।",
+   "gap": 3.6,
+   "mood": "mystery",
+   "card": true,
+   "shots": [
+    {
+     "id": "h01",
+     "p": "a wedding procession at dusk in a narrow North Kolkata lane, a decorated wooden palanquin carried by four bearers, men carrying glowing petromax lamps on their heads, shehnai players walking ahead",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "zoom": [
+      1.18,
+      1.3
+     ],
+     "w": 1
+    },
+    {
+     "id": "h14",
+     "p": "a line of men carrying bright petromax pressure lamps on their heads, lighting a dark North Kolkata lane for a wedding procession",
+     "move": "pan_left",
+     "w": 0.8
+    },
+    {
+     "id": "h03",
+     "p": "an old North Kolkata mansion with green shuttered windows decorated for a wedding, banana plants and mango-leaf garlands at the gate, marigold strings, warm late afternoon light",
+     "move": "push",
+     "w": 1.5,
+     "cut": false
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো তিরিশ, উত্তর কলকাতা। ভোরের শাঁখ বাজতেই ঘুম ভাঙল রানুর। আজ তার বিয়ে, অথচ বরকে সে কোনওদিন চোখেই দেখেনি।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "place": "উত্তর কলকাতা · ১৯৩০",
+   "chapter": "বিয়ের ভোর: দধিমঙ্গল",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.2,
+     "gain": 0.28
+    }
+   ],
+   "shots": [
+    {
+     "id": "h04",
+     "p": "the inner courtyard of an old Bengali mansion at dawn with pillared verandas, small oil lamps glowing, women in saris preparing for a wedding",
+     "move": "pan_right",
+     "fade": true,
+     "w": 1
+    },
+    {
+     "id": "n01",
+     "chars": [
+      "RANU_DAY"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push",
+     "p": "before dawn, Ranu sitting up on a carved wooden bed under a mosquito net, wide awake and anxious, blue pre-dawn light from a shuttered window, a woman blowing a conch shell on the balcony outside",
+     "w": 1.2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "সূর্য ওঠার আগে মা খাইয়ে দিলেন দই আর চিঁড়ে; এর নাম দধিমঙ্গল। তারপর সারাদিন উপোস।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "id": "h06",
+     "p": "before dawn by lamplight, Ranu eating curd and flattened rice from a brass bowl, her mother sitting beside her",
+     "chars": [
+      "RANU_DAY",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "h05",
+     "p": "Ranu sitting on a carved wooden seat in the courtyard, shy smile, wearing her plain yellow cotton sari, women around her",
+     "chars": [
+      "RANU_DAY"
+     ],
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "বেলা বাড়তেই বরের বাড়ি থেকে এল তত্ত্ব। শাড়ি, মিষ্টি, আর সবার নজর কাড়ল লাল শাড়ি পরানো এক বিশাল রুই মাছ!",
+   "gap": 0.7,
+   "mood": "festive",
+   "chapter": "তত্ত্ব আর গায়েহলুদ",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0,
+     "gain": 0.08,
+     "dur": 8
+    }
+   ],
+   "shots": [
+    {
+     "id": "h08",
+     "p": "Bengali household servants, bareheaded with short black hair, in plain white dhotis and cotton vests, carrying decorated brass trays of wedding gifts (a big fish dressed in a sari, folded saris, sweets) on their heads through the gate into the courtyard of an old Bengali mansion, women in saris watching from the veranda; no turbans, no caps",
+     "move": "pan_left",
+     "w": 1
+    },
+    {
+     "id": "h02",
+     "p": "a huge rohu fish dressed like a bride in a tiny red sari with a gold border and a nose ring, lying on a big brass platter decorated with flowers, laughing women around it",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "w": 1.3
+    },
+    {
+     "id": "h09",
+     "p": "close-up of wedding gift trays: folded silk saris, sweets in clay pots, and a big rohu fish dressed like a bride in a little red sari",
+     "move": "push",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "বরের ছোঁয়া হলুদ মাখানো হল রানুর গায়ে। উলু আর শাঁখের শব্দে বাড়ি গমগম করছে, আর উঠোনে ভিয়েনের কড়াইয়ে ফুটছে রসগোল্লা।",
+   "gap": 0.8,
+   "mood": "festive",
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 2.2,
+     "gain": 0.2
+    },
+    {
+     "kind": "conch",
+     "at": 3.2,
+     "gain": 0.18
+    },
+    {
+     "kind": "fire",
+     "at": 6.5,
+     "gain": 0.12,
+     "dur": 5
+    }
+   ],
+   "shots": [
+    {
+     "id": "h10",
+     "p": "turmeric ceremony: laughing women smearing yellow turmeric paste on Ranu's arms and cheeks, her mother smiling",
+     "chars": [
+      "RANU_DAY",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "h11",
+     "p": "Bengali women in red-bordered saris blowing conch shells and ululating in a courtyard, festive",
+     "move": "pan_right"
+    },
+    {
+     "id": "h12",
+     "p": "traditional sweet-makers in a courtyard corner cooking rasgullas in a giant iron wok over a wood fire, steam rising, firelight glow",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "সন্ধে নামতেই ভেসে এল সানাইয়ের সুর। হ্যাজাকের আলোয় পালকি চড়ে এলেন বর, অমল। জানলার খড়খড়ির ফাঁক দিয়ে বান্ধবীরা উঁকি দিল, কিন্তু রানুর দেখা বারণ।",
+   "gap": 0.8,
+   "mood": "festive",
+   "chapter": "বর এল পালকিতে",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 3,
+     "gain": 0.08,
+     "dur": 9
+    }
+   ],
+   "shots": [
+    {
+     "id": "h13",
+     "p": "shehnai players in white dhotis playing in a lane at dusk, lamps being lit",
+     "move": "push",
+     "fade": true,
+     "w": 1
+    },
+    {
+     "id": "h15",
+     "p": "Amal sitting inside a decorated wooden palanquin, looking out through its curtain, lamplight on his face Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "chars": [
+      "AMAL"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
+    },
+    {
+     "id": "h16",
+     "p": "portrait of Amal at the doorway of the bride's house, lamplight, a plain whitewashed wall behind him, no statues or paintings Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "chars": [
+      "AMAL"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "w": 0.8,
+     "props": [
+      "TOPOR"
+     ]
+    },
+    {
+     "id": "n02",
+     "chars": [
+      "RANU"
+     ],
+     "move": "push",
+     "props": [
+      "MUKUT"
+     ],
+     "p": "inside a dim room at night, three young girls in colourful saris peeking excitedly through the slats of tall green louvered wooden shutters at the lamp-lit lane below; behind them Ranu sits on the floor with eyes lowered, not allowed to look. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "w": 1.2
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মা বরণডালা নিয়ে বরণ করলেন জামাইকে। তারপর এল সেই মুহূর্ত। পিঁড়িতে বসা রানুকে তুলে ধরল ভাইয়েরা; পান পাতায় মুখ ঢেকে, বরকে ঘিরে সাতবার।",
+   "gap": 1.0,
+   "mood": "festive",
+   "mood2": "hush",
+   "mood2_at": 0.25,
+   "chapter": "শুভদৃষ্টি",
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 1.0,
+     "gain": 0.16
+    },
+    {
+     "kind": "drum_roll",
+     "at": 6.5,
+     "gain": 0.2,
+     "dur": 3
+    }
+   ],
+   "shots": [
+    {
+     "id": "h17",
+     "p": "at the doorway of the house, the mother (image 1) in a white sari with a thick red border holds a brass ceremonial plate with a lit lamp, paddy and durba grass and touches it to the forehead of the groom Amal (image 2), who stands facing her in his cream dhoti-panjabi and tall white conical topor. Exactly two main people: the mother and the groom Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "chars": [
+      "MA",
+      "AMAL"
+     ],
+     "move": "push",
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
+    },
+    {
+     "id": "h19",
+     "p": "wide view: exactly one bride: Ranu seated alone on a wooden plank carried by her brothers in a circle around Amal who stands in the centre, women ululating, oil lamps Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara. There is only one woman wearing a crown in the whole picture.",
+     "chars": [
+      "RANU",
+      "AMAL"
+     ],
+     "move": "pan_right",
+     "w": 1,
+     "props": [
+      "MUKUT"
+     ]
+    },
+    {
+     "id": "h18",
+     "p": "Ranu seated on a low wooden plank lifted up by her brothers, her face hidden behind two heart-shaped betel leaves, lamps glowing Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "chars": [
+      "RANU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.1,
+      1.35
+     ],
+     "w": 1.2,
+     "props": [
+      "MUKUT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "পান পাতা সরল। চোখ তুলল রানু।",
+   "gap": 2.2,
+   "mood": "reveal",
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.0,
+     "gain": 0.16
+    }
+   ],
+   "shots": [
+    {
+     "id": "h20",
+     "p": "close-up of Ranu slowly lowering two heart-shaped betel leaves from her face and looking up shyly Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "chars": [
+      "RANU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": [
+      1.0,
+      1.25
+     ],
+     "w": 1.5,
+     "props": [
+      "MUKUT"
+     ]
+    },
+    {
+     "id": "h21",
+     "p": "close-up of a single man, only one person in the frame: Amal looking at the bride for the first time, gentle smile, lamplight Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl.",
+     "chars": [
+      "AMAL"
+     ],
+     "move": "push",
+     "focus": [
+      0.32,
+      0.3
+     ],
+     "zoom": [
+      1.3,
+      1.42
+     ],
+     "w": 1,
+     "props": [
+      "TOPOR"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "এই প্রথম দেখা। একে বলে শুভদৃষ্টি। তারপর মালাবদল, মন্ত্র, আর সিঁথিতে লাল সিঁদুর।",
+   "gap": 1.0,
+   "mood": "reveal",
+   "mood2": "festive",
+   "mood2_at": 0.35,
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 3.2,
+     "gain": 0.18
+    },
+    {
+     "kind": "conch",
+     "at": 6.0,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "h22",
+     "p": "Ranu and Amal exchanging garlands of white flowers, relatives around them Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "chars": [
+      "RANU",
+      "AMAL"
+     ],
+     "move": "push",
+     "props": [
+      "TOPOR",
+      "MUKUT"
+     ]
+    },
+    {
+     "id": "h23",
+     "p": "the groom Amal applies red sindoor to the parting of Ranu's hair beside a sacred fire Amal wears his tall white lace-carved conical shola topor (the topor in the reference image), cream silk panjabi and gold-bordered shawl. Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "chars": [
+      "RANU",
+      "AMAL"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "props": [
+      "TOPOR",
+      "MUKUT"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "রাতে ছাদে পাত পড়ল কলাপাতায়। গরম লুচি, ছোলার ডাল, মাছের কালিয়া, আর মাটির ভাঁড়ে মিষ্টি দই।",
+   "gap": 1.1,
+   "mood": "festive",
+   "mood_gain": 0.75,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0,
+     "gain": 0.09,
+     "dur": 8
+    }
+   ],
+   "shots": [
+    {
+     "id": "h24",
+     "p": "night wedding feast on the flat terrace roof of an old North Kolkata house, enclosed by a low plastered parapet wall, under a striped cloth shamiana canopy hung with hurricane lanterns, flat-roofed old North Kolkata houses with wooden-shuttered balconies behind and a Hindu temple shikhara in the distance, no church, no European pitched roofs; Bengali men in white dhotis and shawls sit cross-legged in long rows on jute mats, eating from banana leaves on the floor, servers in vests carrying brass buckets of food; no tables, no chairs, no water, no river, no sea",
+     "move": "pan_right",
+     "fade": true,
+     "focus": [
+      0.5,
+      0.95
+     ],
+     "zoom": [
+      1.55,
+      1.55
+     ],
+     "w": 1
+    },
+    {
+     "id": "h25",
+     "p": "close-up of a banana leaf with hot luchi, chickpea dal, fish curry and a clay cup of sweet curd, lantern light",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "পরদিন বিদায়। পালকিতে ওঠার আগে রানু পেছন না ফিরে মায়ের আঁচলে ছুড়ে দিল এক মুঠো চাল। বলল, মা, তোমার ঋণ শোধ করে গেলাম।",
+   "gap": 1.3,
+   "mood": "farewell",
+   "place": "পরদিন সকাল",
+   "chapter": "বিদায়",
+   "shots": [
+    {
+     "id": "h26",
+     "p": "morning farewell at the gate of the house; Ranu appears only once, her mother only once beside her, bareheaded with grey-streaked hair and no crown, a decorated palanquin waiting; her mother wears a white sari with a thick red border; relatives around them, sad faces Ranu wears her red Banarasi bridal sari with gold border, a red veil and her white fan-shaped shola mukut (the mukut in the reference image), not a tiara.",
+     "chars": [
+      "RANU",
+      "MA"
+     ],
+     "move": "push",
+     "fade": true,
+     "w": 1,
+     "props": []
+    },
+    {
+     "id": "h27",
+     "p": "Ranu, facing away from her mother, throwing a handful of rice backwards over her shoulder into the end of her mother's sari held out behind her, mother in tears",
+     "chars": [
+      "RANU",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "w": 1.4
+    },
+    {
+     "id": "h29",
+     "p": "a decorated wooden bridal palanquin with its red curtains drawn shut, carried on long wooden poles on the shoulders of four bare-chested Bengali bearers in short white dhotis, walking away along a narrow cobbled 1930s North Kolkata lane between old houses in the morning mist, seen from behind; nobody visible inside, no road markings, no tarmac, no horses",
+     "move": "pull",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "মা জানতেন, এ ঋণ কোনওদিন শোধ হয় না।",
+   "gap": 1.5,
+   "mood": "farewell",
+   "shots": [
+    {
+     "id": "h28",
+     "p": "close-up of Ranu's mother looking down with deep sorrow, tearful eyes, a tear rolling down her cheek, not smiling, holding a little rice in the end of her white red-bordered sari against her chest, soft morning light",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "w": 1.3
+    },
+    {
+     "id": "n04",
+     "chars": [
+      "MA"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push",
+     "p": "only one woman in the picture: Ranu's mother standing alone at the open wooden door of the old house in the morning, watching an empty lane, one hand on the door frame, the end of her white red-bordered sari pressed to her lips, sorrowful, scattered rice and marigold petals at her feet",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আজ বিয়েতে কত কিছুই বদলে গেছে। আপনার বাড়ির বিয়েতে কোন পুরনো নিয়ম আজও আছে? কমেন্টে লিখে জানান।",
+   "gap": 0.3,
+   "mood": "outro",
+   "shots": [
+    {
+     "id": "h30",
+     "p": "an empty courtyard of an old Bengali house with scattered marigold petals and a single flickering oil lamp, quiet and melancholic",
+     "move": "push",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "যাকে কোনওদিন দেখেনি, তার সঙ্গেই সারাজীবন! | ১০০ বছর আগের বাঙালি বিয়ে",
+  "description": "১৯৩০ সালের উত্তর কলকাতা। ভোরের দধিমঙ্গল থেকে পালকি চড়ে বরের আসা, পান পাতা সরিয়ে শুভদৃষ্টি, ছাদে কলাপাতায় ভোজ, আর পরদিন চোখের জলে বিদায়। প্রায় একশো বছর আগের এক বাঙালি বিয়েবাড়ির গল্প, এক কনে রানুর চোখ দিয়ে।\n\nআপনার বাড়ির বিয়েতে কোন পুরনো নিয়ম আজও আছে? কমেন্টে লিখে জানান।\n\nCHAPTERS\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্প সেকালের রীতিনীতির উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#বাঙালিবিয়ে #পুরনোকলকাতা #সেকাল #বাংলাগল্প #শুভদৃষ্টি",
+  "tags": [
+   "বাঙালি বিয়ে",
+   "পুরনো দিনের বিয়ে",
+   "১০০ বছর আগের বিয়ে",
+   "শুভদৃষ্টি",
+   "তত্ত্ব",
+   "গায়ে হলুদ",
+   "কনকাঞ্জলি",
+   "পুরনো কলকাতা",
+   "সেকালের বাংলা",
+   "বাংলা গল্প",
+   "Bengali wedding",
+   "old Kolkata",
+   "Bengali wedding rituals",
+   "1930s Bengal",
+   "nostalgia"
+  ]
+ },
+ "score_gain": 0.36,
+ "props": {
+  "TOPOR": {
+   "img": "tools/longform/props/topor.jpg",
+   "desc": "a Bengali groom's topor, a tall white conical crown of carved lace-like shola pith"
+  },
+  "MUKUT": {
+   "img": "tools/longform/props/mukut.jpg",
+   "desc": "a Bengali bride's shola mukut, a white fan-shaped crown of carved shola pith with white flowers"
+  }
+ },
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "Image 1 is the bride and image 2 the groom. Right half: extreme close-up of the bride, her two hennaed hands holding two heart-shaped betel leaves that cover her face below the eyes, only her wide, nervous, kohl-lined eyes visible above the leaves, glancing sideways toward the left, white fan-shaped shola mukut crown, red veil, warm oil-lamp light on her face. Left side: very dark, the groom seen only as a black shadow silhouette in a tall conical topor, his face hidden in darkness. The left 40 percent of the picture is dark and plain."
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "RANU",
+    "AMAL"
+   ],
+   "p": "the moment of shubhodrishti, extreme close-up of the two faces in profile facing each other, the bride on the right lowering two betel leaves from her face, her eyes meeting his for the first time, startled and shy; the groom on the left in his tall white lace topor, gazing at her in wonder; golden oil-lamp glow between their faces, dark background."
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "MA"
+   ],
+   "p": "extreme close-up of the mother on the right side of the frame, tears running down her cheeks, pressing the red border of her white sari to her lips, a few grains of rice caught in the folds of her sari, soft morning light from the side; behind her on the left, out of focus in the dark, an empty decorated palanquin with its red curtains closed going away. The left 40 percent of the picture is dark and plain."
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "title": "সূর্যের আগে খেজুর রস",
+ "title_sub": "নদিয়া · ১৯৪৫",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "KHOKON": "Khokon, a thin ten-year-old Bengali village boy with a round face, big curious eyes, closely cropped black hair, wearing a faded blue cotton half-sleeve shirt, grey cotton shorts and a brown woollen wrap around his shoulders, barefoot",
+  "HARU": "Haru, a wiry dark-skinned Bengali date-palm tapper in his fifties with a lined face, white stubble and a thin moustache, wearing a knee-length off-white dhoti tucked up, a checked red-and-white gamchha tied around his head, a thin grey shawl over a bare chest, a thick rope coiled at his waist",
+  "MA": "Khokon's mother, a slim Bengali village woman in her early thirties with an oval face, red sindoor in her hair parting and a red bindi, wearing an off-white cotton sari with a red border, a grey shawl, white shell and red bangles"
+ },
+ "img_dir": "tools/longform/khejur_ros",
+ "seed": 5,
+ "tail": 6.5,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "কুয়াশা-ঢাকা ভোরে, খেজুর গাছের মাথায় বাঁধা এক মাটির হাঁড়ি। তাতে টুপটাপ জমছে মিষ্টি রস। কিন্তু রোদ উঠলেই এর স্বাদ যাবে বদলে। তাই সূর্যের আগেই পৌঁছতে হবে খোকনকে।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "chapter": "শুরু",
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "close-up of a round clay pot tied below the cut crown of a date palm tree, a bamboo spout dripping clear sap into it, thick winter fog, first blue light of dawn",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "w": 1.2
+    },
+    {
+     "id": "s02",
+     "p": "a row of tall date palm trees standing in a foggy winter field before sunrise, clay pots tied at their tops, silhouettes, pale pink horizon",
+     "move": "pan_right"
+    },
+    {
+     "id": "s03",
+     "p": "Khokon, a thin ten-year-old village boy, running barefoot along a narrow dirt ridge between misty fields at dawn; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প প্রায় আশি বছর আগের, নদিয়ার এক গ্রামের শীতের। চলুন, ফিরে যাই সেই ভোরে।",
+   "gap": 3.6,
+   "mood": "mystery",
+   "card": true,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "a small Bengal village at dawn in winter: mud houses with thatched roofs, a pond, bamboo groves and date palms in mist, smoke rising from a kitchen fire",
+     "move": "pan_left"
+    },
+    {
+     "id": "s05",
+     "p": "a mud-walled courtyard with a tulsi plant on a raised platform, a clay oven, haystacks and a sleeping cow in dawn fog",
+     "move": "push",
+     "w": 1.5
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো পঁয়তাল্লিশ, পৌষ মাস। ভোর চারটে। লেপের ভেতর থেকে উঁকি দিল খোকন। বাইরে ঘন কুয়াশা, আর হাড়কাঁপানো ঠান্ডা।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "place": "নদিয়া · ১৯৪৫",
+   "chapter": "পৌষের ভোর",
+   "shots": [
+    {
+     "id": "s06",
+     "p": "inside a dark mud hut before dawn, Khokon peeking out from under a thick patchwork quilt on a wooden bed, a small kerosene lamp, his breath visible; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap around his shoulders",
+     "chars": [
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "fade": true
+    },
+    {
+     "id": "s07",
+     "p": "a wooden window of a mud hut opening onto thick white fog, dew on a spider web, a dim silhouette of trees",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "আগের বিকেলে হারু গাছি খেজুর গাছের মাথা চেঁছে, বেঁধে দিয়েছিল মাটির ভাঁড়। সারারাত ফোঁটা ফোঁটা রস জমেছে তাতে।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "id": "s08",
+     "p": "golden late-afternoon light, Haru, a wiry dark-skinned man in his fifties with white stubble, high up a date palm tied with a rope around his waist, shaving the bark at the crown with a curved knife; Haru the date-palm tapper in his knee-length dhoti, checked red gamchha tied on his head and thin shawl",
+     "chars": [
+      "HARU"
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s09",
+     "p": "night, moonlight on a date palm crown, a clay pot hanging under a thin bamboo spout, drops of sap falling, stars and mist",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "চাদর জড়িয়ে খালি পায়ে দৌড়ল খোকন। শিশিরে ভেজা আলপথ, দূরে শেয়াল ডাকছে।",
+   "gap": 0.7,
+   "mood": "mystery",
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Khokon wrapping his brown woollen wrap around himself and stepping barefoot out of the mud house door into fog; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "s11",
+     "p": "close-up of a boy's bare feet running on a dewy grass ridge between paddy stubble fields, fog, droplets flying",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "id": "s12",
+     "p": "a jackal standing at the edge of a foggy field near bamboo groves at dawn, distant",
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "হারু তখন কোমরে দড়ি বেঁধে তরতর করে উঠে যাচ্ছে গাছে। নামিয়ে আনল টইটম্বুর ভাঁড়।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "chapter": "গাছির হাঁড়ি",
+   "shots": [
+    {
+     "id": "s13",
+     "p": "low angle: Haru climbing a tall date palm with a thick rope loop around his waist and the trunk, misty dawn sky; Haru the date-palm tapper in his knee-length dhoti, checked red gamchha tied on his head and thin shawl",
+     "chars": [
+      "HARU"
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s14",
+     "p": "Haru at the foot of the palm lowering a clay pot brimming with clear sap, Khokon watching wide-eyed beside him; Haru the date-palm tapper in his knee-length dhoti, checked red gamchha tied on his head and thin shawl; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "HARU",
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "প্রথম গ্লাসটা খোকনের। ঠান্ডা, হালকা মিষ্টি। এক চুমুকেই সব শীত উধাও।",
+   "gap": 1.8,
+   "mood": "reveal",
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Haru pouring clear fresh date palm sap from the clay pot into a brass glass held by Khokon, first rays of the sun through the mist; Haru the date-palm tapper in his knee-length dhoti, checked red gamchha tied on his head and thin shawl; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "HARU",
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s16",
+     "p": "close-up of Khokon drinking from a brass glass with closed eyes and a blissful smile, golden sunrise light on his face; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "রোদ উঠল। এবার রস যাবে উঠোনে, মায়ের কাছে।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "id": "s17",
+     "p": "sunrise breaking through the fog over the village fields, Haru carrying clay pots on a bamboo pole across his shoulders, Khokon walking beside him; Haru the date-palm tapper in his knee-length dhoti, checked red gamchha tied on his head and thin shawl; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "HARU",
+      "KHOKON"
+     ],
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "মাটির উনুনে চাপল বিশাল লোহার কড়াই। ঘণ্টার পর ঘণ্টা জ্বাল, আর মায়ের হাতে লম্বা হাতা।",
+   "gap": 0.7,
+   "mood": "festive",
+   "mood_gain": 0.8,
+   "chapter": "নলেন গুড়",
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.13,
+     "dur": 9
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "in a sunny village courtyard, a huge shallow iron pan of date palm sap on a long clay oven fed with dry palm leaves, flames and steam; Khokon's mother stirring with a long ladle; Khokon's mother in her off-white red-bordered cotton sari and grey shawl",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s19",
+     "p": "Khokon's mother, a slim woman in her early thirties with sindoor and red and white bangles, wiping her brow beside the steaming pan; Khokon's mother in her off-white red-bordered cotton sari and grey shawl",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "রস ঘন হয়ে সোনালি হল, তারপর গাঢ় বাদামি। গোটা পাড়া ম ম করছে গন্ধে।",
+   "gap": 0.7,
+   "mood": "festive",
+   "mood_gain": 0.8,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "close-up of thick bubbling golden-brown jaggery syrup in an iron pan, a ladle lifting a glossy ribbon of syrup, steam",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s21",
+     "p": "neighbourhood children and women peeking over a low mud wall into the courtyard, sniffing the sweet smell, smiling",
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "এই হল নলেন গুড়। কিছুটা ঢালা হল পাটালির ছাঁচে, আর কিছুটা রইল ঝোলা গুড় হয়ে।",
+   "gap": 0.8,
+   "mood": "festive",
+   "mood_gain": 0.8,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "Khokon's mother pouring thick dark jaggery into round clay moulds on a mat in the sun, Khokon licking a little from his finger; Khokon's mother in her off-white red-bordered cotton sari and grey shawl; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "MA",
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s23",
+     "p": "still life: round cakes of patali jaggery on a banana leaf and a clay pot of liquid jhola gur, morning sun",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "সন্ধেবেলা মা বানালেন নতুন গুড়ের পায়েস। কাঁসার বাটিতে প্রথম চামচটা, আবারও খোকনের।",
+   "gap": 1.2,
+   "mood": "outro",
+   "shots": [
+    {
+     "id": "s24",
+     "p": "evening by kerosene lamp light in a mud house, Khokon's mother serving rice pudding with jaggery into a bell-metal bowl for Khokon sitting on a mat; Khokon's mother in her off-white red-bordered cotton sari and grey shawl; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "MA",
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    },
+    {
+     "id": "s25",
+     "p": "close-up of a bell-metal bowl of brown jaggery rice pudding and a spoon, lamplight",
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "আজ নলেন গুড় শহরের দোকানে মেলে সহজেই। কিন্তু কুয়াশার ভোরে, গাছ থেকে নামানো সেই প্রথম গ্লাসের স্বাদ, সে আর কোথায়!",
+   "gap": 1.4,
+   "mood": "farewell",
+   "chapter": "শেষ কথা",
+   "shots": [
+    {
+     "id": "s26",
+     "p": "a lone date palm with a clay pot at its top silhouetted against a soft orange winter sunrise over an empty misty field, nostalgic",
+     "move": "pull",
+     "w": 1
+    },
+    {
+     "id": "s27",
+     "p": "an empty brass glass on a mud step with dew drops, first sunlight, melancholy",
+     "move": "push",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আপনি শেষ কবে খেজুর রস খেয়েছেন? কমেন্টে লিখে জানান।",
+   "gap": 0.3,
+   "mood": "outro",
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Khokon sitting on the mud courtyard steps wrapped in his woollen wrap, smiling at the viewer, sunlit morning; Khokon in his faded blue cotton shirt, grey shorts and brown woollen wrap",
+     "chars": [
+      "KHOKON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "সূর্য ওঠার আগেই কেন পাড়তে হত খেজুর রস? | ৮০ বছর আগের শীতের গ্রাম",
+  "description": "সূর্য ওঠার আগেই কেন পাড়তে হত খেজুর রস? রোদ উঠলেই যে রসের স্বাদ বদলে যায়! ১৯৪৫ সালের পৌষ মাসে নদিয়ার এক গ্রামের শীতের ভোরের গল্প: গাছির হাঁড়ি থেকে টাটকা খেজুর রস, আর উঠোনে কড়াইয়ে জ্বাল দিয়ে নলেন গুড়, পাটালি আর পায়েস।\n\nএই ভিডিওতে যা দেখবেন:\n• গাছি কীভাবে খেজুর গাছ চেঁছে হাঁড়ি বাঁধত\n• কুয়াশার ভোরে টাটকা খেজুর রস পাড়া\n• মাটির উনুনে লোহার কড়াইয়ে রস জ্বাল দিয়ে নলেন গুড় তৈরি\n• পাটালি গুড় আর ঝোলা গুড়\n• নতুন গুড়ের পায়েস\n\nCHAPTERS\n\nআপনি শেষ কবে খেজুর রস খেয়েছেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nA winter dawn in a Bengal village in 1945: fresh date palm sap (khejur ros) collected before sunrise by the gachhi, boiled into nolen gur (date palm jaggery), patali gur and payesh. Old Bengal village life, winter traditions and food.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের গ্রামজীবনের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#খেজুররস #NolenGur #নলেনগুড় #গ্রামবাংলা #সেকালেরবাংলা #গল্পজানলা",
+  "tags": [
+   "খেজুর রস",
+   "নলেন গুড়",
+   "পাটালি গুড়",
+   "খেজুর গুড়",
+   "খেজুর রস পাড়া",
+   "গাছি",
+   "শীতের সকাল",
+   "গ্রাম বাংলা",
+   "গ্রামের শীত",
+   "সেকালের বাংলা",
+   "নদিয়া",
+   "বাংলা গল্প",
+   "khejur ros",
+   "nolen gur",
+   "patali gur",
+   "date palm sap",
+   "date palm jaggery",
+   "bengal village life",
+   "winter in bengal",
+   "old bengal",
+   "golpo janla",
+   "গল্পজানলা"
+  ]
+ }
+}

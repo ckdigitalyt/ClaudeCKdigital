@@ -1,0 +1,157 @@
+"""Daily long-form run: next episode from the queue -> images -> voice -> render -> thumbnail -> YouTube.
+
+    python tools/longform/daily.py [--episode NAME] [--no-upload]
+
+Queue: tools/longform/queue.txt (episode names, one per line, in order); each has
+tools/longform/episodes/NAME.json and NAME_thumb.json. Published episodes are recorded in
+tools/longform/published.json, so each runs once. Images are made with Cloudflare Workers AI (free:
+about 58 images a day); an 8-9 minute episode paints 40-46 and reuses them for its other shots.
+After the video, the episode's vertical teaser (short.mp4) is uploaded as a Short that links to it.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import logging
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+LF = ROOT / "tools/longform"
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+log = logging.getLogger("daily")
+
+
+def next_episode() -> str | None:
+    done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    for name in (LF / "queue.txt").read_text().split():
+        if name not in done and (LF / "episodes" / f"{name}.json").exists():
+            return name
+    return None
+
+
+def new_episode() -> str | None:
+    """Queue empty: write one with the LLM from the next unused line of topics.txt ("name | topic")."""
+    from write_episode import write
+    queued = set((LF / "queue.txt").read_text().split())
+    for line in (LF / "topics.txt").read_text().splitlines():
+        if "|" not in line or line.lstrip().startswith("#"):
+            continue
+        name, topic = (x.strip() for x in line.split("|", 1))
+        if name in queued:
+            continue
+        write(topic, name)
+        with open(LF / "queue.txt", "a") as f:
+            f.write(f"\n{name}")
+        return name
+    return None
+
+
+def make_thumbnails(name: str, out: Path) -> None:
+    """Thumbnails A, B, C (out/thumbs); A goes up with the video, B and C wait in out/packaging.md for a
+    Test & compare in YouTube Studio (it picks the winner by watch time; the API cannot start one)."""
+    spec_file = LF / "episodes" / f"{name}_thumb.json"
+    spec = json.loads(spec_file.read_text())
+    if "variants" in spec:  # drop variants whose painting failed
+        spec["variants"] = [v for v in spec["variants"] if (ROOT / v["art"]).exists()]
+        if not spec["variants"]:
+            sys.exit("no thumbnail painting was generated; re-run tomorrow")
+        spec_file = out / "thumb_spec.json"
+        spec_file.write_text(json.dumps(spec, ensure_ascii=False))
+    subprocess.run([sys.executable, str(LF / "thumbnail.py"), str(spec_file), str(out / "thumbs")], check=True)
+    shutil.copy(out / "thumbs" / "thumb_a.jpg", out / "thumbnail.jpg")
+    notes = ["# Packaging variants (YouTube Studio > video > Test & compare: title and thumbnail)", ""]
+    for i, v in enumerate(spec.get("variants", [])):
+        notes.append(f"{'ABC'[i]}: {v.get('title', '(video title)')}  ->  thumbs/thumb_{'abc'[i]}.jpg")
+    (out / "packaging.md").write_text("\n".join(notes) + "\n")
+
+
+def comment(vid: str, text: str) -> None:
+    try:
+        from bvg.upload import _service
+        _service().commentThreads().insert(part="snippet", body={"snippet": {
+            "videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
+    except Exception as e:  # noqa: BLE001 - a comment is optional
+        log.warning("could not post the comment: %s", e)
+
+
+def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
+    """The episode's teaser as a Short, public two hours after the video (so its link works), linking to it."""
+    ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
+    if not (out / "short.mp4").exists() or not ep.get("short"):
+        return None
+    from bvg.upload import upload
+    title = ep["short"]["title"]
+    tags = [t for t in meta["tags"] if len(t) < 30][:12]
+    desc = (f"পুরো গল্পটা দেখুন 👉 https://youtu.be/{vid}\n\n{meta['title']}\n\n"
+            f"রোজ সন্ধ্যা ৭টায় নতুন গল্প, গল্পজানলায়।\n#shorts #গল্পজানলা "
+            + ("#ভূতের_গল্প #bhutergolpo" if ep.get("series") == "bhoot" else "#সেকালের_গল্প #banglagolpo"))
+    c2 = json.loads(json.dumps(cfg))
+    c2["youtube"]["publish_hour_local"] = int(cfg["youtube"].get("publish_hour_local") or 19) + 2
+    try:
+        sid = upload(out / "short.mp4", out / "thumbnail.jpg", {"title": title[:100], "description": desc,
+                                                                 "tags": tags}, c2)
+        log.info("short https://youtube.com/shorts/%s", sid)
+        comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
+        return sid
+    except Exception as e:  # noqa: BLE001 - the long video is already up
+        log.warning("short upload failed: %s", e)
+        return None
+
+
+def main():
+    sys.path.insert(0, str(LF))
+    name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else next_episode()
+    if not name and "--auto-write" in sys.argv:  # free-LLM fallback only on request: scripts are written and
+        name = new_episode()                     # reviewed by Claude and queued ahead (tools/longform/queue.txt)
+    if not name:
+        log.info("no reviewed episode in tools/longform/queue.txt: nothing to publish today")
+        return
+    ep_file = LF / "episodes" / f"{name}.json"
+    ep = json.loads(ep_file.read_text())
+    out = ROOT / "output/longform" / name
+    out.mkdir(parents=True, exist_ok=True)
+    log.info("episode %s: %s", name, ep["title"])
+    # 1. images (skips any that exist; retried shots that failed stay missing -> fail loudly below)
+    subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
+    shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse")]
+    missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]
+    if missing:
+        sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
+    # 2-4. voice, render, captions, metadata
+    subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
+    make_thumbnails(name, out)
+    if "--no-upload" in sys.argv:
+        return
+    from bvg.config import load_config
+    from bvg.upload import credentials_available, upload
+    if not credentials_available():
+        sys.exit("YouTube secrets missing (YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN)")
+    cfg = load_config(None)
+    cfg["youtube"].update(ep.get("youtube_settings", {"publish_hour_local": 19, "timezone": "Asia/Kolkata",
+                                                      "category_id": "24", "privacy": "public"}))
+    meta = json.loads((out / "meta.json").read_text())
+    vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
+    chan = json.loads((LF / "channel.json").read_text()) if (LF / "channel.json").exists() else {}
+    if chan.get("playlist_id"):
+        try:
+            from bvg.upload import _service
+            _service().playlistItems().insert(part="snippet", body={"snippet": {
+                "playlistId": chan["playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+        except Exception as e:  # noqa: BLE001
+            log.warning("could not add to the playlist: %s", e)
+    if meta.get("comment"):
+        comment(vid, meta["comment"])
+    short_id = upload_short(name, out, vid, meta, cfg)
+    pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
+                 **({"short": short_id} if short_id else {})}
+    (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
+    log.info("published https://youtu.be/%s", vid)
+
+
+if __name__ == "__main__":
+    main()

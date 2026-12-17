@@ -1,0 +1,247 @@
+"""Write a new episode file with an LLM (Gemini free key, then Groq, then keyless Pollinations).
+
+    python tools/longform/write_episode.py "TOPIC" NAME
+
+Used by daily.py when the hand-written queue is empty: it takes the next unused line of
+tools/longform/topics.txt. The finished episode tools/longform/episodes/biye_1930.json is the example
+it is shown, so new episodes keep the channel's structure: a cold open from the emotional peak, one
+named protagonist, an open question paid off later, period detail, a reflective last line.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT))
+LF = ROOT / "tools/longform"
+MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
+SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll"}
+MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
+SERIES = {"bhoot", "sekal"}
+
+SYSTEM = """You write scripts for গল্পজানলা, a Bengali YouTube channel of 8-9 minute illustrated stories set in Bengal
+between 1900 and 1999, told by a warm male narrator in natural spoken Kolkata Bengali (চলিত ভাষা, not সাধু).
+Viewers are Bengalis aged 20-55 in West Bengal, Bangladesh and abroad who love stories of the old days.
+Every episode belongs to one of two series (field "series"):
+- "bhoot": a village ghost story from Bengal folklore (nishi, mechho bhoot, shankchunni, brahmadaitya, kanabhulo,
+  boba-dhora, petni...). Ordinary, nostalgic life first (winter holidays at the mama-bari, a picnic, exam night,
+  a wedding party), then one uncanny detail that grows. Scary through suggestion, never gore. Often a child or
+  teenager is the protagonist and an elder (thakuma, dida) knows the old rule that saves them.
+- "sekal": a human, emotional story of old Bengal: a person's one day, journey or turning point (a new bride, a
+  postman, a widow's pilgrimage, a clerk's first salary, a family's journey home for the pujas), full of real
+  customs and objects, with a twist of feeling at the end (a secret revealed, a kindness returned, a reunion).
+What makes episodes work (learned from the channels that grow fastest in this niche):
+- Scene 0 is a cold open of 15-25 seconds from the most shocking or moving moment, ending on an open question that
+  is only answered near the end. Scene 1 sets the year and place and invites the viewer back in time.
+- A concrete, countable hook works best: "গেলাম চারজন, ফিরলাম পাঁচজন", "মানুষ ডাকে তিনবার, নিশি দু'বার",
+  "বাইশ জনকে খাইয়ে নিজে খেত পোড়া ভাত". Give the story one such image and return to it.
+- One named protagonist with a clear want or fear; show everything through their eyes.
+- Structure for 8-9 minutes: cold open; setup (who, where, what they want); first turn at about 1:30 that raises
+  the stakes; a middle with a second complication or a story inside the story (an elder's tale, a letter, a
+  memory); a false calm; the peak at about 6:30; the payoff of the cold open's question; one reflective line;
+  the comment question. Something new must happen or be revealed every 40-60 seconds.
+- Concrete, sensory period detail (sounds, food, objects, prices, words people used). Only facts you are sure of
+  for that period and place; never invent dates, famous names or statistics.
+- Short spoken sentences; the peak moment gets a scene of 1-2 short sentences followed by a long pause.
+Output only JSON in exactly the format of the example."""
+
+RULES = """Rules for the JSON:
+- "characters": 2 or 3 people, NAME in capitals -> one sentence: name, age, face, hair, and exact clothing and
+  colours (this text is the reference for every image, so be specific). If the protagonist changes clothes, add a
+  second entry such as "RANU_DAY" and map it in "char_base" to the first.
+- "series": "bhoot" or "sekal" (see above).
+- Length: 900-1050 words of narration in total (about 8.5 minutes with pauses), 44-60 scenes.
+- Every scene: "id", "narration_bn", "gap" (seconds of silence after: 0.7 normal, 1.0-1.5 emotional, 2.0-2.5 after
+  the peak, 3.6 after scene 1 where the title card plays, with "card": true), "mood" (one of mystery, dawn,
+  festive, hush, reveal, farewell, outro; may add "mood2" and "mood2_at"), optional "sfx" (kinds: conch, ulu,
+  bell, crowd, fire, drum_roll, with "at" seconds and "gain" 0.08-0.3), optional "place" (a short lower-third
+  like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
+  chapter at least 4 scenes long; 7-9 chapters).
+- "shots": 1-2 per scene, 60-78 in total, but only 40-46 NEW pictures (the free allowance is about 58 images a
+  day): about a third of the shots reuse an earlier picture with a different framing, written as
+  {"id": "s31", "reuse": "s12", "focus": [x, y], "zoom": 1.3, "move": ...} with no "p" (a close-up of a face,
+  a hand or an object in that picture, or the wide view again when the story returns to that place), ids "s01", "s02", ... in order. "p" is an English image prompt for that
+  moment: setting, action, light; name each character in it and restate what they wear. "chars" lists the
+  characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
+  true on the first shot of a new time of day; "w" relative length.
+- "style": copy the example's style string exactly. "img_dir": "tools/longform/NAME".
+- "youtube": "title" = the title of packaging variant A (below).
+  "description" in this order: 2-4 lines that retell the cold open as a vivid present-tense teaser with the
+  year, place and protagonist's name, ending on the open question (this is what people read under the video, so it
+  must make them want to watch, not list keywords); one line that names the old rule, custom or object at the heart
+  of the story; a bullet list "এই ভিডিওতে:" naming the customs, foods, places or objects shown (the words people
+  search for); the placeholder CHAPTERS on its own line; the placeholder RELATED on its own line; the comment
+  question; the placeholder SUBSCRIBE on its own line; one English paragraph retelling the premise with
+  romanised Bengali search terms; the AI disclosure line like the example; 5-6 hashtags ending with #গল্পজানলা.
+  "tags": 18-24 tags, under 450 characters in total: the story's own title and hook phrase first, then Bengali
+  search phrases (for "bhoot": ভূতের গল্প, গ্রামবাংলার ভূতের গল্প, ভৌতিক গল্প; for "sekal": সেকালের গল্প, বাংলা গল্প,
+  সেকালের বাংলা), then romanised and English ones (bhuter golpo, bengali horror story / bangla golpo, old bengal),
+  ending with "golpo janla" and "গল্পজানলা".
+  "comment": the first comment the channel posts: a warm question that invites viewers to share their own family's
+  story about this custom or belief (1-2 sentences, 1 emoji).
+- "short": a vertical teaser Short cut from the episode: {"scenes": [ids of 2-4 scenes, usually the cold open and
+  the first turn, 25-50 seconds of narration in total, never the ending], "title": a 40-70 character hook that is
+  not the long video's title, ending with one emoji}. The Short ends on the open question and sends viewers to the
+  full story.
+- "packaging": exactly 3 variants (A, B, C) of title + thumbnail, each built on a DIFFERENT emotional moment of
+  the story: A = the central mystery or stakes (what the viewer must stay to find out), B = the peak moment itself,
+  C = the emotional payoff or a surprising custom. Each variant:
+  {"title": ..., "lines": [[1-2 words, "yellow"], [1-3 words, "white"]], "art": {"p": English prompt, "chars": [...]},
+   "mark": "?" or omitted}.
+  Title rules (what works in this niche): a full spoken sentence of 45-85 characters before "| " with the
+  setting first and the twist second, joined by "…" ("৯০-এর দশকে শীতের পিকনিক… গেলাম ছ'জন, ছবিতে উঠল সাতজন",
+  "ঘটক বলেছিল বর ছাব্বিশ, শুভদৃষ্টিতে কনে দেখল পঞ্চাশের বুড়ো!"); concrete numbers, names and objects beat
+  adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
+  label: "গ্রামবাংলার ভূতের গল্প | Bhuter Golpo" for "bhoot", "সেকালের গল্প | গল্পজানলা" for "sekal". At most 100
+  characters in all. Never promise anything the story does not show.
+  Thumbnail text rules: 2-5 Bengali words in total, never repeating the title's words; it adds the missing half
+  (title = stakes, thumbnail = the moment, or the reverse); keep each line short so the letters are huge.
+  Art prompt rules: one dominant subject in extreme close-up with a strong readable emotion (fear, awe, tears,
+  shock), placed in the right 55% of the frame, the left 40% dark and plain for text; dramatic warm light, deep
+  shadows, rich saturated colours; restate the characters' clothing; 1-3 characters, named in "chars".
+- "badge": 1-3 words that fix the time and place, like "১৯৩০ · কলকাতা"."""
+
+
+def validate(ep):
+    assert isinstance(ep, dict) and ep.get("scenes") and ep.get("characters") and ep.get("youtube")
+    words = sum(len(s["narration_bn"].split()) for s in ep["scenes"])
+    assert 860 <= words <= 1120, f"{words} words (target 900-1050)"
+    assert 40 <= len(ep["scenes"]) <= 64, f"{len(ep['scenes'])} scenes"
+    assert ep.get("series") in SERIES, "series must be bhoot or sekal"
+    ids, painted = set(), set()
+    for s in ep["scenes"]:
+        assert s.get("mood") in MOODS and s.get("shots"), s.get("id")
+        assert re.search(r"[ঀ-৿]", s["narration_bn"])
+        for f in s.get("sfx", []):
+            assert f["kind"] in SFX
+        for sh in s["shots"]:
+            assert sh["id"] not in ids, sh["id"]
+            if sh.get("reuse"):  # a new framing of an earlier picture
+                assert sh["reuse"] in painted, f'{sh["id"]} reuses {sh["reuse"]}, which is not an earlier picture'
+                sh.pop("p", None)
+            else:
+                assert sh.get("p"), sh["id"]
+                painted.add(sh["id"])
+            ids.add(sh["id"])
+            assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
+            sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
+    assert 54 <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
+    assert 34 <= len(painted) <= 48, f"{len(painted)} new pictures (target 40-46)"
+    pk = ep["packaging"]
+    assert len(pk) == 3, "3 packaging variants"
+    for v in pk:
+        head = v["title"].split("|")[0].strip()
+        assert 35 <= len(head) <= 88 and len(v["title"]) <= 100, v["title"]
+        assert 1 <= len(v["lines"]) <= 2 and sum(len(t.split()) for t, _ in v["lines"]) <= 5, v["lines"]
+        assert v["art"]["p"] and all(c in ep["characters"] for c in v["art"].get("chars", [])), v
+    ep["youtube"]["title"] = pk[0]["title"]
+    assert "RELATED" in ep["youtube"]["description"] and "CHAPTERS" in ep["youtube"]["description"]
+    assert ep["youtube"].get("comment"), "youtube.comment"
+    sc_ids = [s["id"] for s in ep["scenes"]]
+    short = ep.get("short") or {}
+    assert short.get("title") and 2 <= len(short.get("scenes", [])) <= 5, "short"
+    assert all(i in sc_ids for i in short["scenes"]) and sc_ids[-1] not in short["scenes"], short
+    assert 20 <= sum(len(s["narration_bn"].split()) for s in ep["scenes"] if s["id"] in short["scenes"]) <= 130, \
+        "short: 25-50 seconds of narration"
+
+
+REVIEW = """You are the story editor of a Bengali YouTube story channel. Review the draft episode below as a strict
+editor, then return the improved episode. Work through this checklist and fix every problem you find:
+1. Hook: does scene 0 make a viewer need to keep watching? Is its question clearly paid off near the end?
+2. Retention: something new happens or is revealed at least every 40-60 seconds; cut filler, repetition and any
+   sentence that only restates the previous one; no slow stretch before the first turn.
+3. Character: one protagonist with a clear want or fear; other characters distinct; emotions shown through
+   actions and sensory detail, not named.
+4. Language for the voice: natural spoken Kolkata চলিত Bengali; short sentences; no সাধু forms. The narration is
+   read by a text-to-speech voice, so write words the way they are said: use "এলো" not "এল", "হলো" not "হল",
+   "গেলো"/"গেল" only where unambiguous; avoid a bare verb stem followed by "না" that can be read as one long word
+   (prefer "এলো না", or rephrase as "আসেনি"); write numbers and years as Bengali words only where a reader
+   would say them that way; no English words, abbreviations or symbols in narration_bn.
+5. Facts: period details must be right for that place and year; remove anything you are not sure of; no
+   invented famous names, dates or statistics; nothing anachronistic in narration or image prompts.
+6. Pictures: each shot prompt matches what the narration says at that moment, restates the characters' clothes,
+   and never needs text, signs or numbers to work.
+7. Packaging: titles and thumbnail text promise only what the story shows; titles follow the rules (a full
+   sentence with a concrete, countable twist; series label after "|"); the description opens with a teaser,
+   not keywords; the Short's scenes end on the open question and work without the rest of the story.
+8. Ending: one reflective line, then the comment question.
+9. Variety: the story, hook pattern and title must not repeat the channel's recent episodes (listed below);
+   YouTube does not monetise near-identical templated videos, so each episode needs its own idea.
+Keep the JSON format and every rule of the original instructions (word count, scene and shot counts, ids).
+Return only JSON: the full revised episode, plus "review_notes": a list of the changes you made and why."""
+
+
+def recent_titles(n: int = 12) -> str:
+    pub = LF / "published.json"
+    titles = [v.get("title", "") for v in json.loads(pub.read_text()).values()][-n:] if pub.exists() else []
+    return "Recent episodes of the channel (do not repeat their stories or hooks):\n" + "\n".join(
+        f"- {t}" for t in titles if t)
+
+
+def example_episode() -> dict:
+    """The finished wedding episode, with the fields added since it was made, as the format example."""
+    ex = json.loads((LF / "episodes/biye_1930.json").read_text())
+    tspec = json.loads((LF / "episodes/biye_1930_thumb.json").read_text())
+    ex["badge"] = tspec["badge"]
+    ex["packaging"] = [{k: v[k] for k in ("title", "lines", "art", "mark") if k in v} for v in tspec["variants"]]
+    ex["series"] = "sekal"
+    y = ex["youtube"]
+    if "RELATED" not in y["description"]:
+        y["description"] = y["description"].replace("CHAPTERS", "CHAPTERS\n\nRELATED")
+    y.setdefault("comment", "আপনার ঠাকুমা-দিদিমার বিয়ের কোন গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান 🙏")
+    ex["short"] = {"scenes": [s["id"] for s in ex["scenes"][:2]],
+                   "title": "পান পাতা সরাতেই প্রথম দেখা… সারাজীবনের সঙ্গী কে? 😲"}
+    for sc in ex["scenes"]:  # show the reuse form once
+        if len(sc["shots"]) >= 2 and sc is not ex["scenes"][0]:
+            first = sc["shots"][0]
+            sc["shots"].append({"id": first["id"] + "b", "reuse": first["id"], "focus": [0.45, 0.35], "zoom": 1.35,
+                                "move": "push"})
+            break
+    return ex
+
+
+def review(ep: dict, name: str) -> dict:
+    """Second pass: an editor critiques the draft against a checklist and returns a revised, validated episode."""
+    from bvg.config import load_config
+    from bvg.llm import LLM
+    prompt = (f"{RULES.replace('NAME', name)}\n\n{recent_titles()}\n\nDraft episode:\n{json.dumps(ep, ensure_ascii=False)}")
+    out = LLM(load_config(None)).complete(prompt, REVIEW, temperature=0.4, json_mode=True, max_tokens=32000,
+                                          validate=validate)
+    return out
+
+
+def write(topic: str, name: str) -> Path:
+    from bvg.config import load_config
+    from bvg.llm import LLM
+    example = example_episode()
+    prompt = (f"Example episode (topic: a Bengali wedding around 1930):\n{json.dumps(example, ensure_ascii=False)}\n\n"
+              f"{RULES.replace('NAME', name)}\n\n{recent_titles()}\n\n"
+              f"Write a new episode on this topic: {topic}\nEpisode name: {name}")
+    ep = LLM(load_config(None)).complete(prompt, SYSTEM, temperature=0.8, json_mode=True, max_tokens=32000,
+                                         validate=validate)
+    try:  # the editor pass; the draft stands if every provider fails
+        ep = review(ep, name)
+    except Exception as e:  # noqa: BLE001
+        print(f"script review skipped: {e}", file=sys.stderr)
+    notes = ep.pop("review_notes", [])
+    if notes:
+        (LF / "episodes" / f"{name}_review.md").write_text("# Script review\n\n" + "\n".join(f"- {n}" for n in notes) + "\n")
+    ep["style"], ep["img_dir"] = example["style"], f"tools/longform/{name}"
+    ep.setdefault("seed", 3)
+    pk, badge = ep.pop("packaging"), ep.pop("badge", "")
+    ep["thumb_art"] = [{"id": f"t{i + 1}", "p": v["art"]["p"], "chars": v["art"].get("chars", [])}
+                       for i, v in enumerate(pk)]
+    (LF / "episodes" / f"{name}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1))
+    variants = [{"art": f"tools/longform/{name}/t{i + 1}.jpg", "focus": [0.5, 0.4], "text_side": "left",
+                 "lines": v["lines"], "title": v["title"], **({"mark": v["mark"]} if v.get("mark") else {})}
+                for i, v in enumerate(pk)]
+    (LF / "episodes" / f"{name}_thumb.json").write_text(json.dumps({"badge": badge, "variants": variants},
+                                                                   ensure_ascii=False, indent=1))
+    return LF / "episodes" / f"{name}.json"
+
+
+if __name__ == "__main__":
+    print(write(sys.argv[1], sys.argv[2]))

@@ -1,0 +1,98 @@
+# ---------------------------------------------------------------------------
+# Bengali Story-Video Generator: configuration
+# Every value can be overridden with an environment variable named
+# BVG_<SECTION>_<KEY>, e.g. BVG_VIDEO_TARGET_MINUTES=12
+# ---------------------------------------------------------------------------
+
+channel:
+  name: "সেকালের বাংলা"            # shown on the end card; change to your channel name
+  language: bn
+  subscribe_line: "এমন আরও অজানা ইতিহাসের গল্প শুনতে চ্যানেলটি সাবস্ক্রাইব করুন, আর বেল আইকনটি চেপে রাখুন।"
+
+video:
+  target_minutes: 10            # narration length goal (QA tolerance below)
+  min_minutes: 6
+  max_minutes: 16
+  width: 1920
+  height: 1080
+  fps: 30
+  crossfade_seconds: 0.7
+  scene_gap_seconds: 1.0        # silence between scenes (a paragraph break for the narrator)
+  burn_subtitles: true
+  chapter_cards: true
+  vignette: true
+  crf: 20
+  x264_preset: veryfast
+  workers: 0                    # 0 = number of CPU cores
+
+script:
+  words_per_second: 2.15        # measured: SYSPIN VITS voice with narrator pauses (run 3)
+  scene_words_min: 14
+  scene_words_max: 34
+  min_quality_score: 8.0        # LLM critic score (0-10) required to accept a script
+  max_revision_rounds: 3
+
+tts:
+  # tried in order; the first engine that can voice EVERY scene is used for the whole video.
+  # maya_cpu needs only the Maya venv (MAYA_PYTHON, set up by the workflow); maya_kaggle needs KAGGLE_API_TOKEN (free Kaggle GPU, no card); maya_modal needs MODAL_TOKEN_ID + MODAL_TOKEN_SECRET; google_chirp / gemini need GOOGLE_TTS_API_KEY /
+  # GEMINI_TTS_API_KEY (secrets). Each is skipped without its secret.
+  engines: [maya_cpu, maya_kaggle, maya_modal, google_chirp, gemini, vits, edge, gtts]
+  maya_voice: Siddhant                    # Maya 2 Native: adult male, clear, professional (Indian Bengali)
+  maya_app: bvg-maya-tts                  # Modal app name (bvg/modal_maya.py)
+  maya_kaggle_slug: bvg-maya-tts          # private Kaggle script that runs Maya (bvg/maya_kaggle.py)
+  maya_kaggle_wait_minutes: 180
+  maya_cpu_batch: 8                       # sentences decoded together on CPU
+  maya_takes: 2                           # takes per sentence on Kaggle (a spare for implausible clips)
+  chirp_voice: bn-IN-Chirp3-HD-Charon
+  chirp_rate: 0.95
+  gemini_model: gemini-2.5-flash-preview-tts
+  gemini_voice: Charon
+  vits_repo: SYSPIN/vits_Bengali_Male     # IISc studio-recorded native speaker, MIT licence, CPU
+  vits_length_scale: 1.1                 # >1 = slower, more deliberate storytelling pace
+  edge_voice: bn-IN-BashkarNeural          # best Edge voice in ASR round-trip tests
+  edge_rate: "-4%"
+  pauses:                                  # narrator holds, in seconds
+    sentence: 0.65                         # after ।
+    question: 0.8                          # after ? and !
+    clause: 0.3                            # after a comma (VITS voices clauses separately to get this hold)
+    semicolon: 0.42                        # after ; : and —
+
+images:
+  # Providers are tried in order; ones whose credentials are missing are skipped.
+  providers: [pollinations_key, cloudflare, huggingface, pollinations_free]
+  # Prompts are kept compact and scene-first: weak free models truncate long prompts.
+  style_prefix: "Colourful comic book illustration, bold ink outlines"
+  style: "dramatic story moment, wide cinematic composition, vibrant colours, painterly detail, single full-bleed image, no text"
+  negative: >-
+    text, letters, speech bubble, multiple panels, collage, frame, watermark, logo, blurry, deformed face,
+    extra fingers, modern clothes, t-shirt, tank top, crop top, face mask, glasses, cars, electric poles,
+    European ship, kissing, romance, nudity, cleavage
+  vision_check: true            # verify every image with a vision LLM when GEMINI_API_KEY is set
+  max_attempts: 4
+  stylize_free_tier: false      # extra ink filter; off because the style-first prompt already gives the look
+
+music:
+  enabled: true
+  volume_db: -17                # music bed gain; QA measures the bed and auto-corrects to ~20 dB under the voice
+  library_dir: assets/music     # drop royalty-free .mp3/.wav here to use instead of the synth score
+
+audio:
+  target_lufs: -14
+  true_peak: -1.5
+
+youtube:
+  upload: true
+  privacy: public               # public | unlisted | private (unverified API projects are forced to private)
+  publish_hour_local: null      # e.g. 19 to schedule at 19:00 in timezone below (video uploaded private + publishAt)
+  timezone: Asia/Dhaka
+  category_id: "27"             # 27 = Education, 24 = Entertainment
+  made_for_kids: false
+  contains_synthetic_media: true
+  upload_captions: true
+
+llm:
+  # Tried in order; missing keys are skipped. pollinations needs no key.
+  providers: [gemini, groq, pollinations]
+  gemini_model: gemini-2.5-flash
+  groq_model: llama-3.3-70b-versatile
+  pollinations_model: openai
