@@ -1,0 +1,14 @@
+character RANU
+character AMAL
+character MA
+character RANU_DAY
+shot h01 (0 refs)
+shot h02 (0 refs)
+shot h03 (0 refs)
+shot h04 (0 refs)
+shot h05 (1 refs)
+shot h06 (2 refs)
+shot h07 (1 refs)
+shot h08 (0 refs)
+shot h09 (0 refs)
+shot h10 (2 refs)
