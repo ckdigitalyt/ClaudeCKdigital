@@ -82,10 +82,6 @@ RULES = """Rules for the JSON:
   ending with "golpo janla" and "গল্পজানলা".
   "comment": the first comment the channel posts: a warm question that invites viewers to share their own family's
   story about this custom or belief (1-2 sentences, 1 emoji).
-- "short": a vertical teaser Short cut from the episode: {"scenes": [ids of 2-4 scenes, usually the cold open and
-  the first turn, 25-50 seconds of narration in total, never the ending], "title": a 40-70 character hook that is
-  not the long video's title, ending with one emoji}. The Short ends on the open question and sends viewers to the
-  full story.
 - "packaging": exactly 3 variants (A, B, C) of title + thumbnail, each built on a DIFFERENT emotional moment of
   the story: A = the central mystery or stakes (what the viewer must stay to find out), B = the peak moment itself,
   C = the emotional payoff or a surprising custom. Each variant:
@@ -140,12 +136,6 @@ def validate(ep):
     ep["youtube"]["title"] = pk[0]["title"]
     assert "RELATED" in ep["youtube"]["description"] and "CHAPTERS" in ep["youtube"]["description"]
     assert ep["youtube"].get("comment"), "youtube.comment"
-    sc_ids = [s["id"] for s in ep["scenes"]]
-    short = ep.get("short") or {}
-    assert short.get("title") and 2 <= len(short.get("scenes", [])) <= 5, "short"
-    assert all(i in sc_ids for i in short["scenes"]) and sc_ids[-1] not in short["scenes"], short
-    assert 20 <= sum(len(s["narration_bn"].split()) for s in ep["scenes"] if s["id"] in short["scenes"]) <= 130, \
-        "short: 25-50 seconds of narration"
 
 
 REVIEW = """You are the story editor of a Bengali YouTube story channel. Review the draft episode below as a strict
@@ -166,7 +156,7 @@ editor, then return the improved episode. Work through this checklist and fix ev
    and never needs text, signs or numbers to work.
 7. Packaging: titles and thumbnail text promise only what the story shows; titles follow the rules (a full
    sentence with a concrete, countable twist; series label after "|"); the description opens with a teaser,
-   not keywords; the Short's scenes end on the open question and work without the rest of the story.
+   not keywords.
 8. Ending: one reflective line, then the comment question.
 9. Variety: the story, hook pattern and title must not repeat the channel's recent episodes (listed below);
    YouTube does not monetise near-identical templated videos, so each episode needs its own idea.
@@ -192,8 +182,6 @@ def example_episode() -> dict:
     if "RELATED" not in y["description"]:
         y["description"] = y["description"].replace("CHAPTERS", "CHAPTERS\n\nRELATED")
     y.setdefault("comment", "আপনার ঠাকুমা-দিদিমার বিয়ের কোন গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান 🙏")
-    ex["short"] = {"scenes": [s["id"] for s in ex["scenes"][:2]],
-                   "title": "পান পাতা সরাতেই প্রথম দেখা… সারাজীবনের সঙ্গী কে? 😲"}
     for sc in ex["scenes"]:  # show the reuse form once
         if len(sc["shots"]) >= 2 and sc is not ex["scenes"][0]:
             first = sc["shots"][0]
