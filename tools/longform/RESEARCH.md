@@ -27,7 +27,7 @@ Several of these appear to be AI-assisted and are less than two months old: the 
 4. Series identity: a recognisable title template and a series playlist; descriptions link the series' other parts.
 5. Descriptions open with a vivid present-tense retelling of the cold open, then "এই ভিডিওতে:" list,
    chapters, series links, a schedule line ("রোজ সন্ধ্যা ৭টায়"), the comment question, an English paragraph.
-6. Shorts funnel: অতীতনামা and পুরনো পাতা post a Short cut from each long video (not used: this channel is long-form only).
+6. Shorts funnel: অতীতনামা and পুরনো পাতা post a Short cut from each long video, with the same hook.
 7. Thumbnails: one distinctive illustration style per channel, huge 2-4 word Bengali headline with thick outline.
 
 ## Risks
