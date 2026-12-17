@@ -2,9 +2,7 @@
 # them on the branch "longform-assets" (only missing images are generated; list ids in regen.txt to redo them).
 name: Long-form images
 on:
-  push:
-    paths: ["tools/longform/*.json", "tools/longform/images_cf.py", "tools/longform/regen.txt", ".github/workflows/longform-images.yml"]
-  workflow_dispatch:
+  workflow_dispatch:  # by hand only: a push must not spend the daily free image allowance
 permissions:
   contents: write
 jobs:
