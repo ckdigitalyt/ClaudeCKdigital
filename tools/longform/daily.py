@@ -5,7 +5,8 @@
 Queue: tools/longform/queue.txt (episode names, one per line, in order); each has
 tools/longform/episodes/NAME.json and NAME_thumb.json. Published episodes are recorded in
 tools/longform/published.json, so each runs once. Images are made with Cloudflare Workers AI (free:
-about 55 images a day); an episode needs about 30.
+about 58 images a day); an 8-9 minute episode paints 40-46 and reuses them for its other shots.
+After the video, the episode's vertical teaser (short.mp4) is uploaded as a Short that links to it.
 """
 from __future__ import annotations
 
@@ -68,6 +69,39 @@ def make_thumbnails(name: str, out: Path) -> None:
     (out / "packaging.md").write_text("\n".join(notes) + "\n")
 
 
+def comment(vid: str, text: str) -> None:
+    try:
+        from bvg.upload import _service
+        _service().commentThreads().insert(part="snippet", body={"snippet": {
+            "videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
+    except Exception as e:  # noqa: BLE001 - a comment is optional
+        log.warning("could not post the comment: %s", e)
+
+
+def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
+    """The episode's teaser as a Short, public two hours after the video (so its link works), linking to it."""
+    ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
+    if not (out / "short.mp4").exists() or not ep.get("short"):
+        return None
+    from bvg.upload import upload
+    title = ep["short"]["title"]
+    tags = [t for t in meta["tags"] if len(t) < 30][:12]
+    desc = (f"পুরো গল্পটা দেখুন 👉 https://youtu.be/{vid}\n\n{meta['title']}\n\n"
+            f"রোজ সন্ধ্যা ৭টায় নতুন গল্প, গল্পজানলায়।\n#shorts #গল্পজানলা "
+            + ("#ভূতের_গল্প #bhutergolpo" if ep.get("series") == "bhoot" else "#সেকালের_গল্প #banglagolpo"))
+    c2 = json.loads(json.dumps(cfg))
+    c2["youtube"]["publish_hour_local"] = int(cfg["youtube"].get("publish_hour_local") or 19) + 2
+    try:
+        sid = upload(out / "short.mp4", out / "thumbnail.jpg", {"title": title[:100], "description": desc,
+                                                                 "tags": tags}, c2)
+        log.info("short https://youtube.com/shorts/%s", sid)
+        comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
+        return sid
+    except Exception as e:  # noqa: BLE001 - the long video is already up
+        log.warning("short upload failed: %s", e)
+        return None
+
+
 def main():
     sys.path.insert(0, str(LF))
     name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else (next_episode() or new_episode())
@@ -80,7 +114,7 @@ def main():
     log.info("episode %s: %s", name, ep["title"])
     # 1. images (skips any that exist; retried shots that failed stay missing -> fail loudly below)
     subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
-    shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"]]
+    shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse")]
     missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]
     if missing:
         sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
@@ -106,8 +140,12 @@ def main():
                 "playlistId": chan["playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
         except Exception as e:  # noqa: BLE001
             log.warning("could not add to the playlist: %s", e)
+    if meta.get("comment"):
+        comment(vid, meta["comment"])
+    short_id = upload_short(name, out, vid, meta, cfg)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
-    pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"]}
+    pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
+                 **({"short": short_id} if short_id else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)
 

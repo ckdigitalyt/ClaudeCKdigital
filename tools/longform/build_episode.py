@@ -103,7 +103,11 @@ def plan(ep, phrases, scenes, total, out: Path):
         tot_w = sum(x.get("w", 1.0) for x in sh)
         t = st["t0"]
         for x in sh:
-            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w")}
+            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w", "reuse")}
+            if x.get("reuse"):  # a new framing of an earlier picture (saves the daily image allowance)
+                d["img"] = f'{ep["img_dir"]}/{x["reuse"]}.jpg'
+            if isinstance(d.get("zoom"), (int, float)):  # a single zoom: hold it with a slow creep
+                d["zoom"] = [float(d["zoom"]), float(d["zoom"]) + 0.08]
             d["t0"] = round(t, 2)
             shots.append(d)
             t += span * x.get("w", 1.0) / tot_w
@@ -149,16 +153,85 @@ def srt(phrases, path: Path):
     path.write_text("".join(f"{i + 1}\n{ts(p['t0'])} --> {ts(p['t1'] + 0.2)}\n{p['text']}\n\n" for i, p in enumerate(phrases)))
 
 
+def related(ep, n: int = 3) -> str:
+    """Links to the latest published episodes (same series first) and the channel playlist."""
+    lf = ROOT / "tools/longform"
+    pub = json.loads((lf / "published.json").read_text()) if (lf / "published.json").exists() else {}
+    chan = json.loads((lf / "channel.json").read_text()) if (lf / "channel.json").exists() else {}
+    items = []
+    for name, v in reversed(list(pub.items())):
+        f = lf / "episodes" / f"{name}.json"
+        series = json.loads(f.read_text()).get("series") if f.exists() else None
+        items.append((series != ep.get("series"), v))
+    items.sort(key=lambda x: x[0])  # stable: same series first, newest first within each
+    lines = [f"▶ {v['title'].split('|')[0].strip()}: https://youtu.be/{v['video']}" for _, v in items[:n]]
+    if chan.get("playlist_id"):
+        lines.append(f"▶ সব গল্প এক প্লেলিস্টে: https://www.youtube.com/playlist?list={chan['playlist_id']}")
+    return ("আরও গল্প:\n" + "\n".join(lines)) if lines else ""
+
+
+def teaser(ep, phrases, scenes, spec, out: Path):
+    """Vertical Short (9:16) from the episode's "short" scenes: the cold open and the first turn, ending on the
+    open question, with word captions and an end card that sends viewers to the full story."""
+    import re
+    import numpy as np
+    import soundfile as sf
+    sh_ = ep.get("short") or {}
+    want = sh_.get("scenes") or []
+    if not want:
+        return None
+    segs = [st for s, st in zip(ep["scenes"], scenes) if s["id"] in want]
+    y, sr = sf.read(out / "narration.wav", dtype="float32")
+    shots_abs = [dict(x) for x in spec["shots"]]
+    for a, b in zip(shots_abs, shots_abs[1:]):
+        a["t1"] = b["t0"]
+    shots_abs[-1]["t1"] = scenes[-1]["t1"]
+    audio, ph, shots, cues, sfx, t = [], [], [], [], [], 0.0
+    for st in segs:
+        a0, a1 = st["t0"], min(st["t1"], st["speech_end"] + 0.6)
+        off = t - a0
+        audio.append(y[int(a0 * sr):int(a1 * sr)])
+        ph += [{"t0": round(p["t0"] + off, 2), "t1": round(min(p["t1"], a1) + off, 2), "text": p["text"]}
+               for p in phrases if a0 <= p["t0"] < a1]
+        for x in shots_abs:
+            if x["t0"] < a1 and x["t1"] > a0:
+                d = {k: v for k, v in x.items() if k not in ("t1", "fade")}
+                d["t0"] = round(max(x["t0"], a0) + off, 2)
+                d.setdefault("img", f'{ep["img_dir"]}/{x["id"]}.jpg')
+                fx, fy = d.get("focus", [0.5, 0.4])
+                d["crop_fx"], d["focus"] = fx, [0.5, fy]  # pick the portrait slice of the wide picture around the face
+                shots.append(d)
+        cues += [{**c, "t0": round(max(c["t0"], a0) + off, 2), "t1": round(min(c["t1"], a1) + off, 2)}
+                 for c in spec["cues"] if c["t0"] < a1 and c["t1"] > a0]
+        sfx += [{**f, "t": round(f["t"] + off, 2)} for f in spec.get("sfx", []) if a0 <= f["t"] < a1]
+        t += a1 - a0
+    tail = 3.2
+    cues[-1]["t1"] = t + tail
+    sf.write(out / "short_narration.wav", np.concatenate(audio), sr)
+    title = re.sub(r"[^\u0980-\u09FF\s,.!?…'’-]", "", sh_["title"]).strip()  # the caption font has no emoji
+    s_spec = {"score": "cues", "cues": cues, "sfx": sfx, "seed": ep.get("seed", 3), "score_gain": spec["score_gain"],
+              "duck_ratio": 4, "duck_release": 600, "audio": str((out / "short_narration.wav").resolve()),
+              "title": title, "phrases": ph, "shots": shots, "tail": tail, "grain": 0.0,
+              "overlays": [{"text": "পুরো গল্প দেখুন\nগল্পজানলা চ্যানেলে", "t0": round(t + 0.2, 2),
+                            "t1": round(t + tail, 2), "style": "endcard"}]}
+    (out / "short.json").write_text(json.dumps(s_spec, ensure_ascii=False, indent=1))
+    return s_spec
+
+
 def metadata(ep, chapters, out: Path):
     y = ep["youtube"]
 
     def mmss(x):
         return f"{int(x // 60)}:{int(x % 60):02d}"
     ch = "\n".join(f"{mmss(t)} {name}" for t, name in chapters)
-    sub = ("এমন আরও সেকালের গল্প দেখতে গল্পজানলা সাবস্ক্রাইব করুন: "
+    sub = ("রোজ সন্ধ্যা ৭টায় নতুন গল্প। গল্পজানলা সাবস্ক্রাইব করে রাখুন 🔔 "
            "https://www.youtube.com/@golpojanla?sub_confirmation=1")
-    meta = {"title": y["title"], "description": y["description"].replace("CHAPTERS", "অধ্যায়:\n" + ch)
-            .replace("SUBSCRIBE", sub), "tags": y["tags"]}
+    desc = y["description"].replace("CHAPTERS", "অধ্যায়:\n" + ch).replace("SUBSCRIBE", sub)
+    if "RELATED" in desc:
+        desc = desc.replace("RELATED", related(ep))
+    meta = {"title": y["title"], "description": desc, "tags": y["tags"]}
+    if y.get("comment"):
+        meta["comment"] = y["comment"]
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     return meta
 
@@ -180,6 +253,9 @@ def main():
         sys.path.insert(0, str(ROOT / "tools/short"))
         import make_short
         make_short.main(str(out / "render.json"), str(out / "video.mp4"))
+        if teaser(ep, phrases, scenes, spec, out):
+            make_short.main(str(out / "short.json"), str(out / "short.mp4"))
+            print("short.mp4 rendered", flush=True)
 
 
 if __name__ == "__main__":

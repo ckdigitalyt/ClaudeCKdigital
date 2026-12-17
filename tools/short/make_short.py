@@ -52,7 +52,7 @@ def load_shot(sh) -> Image.Image:
         g = ImageOps.grayscale(img)
         img = ImageOps.colorize(g, black=(38, 24, 12), white=(250, 226, 180), mid=(150, 108, 64))
         img = ImageEnhance.Contrast(img).enhance(1.08)
-    base = cover(img, int(W * 1.22), int(H * 1.22))
+    base = cover(img, int(W * 1.22), int(H * 1.22), sh.get("crop_fx", 0.5))
     if grade == "bw_photo":  # faded B&W print with a white border, tilted, on another image
         bg = cover(Image.open(ROOT / sh["bg"]).convert("RGB"), int(W * 1.22), int(H * 1.22))
         bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(6))).enhance(0.55)
@@ -82,10 +82,11 @@ def load_shot(sh) -> Image.Image:
     return base
 
 
-def cover(img, w, h):
+def cover(img, w, h, fx=0.5):
     s = max(w / img.width, h / img.height)
     img = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
-    x, y = (img.width - w) // 2, int((img.height - h) * 0.45)
+    x = min(max(int(fx * img.width - w / 2), 0), img.width - w)  # fx: centre of the slice kept (portrait from wide)
+    y = int((img.height - h) * 0.45)
     return img.crop((x, y, x + w, y + h))
 
 
@@ -242,6 +243,26 @@ def title_img(text):
     f = font("BalooDa2.ttf", 66, "ExtraBold")
     t = text_img(text, f, (255, 255, 255), stroke=0)
     pad = 34
+    if t.width > W - 2 * pad - 60:  # too wide: two balanced lines (break after "…" when there is one)
+        if "…" in text:
+            a_, b_ = text.split("…", 1)
+            parts = [a_.strip() + "…", b_.strip()]
+        else:
+            w = text.split()
+            k = min(range(1, len(w)), key=lambda i: abs(len(" ".join(w[:i])) - len(" ".join(w[i:]))))
+            parts = [" ".join(w[:k]), " ".join(w[k:])]
+        size = 66
+        while size > 40:
+            f = font("BalooDa2.ttf", size, "ExtraBold")
+            ls = [text_img(x, f, (255, 255, 255) if i == 0 else YELLOW, stroke=0) for i, x in enumerate(parts)]
+            if max(l.width for l in ls) <= W - 2 * pad - 60:
+                break
+            size -= 4
+        t = Image.new("RGBA", (max(l.width for l in ls), sum(l.height for l in ls)), (0, 0, 0, 0))
+        y = 0
+        for l in ls:
+            t.alpha_composite(l, ((t.width - l.width) // 2, y))
+            y += l.height
     box = Image.new("RGBA", (t.width + 2 * pad, t.height + pad), (0, 0, 0, 0))
     ImageDraw.Draw(box).rounded_rectangle((0, 0, box.width - 1, box.height - 1), radius=30, fill=(170, 20, 30, 225))
     box.alpha_composite(t, (pad, pad // 2))

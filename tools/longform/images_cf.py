@@ -197,7 +197,7 @@ def main():
     style, chars = spec["style"], spec.get("characters", {})
     props = spec.get("props", {})
     if "scenes" in spec:  # episode file: shots live inside the scenes
-        spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", [])]
+        spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", []) if not sh.get("reuse")]
     # thumbnail paintings (t1..t3): made for the feed, 16:9, more dramatic than the story frames
     spec["shots"] += [{**t, "size": [1600, 896], "thumb": True} for t in spec.get("thumb_art", [])]
     (out / "chars").mkdir(parents=True, exist_ok=True)
