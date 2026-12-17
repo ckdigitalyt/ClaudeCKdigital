@@ -79,10 +79,9 @@
    "shots": [
     {
      "id": "s06",
-     "p": "morning in a village courtyard, Baba tying sacks of paddy onto a wooden bullock cart with two white bullocks, Bilu standing on the ground in the doorway watching, Ma beside him holding his shoulder; Baba in his off-white dhoti, cream fatua and brown chador, Bilu in his maroon shirt, white shorts and grey chador standing on his feet, Ma in her dark green sari with a red border",
+     "p": "morning in a village courtyard, Baba, a bearded farmer, tying sacks of paddy onto a wooden bullock cart with two white bullocks, Ma standing at the doorway of the mud hut watching him; Baba in his off-white dhoti, cream cotton fatua and brown woollen chador, Ma in her dark green sari with a thin red border",
      "chars": [
       "BABA",
-      "BILU",
       "MA"
      ],
      "move": "push",
@@ -94,7 +93,7 @@
     },
     {
      "id": "s07",
-     "p": "a bullock cart with two white bullocks loaded with sacks of paddy rolling away along a dirt road between flat golden harvested rice fields toward a river, completely flat land to the horizon, no hills, morning haze, Baba walking beside it seen from behind in his off-white dhoti and brown chador",
+     "p": "a bullock cart with two white bullocks loaded with sacks of paddy rolling away along a dirt road between flat golden harvested rice fields toward a river, the flat Gangetic plain stretching to a straight horizon line with only a row of trees, no hills, no mountains anywhere, morning haze, Baba walking beside it seen from behind in his off-white dhoti and brown chador",
      "chars": [
       "BABA"
      ],
@@ -346,7 +345,7 @@
     },
     {
      "id": "s25",
-     "p": "Thakuma sitting awake through the night with Bilu asleep against her shoulder, a string of tulsi prayer beads in her hand, the lantern out and the first grey light at the window; Thakuma in white widow's sari, Bilu in maroon shirt and grey chador",
+     "p": "Thakuma sitting awake through the night with Bilu asleep against her shoulder, a string of tulsi prayer beads in her hand, the lantern out and the first grey light at the window; Thakuma in white widow's sari, Bilu in maroon shirt and grey chador, no numbers, no text, no letters anywhere",
      "chars": [
       "THAKUMA",
       "BILU"
