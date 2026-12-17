@@ -60,19 +60,17 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-voices-syspin-maya2-v1
 
-      - name: Pick the episode (or write one when the queue is empty)
+      - name: Pick the next reviewed episode from the queue
         id: pick
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: |
           EP="${{ github.event.inputs.episode }}"
-          if [ -z "$EP" ]; then EP=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_episode() or daily.new_episode() or '')" | tail -1); fi
-          if [ -z "$EP" ]; then echo "::error::episode queue is empty (tools/longform/queue.txt)"; exit 1; fi
+          if [ -z "$EP" ]; then EP=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_episode() or '')" | tail -1); fi
+          if [ -z "$EP" ]; then echo "::notice::no reviewed episode in tools/longform/queue.txt: nothing to publish today"; echo "episode=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
           echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$EP.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
 
       - name: Keep generated images between runs (free image quota is daily)
+        if: steps.pick.outputs.episode != ''
         uses: actions/cache@v4
         with:
           path: ${{ steps.pick.outputs.img_dir }}
@@ -80,6 +78,7 @@ jobs:
           restore-keys: lf-img-${{ steps.pick.outputs.episode }}-
 
       - name: Make and upload the episode
+        if: steps.pick.outputs.episode != ''
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
@@ -94,7 +93,7 @@ jobs:
           python tools/longform/daily.py --episode "${{ steps.pick.outputs.episode }}" $FLAG
 
       - name: Keep the video (7 days)
-        if: always()
+        if: always() && steps.pick.outputs.episode != ''
         uses: actions/upload-artifact@v4
         with:
           name: longform-${{ steps.pick.outputs.episode }}-${{ github.run_number }}
@@ -104,6 +103,8 @@ jobs:
             output/longform/${{ steps.pick.outputs.episode }}/thumbnail.jpg
             output/longform/${{ steps.pick.outputs.episode }}/meta.json
             output/longform/${{ steps.pick.outputs.episode }}/captions.srt
+            output/longform/${{ steps.pick.outputs.episode }}/short.mp4
+            output/longform/${{ steps.pick.outputs.episode }}/packaging.md
 
       - name: Record what was published
         if: always()
