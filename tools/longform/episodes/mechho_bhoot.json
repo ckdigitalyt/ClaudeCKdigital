@@ -1,0 +1,1285 @@
+{
+ "title": "মেছো ভূত",
+ "title_sub": "হুগলির গ্রাম · ১৯৭৮",
+ "series": "bhoot",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "TUBAI": "Tubai, a thin twelve-year-old Bengali village boy with a round face, big dark eyes and short black hair with a side parting, wearing a navy-blue hand-knitted woollen sweater over a white half-sleeve shirt, khaki cotton shorts and a grey woollen monkey cap rolled up on his head, barefoot",
+  "CHHOTKA": "Chhotka, Tubai's uncle, a lanky Bengali college student of twenty-three with thick wavy black hair, long sideburns, a thin moustache and black-rimmed glasses, wearing an off-white cotton kurta, white pyjama and a brown woollen shawl over his shoulders",
+  "THAKUMA": "Thakuma, Tubai's grandmother, a small Bengali widow in her seventies with a deeply wrinkled kind face, thin white hair in a bun, wearing a plain borderless white widow's sari with the end drawn over her head and a brown woollen shawl, a string of tulsi beads, no other jewellery",
+  "MA": "Ma, Tubai's mother, a Bengali village woman in her mid-thirties with an oval face, red sindoor in her hair parting and a red bindi, wearing a maroon cotton sari with a thin black border, a grey woollen shawl, white shell and red bangles"
+ },
+ "img_dir": "tools/longform/mechho_bhoot",
+ "seed": 11,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "narration_bn": "সেই রাতে ভাঙা দিঘি থেকে ওরা ধরেছিলো বারোটা মাছ। গুনে গুনে বারোটা। কিন্তু বাঁশবাগান পেরিয়ে বাড়ি ফিরে খালুই উপুড় করতেই পড়লো একটা মাছ। মাত্র একটা। বাকি এগারোটা কোথায় গেলো? আর অন্ধকারে, নাকি সুরে, কে চেয়েছিলো, একটা মাছ দিবি?",
+   "gap": 1.3,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, a woven bamboo fish basket (khalui) turned upside down on a bare mud courtyard, one single silver koi fish lying beside it, wet fish scales glittering in warm hurricane-lantern light, thin winter fog, eerie stillness, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "id": "s01"
+    },
+    {
+     "p": "extreme close-up of Tubai standing frozen in a foggy bamboo grove at night, eyes wide with terror looking sideways but not turning his head, warm hurricane-lantern light from below on his face; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s02"
+    },
+    {
+     "p": "a large old village pond (dighi) at night, black still water like a mirror, thick white fog drifting over it, a single hurricane lantern glowing on mossy stone ghat steps, bamboo groves and a broken brick wall on the far bank, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s03"
+    }
+   ],
+   "chapter": "শুরু",
+   "id": 0
+  },
+  {
+   "narration_bn": "এ গল্প প্রায় পঞ্চাশ বছর আগের, হুগলির এক গ্রামের, এক শীতের রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "gap": 3.6,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "wide view of a West Bengal village in the late 1970s at winter dusk: thatched mud houses, harvested paddy fields with haystacks, bamboo groves, coconut palms, smoke from clay ovens rising, a distant pond glinting, soft golden mist, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s04"
+    }
+   ],
+   "card": true,
+   "id": 1,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "narration_bn": "উনিশশো আটাত্তর, পৌষ মাস। স্কুলে বড়দিনের ছুটি পড়েছে। বারো বছরের টুবাইয়ের মনে আজ ভারি আনন্দ।",
+   "gap": 0.8,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "bright winter morning, Tubai running happily across a swept village courtyard of a mud house, hens scattering, his school satchel tossed on the veranda, sunlight and long shadows; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s05"
+    }
+   ],
+   "place": "হুগলির গ্রাম · ১৯৭৮",
+   "chapter": "শীতের ছুটি",
+   "id": 2
+  },
+  {
+   "narration_bn": "কারণ কলকাতা থেকে বাড়ি ফিরছে ছোটকা। কলেজে পড়ে, চোখে কালো ফ্রেমের চশমা, আর ঝুলিভর্তি গল্প।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "reuse": "s05",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.4,
+     "id": "s06"
+    }
+   ],
+   "id": 3
+  },
+  {
+   "narration_bn": "বিকেলের বাস থেকে ছোটকা নামতেই টুবাই দৌড়ে গিয়ে জড়িয়ে ধরলো। ঝোলা থেকে বেরোলো একটা নতুন ছিপ, আর চকচকে একটা হুইল।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "afternoon on a dusty village road lined with palm trees, an old cream-and-blue country bus pulling away behind, Tubai hugging his young uncle Chhotka who has just got off with a cloth shoulder bag, both laughing; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; no text, no letters, no numbers",
+     "chars": [
+      "TUBAI",
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "id": "s07"
+    },
+    {
+     "p": "Chhotka proudly showing Tubai a new long bamboo fishing rod with a shiny metal reel on the mud veranda of their house in late afternoon light, Tubai amazed; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s08"
+    }
+   ],
+   "id": 4
+  },
+  {
+   "narration_bn": "ছোটকা বললো, কাল সন্ধেবেলা মাছ ধরতে যাবো। তুই আর আমি। রায়দের ভাঙা দিঘিতে।",
+   "gap": 0.9,
+   "mood": "dawn",
+   "shots": [
+    {
+     "reuse": "s08",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.4,
+     "id": "s09"
+    }
+   ],
+   "id": 5
+  },
+  {
+   "narration_bn": "কথাটা শুনেই রান্নাঘরের দরজায় মা থমকে দাঁড়ালেন। আর দাওয়ায় বসা ঠাকুমার হাতের মালা থেমে গেলো।",
+   "gap": 1.2,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Ma frozen in the doorway of a smoky mud kitchen holding a brass pot, her face suddenly worried, clay oven glowing behind her; Ma in her maroon cotton sari with a thin black border, a grey shawl, red sindoor and white-and-red bangles",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s10"
+    },
+    {
+     "p": "Thakuma sitting on a mud veranda at dusk, her wrinkled fingers stopped on a string of tulsi prayer beads, looking up sharply with alarm; Thakuma in her plain white widow's sari with the end drawn over her head and a brown woollen shawl",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s11"
+    }
+   ],
+   "id": 6
+  },
+  {
+   "narration_bn": "রাতে লেপের তলায় শুয়ে ঠাকুমা চাপা গলায় বললেন, ওই দিঘিতে সন্ধের পর কেউ মাছ ধরে না, দাদুভাই।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night inside a mud house room, Thakuma and Tubai lying under a thick patchwork quilt (lep) on a wooden bed, a hurricane lantern turned low, Thakuma whispering with a grave face, Tubai listening wide-eyed; Thakuma in her plain white widow's sari with the end drawn over her head and a brown woollen shawl; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "THAKUMA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s12"
+    }
+   ],
+   "chapter": "ঠাকুমার নিষেধ",
+   "id": 7
+  },
+  {
+   "narration_bn": "জমিদারবাড়ি কবেই ভেঙে পড়েছে। দিঘির ঘাট শ্যাওলায় ঢাকা। আর ওই কালো জলে নাকি থাকে মেছো ভূত।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "a ruined zamindar mansion beside a huge old pond at dusk, broken brick walls split by banyan roots, crumbling arched windows, mossy stone ghat steps going down into dark water, crows, mist; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s13"
+    }
+   ],
+   "id": 8
+  },
+  {
+   "narration_bn": "মেছো ভূত মানুষের ক্ষতি করে না, যদি সে তার ভাগ পায়। মাছ ধরলে প্রথম মাছটা ঘাটে রেখে আসতে হয়। ওটা ওর ভাগ।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s12",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.45,
+     "id": "s14"
+    }
+   ],
+   "id": 9
+  },
+  {
+   "narration_bn": "আর একটা কথা মনে রাখিস। অন্ধকারে কেউ যদি নাকি সুরে মাছ চায়, সাড়া দিবি না। পিছন ফিরে তাকাবি না।",
+   "gap": 1.1,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s12",
+     "move": "punch",
+     "focus": [
+      0.65,
+      0.4
+     ],
+     "zoom": 1.45,
+     "id": "s15"
+    }
+   ],
+   "id": 10
+  },
+  {
+   "narration_bn": "পাশের ঘর থেকে ছোটকা হেসে উঠলো। বললো, কলকাতায় এখন টেলিভিশন এসে গেছে, মা। আর তুমি এখনও ভূতের গল্প শোনাচ্ছো?",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Chhotka laughing in the next room at night, sitting cross-legged on a mat with a book open beside a hurricane lantern, glasses glinting; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s16"
+    }
+   ],
+   "id": 11
+  },
+  {
+   "narration_bn": "ঠাকুমা কিছু বললেন না। শুধু টুবাইয়ের হাতে গুঁজে দিলেন একটা পুরনো লোহার চাবি। বললেন, সঙ্গে রাখিস।",
+   "gap": 1.2,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "close-up of Thakuma's wrinkled old hand pressing an old rusty iron key into Tubai's small palm under the quilt in dim lantern light; Tubai's navy-blue woollen sweater sleeve, Thakuma's white sari edge",
+     "chars": [
+      "THAKUMA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s17"
+    }
+   ],
+   "id": 12
+  },
+  {
+   "narration_bn": "পরদিন বিকেল। শীতের রোদ তখন হেলে পড়েছে। ছিপ, টোপের কৌটো আর বাঁশের খালুই নিয়ে দুজনে বেরিয়ে পড়লো।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "late winter afternoon, Chhotka and Tubai walking out of the village along a raised path between harvested paddy fields, Chhotka carrying the fishing rod on his shoulder, Tubai carrying a woven bamboo fish basket and a small tin, long golden shadows; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s18"
+    }
+   ],
+   "chapter": "ভাঙা দিঘি",
+   "id": 13
+  },
+  {
+   "narration_bn": "ধানকাটা মাঠ পেরিয়ে, শুকনো পাতা মাড়িয়ে, ঘন বাঁশবাগানের ভেতর দিয়ে সরু পথ। তার শেষে রায়দের দিঘি।",
+   "gap": 0.7,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "a narrow footpath through a dense dark bamboo grove in late afternoon, dry leaves on the ground, thin shafts of low sunlight, two small figures walking in, Chhotka and Tubai seen from behind; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s19"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "narration_bn": "জলটা কালো, স্থির, আয়নার মতো। চারপাশে ভাঙা পাঁচিল, আর ঘাটের সিঁড়িতে পুরু সবুজ শ্যাওলা।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "the old pond seen from its mossy stone ghat in late afternoon, black still water reflecting bamboo and a broken brick wall like a mirror, thick green moss on the steps, silence; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s20"
+    }
+   ],
+   "id": 15
+  },
+  {
+   "narration_bn": "টুবাইয়ের গা ছমছম করে উঠলো। ছোটকা বললো, দেখিস, আজ এমন মাছ উঠবে, গোটা গ্রাম দেখতে আসবে।",
+   "gap": 0.7,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "on the mossy ghat steps of the old pond, Chhotka confidently fixing bait on his fishing line, Tubai standing behind him hugging himself, uneasy, staring at the black water; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "id": "s21"
+    }
+   ],
+   "id": 16
+  },
+  {
+   "narration_bn": "ছিপ ফেলতেই ফাতনা ডুবলো। প্রথম মাছ। একটা বড় কই, রুপোর মতো ঝিলিক দিচ্ছে।",
+   "gap": 0.8,
+   "mood": "festive",
+   "shots": [
+    {
+     "p": "Chhotka on the pond ghat lifting his rod, a big silver-gold koi (climbing perch) fish dangling and flashing in the low sun, water drops flying, his face delighted; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s22"
+    }
+   ],
+   "id": 17
+  },
+  {
+   "narration_bn": "টুবাই ফিসফিস করে বললো, ছোটকা, প্রথম মাছটা ঘাটে রেখে দিই? ঠাকুমা বলেছিলো।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s21",
+     "move": "push",
+     "focus": [
+      0.62,
+      0.38
+     ],
+     "zoom": 1.45,
+     "id": "s23"
+    }
+   ],
+   "id": 18
+  },
+  {
+   "narration_bn": "ছোটকা হো হো করে হেসে মাছটা খালুইয়ে ফেলে দিলো। বললো, ভূতের ভাগ? ভূত নিজে এসে নিয়ে যাক।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "Chhotka laughing loudly as he drops the silver fish into a woven bamboo basket on the ghat steps, while Tubai watches with a worried face; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s24"
+    }
+   ],
+   "id": 19
+  },
+  {
+   "narration_bn": "তারপর যেন জাদু শুরু হলো। ছিপ ফেলতে না ফেলতেই মাছ। কই, শোল, ট্যাংরা, একটার পর একটা।",
+   "gap": 0.7,
+   "mood": "festive",
+   "shots": [
+    {
+     "p": "close-up of a woven bamboo fish basket filling with wet freshwater fish of Bengal: small dull greenish-grey climbing perch, a long dark brown snakehead fish and small striped yellowish catfish, all plain grey-green-brown river fish, no red or orange fish, no Japanese koi carp, scales glittering in the last orange light; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s25"
+    },
+    {
+     "reuse": "s22",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.3,
+     "id": "s26"
+    }
+   ],
+   "id": 20
+  },
+  {
+   "narration_bn": "সূর্য ডুবে গেলো। কুয়াশা নামলো জলের ওপর। কিন্তু ছোটকার থামার নাম নেই। হ্যারিকেন জ্বালিয়ে আবার ছিপ ফেললো সে।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "dusk turning to night at the old pond, white fog creeping over the black water, Chhotka lighting a hurricane lantern on the mossy ghat steps with the fishing rod beside him, Tubai close behind; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "id": "s27"
+    }
+   ],
+   "id": 21
+  },
+  {
+   "narration_bn": "টুবাই গুনলো। এক, দুই, তিন, চার... বারোটা মাছ। গুনে গুনে বারোটা।",
+   "gap": 1.1,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s25",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "id": "s28"
+    }
+   ],
+   "id": 22
+  },
+  {
+   "narration_bn": "ঠিক তখনই দিঘির ওপার থেকে ভেসে এলো একটা শব্দ। কালো জলে কিছু একটা নামলো। ছপাৎ।",
+   "gap": 1.6,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, the far side of the foggy pond, a sudden splash in the black water with rings spreading in faint lantern light, bamboo grove dark behind, nothing visible, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s29"
+    }
+   ],
+   "id": 23
+  },
+  {
+   "narration_bn": "তারপর সব চুপ। ঝিঁঝিঁর ডাকও থেমে গেছে। ছোটকা হ্যারিকেনটা তুলে ধরলো। জলে শুধু ঢেউ। কেউ নেই।",
+   "gap": 1.2,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Chhotka standing on the ghat at night holding up a hurricane lantern, peering across the foggy black pond, Tubai clutching his arm from behind; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s30"
+    }
+   ],
+   "id": 24
+  },
+  {
+   "narration_bn": "এবার ছোটকাও একটু চুপ করে গেলো। বললো, চল, অনেক রাত হলো।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s30",
+     "move": "push",
+     "focus": [
+      0.42,
+      0.33
+     ],
+     "zoom": 1.45,
+     "id": "s31"
+    }
+   ],
+   "id": 25
+  },
+  {
+   "narration_bn": "বাঁশবাগানের পথটা এখন অন্যরকম। কুয়াশায় দু হাত দূরেও কিছু দেখা যায় না। হ্যারিকেনের আলো কাঁপছে।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, Chhotka and Tubai walking through a dense bamboo grove in very thick fog, the hurricane lantern in Chhotka's hand throwing a small trembling circle of light, the bamboo basket on his shoulder, darkness all around; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s32"
+    }
+   ],
+   "chapter": "বাঁশবাগানের পথ",
+   "id": 26
+  },
+  {
+   "narration_bn": "হঠাৎ টুবাইয়ের মনে হলো, পিছনে কেউ আসছে। ভেজা পায়ের শব্দ। ছপ, ছপ, ছপ।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "the dark bamboo-grove path behind the walkers at night in thick fog, a trail of fresh wet footprints appearing on the dry leaves, longer than a man's, with thin curved toes, water glistening in faint lantern light, no one visible, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "id": "s33"
+    }
+   ],
+   "id": 27
+  },
+  {
+   "narration_bn": "ও থামলে শব্দটাও থামে। ও হাঁটলে আবার শুরু হয়।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "close-up of Tubai walking in the foggy bamboo grove at night, eyes darting sideways, listening in fear, lantern light flickering on his face; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s34"
+    }
+   ],
+   "id": 28
+  },
+  {
+   "narration_bn": "খালুইটা ছোটকার কাঁধে। টুবাই খেয়াল করলো, খালুইটা যেন একটু একটু করে হালকা হয়ে যাচ্ছে।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s32",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.5,
+     "id": "s35"
+    }
+   ],
+   "id": 29
+  },
+  {
+   "narration_bn": "আর তখনই, ঠিক কানের পিছনে, ভেজা নাকি সুরে কে যেন বললো, একটা মাছ দিবি?",
+   "gap": 1.8,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s34",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.4,
+     "id": "s36"
+    }
+   ],
+   "id": 30
+  },
+  {
+   "narration_bn": "টুবাইয়ের সারা শরীর জমে গেলো। ঠাকুমার কথা মনে পড়লো। সাড়া দিবি না। পিছন ফিরে তাকাবি না।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s02",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.25,
+     "id": "s37"
+    }
+   ],
+   "id": 31
+  },
+  {
+   "narration_bn": "কিন্তু ছোটকা ঘুরে দাঁড়ালো। হ্যারিকেন তুলে চেঁচিয়ে উঠলো, কে রে? সাহস থাকলে সামনে আয়!",
+   "gap": 0.9,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "Chhotka turning around in the foggy bamboo grove at night, raising the hurricane lantern high and shouting angrily into the darkness, glasses flashing; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s38"
+    }
+   ],
+   "id": 32
+  },
+  {
+   "narration_bn": "কেউ নেই। শুধু বাঁশঝাড়ের ফাঁকে, কুয়াশার মধ্যে, দুটো ঘোলাটে আলো। চোখের মতো। তারপর মিলিয়ে গেলো।",
+   "gap": 1.6,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "between dark bamboo stems in thick night fog, two dull greenish glowing eyes low near the ground, the shape around them hidden in mist, eerie, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s39"
+    }
+   ],
+   "id": 33
+  },
+  {
+   "narration_bn": "টুবাই ছোটকার হাত ধরে টানলো। দুজনে প্রায় দৌড়ে বাড়ি ফিরলো।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s32",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "id": "s40"
+    }
+   ],
+   "id": 34
+  },
+  {
+   "narration_bn": "উঠোনে মা হ্যারিকেন হাতে দাঁড়িয়ে। ছোটকা হাসিমুখে খালুইটা উপুড় করলো। বললো, দেখো বৌদি, কত মাছ এনেছি।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "night in the mud courtyard of the house, Ma holding a hurricane lantern, Chhotka smiling and turning the bamboo fish basket upside down, Tubai beside him; Ma in her maroon cotton sari with a thin black border, a grey shawl, red sindoor and white-and-red bangles; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "MA",
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s41"
+    }
+   ],
+   "chapter": "মাঝরাত",
+   "id": 35
+  },
+  {
+   "narration_bn": "খালুই থেকে পড়লো একটা মাছ। মাত্র একটা। সেই প্রথম কইটা।",
+   "gap": 2.0,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s01",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.3,
+     "id": "s42"
+    }
+   ],
+   "id": 36
+  },
+  {
+   "narration_bn": "সবাই চুপ। ছোটকা খালুইয়ের ভেতর হাত ঢোকালো। খালুই ভেজা, আঁশে ভরা, কিন্তু খালি।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Chhotka staring in shock with his hand inside the empty wet bamboo basket full of loose fish scales, at night in the mud courtyard, lantern light on his pale face, glasses askew; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s43"
+    }
+   ],
+   "id": 37
+  },
+  {
+   "narration_bn": "আর উঠোনের মাটিতে, সদর দরজা থেকে খিড়কির দিকে, ভেজা পায়ের ছাপ। মানুষের পায়ের চেয়ে লম্বা। আঙুলগুলো সরু আর বাঁকা।",
+   "gap": 1.4,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "top-down view of a smooth dry mud courtyard at night in warm lantern light, no people: a trail of six dark wet footprints clearly pressed into the mud, each footprint much longer than a man's foot with five long thin curved toes, water glistening in them, leading toward a small wooden back door; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "id": "s44"
+    }
+   ],
+   "id": 38
+  },
+  {
+   "narration_bn": "ঠাকুমা দাওয়া থেকে সব দেখলেন। ফিসফিস করে বললেন, ভাগ দিসনি, তাই না? প্রথম মাছটা ও রেখে গেছে। ওটা ওকে নিজের হাতে দিতে হবে। নইলে আজ রাতে ও নিজেই ভাগ নিতে আসবে।",
+   "gap": 1.2,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "Thakuma standing on the dark veranda in lantern light, grim and frightened, whispering a warning, her shawl clutched tight; Thakuma in her plain white widow's sari with the end drawn over her head and a brown woollen shawl",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s45"
+    }
+   ],
+   "id": 39
+  },
+  {
+   "narration_bn": "ছোটকা হেসে উড়িয়ে দিতে চাইলো। কিন্তু সেই হাসিতে আর জোর ছিলো না।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s43",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.4,
+     "id": "s46"
+    }
+   ],
+   "id": 40
+  },
+  {
+   "narration_bn": "সে রাতে টুবাইয়ের ঘুম এলো না। গোটা বাড়িতে একটা আঁশটে, ভেজা গন্ধ।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "night, Tubai lying awake in bed with a quilt pulled up to his chin, eyes open in fear, a lantern turned very low, fog seeping into the room; beside him an empty bed with a thrown-aside quilt and a small back door left ajar to the misty dark; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "id": "s47"
+    }
+   ],
+   "id": 41
+  },
+  {
+   "narration_bn": "মাঝরাতে খিড়কির দরজায় খসখস শব্দ। তারপর পাশের বিছানায় খচমচ। টুবাই চোখ খুলে দেখলো, ছোটকার বিছানা খালি।",
+   "gap": 1.2,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s47",
+     "move": "pan_right",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.4,
+     "id": "s48"
+    }
+   ],
+   "id": 42
+  },
+  {
+   "narration_bn": "খিড়কির দরজা হাট করে খোলা। কুয়াশার মধ্যে ছোটকা হেঁটে যাচ্ছে বাঁশবাগানের দিকে। খালি পায়ে। হাতে সেই প্রথম কইটা।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, Chhotka seen from behind walking barefoot into a foggy bamboo grove like a sleepwalker, arms loose, a single silver fish hanging from one hand, moonlight through the mist; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s49"
+    }
+   ],
+   "chapter": "দিঘির ঘাটে",
+   "id": 43
+  },
+  {
+   "narration_bn": "টুবাই চেঁচিয়ে ডাকলো। ছোটকা শুনলো না। যেন ঘুমের ঘোরে হাঁটছে। যেন কেউ তাকে টেনে নিয়ে যাচ্ছে।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "Tubai at the open back door of the mud house at night, shouting with his hands cupped, fog pouring in, far away in the mist the faint figure of a man walking away; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.42
+     ],
+     "id": "s50"
+    }
+   ],
+   "id": 44
+  },
+  {
+   "narration_bn": "লোহার চাবিটা মুঠোয় চেপে টুবাই পিছু নিলো। বুকের ভেতর ঢিপঢিপ শব্দ।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "close-up of Tubai running through a foggy bamboo grove at night, his face terrified and determined, mouth open panting, his small fist tightly clutching an old rusty iron key held out in front; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s51"
+    }
+   ],
+   "id": 45
+  },
+  {
+   "narration_bn": "দিঘির ঘাটে পৌঁছে টুবাই দেখলো, ছোটকা সিঁড়ি বেয়ে নামছে জলে। হাঁটু জল। তারপর কোমর জল।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night at the old pond, Chhotka walking down the mossy ghat steps into the black water up to his waist, in a trance, fog all around, moonlight on the water, seen from the top of the steps; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s52"
+    }
+   ],
+   "id": 46
+  },
+  {
+   "narration_bn": "আর জলের ভেতর থেকে উঠে আসছে দুটো লম্বা, কালো, ভেজা হাত।",
+   "gap": 2.5,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night at a foggy black pond seen from the ghat steps: Chhotka stands waist-deep in the water in a trance, facing the middle of the pond, his own arms hanging limp; out of the black water just in front of him rise two long human-like arms of a hidden creature, grey-black wet skin, thin forearms with elbows, hands with five very long bony fingers reaching for his chest; pale moonlight, mist, terrifying but no gore; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "chars": [
+      "CHHOTKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s53"
+    }
+   ],
+   "id": 47
+  },
+  {
+   "narration_bn": "টুবাইয়ের মাথায় শুধু ঠাকুমার কথা। প্রথম মাছটা ওর ভাগ।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s02",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.34
+     ],
+     "zoom": 1.5,
+     "id": "s54"
+    }
+   ],
+   "id": 48
+  },
+  {
+   "narration_bn": "ও ছুটে গিয়ে ছোটকার হাত থেকে কইটা ছিনিয়ে নিলো। তারপর সমস্ত শক্তি দিয়ে ছুড়ে দিলো দিঘির মাঝখানে। চেঁচিয়ে বললো, এই নে তোর ভাগ!",
+   "gap": 0.9,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "Tubai standing in the shallow water at the pond ghat at night throwing a silver fish with all his strength toward the middle of the foggy black pond, shouting, an iron key in his other fist; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "TUBAI"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s55"
+    }
+   ],
+   "id": 49
+  },
+  {
+   "narration_bn": "আর লোহার চাবিটা চেপে ধরলো ছোটকার পিঠে।",
+   "gap": 0.9,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s51",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "id": "s56"
+    }
+   ],
+   "id": 50
+  },
+  {
+   "narration_bn": "জলের ভেতর একটা ঘূর্ণি উঠলো। হাত দুটো নেমে গেলো জলের তলায়। তারপর সব শান্ত। আয়নার মতো।",
+   "gap": 2.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "the middle of a black village pond at night, a dark swirling whirlpool in the water with the tips of long bony fingers sinking beneath the surface, rings spreading under pale moonlight and fog, natural water, no glowing spiral, no people; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s57"
+    }
+   ],
+   "id": 51
+  },
+  {
+   "narration_bn": "ছোটকা যেন ঘুম ভেঙে উঠলো। কোমর জলে দাঁড়িয়ে ঠকঠক করে কাঁপছে। বললো, আমি এখানে কী করে এলাম?",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Chhotka standing waist-deep in the cold pond at night, shivering and bewildered, glasses crooked, hugging himself, Tubai holding his arm; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s58"
+    }
+   ],
+   "id": 52
+  },
+  {
+   "narration_bn": "পিছনে মশাল হাতে দৌড়ে আসছেন ঠাকুমা আর মা। ঠাকুমা ঘাটে দাঁড়িয়ে জোড় হাতে বিড়বিড় করে কী যেন বললেন।",
+   "gap": 1.4,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Thakuma and Ma hurrying down to the pond ghat at night with a burning torch, the flames lighting the fog orange, Thakuma with folded hands praying; Thakuma in her plain white widow's sari with the end drawn over her head and a brown woollen shawl; Ma in her maroon cotton sari with a thin black border, a grey shawl, red sindoor and white-and-red bangles",
+     "chars": [
+      "THAKUMA",
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s59"
+    }
+   ],
+   "id": 53,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.0,
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "narration_bn": "পরদিন ভোরে ছোটকা আর টুবাই আবার গেলো দিঘির ঘাটে। দিনের আলোয় সব যেন একদম সাধারণ।",
+   "gap": 0.8,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "soft winter dawn at the old pond, pale pink mist over calm water, Chhotka and Tubai standing quietly on the mossy ghat steps wrapped in shawls; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s60"
+    }
+   ],
+   "chapter": "ভোর",
+   "id": 54
+  },
+  {
+   "narration_bn": "শুধু শেষ সিঁড়িতে পাশাপাশি সাজানো এগারোটা মাছের কাঁটা। একদম গুনে গুনে।",
+   "gap": 2.0,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "close-up of the lowest mossy stone step of the pond ghat at dawn, a neat row of clean fish skeletons laid side by side, dew and mist, eerie, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s61"
+    }
+   ],
+   "id": 55
+  },
+  {
+   "narration_bn": "ছোটকা অনেকক্ষণ কিছু বললো না। তারপর হাট থেকে একটা বড় মাছ কিনে এনে, নিজের হাতে রেখে এলো ঘাটে। জোড় হাতে।",
+   "gap": 1.2,
+   "mood": "farewell",
+   "shots": [
+    {
+     "p": "morning at the pond ghat, Chhotka kneeling and placing a big fresh fish on a banana leaf on the mossy step with folded hands, humble, Tubai watching beside him; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head",
+     "chars": [
+      "CHHOTKA",
+      "TUBAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s62"
+    }
+   ],
+   "id": 56
+  },
+  {
+   "narration_bn": "সেই থেকে টুবাইদের বাড়িতে যে-ই মাছ ধরতে যায়, প্রথম মাছটা ফিরে যায় জলে। কেউ আর জিজ্ঞেস করে না, কেন।",
+   "gap": 2.2,
+   "mood": "farewell",
+   "shots": [
+    {
+     "reuse": "s20",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.12,
+     "id": "s63"
+    }
+   ],
+   "id": 57
+  },
+  {
+   "narration_bn": "আপনার গ্রামে মাছ ধরা নিয়ে কোন পুরনো নিয়ম বা বিশ্বাস আছে? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "gap": 1.0,
+   "mood": "outro",
+   "shots": [
+    {
+     "reuse": "s04",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "id": "s64"
+    }
+   ],
+   "id": 58
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "TUBAI"
+   ],
+   "p": "Close-up of Tubai's terrified face on the right side of the picture, lit from below by a hurricane lantern he holds, eyes wide, mouth open, staring at an upturned woven bamboo fish basket with a single small grey fish on the mud ground; behind him on the left, a dark foggy bamboo grove with two faint greenish glowing eyes; the left part of the picture is dark and plain; Tubai in his navy-blue hand-knitted woollen sweater over a white shirt, khaki shorts and a grey woollen monkey cap rolled up on his head; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "CHHOTKA"
+   ],
+   "p": "Chhotka standing waist-deep in a black pond at night on the right side of the picture, in a trance, blank eyes behind his glasses, arms limp at his sides, a small grey fish in one hand; behind his shoulders two other long thin dark wet bony arms rise out of the water reaching for him; cold moonlight; the left part of the picture is dark fog over black water; Chhotka in his off-white kurta, white pyjama, brown woollen shawl and black-rimmed glasses; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "Extreme close-up of Thakuma's grim, frightened old face on the right side of the picture in warm lantern light, holding up one small grey fish as a warning, eyes fixed on the viewer; the left part of the picture is a dark mossy pond ghat in fog, dark and plain; Thakuma in her plain white widow's sari with the end drawn over her head and a brown woollen shawl; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   27,
+   28,
+   29,
+   30
+  ],
+  "title": "পিছনে ভেজা পায়ের শব্দ… কানের কাছে কে বললো, একটা মাছ দিবি? 😨"
+ },
+ "youtube": {
+  "title": "বারোটা মাছ ধরে বাড়ি ফিরলো একটা… বাকিগুলো নিলো কে? 😨 | মেছো ভূতের গল্প | Bhuter Golpo",
+  "description": "পৌষের রাত, ১৯৭৮। হুগলির এক গ্রামে রায়দের ভাঙা দিঘি থেকে টুবাই আর ছোটকা ধরলো বারোটা মাছ। বাঁশবাগান পেরিয়ে বাড়ি ফিরে খালুই উপুড় করতেই পড়লো মাত্র একটা। বাকি এগারোটা গেলো কোথায়? আর অন্ধকারে নাকি সুরে কে চাইলো, একটা মাছ দিবি?\n\nঠাকুমা বলেছিলেন, দিঘিতে মাছ ধরলে প্রথম মাছটা ঘাটে রেখে আসতে হয়। ওটা মেছো ভূতের ভাগ।\n\nএই ভিডিওতে:\n• মেছো ভূত: গ্রামবাংলার মাছখেকো ভূতের লোকবিশ্বাস\n• ভাঙা জমিদারবাড়ির দিঘি, বাঁশবাগান আর শীতের কুয়াশা\n• ছিপ, ফাতনা, বাঁশের খালুই; কই, শোল আর ট্যাংরা মাছ\n• নাকি সুরে ডাক, ভেজা পায়ের ছাপ আর ঠাকুমার দেওয়া লোহার চাবি\n• সত্তরের দশকের শীতের ছুটি: মাঙ্কি টুপি, হ্যারিকেন আর লেপের তলায় ঠাকুমার গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনার গ্রামে মাছ ধরা নিয়ে কোন পুরনো নিয়ম বা বিশ্বাস আছে? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nMechho Bhoot (mecho bhut, the fish-eating ghost of Bengal folklore): on a winter night in 1978, a boy and his college-going uncle go fishing at an abandoned zamindar's pond in a Hooghly village. They catch twelve fish but only one reaches home. A Bengali horror story, bhuter golpo, gram banglar bhuter golpo, thakumar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি গ্রামবাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#মেছোভূত #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #লোককথা #গল্পজানলা",
+  "tags": [
+   "মেছো ভূত",
+   "মেছো ভূতের গল্প",
+   "বারোটা মাছ",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "শীতের রাতের ভূতের গল্প",
+   "ঠাকুমার গল্প",
+   "দিঘির ভূত",
+   "বাংলা ভূতের গল্প",
+   "mechho bhoot",
+   "mecho bhut",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "gram banglar bhuter golpo",
+   "bengali ghost story",
+   "horror story bangla",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার গ্রামে মাছ ধরা নিয়ে কোন পুরনো নিয়ম বা বিশ্বাস আছে? ঠাকুমা-দিদিমার মুখে শোনা কোনও মেছো ভূতের গল্প? কমেন্টে লিখে জানান 👇"
+ }
+}

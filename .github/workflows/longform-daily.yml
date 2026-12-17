@@ -68,6 +68,9 @@ jobs:
           if [ -z "$EP" ]; then echo "::notice::no reviewed episode in tools/longform/queue.txt: nothing to publish today"; echo "episode=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
           echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$EP.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
+          NX=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_after('$EP') or '')" | tail -1)
+          echo "next=$NX" >> "$GITHUB_OUTPUT"
+          if [ -n "$NX" ]; then echo "next_img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$NX.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"; fi
 
       - name: Keep generated images between runs (free image quota is daily)
         if: steps.pick.outputs.episode != ''
@@ -76,6 +79,14 @@ jobs:
           path: ${{ steps.pick.outputs.img_dir }}
           key: lf-img-${{ steps.pick.outputs.episode }}-${{ github.run_id }}
           restore-keys: lf-img-${{ steps.pick.outputs.episode }}-
+
+      - name: Restore pictures already painted for the next episode
+        if: steps.pick.outputs.next != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ steps.pick.outputs.next_img_dir }}
+          key: lf-img-${{ steps.pick.outputs.next }}-${{ github.run_id }}
+          restore-keys: lf-img-${{ steps.pick.outputs.next }}-
 
       - name: Make and upload the episode
         if: steps.pick.outputs.episode != ''
@@ -91,6 +102,13 @@ jobs:
           FLAG=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ github.event.inputs.upload }}" != "true" ]; then FLAG="--no-upload"; fi
           python tools/longform/daily.py --episode "${{ steps.pick.outputs.episode }}" $FLAG
+
+      - name: Keep the pictures painted ahead for the next episode
+        if: always() && steps.pick.outputs.next != ''
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ steps.pick.outputs.next_img_dir }}
+          key: lf-img-${{ steps.pick.outputs.next }}-${{ github.run_id }}
 
       - name: Keep the video (7 days)
         if: always() && steps.pick.outputs.episode != ''

@@ -1,0 +1,70 @@
+{
+ "badge": "১৯৭৮ · হুগলি",
+ "variants": [
+  {
+   "art": "tools/longform/mechho_bhoot/t1.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.42,
+   "lines": [
+    [
+     "খালুই",
+     "yellow"
+    ],
+    [
+     "খালি!",
+     "white"
+    ]
+   ],
+   "mark": "?",
+   "mark_at": [
+    0.46,
+    0.72
+   ],
+   "title": "বারোটা মাছ ধরে বাড়ি ফিরলো একটা… বাকিগুলো নিলো কে? 😨 | মেছো ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/mechho_bhoot/t2.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.42,
+   "lines": [
+    [
+     "জলের নিচে",
+     "yellow"
+    ],
+    [
+     "কে?",
+     "white"
+    ]
+   ],
+   "title": "মাঝরাতে ঘুমের ঘোরে ছোটকা নামছে দিঘির জলে… হাতে একটা মাছ 😨 | মেছো ভূতের গল্প"
+  },
+  {
+   "art": "tools/longform/mechho_bhoot/t3.jpg",
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "lines": [
+    [
+     "প্রথম মাছ",
+     "yellow"
+    ],
+    [
+     "ওর ভাগ",
+     "white"
+    ]
+   ],
+   "title": "ঠাকুমা বলেছিল প্রথম মাছটা ঘাটে রেখে আসতে… কেউ শোনেনি 😨 | মেছো ভূতের গল্প"
+  }
+ ]
+}

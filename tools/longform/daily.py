@@ -33,6 +33,26 @@ def next_episode() -> str | None:
     return None
 
 
+def next_after(name: str) -> str | None:
+    """The queued, unpublished episode after NAME: its pictures are painted a day ahead (image buffer)."""
+    done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    q = (LF / "queue.txt").read_text().split()
+    later = q[q.index(name) + 1:] if name in q else q
+    return next((n for n in later if n not in done and n != name and (LF / "episodes" / f"{n}.json").exists()), None)
+
+
+def prepaint(name: str) -> None:
+    """Spend what is left of today's free image allowance on the next episode, so a short day never stops a
+    release (missing pictures are simply finished tomorrow)."""
+    nxt = next_after(name)
+    if not nxt:
+        return
+    ep_file = LF / "episodes" / f"{nxt}.json"
+    img_dir = ROOT / json.loads(ep_file.read_text())["img_dir"]
+    log.info("painting ahead for the next episode: %s", nxt)
+    subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(img_dir)], check=False)
+
+
 def new_episode() -> str | None:
     """Queue empty: write one with the LLM from the next unused line of topics.txt ("name | topic")."""
     from write_episode import write
@@ -125,6 +145,7 @@ def main():
     subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
     make_thumbnails(name, out)
     if "--no-upload" in sys.argv:
+        prepaint(name)
         return
     from bvg.config import load_config
     from bvg.upload import credentials_available, upload
@@ -151,6 +172,7 @@ def main():
                  **({"short": short_id} if short_id else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)
+    prepaint(name)
 
 
 if __name__ == "__main__":
