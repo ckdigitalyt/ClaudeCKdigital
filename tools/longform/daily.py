@@ -104,9 +104,12 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
 
 def main():
     sys.path.insert(0, str(LF))
-    name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else (next_episode() or new_episode())
+    name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else next_episode()
+    if not name and "--auto-write" in sys.argv:  # free-LLM fallback only on request: scripts are written and
+        name = new_episode()                     # reviewed by Claude and queued ahead (tools/longform/queue.txt)
     if not name:
-        sys.exit("queue is empty: add episodes to tools/longform/queue.txt")
+        log.info("no reviewed episode in tools/longform/queue.txt: nothing to publish today")
+        return
     ep_file = LF / "episodes" / f"{name}.json"
     ep = json.loads(ep_file.read_text())
     out = ROOT / "output/longform" / name
