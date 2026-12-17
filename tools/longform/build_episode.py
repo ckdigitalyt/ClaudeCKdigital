@@ -10,7 +10,9 @@ EPISODE.json (see tools/longform/episodes/biye_1930.json):
             shots: [{id, p, chars, move, focus, zoom, fade, w (relative length)}]}]
   youtube: {title, description (CHAPTERS placeholder), tags}
 Steps: voice (Maya, bvg.tts) -> narration with per-scene pauses -> phrase timings -> shot timings ->
-score cues -> render (tools/short/make_short.py) -> chapters + metadata. Images come from images_cf.py.
+score cues -> render (tools/short/make_short.py) -> chapters + metadata.
+Subtitles are NOT burned into the picture (they clashed with YouTube's CC): captions.srt is uploaded as the
+Bengali caption track instead, which viewers can switch on and search can index. "burn_subs": true restores them. Images come from images_cf.py.
 """
 from __future__ import annotations
 
@@ -132,7 +134,7 @@ def plan(ep, phrases, scenes, total, out: Path):
     spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
             "audio": str((out / "narration.mp3").resolve()),
             "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
-            "caption_style": "subtitle", "tail": tail, "grain": 0.0, "img_dir": ep["img_dir"],
+            "caption_style": "subtitle" if ep.get("burn_subs") else "none", "tail": tail, "grain": 0.0, "img_dir": ep["img_dir"],
             "score_gain": ep.get("score_gain", 0.42), "duck_ratio": 4, "duck_release": 600,
             "phrases": [{k: p[k] for k in ("t0", "t1", "text")} for p in phrases], "shots": shots, "overlays": overlays}
     (out / "render.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1))

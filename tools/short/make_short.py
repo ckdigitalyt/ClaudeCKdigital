@@ -458,7 +458,7 @@ def main(spec_path, out_path):
                         si.putalpha(si.getchannel("A").point(lambda v, f=fade: int(v * f)))
                     img.alpha_composite(si, ((W - si.width) // 2, int(H * 0.93) - si.height))
                     break
-        for c in ([] if subs else caps):
+        for c in ([] if subs or spec.get("caption_style") == "none" else caps):
             if c["t0"] <= t < c["t1"] and not any(ov["t0"] <= t < ov["t1"] and ov.get("style") == "endcard"
                                                   for ov in spec.get("overlays", [])):
                 act = next((k for k, (a0, a1) in enumerate(c["times"]) if a0 <= t < a1), len(c["words"]) - 1)

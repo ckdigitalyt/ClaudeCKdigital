@@ -21,7 +21,7 @@ MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
 SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll"}
 MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
 
-SYSTEM = """You write scripts for a Bengali YouTube channel of 2-minute illustrated stories about everyday life in
+SYSTEM = """You write scripts for a Bengali YouTube channel of 4-5 minute illustrated stories about everyday life in
 old Bengal (1900-1960). Each episode follows one fictional family through one day or one event, told by a warm
 male narrator in natural spoken Kolkata Bengali (চলিত ভাষা, not সাধু). Viewers are Bengalis who love nostalgia.
 What makes episodes work:
@@ -30,8 +30,12 @@ What makes episodes work:
 - One named protagonist with a clear feeling (anxious, excited, homesick); show the day through their eyes.
 - Concrete, sensory period detail (sounds, food, objects, prices, words people used). Only facts you are sure of
   for that period and place; never invent dates, famous names or statistics.
-- Short spoken sentences; 225-250 words in total; 13-15 scenes; the peak moment gets a scene of 1-2 short
-  sentences followed by a long pause.
+- Short spoken sentences; 470-540 words in total (about 4.5 minutes with pauses); 26-34 scenes.
+- A 4-5 minute story needs real structure, not a stretched 2-minute one: setup with the protagonist's want or
+  fear, a first turn that raises the stakes, a middle with a second complication or a smaller story told by
+  another character (a grandmother's tale, a letter, a memory), the peak, then the payoff of the cold open's
+  question. Every 40-60 seconds something new must happen or be revealed, so viewers do not drift away.
+- The peak moment gets a scene of 1-2 short sentences followed by a long pause.
 - The last story scene is a single reflective line; the final scene asks viewers a question to answer in comments.
 Output only JSON in exactly the format of the example."""
 
@@ -44,8 +48,8 @@ RULES = """Rules for the JSON:
   festive, hush, reveal, farewell, outro; may add "mood2" and "mood2_at"), optional "sfx" (kinds: conch, ulu,
   bell, crowd, fire, drum_roll, with "at" seconds and "gain" 0.08-0.3), optional "place" (a short lower-third
   like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
-  chapter at least 3 scenes long).
-- "shots": 2-3 per scene, 28-32 in total, ids "s01", "s02", ... in order. "p" is an English image prompt for that
+  chapter at least 3 scenes long; 6-8 chapters).
+- "shots": 1-3 per scene, 42-50 in total (the free image allowance is about 58 images a day), ids "s01", "s02", ... in order. "p" is an English image prompt for that
   moment: setting, action, light; name each character in it and restate what they wear. "chars" lists the
   characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
   true on the first shot of a new time of day; "w" relative length.
@@ -76,8 +80,8 @@ RULES = """Rules for the JSON:
 def validate(ep):
     assert isinstance(ep, dict) and ep.get("scenes") and ep.get("characters") and ep.get("youtube")
     words = sum(len(s["narration_bn"].split()) for s in ep["scenes"])
-    assert 190 <= words <= 290, f"{words} words"
-    assert 11 <= len(ep["scenes"]) <= 17
+    assert 430 <= words <= 580, f"{words} words (target 470-540)"
+    assert 24 <= len(ep["scenes"]) <= 36, f"{len(ep['scenes'])} scenes"
     ids = set()
     for s in ep["scenes"]:
         assert s.get("mood") in MOODS and s.get("shots"), s.get("id")
@@ -89,7 +93,7 @@ def validate(ep):
             ids.add(sh["id"])
             assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
             sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
-    assert 20 <= len(ids) <= 40, f"{len(ids)} shots"
+    assert 38 <= len(ids) <= 52, f"{len(ids)} shots"
     pk = ep["packaging"]
     assert len(pk) == 3, "3 packaging variants"
     for v in pk:
@@ -98,6 +102,38 @@ def validate(ep):
         assert 1 <= len(v["lines"]) <= 2 and sum(len(t.split()) for t, _ in v["lines"]) <= 5, v["lines"]
         assert v["art"]["p"] and all(c in ep["characters"] for c in v["art"].get("chars", [])), v
     ep["youtube"]["title"] = pk[0]["title"]
+
+
+REVIEW = """You are the story editor of a Bengali YouTube story channel. Review the draft episode below as a strict
+editor, then return the improved episode. Work through this checklist and fix every problem you find:
+1. Hook: does scene 0 make a viewer need to keep watching? Is its question clearly paid off near the end?
+2. Retention: something new happens or is revealed at least every 40-60 seconds; cut filler, repetition and any
+   sentence that only restates the previous one; no slow stretch before the first turn.
+3. Character: one protagonist with a clear want or fear; other characters distinct; emotions shown through
+   actions and sensory detail, not named.
+4. Language for the voice: natural spoken Kolkata চলিত Bengali; short sentences; no সাধু forms. The narration is
+   read by a text-to-speech voice, so write words the way they are said: use "এলো" not "এল", "হলো" not "হল",
+   "গেলো"/"গেল" only where unambiguous; avoid a bare verb stem followed by "না" that can be read as one long word
+   (prefer "এলো না", or rephrase as "আসেনি"); write numbers and years as Bengali words only where a reader
+   would say them that way; no English words, abbreviations or symbols in narration_bn.
+5. Facts: period details must be right for that place and year; remove anything you are not sure of; no
+   invented famous names, dates or statistics; nothing anachronistic in narration or image prompts.
+6. Pictures: each shot prompt matches what the narration says at that moment, restates the characters' clothes,
+   and never needs text, signs or numbers to work.
+7. Packaging: titles and thumbnail text promise only what the story shows; titles follow the rules.
+8. Ending: one reflective line, then the comment question.
+Keep the JSON format and every rule of the original instructions (word count, scene and shot counts, ids).
+Return only JSON: the full revised episode, plus "review_notes": a list of the changes you made and why."""
+
+
+def review(ep: dict, name: str) -> dict:
+    """Second pass: an editor critiques the draft against a checklist and returns a revised, validated episode."""
+    from bvg.config import load_config
+    from bvg.llm import LLM
+    prompt = (f"{RULES.replace('NAME', name)}\n\nDraft episode:\n{json.dumps(ep, ensure_ascii=False)}")
+    out = LLM(load_config(None)).complete(prompt, REVIEW, temperature=0.4, json_mode=True, max_tokens=20000,
+                                          validate=validate)
+    return out
 
 
 def write(topic: str, name: str) -> Path:
@@ -111,6 +147,13 @@ def write(topic: str, name: str) -> Path:
               f"{RULES.replace('NAME', name)}\n\nWrite a new episode on this topic: {topic}\nEpisode name: {name}")
     ep = LLM(load_config(None)).complete(prompt, SYSTEM, temperature=0.8, json_mode=True, max_tokens=16000,
                                          validate=validate)
+    try:  # the editor pass; the draft stands if every provider fails
+        ep = review(ep, name)
+    except Exception as e:  # noqa: BLE001
+        print(f"script review skipped: {e}", file=sys.stderr)
+    notes = ep.pop("review_notes", [])
+    if notes:
+        (LF / "episodes" / f"{name}_review.md").write_text("# Script review\n\n" + "\n".join(f"- {n}" for n in notes) + "\n")
     ep["style"], ep["img_dir"] = example["style"], f"tools/longform/{name}"
     ep.setdefault("seed", 3)
     pk, badge = ep.pop("packaging"), ep.pop("badge", "")
