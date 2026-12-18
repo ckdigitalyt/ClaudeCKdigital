@@ -53,6 +53,8 @@ RULES = """Rules for the JSON:
   colours (this text is the reference for every image, so be specific). If the protagonist changes clothes, add a
   second entry such as "RANU_DAY" and map it in "char_base" to the first.
 - "series": "bhoot" or "sekal" (see above).
+- Night skies in image prompts: if a moon is shown, write "a full moon" (or "no moon, starless sky"); never a
+  crescent moon, which reads as a religious symbol.
 - Length: 900-1050 words of narration in total (about 8.5 minutes with pauses), 44-60 scenes.
 - Every scene: "id", "narration_bn", "gap" (seconds of silence after: 0.7 normal, 1.0-1.5 emotional, 2.0-2.5 after
   the peak, 3.6 after scene 1 where the title card plays, with "card": true), "mood" (one of mystery, dawn,
