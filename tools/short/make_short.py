@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 FONTS = ROOT / "assets/fonts"
 W, H, FPS, SR = 1080, 1920, 30, 48000
 L = {"cap_size": 96, "cap_y": 0.705, "title_y": 230, "stamp_y": 0.40, "end_y": 0.64}
+L_PORTRAIT = dict(L)
 XFADE = 0.22
 YELLOW = (255, 214, 64)
 
@@ -387,6 +388,12 @@ def sound(spec, total, voice: Path, out: Path):
 def main(spec_path, out_path):
     global W, H
     spec = json.loads(Path(spec_path).read_text())
+    W, H = 1080, 1920  # portrait unless the spec says landscape (a long video rendered earlier must not leak)
+    L.clear()
+    L.update(L_PORTRAIT)
+    for fn in list(globals().values()):  # cached text and vignette images depend on the frame size
+        if callable(getattr(fn, "cache_clear", None)):
+            fn.cache_clear()
     if spec.get("format") == "landscape":
         W, H = 1920, 1080
         L.update({"cap_size": 62, "cap_y": 0.885, "title_y": 60, "stamp_y": 0.42, "end_y": 0.50})

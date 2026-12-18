@@ -254,7 +254,8 @@ def main():
         import make_short
         make_short.main(str(out / "render.json"), str(out / "video.mp4"))
         if teaser(ep, phrases, scenes, spec, out):
-            make_short.main(str(out / "short.json"), str(out / "short.mp4"))
+            subprocess.run([sys.executable, str(ROOT / "tools/short/make_short.py"), str(out / "short.json"),
+                            str(out / "short.mp4")], check=True)  # own process: a clean 1080x1920 frame
             print("short.mp4 rendered", flush=True)
 
 
