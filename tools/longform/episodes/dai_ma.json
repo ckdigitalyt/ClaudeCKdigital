@@ -1,0 +1,1203 @@
+{
+ "title": "দাইমা",
+ "title_sub": "বীরভূমের গ্রাম · ১৯২৮",
+ "series": "sekal",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "SUKHI": "Sukhi, the village midwife, a strong lean Bengali woman of fifty with a dark weathered face, calm steady eyes, grey hair tied in a low knot and strong work-worn hands, wearing a coarse off-white handloom sari with a thin faded red border wrapped over both shoulders and tucked at the waist, two plain brass bangles, barefoot",
+  "GINNIMA": "Ginnima, the zamindar's widowed mother, a stout fair-skinned Bengali woman of sixty-five with a proud stern face, sharp eyes and white hair in a tight bun, wearing a fine white widow's sari of soft cotton with the end over her head and a heavy bunch of iron keys tied to the end of her sari, a string of rudraksha beads",
+  "BOUMA": "Bouma, the zamindar's young wife, a slender eighteen-year-old Bengali girl with a pale delicate face, large frightened eyes and long black hair, red sindoor in her parting, wearing a plain red cotton sari, white conch-shell and red bangles and a thin gold chain"
+ },
+ "img_dir": "tools/longform/dai_ma",
+ "seed": 37,
+ "tail": 6.0,
+ "score_gain": 0.4,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "কুড়ি বছরে এ গ্রামের প্রায় প্রতিটা বাচ্চাকে প্রথম কোলে নিয়েছে সুখী দাই। অথচ কুড়ি বছরে একবারও জমিদারবাড়ির সদর দরজা পেরোয়নি। ছোট জাত। তবু এক ঝড়ের রাতে সেই বাড়ির গিন্নিমা নিজে লোক পাঠালেন তাকে ডাকতে। আর ভোরবেলা, সবার সামনে, তিনি যা করলেন, তা দেখে গোটা গ্রাম চুপ। কী করেছিলেন গিন্নিমা?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "dawn in the courtyard of a grand old zamindar house, a crowd of servants and villagers standing in stunned silence around two women at the main gate, the storm clouds clearing, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Sukhi standing at the tall carved wooden main gate of a zamindar house at dawn, hesitating, her head bowed, rain-washed light; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "Ginnima standing on the steps of the zamindar house at dawn, her stern face suddenly soft, a brass bowl of water in her hands; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প প্রায় একশো বছর আগের, বীরভূমের এক গ্রামের, এক ঝড়ের রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of a village in Birbhum in the late 1920s: red laterite soil, palm trees, mud huts with thatched roofs, and at the centre a large old two-storey zamindar house with arches and a temple, a pond in front, dark clouds gathering at dusk, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো আটাশ, বৈশাখ মাস। গ্রামের শেষ মাথায়, ডোবার ধারে, একটা ছোট্ট কুঁড়েঘর। সেখানে থাকে সুখী। সবাই ডাকে সুখী দাই।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a small mud hut with a sagging thatched roof at the edge of a village beside a weedy pond, a clay oven outside, Sukhi sitting at the door sorting herbs in a winnowing basket, afternoon light; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ],
+   "place": "বীরভূমের গ্রাম · ১৯২৮"
+  },
+  {
+   "id": 3,
+   "narration_bn": "সুখীর মা নিজেও ছিলো দাই। মায়ের হাত ধরেই সে শিখেছে কোন শেকড় কোন ব্যথায় লাগে, পেটের ওপর হাত রেখে কী করে বুঝতে হয় বাচ্চা কোনদিকে ঘুরে আছে।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "a faded memory: a young Bengali girl of twelve in a coarse white sari sitting beside an old dark-skinned midwife who grinds roots on a stone slab, the old woman showing her how, a mud hut behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "দিনের বেলা লোকে তার ছায়া এড়িয়ে চলে। কিন্তু রাতে কারও প্রসবব্যথা উঠলে, সেই লোকেরাই দৌড়ে আসে। সুখী মাসি, একবার চলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "a village lane in daylight, a group of higher-caste women with brass pots stepping aside to avoid Sukhi as she walks past, Sukhi walking on calmly with her eyes lowered; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    },
+    {
+     "id": "s08",
+     "p": "night, a frightened young village man with a lantern knocking at the door of Sukhi's hut, Sukhi opening it with her cloth bundle already in hand; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "বিনিময়ে কেউ দেয় এক কুনকে চাল, কেউ একটা পুরনো কাপড়। কেউ কিছুই দেয় না। সুখী কোনওদিন চেয়ে নেয়নি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "dawn at the door of a village house, a woman tipping a small measure of rice into the end of Sukhi's sari, without touching her hands, Sukhi accepting quietly; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "আর গ্রামের মাথায় জমিদারবাড়ি। সে বাড়ির আসল কর্তা গিন্নিমা। আঁচলে চাবির গোছা, মুখে কড়া নিয়ম।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Ginnima sitting on a carved wooden seat on the marble veranda of the zamindar house, the bunch of keys on her sari end, maids standing respectfully, her stern gaze; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ],
+   "chapter": "গিন্নিমার নিয়ম"
+  },
+  {
+   "id": 7,
+   "narration_bn": "অনেক বছর আগে একবার সুখী ভুল করে পা রেখেছিলো জমিদারবাড়ির উঠোনে। গিন্নিমা গোটা উঠোন গোবরজল দিয়ে নিকিয়েছিলেন, গঙ্গাজল ছিটিয়েছিলেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "a memory: maids scrubbing a large courtyard with cow-dung water and sprinkling holy water from brass pots while Ginnima watches with a cold face, and Sukhi walking away through a side door, ashamed; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GINNIMA",
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "এখন সে বাড়িতে আনন্দের খবর। জমিদারের আঠারো বছরের বউ, প্রথমবার মা হবে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "Bouma sitting shyly in a bedroom of the zamindar house, heavily pregnant, women of the household fussing around her with sweets and blessings, warm afternoon light; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "গিন্নিমা আগেই বলে রেখেছেন, সিউড়ি থেকে পাশ করা ডাক্তার আসবেন। আর একটা কথা। ওই দাই যেন আমার বাড়ির চৌকাঠ না মাড়ায়।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "সুখী সে কথা শুনেছিলো। কিছু বলেনি। শুধু সেদিন সন্ধেয় অনেকক্ষণ বসে ছিলো ডোবার ধারে। ভেবেছিলো, ভালোই তো। পাশ করা ডাক্তার, বড়লোকের বাড়ি। ওর হাতের দরকার কী?",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Sukhi sitting alone by the weedy pond at dusk, hugging her knees, looking at the distant lit windows of the zamindar house across the fields; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "তারপর এলো সেই রাত। বিকেল থেকেই আকাশ কালো। সন্ধে নামতেই কালবৈশাখী।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "a violent nor'wester storm hitting the village at dusk, palm trees bending, dust and leaves flying, black clouds and lightning over the zamindar house, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ঝড়ের রাত"
+  },
+  {
+   "id": 12,
+   "narration_bn": "আর ঠিক তখনই জমিদারবাড়ির আঁতুড়ঘরে বউয়ের প্রসবব্যথা উঠলো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "inside a small dim birthing room at the back of the zamindar house at night, a clay pot of fire, Bouma lying on a mat in pain, two old maids kneeling helplessly beside her, rain beating on the shutters; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BOUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "লোক ছুটলো সিউড়ির দিকে, ডাক্তার আনতে। ফিরে এলো ঘণ্টা দুয়েক পরে, ভিজে, কাদামাখা। রাস্তায় গাছ পড়ে পথ বন্ধ। ভোরের আগে ডাক্তার আসতে পারবেন না।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "a drenched, mud-covered servant with a broken umbrella kneeling in the lamp-lit hall of the zamindar house at night, gasping out bad news to a young zamindar in a silk kurta, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "জমিদার নিজে ঘোড়া নিয়ে বেরোতে চাইলেন। গিন্নিমা হাত চেপে ধরলেন। এই ঝড়ে? তোমাকেও হারাবো?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "a young zamindar in a silk kurta at the open door with a lantern, the storm raging outside, Ginnima gripping his arm hard to stop him, her face frightened; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "রাত বাড়ছে। বউয়ের চিৎকার থেমে আসছে। পুরনো ঝি দুজন ভয়ে সাদা। ফিসফিস করে বললো, বাচ্চা উল্টো হয়ে আছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s16",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "জমিদার দালানে পায়চারি করছেন। আর গিন্নিমা ঠাকুরঘরে, চোখ বন্ধ করে, জপের মালা ঘোরাচ্ছেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Ginnima praying with closed eyes before a small shrine with oil lamps in the family prayer room at night, rudraksha beads in her fingers, lightning flashing through the window; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "শেষে বুড়ি পিসি এসে দাঁড়ালো ঠাকুরঘরের দরজায়। বললো, গিন্নিমা, সুখী ছাড়া এ বাচ্চা কেউ আনতে পারবে না।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "an old bent maid in a plain white sari standing in the doorway of the prayer room at night, speaking urgently, Ginnima's eyes opening; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "গিন্নিমা অনেকক্ষণ চুপ করে রইলেন। বাইরে বাজ পড়লো। তারপর খুব আস্তে বললেন, ডাক ওকে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s20",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "ঝড়ের মধ্যে লণ্ঠন হাতে ছুটলো চাকর। কাদাজল ভেঙে, গ্রামের শেষ মাথায়।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "a servant running through the storm at night along a flooded village lane with a hurricane lantern, rain lashing, palm trees thrashing, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "সুখীর পথ"
+  },
+  {
+   "id": 20,
+   "narration_bn": "দরজা খুলে সুখী সব শুনলো। একটাই কথা জিজ্ঞেস করলো, গিন্নিমা নিজে ডেকেছেন? আমাকে?",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Sukhi standing in the doorway of her hut at night in lantern light, listening to the drenched servant, her face surprised and still; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "তারপর আর একটা কথাও না। পুঁটলিতে বাঁধলো একটা নতুন বাঁশের চটা, সর্ষের তেলের শিশি, পরিষ্কার পুরনো কাপড়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "close-up of strong work-worn hands tying a cloth bundle containing a fresh bamboo sliver, a small glass bottle of mustard oil and folded clean old cloths, by lantern light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "হাঁটুজল ভেঙে, বাজের আলোয় পথ চিনে, সুখী পৌঁছোলো জমিদারবাড়ির পিছনে। খিড়কির দরজা দিয়ে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "Sukhi wading knee-deep through a flooded path in the storm at night, holding her bundle above the water, lit by a flash of lightning, the dark zamindar house ahead; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "সদর দরজা থেকে ওই খিড়কি অবধি, কুড়ি বছরের দূরত্ব। আজও সেটা কমলো না।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "a narrow low back door in a high mossy wall of the zamindar house at night in the rain, a lantern hanging beside it, a servant holding it open, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "আঁতুড়ঘরে ঢুকে সুখী প্রথমে হাত ধুলো। তেল মাখালো। তারপর বউয়ের পাশে বসে খুব নরম গলায় বললো, ভয় নেই মা। আমি এসেছি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Sukhi kneeling beside Bouma on the mat in the dim birthing room at night, washing her hands from a brass pot, then gently touching the girl's forehead, firelight from a clay pot; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI",
+      "BOUMA"
+     ]
+    }
+   ],
+   "chapter": "আঁতুড়ঘর"
+  },
+  {
+   "id": 25,
+   "narration_bn": "দুহাতে পেট ছুঁয়ে বুঝলো, বাচ্চা সত্যিই উল্টো। সুখী চোখ বন্ধ করলো। তারপর খুব ধীরে, খুব যত্নে, হাত বোলাতে লাগলো। যেন কোনও গিঁট খুলছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s28",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "কিন্তু বউ বারবার নেতিয়ে পড়ছে। মাথা তুলে ধরার লোক চাই। ঝি দুজন ভয়ে হাত গুটিয়ে আছে। সুখী জানে, আর সময় নেই। একটু দেরি হলে মা আর বাচ্চা, দুজনকেই হারাতে হবে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Bouma fainting weakly on the mat in the birthing room, her head lolling, the two old maids shrinking back in fear against the wall, Sukhi looking up urgently; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BOUMA",
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "সুখী দরজার দিকে তাকিয়ে বললো, কেউ একজন আসুন। মেয়েটার মাথা কোলে নিন।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s30",
+     "focus": [
+      0.65,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "দরজায় তখন দাঁড়িয়ে ছিলেন গিন্নিমা। এক মুহূর্ত দাঁড়ালেন। তারপর আঁতুড়ঘরে ঢুকে মেঝেতে বসে বউমার মাথাটা কোলে তুলে নিলেন।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Ginnima sitting on the bare floor of the birthing room at night with Bouma's head in her lap, her fine white sari on the mud floor, Sukhi kneeling opposite, firelight; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "GINNIMA",
+      "BOUMA",
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "যে মানুষটার ছায়া মাড়ালে গিন্নিমা চান করতেন, আজ তারই হাত থেকে জলের বাটি নিচ্ছেন। আঙুলে আঙুল ছুঁয়ে যাচ্ছে।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "close-up of two women's hands touching as one passes a brass bowl of water to the other in firelight, one hand dark and work-worn with brass bangles, the other fair and soft with a rudraksha bead bracelet, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "বাইরে বাজ পড়ছে। ভেতরে মালসার আগুন। আর সুখীর গলায় একটা পুরনো ছড়া, যেটা তার মা গাইতো বাচ্চা আনার সময়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "close-up of Sukhi's sweating face in warm firelight in the birthing room at night, eyes half closed, softly singing an old rhyme, absolutely calm; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "রাত কাটে। ঝড় থামে না। সুখী থামে না। ফিসফিস করে কথা বলে বউয়ের সঙ্গে, যেন নিজের মেয়ে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s32",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "শেষ রাতে, বাইরে যখন ঝড় একটু ধরে এসেছে, পৃথিবীতে এলো বাচ্চাটা।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s28",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "chapter": "প্রথম কান্না"
+  },
+  {
+   "id": 33,
+   "narration_bn": "কিন্তু কাঁদলো না।",
+   "mood": "hush",
+   "gap": 2.4,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Sukhi holding a tiny silent newborn wrapped in an old cloth in the firelit birthing room, everyone frozen around her, faces full of dread; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ঘর একদম চুপ। গিন্নিমার ঠোঁট কাঁপছে। সুখী বাচ্চার মুখ পরিষ্কার করলো, পিঠে আলতো চাপড় দিলো, তারপর মুখ নামিয়ে ফুঁ দিলো তার নাকে মুখে।",
+   "mood": "hush",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s37",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s39",
+     "reuse": "s32",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "একবার। দুবার। তিনবার।",
+   "mood": "hush",
+   "gap": 2.0,
+   "shots": [
+    {
+     "id": "s40",
+     "reuse": "s37",
+     "focus": [
+      0.48,
+      0.45
+     ],
+     "zoom": 1.8,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "তারপর একটা সরু, তীক্ষ্ণ কান্না। ভোরের পাখির মতো।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s37",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    },
+    {
+     "id": "s42",
+     "p": "Sukhi's tired face breaking into a smile as she holds up a crying newborn in the firelit birthing room, Ginnima weeping with joy, Bouma weakly opening her eyes; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI",
+      "GINNIMA",
+      "BOUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "মেয়ে। সুখী বাচ্চাটাকে গিন্নিমার কোলে দিয়ে বললো, লক্ষ্মী এসেছেন, গিন্নিমা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "Sukhi placing the newborn baby girl wrapped in cloth into Ginnima's arms, Ginnima gazing down at her granddaughter with tears, firelight; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI",
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "সবাই জানতো, গিন্নিমা নাতি চেয়েছিলেন। ঝি দুজন একে অপরের মুখ চাওয়াচাওয়ি করলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "two old maids in plain white saris exchanging worried glances in the corner of the firelit birthing room at dawn, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "গিন্নিমা বাচ্চাটাকে বুকে চেপে ধরে বললেন, শাঁখ বাজাও। আমার নাতনি এসেছে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "dawn breaking over the zamindar house after the storm, women on the roof terrace blowing conch shells and ululating, washed pink sky, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.6,
+     "gain": 0.18
+    },
+    {
+     "kind": "ulu",
+     "at": 1.4,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "ভোরের আলো ফুটলো। ঝড় থেমেছে। সুখী নিঃশব্দে পুঁটলি গুছিয়ে উঠলো। সারারাত না খেয়ে, এক ফোঁটা না জিরিয়ে, হাত দুটো কাঁপছে। যেমন এসেছিলো, খিড়কি দিয়েই ফিরবে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "Sukhi quietly tying her cloth bundle and turning towards the low back door at dawn, exhausted, her sari stained, early light through the doorway; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ],
+   "chapter": "সদর দরজা"
+  },
+  {
+   "id": 41,
+   "narration_bn": "পিছন থেকে গিন্নিমার গলা। খিড়কি দিয়ে নয়, সুখী। তুমি সদর দিয়ে যাবে।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "সদর উঠোনে ততক্ষণে ভিড়। চাকর, বামুন, পাড়ার লোক। সবাই দেখলো, গিন্নিমা নিজের হাতে এক বাটি জল এনে সুখীর পায়ের কাছে বসলেন।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s48",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s49",
+     "p": "Ginnima kneeling at the main gate of the zamindar house at dawn and washing Sukhi's bare muddy feet with water from a brass bowl, Sukhi shrinking back in shock, a stunned crowd behind; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GINNIMA",
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "সুখী পিছিয়ে যেতে চাইলো। এ কী করছেন গিন্নিমা? পাপ হবে। গিন্নিমা ওর পা দুটো শক্ত করে ধরে রাখলেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s49",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "তারপর বললেন এমন একটা কথা, যা গিন্নিমা পঁচিশ বছর কাউকে বলেননি।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s51",
+     "reuse": "s49",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "পঁচিশ বছর আগে, এই বাড়িতে, আমার ছেলেকে যে হাত প্রথম ধরেছিলো, সে ছিলো তোমার মা। আমি সেদিনও তাকে খিড়কি দিয়ে বিদায় করেছিলাম। এক বাটি মুড়ি হাতে দিয়ে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "a faded sepia memory: a young proud zamindar's wife in a red-bordered sari with jewellery sitting on a bed holding her newborn son, while a dark-skinned old midwife in a coarse white sari is handed a bowl of puffed rice at a back door, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "তোমার মা সেদিনও কিছু বলেনি। ঠিক তোমার মতো, মাথা নিচু করে চলে গিয়েছিলো।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s52",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "আজ সেই ঋণ শোধ করছি। পুরোটা পারবো না। যতটুকু পারি।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "close-up of Ginnima's face at dawn, tears running down her stern wrinkled cheeks, looking up humbly; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "সুখী কোনও কথা বলতে পারলো না। কুড়ি বছরে এই প্রথম, সে কাঁদলো। সবার সামনে।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "close-up of Sukhi standing at the gate at dawn weeping silently with her hand over her mouth, rain-washed light on her weathered face; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "SUKHI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "তারপর সদর দরজা দিয়ে, মাথা উঁচু করে, সুখী বাড়ি ফিরলো। সেই প্রথম।",
+   "mood": "dawn",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "সাত মাস পরে মেয়েটার অন্নপ্রাশন। ঠাকুরদালানে পিঁড়ি পাতা হলো। আর প্রথম পাতটা পড়লো সুখী দাইয়ের জন্য। গিন্নিমার পাশে। আর গিন্নিমা নাতনির নাম রাখলেন সুখলতা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "a festive rice-feeding ceremony in the courtyard of the zamindar house, Sukhi seated on a low wooden seat with a banana leaf of food before her, Ginnima seated beside her smiling, guests watching, Bouma holding her baby girl nearby; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Bouma in her plain red cotton sari with red sindoor, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "SUKHI",
+      "GINNIMA",
+      "BOUMA"
+     ]
+    }
+   ],
+   "chapter": "অন্নপ্রাশন",
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 0.8,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "গ্রামের কেউ কেউ নাক সিঁটকেছিলো। গিন্নিমা কারও দিকে তাকাননি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "a few village women in saris whispering disapprovingly behind their hands at the edge of a festive courtyard, glancing sideways, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "যে হাত একটা নতুন প্রাণকে প্রথম পৃথিবীতে আনে, সে হাত কারও চেয়ে ছোট হয় না। সেটা বুঝতে একটা বাড়ির লেগেছিলো পঁচিশ বছর, আর একটা ঝড়ের রাত।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s59",
+     "reuse": "s33",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "আপনার বাড়িতে কি এমন কোনও দাইমা, ধাত্রী বা পুরনো আয়ার গল্প আছে, যাঁর হাতে আপনার দাদু ঠাকুমার জন্ম? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s60",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "SUKHI"
+   ],
+   "p": "close-up of Sukhi standing at night in the rain in front of the tall dark carved gate of a zamindar house, her weathered face lit by lightning and a lantern, eyes steady and full of feeling, holding a cloth bundle; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "SUKHI",
+    "GINNIMA"
+   ],
+   "p": "close-up of Sukhi in a firelit birthing room holding a tiny newborn wrapped in an old cloth close to her face, her eyes intense with fear and hope, Ginnima's worried face blurred behind her; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "GINNIMA",
+    "SUKHI"
+   ],
+   "p": "Ginnima kneeling with tears on her face, washing Sukhi's bare feet with water from a large shining brass bowl at the gate of a zamindar house at dawn, Sukhi's shocked face above; Ginnima in her fine white widow's sari with the end over her head, a heavy bunch of iron keys tied to its end and rudraksha beads; Sukhi in her coarse off-white handloom sari with a thin faded red border wrapped over both shoulders, two plain brass bangles, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   15,
+   17,
+   18
+  ],
+  "title": "যে দাইকে চৌকাঠ মাড়াতে দিতেন না, ঝড়ের রাতে তাকেই ডাকলেন গিন্নিমা 😲"
+ },
+ "youtube": {
+  "title": "কুড়ি বছর যে বাড়ির সদর পেরোতে পারেনি… ঝড়ের রাতে সেখানেই ডাক পড়লো 😢 | সেকালের গল্প | গল্পজানলা",
+  "description": "বৈশাখ, ১৯২৮। বীরভূমের এক গ্রাম। সুখী দাই কুড়ি বছরে গ্রামের প্রায় প্রতিটা বাচ্চাকে প্রথম কোলে নিয়েছে, অথচ ছোট জাত বলে একবারও জমিদারবাড়ির সদর দরজা পেরোয়নি। এক কালবৈশাখীর রাতে জমিদারের আঠারো বছরের বউয়ের প্রসবব্যথা ওঠে, বাচ্চা উল্টো, শহরের ডাক্তার আসতে পারেন না। গিন্নিমা নিজে লোক পাঠান সুখীকে ডাকতে। আর ভোরবেলা সবার সামনে তিনি যা করেন, তা দেখে গোটা গ্রাম চুপ। কী করেছিলেন গিন্নিমা?\n\nসেকালের নিয়ম ছিলো: দাই আসবে খিড়কি দিয়ে, যাবে খিড়কি দিয়ে।\n\nএই ভিডিওতে:\n• গ্রামের দাইমা: সেকালের ধাত্রী, বাঁশের চটা আর সর্ষের তেল\n• আঁতুড়ঘর, আগুনের মালসা আর প্রথম কান্না\n• জমিদারবাড়ি, গিন্নিমার চাবির গোছা, ঠাকুরঘর আর ঠাকুরদালান\n• ছোঁয়াছুঁয়ির নিয়ম, খিড়কির দরজা আর সদর দরজা\n• কালবৈশাখী, শাঁখ, উলু আর অন্নপ্রাশন\n\nCHAPTERS\n\nRELATED\n\nআপনার বাড়িতে কি এমন কোনও দাইমা, ধাত্রী বা পুরনো আয়ার গল্প আছে, যাঁর হাতে আপনার দাদু ঠাকুমার জন্ম? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nDai Ma (the village midwife of old Bengal): Birbhum, 1928. Sukhi, a low-caste midwife whom no one will touch by day, is called on a stormy night to the zamindar's house, where the young daughter-in-law is in a difficult labour and the doctor from Suri cannot come. One night changes how the zamindar's proud mother treats her. A Bengali emotional story, sekaler golpo, bangla golpo, zamindar barir golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের গ্রামবাংলার উপর ভিত্তি করে লেখা কাল্পনিক মানুষদের।\n\n#দাইমা #জমিদারবাড়ি #সেকালেরগল্প #বাংলাগল্প #বীরভূম #গল্পজানলা",
+  "tags": [
+   "দাইমা",
+   "সুখী দাই",
+   "দাইয়ের গল্প",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "জমিদারবাড়ির গল্প",
+   "আঁতুড়ঘর",
+   "গিন্নিমা",
+   "বীরভূম",
+   "মন ছুঁয়ে যাওয়া গল্প",
+   "ঝড়ের রাতের গল্প",
+   "dai ma",
+   "village midwife bengal",
+   "zamindar barir golpo",
+   "bangla golpo",
+   "sekaler golpo",
+   "old bengal",
+   "bengali emotional story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার বাড়িতে কি এমন কোনও দাইমা বা ধাত্রীর গল্প আছে, যাঁর হাতে বাড়ির বড়দের জন্ম হয়েছিলো? কমেন্টে লিখে জানান 🙏"
+ }
+}

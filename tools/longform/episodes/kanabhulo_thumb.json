@@ -1,0 +1,68 @@
+{
+ "badge": "১৯৬৫ · হাওড়া",
+ "variants": [
+  {
+   "art": "tools/longform/kanabhulo/t1.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "লণ্ঠন হাতে",
+     "yellow"
+    ],
+    [
+     "কে?",
+     "white"
+    ]
+   ],
+   "title": "কুড়ি মিনিটের পথ… সেই রাতে চারবার ফিরে এলো একই বটতলায় 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/kanabhulo/t2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "চোখ বন্ধ",
+     "yellow"
+    ],
+    [
+     "কর!",
+     "white"
+    ]
+   ],
+   "title": "লণ্ঠন হাতে লোকটা ঘুরছে… তখনই মনে পড়লো দিদার কথা 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/kanabhulo/t3.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "নিজের নামটা",
+     "yellow"
+    ],
+    [
+     "বল!",
+     "white"
+    ]
+   ],
+   "title": "কানাভুলোয় ধরলে কী করতে হয়? দিদার নিয়মেই বাঁচলো ওরা 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  }
+ ]
+}

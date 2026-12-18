@@ -1,0 +1,1257 @@
+{
+ "title": "কানাভুলো",
+ "title_sub": "হাওড়ার গ্রাম · ১৯৬৫",
+ "series": "bhoot",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "MINU": "Minu, a slim fifteen-year-old Bengali village girl with a serious oval face, large dark eyes and a long black plait tied with a red ribbon, wearing a yellow cotton sari with a thin green border, a maroon woollen shawl over her shoulders and red glass bangles",
+  "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
+  "DIDA": "Dida, their grandmother, a small Bengali widow of seventy with a wrinkled, sharp-eyed face and thin white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck"
+ },
+ "img_dir": "tools/longform/kanabhulo",
+ "seed": 17,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "কুড়ি মিনিটের পথ। সারা জীবনে কতবার হেঁটেছে ওরা। কিন্তু সেই রাতে, ধানকাটা মাঠের মাঝখানে, মিনু আর বুলু চারবার ফিরে এলো একই বটগাছের নিচে। চারবার। আর যে লোকটা লণ্ঠন হাতে ওদের আগে আগে হাঁটছিলো, একবারও পিছন ফিরে তাকায়নি, সে কে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "a huge old banyan tree alone in the middle of harvested paddy fields at night, hanging aerial roots down to the ground, thick white fog, pale half moon, eerie silence, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Minu and Bulu standing hand in hand on a narrow field ridge at night, frozen with fear, staring at the dark banyan tree ahead in the fog, moonlight on their faces; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "far ahead across foggy night fields, a tall thin figure seen from behind walking slowly, a swinging lantern in his hand, his back turned, a dirty shawl over his shoulders, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প ষাট বছরেরও বেশি আগের, হাওড়ার এক গ্রামের, এক পৌষের রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of a West Bengal village in the 1960s at winter dusk: thatched mud houses, harvested paddy fields with haystacks, bamboo groves and coconut palms, a lone banyan tree far out in the fields, blue smoke rising, golden mist, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো পঁয়ষট্টি, পৌষ মাস। ধান কাটা শেষ। মাঠে মাঠে খড়ের গাদা। আর পাশের গ্রাম রসুলপুরে এসেছে যাত্রার দল।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a bright winter afternoon in a Bengal village, harvested paddy fields with tall haystacks, village boys running excitedly along a field ridge towards a neighbouring village where a big tent canopy is being raised, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "হাওড়ার গ্রাম · ১৯৬৫"
+  },
+  {
+   "id": 3,
+   "narration_bn": "দশ বছরের বুলু তিনদিন ধরে দিদির পেছনে ঘুরছে। যাত্রা সে দেখবেই। দিদি মিনুর বয়স পনেরো। শেষে মিনুই রাজি হলো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Bulu pleading and tugging at the end of Minu's sari in the courtyard of a mud house, Minu pretending to be stern but smiling, winter sunlight; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "বিকেলে বেরোনোর মুখে দিদা দুজনকে ডেকে বসালেন। বললেন, ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "Dida sitting on a mud veranda in late afternoon, speaking seriously to Minu and Bulu who sit in front of her, one finger raised in warning; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "chars": [
+      "DIDA",
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "chapter": "দিদার নিষেধ"
+  },
+  {
+   "id": 5,
+   "narration_bn": "আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, রাতে তার দিকে তাকাবি না। ওখানে কানাভুলো থাকে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s08",
+     "reuse": "s07",
+     "focus": [
+      0.3,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s09",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "বুলু হেসে ফেললো। কানাভুলো আবার কী? দিদা বললেন, যে পথ ভোলায়। চেনা পথকে অচেনা করে দেয়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Bulu laughing on the mud veranda while Dida looks at him gravely without smiling, Minu glancing between them, late afternoon light; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU",
+      "DIDA",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "রসুলপুরের মাঠে বিরাট আসর। চারদিকে হ্যাজাকের সাদা আলো। হারমোনিয়াম, ঢোল, ক্ল্যারিওনেট। রামায়ণের পালা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "night, a village jatra performance in an open field under a cloth canopy, bright white pressure lamps hanging on bamboo poles, actors in glittering crowns and painted faces on a low stage, musicians with harmonium and drums at the side, a large crowd of villagers sitting on mats, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বুলু চোখ বড় বড় করে দেখলো রাবণের অট্টহাসি, শুনলো বিবেকের গান। তারপর কখন যেন ঘুমিয়ে পড়লো দিদির কোলে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "Bulu wide-eyed with wonder in the jatra crowd at night, Minu beside him smiling, bright pressure lamp light on their faces, an actor playing a demon king laughing on stage in the background; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    },
+    {
+     "id": "s13",
+     "p": "Bulu fast asleep with his head in Minu's lap among the seated jatra crowd at night, Minu watching the stage, lamplight; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "যখন ঘুম ভাঙলো, পালা শেষ। হ্যাজাক নিভে আসছে। আর পাড়ার লোকেরা? সবাই চলে গেছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "an almost empty jatra ground late at night, mats left on the ground, one dying pressure lamp, the stage empty, a few strangers leaving in the fog, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "মিনু এদিক ওদিক খুঁজলো। চেনা মুখ একটাও নেই। রাত তখন একটা পেরিয়ে গেছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Minu standing in the deserted jatra ground at night looking around anxiously, holding sleepy Bulu by the hand, fog creeping in; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "chapter": "মাঠের পথ"
+  },
+  {
+   "id": 11,
+   "narration_bn": "মিনু বুলুর হাত শক্ত করে ধরলো। বললো, ভয় কী? কুড়ি মিনিটের তো পথ। আলের ওপর দিয়ে সোজা গেলেই বাড়ি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Minu gripping Bulu's hand firmly at the edge of the deserted jatra ground at night and pointing bravely out towards the dark foggy fields; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "আকাশে আধখানা চাঁদ। মাঠের ওপর পাতলা কুয়াশা। দূরে শেয়াল ডাকছে। আলের দুপাশে ধানকাটা নাড়া, পায়ে খোঁচা লাগে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Minu and Bulu walking hand in hand along a narrow raised ridge between harvested paddy fields at night, sharp rice stubble on both sides, half moon, thin fog; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "পথের প্রতিটা চিহ্ন মিনুর চেনা। প্রথমে তালপুকুর, তারপর খড়ের গাদা, তারপর মাঝমাঠে সেই বুড়ো বটগাছ। ওটা পেরোলেই গ্রামের আলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "night landscape of Bengal fields in fog seen from a field ridge: a small pond with palm trees, a haystack, and far ahead a huge dark banyan tree, faint village lights beyond, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "বটগাছটা কুয়াশার মধ্যে দাঁড়িয়ে আছে, যেন একটা কালো পাহাড়। ঝুরি নেমেছে মাটি অবধি। দিদার কথা মনে পড়লো। মিনু মাথা নিচু করে পেরিয়ে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Minu walking past the huge banyan tree at night with her head bowed, pulling Bulu along, the aerial roots hanging like curtains beside them, fog; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "ঠিক তখনই, সামনে, অনেকটা দূরে, একটা লণ্ঠনের আলো দুলে উঠলো। কেউ একজন হাঁটছে, ওদের গ্রামের দিকেই।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s20",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "মিনু স্বস্তির শ্বাস ফেললো। নিশ্চয়ই পাড়ার কেউ। ডাকলো, ও কাকা, একটু দাঁড়াও! লোকটা দাঁড়ালো না। লণ্ঠন দুলিয়ে, ধীরে ধীরে, শুধু হাঁটতে থাকলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Minu calling out with one hand raised towards a distant swinging lantern in the foggy fields at night, Bulu beside her, relieved faces; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "ওরা ওই আলো লক্ষ করে হাঁটতে লাগলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "দশ মিনিট গেলো। পনেরো মিনিট। গ্রামের আলো দেখা যায় না। তারপর কুয়াশা সরতেই সামনে একটা কালো পাহাড়। সেই বটগাছ।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Minu and Bulu walking on a field ridge at night peering ahead for village lights, nothing but grey fog around them; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s24",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.0,
+     "move": "push"
+    }
+   ],
+   "chapter": "আবার বটতলা"
+  },
+  {
+   "id": 19,
+   "narration_bn": "মিনু থমকে দাঁড়ালো। এ কী করে হয়? বটগাছ তো পিছনে ফেলে এসেছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "reuse": "s02",
+     "focus": [
+      0.42,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s26",
+     "p": "close-up of Minu looking back over her shoulder at the empty foggy path behind her at night, confused and frightened; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "বুলু বললো, দিদি, আমরা বোধহয় ঘুরে গেছি। মিনু কিছু বললো না। চুলের লাল ফিতেটা খুলে বেঁধে দিলো একটা ঝুরিতে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Minu tying her red hair ribbon around a hanging aerial root of the banyan tree at night, her plait now loose, Bulu watching nervously, fog and moonlight; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "এবার আর ভুল হবে না। চাঁদটা পিঠে রেখে সোজা হাঁটলেই বাড়ি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.15,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "সামনে আবার সেই লণ্ঠন। দুলছে। যেন ওদের জন্যই অপেক্ষা করছিলো।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "আধঘণ্টা পরে ওরা আবার দাঁড়িয়ে আছে বটগাছের নিচে। ঝুরিতে বাঁধা লাল ফিতেটা হাওয়ায় দুলছে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "close-up of a red hair ribbon tied around a hanging banyan aerial root, fluttering in the night breeze, fog and moonlight behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "তৃতীয়বার মিনু লণ্ঠনের দিকে তাকালোই না। মাঠের ওপর দিয়ে দৌড়োলো। আল ভেঙে, নাড়া মাড়িয়ে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Minu and Bulu running across harvested paddy fields at night, trampling the stubble, Minu's loose hair flying, terrified faces, fog swirling; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "কুয়াশা ফুঁড়ে সামনে উঠে এলো সেই কালো পাহাড়। লাল ফিতে। তিনবার।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s30",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "বুলু এবার কেঁদে ফেললো। পা দুটো আর চলছে না। শীতে, ভয়ে, দাঁতে দাঁতে ঠকঠক।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Bulu crying and shivering, sitting on a field ridge at night hugging his knees, his green muffler loose, Minu kneeling beside him holding his shoulders, the banyan dark behind; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    }
+   ],
+   "chapter": "দিদার গল্প"
+  },
+  {
+   "id": 27,
+   "narration_bn": "মিনুর মনে পড়লো দিদার বলা একটা গল্প। দিদার ছোটবেলার, তাঁর নিজের কাকার গল্প।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s33",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "হাট থেকে ফিরতে রাত হয়েছিলো কাকার। সারারাত তিনি নাকি মাঠে ঘুরেছিলেন। ভোরে লোকে তাঁকে পেয়েছিলো বিলের জলে, গলা অবধি ডুবে দাঁড়িয়ে। চোখ খোলা, কিন্তু কাউকে চিনতে পারছেন না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "an old memory in sepia dawn light: villagers on the bank of a misty marsh pointing in horror at a middle-aged Bengali man in a white dhoti standing neck-deep in still water among reeds, his eyes open and blank, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "জ্ঞান ফিরলে তিনি বলেছিলেন, আগে আগে একটা লোক লণ্ঠন হাতে হাঁটছিলো। আমি শুধু তার পিছু নিয়েছিলাম।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s35",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "মিনুর গা হিম হয়ে গেলো। সামনে লণ্ঠনটা আবার দুলছে। আর এবার সেটা যাচ্ছে গ্রামের দিকে নয়। বিলের দিকে।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "a lone lantern light moving away across foggy fields at night towards a wide dark marsh with reeds and still black water glinting under the moon, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "দিদা বলেছিলেন, কানাভুলোয় ধরলে কী করতে হয়। কী যেন? কী যেন? মিনুর কিছুতেই মনে পড়ছে না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "close-up of Minu's frightened face at night, biting her lip, eyes shut tight trying to remember, moonlight and fog, loose hair; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "আর তখনই, পিছন থেকে, খুব কাছে, শুকনো নাড়ার ওপর কারও পায়ের শব্দ।",
+   "mood": "mystery",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "low close view of dry rice stubble at night in moonlight, the stalks bending under a long, thin, bare grey footprint pressed just behind two pairs of small sandals, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "ওরা দৌড়োলো। কোনদিকে, জানে না। যখন থামলো, সামনে বটগাছ। চতুর্থবার।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s40",
+     "reuse": "s31",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    },
+    {
+     "id": "s41",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "punch"
+    }
+   ],
+   "chapter": "চতুর্থবার"
+  },
+  {
+   "id": 34,
+   "narration_bn": "আর এবার, ঝুরিগুলোর মাঝখানে, লণ্ঠন হাতে দাঁড়িয়ে আছে সেই লোকটা। ওদের দিকে পিঠ ফিরিয়ে।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "among the hanging aerial roots of the banyan tree at night, a tall gaunt figure in a dirty grey shawl standing with his back turned, holding up a lantern, fog all around, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "লম্বা, রোগা। গায়ে একটা ময়লা চাদর। লণ্ঠনের কাচটা কালো, ভেতরে কোনও শিখা নেই। তবু আলো জ্বলছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "close-up of an old lantern with blackened glass held in a long bony grey hand, no flame inside yet a cold pale glow coming from it, fog, night, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "লোকটা খুব আস্তে আস্তে ঘুরতে শুরু করলো।",
+   "mood": "reveal",
+   "gap": 2.4,
+   "shots": [
+    {
+     "id": "s44",
+     "reuse": "s42",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    },
+    {
+     "id": "s45",
+     "p": "close view from behind of a gaunt figure's shoulder in a dirty grey shawl slowly turning under the banyan roots at night, the edge of a hollow grey cheek just visible in the cold lantern glow, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "আর ঠিক তখনই মিনুর মনে পড়লো দিদার কথা। ভুলোয় ধরলে যেখানে আছিস, সেখানেই বসে পড়বি। চোখ বন্ধ করবি। আর জোরে জোরে বলবি নিজের নাম, বাবার নাম, গ্রামের নাম।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s07",
+     "focus": [
+      0.3,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "ভুলো চোখ ভোলায়। নাম ভোলাতে পারে না।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s38",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "মিনু বুলুকে টেনে বসিয়ে দিলো মাটিতে। দুজনে চোখ বন্ধ করলো। মিনু চেঁচিয়ে উঠলো, আমার নাম মিনু। বাবার নাম হরিপদ ঘোষ। আমাদের গ্রাম কেশবপুর।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "Minu and Bulu sitting on the ground under the banyan tree at night with their eyes squeezed shut, Minu hugging Bulu tightly and shouting, a cold pale lantern glow falling on them from one side; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "বুলুও কাঁপা গলায় বললো, আমার নাম বুলু। বাবার নাম হরিপদ ঘোষ। গ্রাম কেশবপুর।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s49",
+     "reuse": "s48",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "চোখের পাতার ওপারে আলোটা যেন খুব কাছে এগিয়ে এলো। একটা ঠান্ডা নিঃশ্বাস লাগলো গালে। ওরা থামলো না। বারবার। নাম, বাবার নাম, গ্রামের নাম।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "Minu and Bulu sitting with eyes shut under the banyan at night while the gaunt figure in a dirty grey shawl bends low over them holding the flameless glowing lantern close to their faces, his face hidden in shadow; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "তারপর একসময় আলোটা সরে গেলো। নিঃশ্বাসটাও।",
+   "mood": "hush",
+   "gap": 2.0,
+   "shots": [
+    {
+     "id": "s51",
+     "reuse": "s48",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "অনেকক্ষণ পরে মিনু চোখ খুললো। বটতলা অন্ধকার। লোকটা নেই। লণ্ঠন নেই।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "the dark empty space under the banyan tree at night, only hanging roots and fog, nobody there, faint moonlight, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "উল্টো পথ"
+  },
+  {
+   "id": 44,
+   "narration_bn": "দিদার কথার শেষটুকুও এবার মনে পড়লো। তারপর হাঁটবি সেই দিকে, যেদিকে মন যেতে চায় না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s38",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "মিনুর মন বলছিলো ডানদিকে। মিনু বুলুর হাত ধরে হাঁটলো বাঁদিকে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s54",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "পাঁচ মিনিটও লাগলো না। কুয়াশার ভেতর ফুটে উঠলো একটা আলো। লণ্ঠন নয়, কুপির আলো। আর তার পিছনে দিদার মুখ।",
+   "mood": "dawn",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "at the edge of the village in fog before dawn, Dida standing holding up a small kerosene oil lamp, a conch shell in her other hand, her worried face lit warmly, thatched houses behind her; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "বাবা লোকজন নিয়ে সারারাত খুঁজেছেন রসুলপুরের পথে। আর দিদা দাঁড়িয়ে ছিলেন গ্রামের মুখে, শাঁখ হাতে। কিছু জিজ্ঞেস করলেন না। শুধু দুজনকে বুকে জড়িয়ে ধরলেন।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "Dida hugging Minu and Bulu tightly to her chest at the edge of the village before dawn, her eyes closed, the oil lamp on the ground, fog; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.5,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "পরদিন সকালে বাবা আর পাড়ার লোকেরা গেলো বটতলায়। সঙ্গে মিনু আর বুলু।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "bright winter morning, a group of village men in dhotis and shawls walking across harvested fields towards the big banyan tree, Minu and Bulu walking with them; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ভোরের আলোয়"
+  },
+  {
+   "id": 49,
+   "narration_bn": "দিনের আলোয় বটগাছটা নিরীহ। পাখি ডাকছে। কিন্তু গাছটাকে ঘিরে, নাড়া মাড়িয়ে, তৈরি হয়েছে গোল গোল দাগ। পায়ে চলার দাগ।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "high view in morning light of the banyan tree in harvested paddy fields, with four clear concentric circular paths trampled into the rice stubble around it, like rings, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "একটা, দুটো, তিনটে, চারটে। চারটে গোল দাগ। ওরা সারারাত ঘুরেছে এই গাছটাকে ঘিরেই। গ্রাম থেকে মাত্র কয়েকশো হাত দূরে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s59",
+     "reuse": "s58",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s60",
+     "p": "Minu and Bulu standing in the harvested field in morning light staring down in shock at a trampled circular path in the stubble around the banyan tree; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "ঝুরিতে তখনও বাঁধা লাল ফিতেটা। আর তার ঠিক ওপরে, একটা ডালে ঝুলছে একটা পুরনো, মরচে ধরা লণ্ঠন। কাচ ভাঙা। ভেতরে না আছে তেল, না সলতে।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s61",
+     "p": "in morning light, an old rusted lantern with cracked blackened glass hanging from a low banyan branch, just above a red ribbon tied around an aerial root, dust and cobwebs inside the lantern, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "গ্রামের বুড়োরা বললো, ওটা ওখানে ঝুলছে তাদের ছোটবেলা থেকে। বহু বছর আগে এক হাটুরে লণ্ঠন হাতে রাতে ফিরতে গিয়ে বিলে ডুবেছিলো। তারপর থেকে ওটা কেউ ছোঁয় না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "three old village men with white stubble and shawls standing under the banyan tree in morning light, looking up uneasily at something hanging in the branches, one shaking his head, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "মিনু আর কোনওদিন রাতে ওই মাঠ পেরোয়নি। কিন্তু আজও, কেউ পথ হারালে, সে বলে, বসে পড়, চোখ বন্ধ কর, আর নিজের নামটা বল।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s56",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "চোখ ভুল দেখতে পারে। পথ ভুল হতে পারে। কিন্তু নিজের নাম, নিজের মানুষ আর নিজের গ্রাম মনে থাকলে, ফেরার পথ ঠিক খুঁজে পাওয়া যায়।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s64",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "আপনি বা আপনার বাড়ির কেউ কি কখনও চেনা পথে এভাবে পথ হারিয়েছেন? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s65",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [],
+   "p": "a tall gaunt ghostly figure in a dirty grey shawl standing among the hanging aerial roots of a huge banyan tree at night, half turned towards the viewer, a hollow-cheeked grey face with empty glowing eyes, holding up an old lantern with blackened glass that glows cold and pale with no flame, thick fog, frightening but not gory; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "MINU",
+    "BULU"
+   ],
+   "p": "extreme close-up of Minu's terrified face with her eyes squeezed shut, hugging Bulu, a long bony grey hand holding a flameless glowing lantern reaching in from behind her shoulder, cold pale light on her face, night fog; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, her long black plait tied with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "DIDA"
+   ],
+   "p": "extreme close-up of Dida's stern, wise old face lit by a small kerosene oil lamp she holds up, eyes fixed on the viewer in warning, fog and the dark shape of a banyan tree far behind; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   18,
+   20,
+   23
+  ],
+  "title": "চুলের ফিতে বেঁধে এলো বটের ঝুরিতে… আধঘণ্টা পরে আবার সেই ফিতে! 😨"
+ },
+ "youtube": {
+  "title": "কুড়ি মিনিটের পথ… সেই রাতে চারবার ফিরে এলো একই বটতলায় 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo",
+  "description": "পৌষের রাত, ১৯৬৫। হাওড়ার এক গ্রাম। পাশের গ্রামে যাত্রা দেখে ফেরার পথে পনেরো বছরের মিনু আর তার ভাই বুলু পাড়ার লোকদের হারিয়ে ফেলে। কুড়ি মিনিটের চেনা পথ, অথচ সেই রাতে ওরা চারবার ফিরে আসে মাঠের মাঝখানের একই বটগাছের নিচে। আর আগে আগে লণ্ঠন হাতে হেঁটে চলে একটা লোক, যে একবারও পিছন ফেরে না। সে কে?\n\nদিদা বলতেন, কানাভুলো চোখ ভোলায়, নাম ভোলাতে পারে না।\n\nএই ভিডিওতে:\n• কানাভুলো: গ্রামবাংলার পথ ভোলানো ভূতের লোকবিশ্বাস\n• ষাটের দশকের গ্রামের যাত্রা: হ্যাজাকের আলো, রামায়ণের পালা, বিবেকের গান\n• ধানকাটা মাঠ, আলপথ, খড়ের গাদা আর কুয়াশা\n• মাঝমাঠের বুড়ো বটগাছ, লাল ফিতে আর আগুনহীন লণ্ঠন\n• দিদার শেখানো নিয়ম আর শাঁখ হাতে অপেক্ষা\n\nCHAPTERS\n\nRELATED\n\nআপনি বা আপনার বাড়ির কেউ কি কখনও চেনা পথে এভাবে পথ হারিয়েছেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nKanabhulo (kana bhulo, the spirit that makes you lose your way in Bengal folklore): on a winter night in 1965, a girl and her little brother walk home across the paddy fields from a village jatra. The path takes twenty minutes, but four times it brings them back to the same banyan tree, while a man with a lantern walks ahead and never turns around. A Bengali horror story, bhuter golpo, gram banglar bhuter golpo, didar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি গ্রামবাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#কানাভুলো #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #লোককথা #গল্পজানলা",
+  "tags": [
+   "কানাভুলো",
+   "কানাভুলোর গল্প",
+   "চারবার একই বটতলা",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "যাত্রা দেখে ফেরার পথে",
+   "বটগাছের ভূত",
+   "দিদার গল্প",
+   "বাংলা ভূতের গল্প",
+   "পথ ভোলানো ভূত",
+   "kanabhulo",
+   "kana bhulo",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "gram banglar bhuter golpo",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনি বা আপনার বাড়ির কেউ কি কখনও চেনা পথে এভাবে পথ হারিয়েছেন? দাদু-দিদার মুখে শোনা কোনও কানাভুলোর গল্প থাকলে কমেন্টে লিখে জানান 👇"
+ }
+}

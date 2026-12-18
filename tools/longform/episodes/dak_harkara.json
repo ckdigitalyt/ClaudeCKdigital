@@ -1,0 +1,1322 @@
+{
+ "title": "ডাকের থলি",
+ "title_sub": "বাঁকুড়ার শালবন · ১৯১২",
+ "series": "sekal",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "JAGU": "Jagu, a lean, wiry Bengali mail-runner of about forty with a weathered dark face, a grey-streaked moustache and close-cropped black hair, wearing a faded khaki cotton tunic, a white dhoti tucked up above the knees, a red cotton turban and a brass badge on a brown leather cross-belt, barefoot, with a canvas mail bag and a short spear hung with small brass bells",
+  "KUSUM": "Kusum, a young Bengali village widow of twenty-one with a thin gentle face, large sad dark eyes and black hair tied in a plain knot, wearing a plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi, no sindoor",
+  "PANDIT": "Pandit, the village schoolmaster who also keeps the little branch post office, a thin Bengali man of sixty with a shaved head with a small tuft at the back, white stubble and round steel-rimmed spectacles, wearing a white dhoti and a white cotton chador over his bare shoulders"
+ },
+ "img_dir": "tools/longform/dak_harkara",
+ "seed": 13,
+ "tail": 6.0,
+ "score_gain": 0.4,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "সাতশো দিন ধরে রোজ ভোরে গাঁয়ের মুখে দাঁড়িয়ে থাকতো কুসুম। একটাই প্রশ্ন, আমার চিঠি এলো? আর রোজ জগু রানার মাথা নেড়েছে। সাতশো এক দিনের মাথায় চিঠি এলো। কিন্তু সেই রাতেই, ফুলে ওঠা নদীর জলে, ভিজে গেলো চিঠিটা। ভেজা খাম হাতে জগু এখন কুসুমের সামনে। ওই চিঠিতে কি আর একটা কথাও বেঁচে আছে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "dawn mist at the edge of a Bengal village, Kusum standing alone under a tall palm tree beside a red earth road, looking far down the road and waiting, pale pink sky; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "night, Jagu waist-deep in a roaring flooded brown river, holding the canvas mail bag high above his head with both hands, rain falling, dark sal forest on the far bank, lightning in the clouds; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "close-up of a soaked, mud-stained paper envelope in a man's rough wet hands at dawn, the ink of the address dissolved into blue streaks, water dripping, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প একশো বছরেরও বেশি আগের, বাঁকুড়ার শালবনের, এক বর্ষার রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of the Bankura countryside in 1912 during the monsoon: red laterite earth, endless sal forest, a narrow red mud road, small thatched mud villages, heavy grey monsoon clouds at dusk, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো বারো, শ্রাবণ মাস। তখন গ্রামে গ্রামে রেল নেই, পাকা রাস্তা নেই। চিঠি যায় মানুষের পিঠে চড়ে, রাতের অন্ধকারে, দৌড়ে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a rainy monsoon afternoon in a Bengal village: a muddy cart track between flooded green paddy fields, a bullock cart stuck in mud, thatched huts and palm trees, grey sky, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "বাঁকুড়া · ১৯১২"
+  },
+  {
+   "id": 3,
+   "narration_bn": "সেই মানুষদের বলে ডাক হরকরা, বা রানার। জগু তেমনই একজন রানার। পনেরো বছর ধরে এই পথে দৌড়োচ্ছে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Jagu standing proudly at the edge of a sal forest at dusk, the canvas mail bag slung on his back, holding his short spear hung with small brass bells, a lantern at his feet; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "সন্ধে নামলে বড় ডাকঘরের পোস্টমাস্টারবাবু থলির মুখ বেঁধে গালার সিলমোহর দেন। থলিতে সেদিন প্রায় একশোটা চিঠি। মানি অর্ডারের টাকা, মামলার সমন, বিয়ের খবর। জগুর কাঁধে ওঠে থলি। হাতে বর্শা, আর বর্শার মাথায় বাঁধা পিতলের ঘুঙুর।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "inside a small mofussil post office at dusk lit by a kerosene lamp, an elderly Bengali postmaster in a white dhoti and a black buttoned coat pressing a red lac seal onto the tied mouth of a canvas mail bag, wooden pigeonholes behind him, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s08",
+     "p": "Jagu lifting the sealed canvas mail bag onto his shoulder at the door of the lamp-lit post office, spear with brass bells in his other hand, evening outside; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ],
+   "chapter": "ডাকের থলি"
+  },
+  {
+   "id": 5,
+   "narration_bn": "ঝুম ঝুম ঝুম। এই শব্দেই রানারকে চেনে লোকে। এই শব্দে সরে যায় সাপ, শেয়াল, আর জঙ্গলের আরও বড় কিছু।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "close-up of small brass bells tied with red thread to the iron head of a spear, glinting in warm lantern light against a dark forest, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s10",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.2,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "পোস্টমাস্টারবাবু বলে দেন একটাই নিয়ম। প্রাণ যায় যাক, ডাকের থলি যেন না যায়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "reuse": "s07",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "সেদিন থলি তুলে দেওয়ার আগে তিনি একটা খাম দেখিয়ে বললেন, জগু, অবশেষে এসেছে। শিমুলপুরের কুসুমের চিঠি। রেঙ্গুন থেকে।",
+   "mood": "reveal",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "the elderly postmaster in a white dhoti and black coat holding up a single envelope with Indian King George V postage stamps towards Jagu in the lamp-lit post office, Jagu staring at it amazed; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    },
+    {
+     "id": "s13",
+     "reuse": "s12",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "জগুর বুকের ভেতর কী যেন নড়ে উঠলো। খামটা থলিতে রাখা হলো সবার ওপরে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s14",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "জগু কপালে হাত ঠেকালো। তারপর ঘুঙুর বাজিয়ে নেমে পড়লো অন্ধকারে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Jagu running out of a small town into the dark at nightfall, a lit lantern swinging in one hand and the bell spear in the other, the mail bag on his back, last red light behind the trees; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ],
+     "fade": true
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.8,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "কুসুমকে জগু চেনে দু বছর ধরে। উনিশ বছরে বিধবা। সাদা থান, খালি হাত, খালি সিঁথি।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Kusum sitting quietly on the mud veranda of a small thatched house, hands empty in her lap, looking out at the rain, soft grey light; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ],
+   "chapter": "সাতশো দিন"
+  },
+  {
+   "id": 11,
+   "narration_bn": "ওর একটাই আপনজন, ছোট ভাই নিতাই। দু বছর আগে কাজের খোঁজে চলে গেছে রেঙ্গুনে। রেঙ্গুন মানে সমুদ্রের ওপারে, জাহাজে কয়েক দিনের পথ। বলে গিয়েছিলো, পৌঁছেই চিঠি দেবে।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "a memory in soft golden light: a thin Bengali boy of seventeen in a white vest and dhoti with a cloth bundle waving goodbye from a bullock cart on a village road, Kusum standing by the road with her hand raised; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "pan_left",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "চিঠি আসেনি। একটাও না।",
+   "mood": "hush",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s16",
+     "focus": [
+      0.55,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "তারপর থেকে রোজ ভোরে কুসুম দাঁড়িয়ে থাকে গাঁয়ের মুখে, তালগাছটার নিচে। শীত, গ্রীষ্ম, বর্ষা। ঘুঙুরের শব্দ শুনলেই এগিয়ে আসে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    },
+    {
+     "id": "s20",
+     "p": "early morning, Kusum stepping eagerly forward under the palm tree as Jagu jogs up the red road towards her with the mail bag and bell spear; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "KUSUM",
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "আমার চিঠি এলো, জগুদা? জগু মাথা নাড়ে। কুসুম হাসে। বলে, কাল আসবে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s21",
+     "reuse": "s20",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s22",
+     "reuse": "s20",
+     "focus": [
+      0.65,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "গাঁয়ের লোকে বলে, ছেলেটা আর বেঁচে নেই। জগুও মনে মনে তাই ভাবতো। কিন্তু আজ তার থলিতে সেই চিঠি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Jagu pausing on a forest path in the evening, one hand pressed on the canvas mail bag on his chest, thoughtful, lantern light on his face; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "শ্রাবণের রাত। আকাশ কালো মেঘে ঢাকা। শালবনের ভেতর দিয়ে সরু লাল মাটির পথ। জগু দৌড়োচ্ছে, ছন্দে ছন্দে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "deep night in a dense sal forest, a narrow red mud path winding between tall dark trunks, black clouds above the canopy, a tiny distant lantern glow, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "শালবনের রাত"
+  },
+  {
+   "id": 17,
+   "narration_bn": "এক হাতে লণ্ঠন, অন্য হাতে বর্শা। ঝুম ঝুম ঝুম। পায়ের নিচে ভেজা পাতা, মাথার ওপর টুপটাপ জল।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Jagu running through the dark sal forest at night, lantern in one hand and bell spear in the other, rain dripping from the leaves, wet leaves underfoot; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.6,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "মাঝরাতের কাছাকাছি হঠাৎ ঝিঁঝিঁর ডাক থেমে গেলো। জগুও থামলো।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "Jagu stopped dead on the forest path at midnight, lantern raised, eyes wide, listening, the forest black around him; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "সামনের পথে, লণ্ঠনের আলোর ঠিক শেষ কিনারায়, দুটো সবুজ চোখ। তারপর একটা লম্বা, হলুদ শরীর। চিতাবাঘ।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "at the very edge of lantern light on a dark forest path, two glowing green eyes low in the undergrowth, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s28",
+     "p": "a leopard stepping out onto the red forest path at night, crouched, spotted yellow body lit by lantern light, staring, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "জগু দৌড়োলো না।",
+   "mood": "hush",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s26",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.7,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "পুরনো রানারদের কাছে শেখা নিয়ম। বাঘের সামনে পিঠ দেখাবি না। সোজা দাঁড়াবি। আর ঘুঙুর থামাবি না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s30",
+     "reuse": "s09",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "জগু বর্শাটা মাথার ওপর তুলে ঝাঁকাতে লাগলো। গলা ফাটিয়ে হাঁক দিলো। বুকের ভেতর যেন হাতুড়ি পড়ছে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Jagu standing tall on the forest path at night, holding the bell spear high above his head and shaking it, shouting, lantern on the ground lighting him from below, the leopard a dark shape ahead; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    },
+    {
+     "id": "s32",
+     "reuse": "s28",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.3,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "কতক্ষণ কেটেছিলো, জগু জানে না। তারপর চোখ দুটো সরে গেলো ঝোপের ভেতর। শুকনো পাতায় খসখস শব্দ। তারপর সব চুপ।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "an empty forest path at night lit by a lantern on the ground, ferns and bushes still swaying where something has just gone, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "জগু আবার দৌড়োলো। থলিটা পিঠে চেপে ধরে। একবারও পিছন ফিরে তাকালো না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s25",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.25,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "জঙ্গল শেষ হতেই কানে এলো একটা গর্জন। বাঘের নয়। জলের। সামনে শিলাবতী।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "Jagu coming out of the forest at night and stopping on a high muddy bank, lantern raised, staring at a wide roaring flooded river below; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ],
+   "chapter": "ফুঁসছে নদী"
+  },
+  {
+   "id": 26,
+   "narration_bn": "গরমকালে এ নদী হেঁটে পার হওয়া যায়। কিন্তু তিনদিনের বৃষ্টিতে আজ সে ফুঁসছে। ঘোলা লাল জল, স্রোতে ভেসে যাচ্ছে গাছের ডাল। পার হওয়ার পাথরগুলো সব জলের তলায়।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "a monsoon river in full flood at night, fast muddy red-brown water with whirlpools, broken branches and uprooted bushes rushing past, rain, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "খেয়া নৌকো বাঁধা আছে ওপারে। মাঝি ঘুমোচ্ছে। এপারে কেউ নেই।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "far across a flooded river at night, a small wooden ferry boat tied to a bamboo post below a dark boatman's hut, no light anywhere, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "জগু ভাবলো, ভোর অবধি অপেক্ষা করবে? কিন্তু ভোরে তালগাছের নিচে দাঁড়িয়ে থাকবে কুসুম। আজ সে চিঠি নিয়ে খালি হাতে ফিরবে?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s35",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s39",
+     "reuse": "s01",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "জগু ধুতি কোমরে শক্ত করে বাঁধলো। বর্শাটা বাঁধলো পিঠে। তারপর থলিটা দুহাতে মাথার ওপর তুলে নেমে পড়লো জলে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "Jagu stepping down into the flooded river at night, the spear tied on his back, lifting the canvas mail bag above his head with both hands, the lantern left burning on the bank behind him; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "কোমর জল। তারপর বুক জল। স্রোত টানছে পা। মাঝনদীতে হঠাৎ পায়ের নিচ থেকে মাটি সরে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s42",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "জগু তলিয়ে গেলো। থলিসুদ্ধ।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "the surface of a black flooded river at night, swirling water, only a man's hand still gripping the rope of a canvas mail bag above the water, rain, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "জলের নিচে কতক্ষণ ছিলো, জানে না। শুধু জানে, থলির দড়িটা সে ছাড়েনি। স্রোতে ভেসে, অনেক দূরে গিয়ে, একটা শিমুল গাছের শেকড় আঁকড়ে উঠলো ওপারে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "Jagu dragging himself out of the flooded river at night, clinging to the thick exposed roots of a big silk-cotton tree on the bank, the soaked mail bag clutched against him; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "থলি থেকে জল ঝরছে। সিলমোহর অবশ্য অটুট। জগুর ইচ্ছে করছিলো খুলে দেখতে। কিন্তু সিলমোহর ভাঙার অধিকার রানারের নেই।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "Jagu sitting exhausted on the riverbank in the grey light before dawn, the dripping canvas mail bag on his knees, staring at the red lac seal still intact on its tied mouth; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    },
+    {
+     "id": "s46",
+     "reuse": "s45",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ],
+   "chapter": "ভেজা চিঠি"
+  },
+  {
+   "id": 34,
+   "narration_bn": "শেষ দু ক্রোশ সে দৌড়োলো ভেজা থলি বুকে চেপে। যেন শীতে কাঁপা কোনও শিশুকে কোলে নিয়ে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "grey dawn, Jagu running along a raised mud embankment between flooded paddy fields, hugging the wet mail bag to his chest like a child, mist over the fields; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "শিমুলপুরের ডাকঘর আসলে পাঠশালার একটা ঘর। পোস্টমাস্টারও পাঠশালার পণ্ডিতমশাই। তিনি থলি খুললেন। ভেতরে সব ভিজে, কাদামাখা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "early morning on the veranda of a village pathshala with a thatched roof, Pandit cutting open the soaked canvas mail bag while Jagu, dripping wet, watches anxiously, wet letters spilling out; Pandit in his white dhoti, white cotton chador over bare shoulders and round steel-rimmed spectacles; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "PANDIT",
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "খামগুলো একটা একটা করে বিছিয়ে দেওয়া হলো বারান্দায়, রোদের অপেক্ষায়। যেন বৃষ্টিতে ভেজা পাখির ছানা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "many soaked paper envelopes and postcards laid out in neat rows to dry on a swept mud veranda floor in pale morning light, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "তারপর পণ্ডিতমশাই তুলে নিলেন রেঙ্গুনের খামটা। ঠিকানার কালি গলে নীল জলের দাগ। একটা অক্ষরও পড়া যায় না। এ চিঠি কার, কেউ আর বলতে পারবে না। শুধু জগু জানে।",
+   "mood": "reveal",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s48",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s51",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "জগু মেঝেতে বসে পড়লো। সাতশো দিনের অপেক্ষা। আর সে নিজে, নিজের হাতে, চিঠিটা নদীতে ডুবিয়েছে।",
+   "mood": "hush",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "Jagu sitting on the mud floor of the pathshala veranda, head in his hands, still wet, his red turban beside him, morning light; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "বাইরে তখন আলো ফুটছে। আর গাঁয়ের মুখে, তালগাছের নিচে, এসে দাঁড়িয়েছে একটা সাদা থান।",
+   "mood": "dawn",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.0,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "জগু ভেজা খামটা হাতে নিয়ে বেরোলো। এই প্রথম তার ঘুঙুর বাজলো না।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "Jagu walking slowly along the red village road at sunrise with no spear and no bag, holding one wet envelope in both hands, head bowed, a palm tree ahead; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "তালগাছের নিচে"
+  },
+  {
+   "id": 41,
+   "narration_bn": "কুসুম ওর মুখ দেখেই বুঝলো, কিছু একটা হয়েছে। জগু কোনও কথা বললো না। শুধু খামটা বাড়িয়ে দিলো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "under the palm tree at sunrise, Jagu silently holding out the wet stained envelope to Kusum, who looks at his face with fear; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU",
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "কুসুম খামটা বুকে চেপে ধরলো। ও পড়তে জানে না। জগুও না। দুজনে গেলো পণ্ডিতমশাইয়ের কাছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s55",
+     "focus": [
+      0.62,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "পণ্ডিতমশাই খুব সাবধানে খামটা ছিঁড়লেন। ভেতরে একটা ভাঁজ করা কাগজ। ভিজে, নরম, ছিঁড়ে যাওয়ার মতো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "on the pathshala veranda, Pandit carefully opening a soaked envelope with his fingertips, Kusum and Jagu bending close beside him, holding their breath, morning light; Pandit in his white dhoti, white cotton chador over bare shoulders and round steel-rimmed spectacles; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "PANDIT",
+      "KUSUM",
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "কাগজটা খুললেন। তারপর চশমাটা ঠিক করে অনেকক্ষণ তাকিয়ে রইলেন।",
+   "mood": "hush",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s58",
+     "reuse": "s57",
+     "focus": [
+      0.45,
+      0.33
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "ঠিকানাটা লিখে দিয়েছিলো রেঙ্গুনের বাজারে পয়সা নিয়ে চিঠি লিখে দেয়, এমন কেউ। কালি দিয়ে। সেটা ধুয়ে গেছে। কিন্তু ভেতরের চিঠি নিতাই লিখেছিলো নিজের হাতে, পেনসিলে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "close-up of a damp, softened sheet of folded paper covered in faint, clumsy grey pencil scribbles that are still clear, beside a wet envelope whose ink has run into blue streaks, unreadable, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "পেনসিলের অক্ষর"
+  },
+  {
+   "id": 46,
+   "narration_bn": "আর পেনসিলের দাগ জলে ধোয় না।",
+   "mood": "reveal",
+   "gap": 2.0,
+   "shots": [
+    {
+     "id": "s60",
+     "reuse": "s59",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "পণ্ডিতমশাই পড়লেন। কাঁচা হাতের, বাঁকাচোরা অক্ষর। দিদি, আমি বেঁচে আছি। অসুখে পড়েছিলাম, তাই লিখিনি। অঘ্রানে বাড়ি ফিরছি। তুই আর গাঁয়ের মুখে দাঁড়িয়ে থাকিস না।",
+   "mood": "farewell",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s57",
+     "focus": [
+      0.6,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "কুসুম কাঁদলো না। হাসলোও না। শুধু নিচু হয়ে জগুর কাদামাখা পা দুটো ছুঁয়ে প্রণাম করলো।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "Kusum bending down to touch Jagu's muddy bare feet in respect on the pathshala veranda, Jagu stepping back in surprise, morning sun; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "KUSUM",
+      "JAGU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "জগু পিছিয়ে গেলো। বললো, আমি তো চিঠিটা প্রায় হারিয়ে ফেলেছিলাম। কুসুম বললো, হারাওনি তো, জগুদা।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s62",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s64",
+     "reuse": "s55",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "অঘ্রানের এক ভোরে জগু শিমুলপুরে পৌঁছে দেখলো, তালগাছের নিচে কেউ নেই। ঘুঙুর বাজিয়ে সে অনেকক্ষণ দাঁড়িয়ে রইলো। কেউ এগিয়ে এলো না।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s65",
+     "p": "a clear late-autumn dawn, golden harvested paddy fields with haystacks, the tall palm tree at the village edge with nobody under it, red road empty, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "অঘ্রান"
+  },
+  {
+   "id": 51,
+   "narration_bn": "পরে শুনলো, আগের দিন ফিরেছে নিতাই। রোগা, কালো, কিন্তু বেঁচে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s66",
+     "p": "Kusum laughing with joy on the veranda of her thatched house, holding the hands of a thin, sunburnt young Bengali man of nineteen in a white vest and dhoti who has just come home with a tin trunk; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "সেদিন কুসুমের দাওয়ায় জগুর জন্য পাতা হলো একটা পিঁড়ি। কলাপাতায় নতুন চালের গরম ভাত। নিতাই হাতজোড় করে বললো, দিদি বলেছে, তুমি না থাকলে আমার চিঠি কোনওদিন পৌঁছোতো না।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s67",
+     "p": "Jagu sitting on a low wooden seat on Kusum's mud veranda eating steaming new rice from a banana leaf, Kusum serving him from a brass pot, smiling, soft morning sun; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JAGU",
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s68",
+     "reuse": "s67",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "ডাকের থলিতে কত মানুষের কত কথা যায়। কিছু কথা জলে ধুয়ে যায়। আর কিছু কথা, কোনও নদীই ধুতে পারে না।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s69",
+     "reuse": "s59",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    },
+    {
+     "id": "s70",
+     "reuse": "s06",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "আপনাদের বাড়িতে কি আজও কোনও পুরনো চিঠি যত্ন করে রাখা আছে? কার লেখা, কাকে লেখা, কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s71",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "KUSUM"
+   ],
+   "p": "extreme close-up of Kusum's face at dawn under a palm tree, eyes full of tears and hope, looking straight at the viewer, warm pink light on her face, mist behind; Kusum in her plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "JAGU"
+   ],
+   "p": "Jagu chest-deep in a roaring flooded river at night, fierce determined face, holding the canvas mail bag high above his head with both hands, lightning lighting him from the side, rain, black water; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "JAGU"
+   ],
+   "p": "close-up of Jagu's weathered face lit by warm morning light, tears in his eyes, holding up a large soaked envelope with its ink washed into blue streaks right beside his face; Jagu in his faded khaki cotton tunic, white dhoti tucked up above the knees, red cotton turban and brass badge on a brown leather cross-belt, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   7,
+   30,
+   31
+  ],
+  "title": "সাতশো দিন পরে এলো চিঠি… আর সেই রাতেই রানারসুদ্ধ তলিয়ে গেলো নদীতে 😢"
+ },
+ "youtube": {
+  "title": "সাতশো দিনের অপেক্ষার চিঠি… সেই রাতেই তলিয়ে গেলো ফুঁসে ওঠা নদীতে 😢 | সেকালের গল্প | গল্পজানলা",
+  "description": "শ্রাবণ, ১৯১২। বাঁকুড়ার শালবন। রানার জগুর পিঠে ডাকের থলি, তার ভেতর একটা চিঠি, যার জন্য বিধবা কুসুম সাতশো দিন ধরে রোজ ভোরে গাঁয়ের মুখে দাঁড়িয়ে থাকে। পথে চিতাবাঘ, তারপর তিনদিনের বৃষ্টিতে ফুঁসে ওঠা শিলাবতী। মাঝনদীতে থলিসুদ্ধ তলিয়ে যায় জগু। ভোরে কুসুমের হাতে যে খাম পৌঁছোয়, তার কালি ধুয়ে গেছে। ভেতরে কি একটা কথাও বেঁচে আছে?\n\nরানারের একটাই নিয়ম: প্রাণ যায় যাক, ডাকের থলি যেন না যায়।\n\nএই ভিডিওতে:\n• ডাক হরকরা বা রানার: বর্শা, পিতলের ঘুঙুর আর রাতের দৌড়\n• গালার সিলমোহর দেওয়া ডাকের থলি, গ্রামের পাঠশালায় ডাকঘর\n• বাঁকুড়ার শালবন, চিতাবাঘ আর বর্ষার শিলাবতী নদী\n• রেঙ্গুনে কাজে যাওয়া বাঙালি, আর গ্রামে পড়ে থাকা অপেক্ষা\n• সেকালের চিঠি: চিঠি-লিখিয়ে, কালির ঠিকানা আর পেনসিলের অক্ষর\n\nCHAPTERS\n\nRELATED\n\nআপনাদের বাড়িতে কি আজও কোনও পুরনো চিঠি যত্ন করে রাখা আছে? কার লেখা, কাকে লেখা, কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nDak Harkara (the night mail-runner, runner of old Bengal): in the monsoon of 1912, Jagu runs the mail through the sal forests of Bankura with his spear and brass bells. In his bag is the letter a young widow, Kusum, has waited seven hundred days for, from her brother in Rangoon. A leopard on the path, a flooded Shilabati river, and a soaked letter. A Bengali emotional story, sekaler golpo, bangla golpo, old Bengal postal history.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের ডাকব্যবস্থার উপর ভিত্তি করে লেখা কাল্পনিক মানুষদের।\n\n#রানার #ডাকহরকরা #সেকালেরগল্প #বাংলাগল্প #বাঁকুড়া #গল্পজানলা",
+  "tags": [
+   "ডাকের থলি",
+   "রানার",
+   "ডাক হরকরা",
+   "সাতশো দিনের অপেক্ষা",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "পুরনো দিনের গল্প",
+   "বিধবার গল্প",
+   "বাঁকুড়া",
+   "শালবন",
+   "সেকালের চিঠি",
+   "মন ছুঁয়ে যাওয়া গল্প",
+   "dak harkara",
+   "runner bengali story",
+   "bangla golpo",
+   "sekaler golpo",
+   "old bengal",
+   "bengali emotional story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের বাড়িতে কি আজও কোনও পুরনো চিঠি যত্ন করে রাখা আছে? দাদু-দিদিমার কোন চিঠির গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান 💌"
+ }
+}

@@ -1,0 +1,1270 @@
+{
+ "title": "শাঁকচুন্নি",
+ "title_sub": "নদিয়ার গ্রাম · ১৯৫৬",
+ "series": "bhoot",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "PUTUL": "Putul, a thin ten-year-old Bengali village girl with a sharp curious face, big dark watchful eyes and two short black plaits tied with white ribbons, wearing a faded pink cotton frock with puff sleeves and two green glass bangles, barefoot",
+  "BOU": "Notun Bou, the new bride, a delicate sixteen-year-old Bengali girl with a pale oval face, large kohl-lined eyes and long black hair, red sindoor in her hair parting and a red bindi, wearing a white cotton sari with a broad red border with the end over her head, white conch-shell bangles and red coral bangles on both wrists",
+  "THAKUMA": "Thakuma, the family's grandmother, a small sharp-eyed Bengali widow of seventy-five with a deeply wrinkled face and thin white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a string of tulsi beads, no other jewellery"
+ },
+ "img_dir": "tools/longform/shankhachunni",
+ "seed": 23,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "সন্ধে নামছে। পুকুরঘাটের সিঁড়িতে পাশাপাশি দাঁড়িয়ে দুজন। নতুন বউদি, আর দশ বছরের পুতুল। পুতুল জলের দিকে তাকালো। কালো জলে নিজের মুখ, আকাশ, পাশের শ্যাওড়া গাছ। কিন্তু বউদি? জলে বউদির কোনও ছায়া নেই। তাহলে চার দিন ধরে যে বউ এ বাড়িতে ঘুরছে, সে কে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "dusk at an old village pond ghat with brick steps, Putul and Notun Bou standing side by side on the lowest step, a brass water pot in the bride's hands, a dark gnarled tree leaning over the still water; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL",
+      "BOU"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "the still dark water of a pond at dusk seen from above, reflecting a pink sky, the branches of a gnarled tree and only one small girl's frightened face in a pink frock, beside her reflection an empty space where a brass pot floats alone, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "close-up of Putul's face at dusk, eyes wide with terror, slowly turning her head sideways, pink light from the sky; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প সত্তর বছর আগের, নদিয়ার এক গ্রামের, এক যৌথ পরিবারের। চলুন, ফিরে যাই সেই বাড়িতে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of a large old two-storey village house in Nadia in the 1950s with a big courtyard, tiled roofs, a tulsi altar, coconut palms, and behind it a pond with a dark gnarled tree at its ghat, late afternoon summer light, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো ছাপ্পান্ন, জ্যৈষ্ঠ মাস। চাটুজ্জেবাড়িতে বিয়ে। বাড়ির বড় ছেলে শিবুর বিয়ে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a joyful wedding household in a 1950s Bengal village courtyard: women in colourful saris carrying trays, banana plants tied at the gate, children running, a decorated entrance, bright summer day, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "নদিয়ার গ্রাম · ১৯৫৬"
+  },
+  {
+   "id": 3,
+   "narration_bn": "বাড়িতে লোক গিজগিজ করছে। জেঠা, কাকা, পিসি, এক উঠোন ভাইবোন। তার মধ্যে সবচেয়ে ছোট পুতুল। দশ বছর বয়স। চোখ দুটো সবসময় সজাগ।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Putul peeking curiously from behind a wooden pillar on the veranda of the busy wedding house, watching everything, relatives bustling in the courtyard behind; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "বউ এলো পালকি চড়ে। ষোলো বছরের মেয়ে, নাম লক্ষ্মী। পরদিন থেকে পরনে লালপাড় সাদা শাড়ি, দু হাতে ধবধবে শাঁখা আর লাল পলা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "a decorated wooden palanquin with red curtains carried by bearers arriving at the gate of the village house, women blowing conch shells and ululating, marigold garlands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s08",
+     "p": "Notun Bou sitting shyly on the veranda in morning light, her conch-shell and red bangles shining on her wrists, a gentle smile; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BOU"
+     ]
+    }
+   ],
+   "chapter": "নতুন বউদি",
+   "sfx": [
+    {
+     "kind": "ulu",
+     "at": 0.5,
+     "gain": 0.14
+    },
+    {
+     "kind": "conch",
+     "at": 1.5,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "পুতুলের তাকে ভারি পছন্দ হলো। প্রথম দিনই বউদি নিজের বাক্স খুলে পুতুলের হাতে পরিয়ে দিলো একজোড়া সবুজ কাচের চুড়ি।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Notun Bou slipping two green glass bangles onto Putul's wrist beside an open tin trunk in a bedroom, both smiling, warm window light; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOU",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "বললো, তুই আমার ছোট্ট ননদ। তোকে আমি পুতুলরানি বলে ডাকবো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "reuse": "s09",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "ঠাকুমা কিন্তু প্রথম দিনই বউকে ডেকে একটা কথা বলে রেখেছিলেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Thakuma sitting on a mat on the veranda speaking seriously to Notun Bou who kneels before her with her head covered, late afternoon light; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA",
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "সন্ধেবেলা চুল খুলে পুকুরঘাটে যাবে না, নাতবউ। ঘাটের পাশে ওই পুরনো শ্যাওড়া গাছ। ওখানে ভালো জিনিস থাকে না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s12",
+     "reuse": "s11",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s13",
+     "p": "an old gnarled tree with dark twisted branches and dense small leaves leaning over the brick steps of a village pond at dusk, its roots gripping the bank, a hollow in its thick trunk, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "বিয়ের তিন দিন পরে, এক সন্ধেয়, বাড়ির সবাই কাজে ব্যস্ত। লক্ষ্মী নিজেই কলসি কাঁখে চললো পুকুরঘাটে। সদ্য চান করেছে। চুল খোলা, ভেজা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "dusk, Notun Bou walking alone towards the pond with a brass water pot on her hip, her long wet black hair loose down her back, the dark gnarled tree ahead; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOU"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "সেই সন্ধে"
+  },
+  {
+   "id": 10,
+   "narration_bn": "পুতুল দূর থেকে দেখলো, বউদি ঘাটের সিঁড়ি দিয়ে নেমে গেলো। শ্যাওড়া গাছের পাতাগুলো হঠাৎ দুলে উঠলো। অথচ কোথাও হাওয়া নেই।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "অনেকক্ষণ পরে বউদি ফিরলো। কলসি ভরা। শাড়ি ভিজে। কারও সঙ্গে কথা বললো না। সোজা ঢুকে গেলো ঘরে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "twilight, Notun Bou walking back into the courtyard with a full brass pot, her sari soaking wet and dripping, eyes lowered, face blank and pale, relatives turning to look; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "পরদিন সকালে পুতুল দৌড়ে গেলো। বউদি, আমার চুড়ি দুটো দেখো! বউদি ঠান্ডা চোখে তাকালো। বললো, কীসের চুড়ি?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "morning, Putul holding up her wrist with two green glass bangles eagerly to Notun Bou, who looks down at her with cold empty eyes, unsmiling; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "PUTUL",
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আর পুতুলরানি নয়। শুধু পুতুল। গলাটাও যেন একটু অন্যরকম। যেন অনেক দূর থেকে আসছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s17",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "সন্ধেবেলা ঠাকুমা তুলসীতলায় প্রদীপ জ্বেলে শাঁখ বাজালেন। বাড়ির মেয়েরা উলু দিলো। বউদি কিন্তু দু হাতে কান চেপে উঠে চলে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "dusk in the courtyard, Thakuma blowing a conch shell beside a tulsi altar with a lit clay lamp, women ululating, while in the background Notun Bou presses both hands over her ears and turns away; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "BOU"
+     ]
+    }
+   ],
+   "chapter": "সন্ধের শাঁখ",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.8,
+     "gain": 0.14
+    },
+    {
+     "kind": "ulu",
+     "at": 1.6,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "পুতুল আরও একটা জিনিস খেয়াল করলো। বউদি হাঁটলে শাঁখা পলায় কোনও আওয়াজ হয় না। মাটিতে পায়ের শব্দও না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "close-up of a young bride's bare feet with red alta walking on a mud floor without leaving any mark, the red border of her sari brushing above them, lamplight, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "রাতে পাশের ঘর থেকে ভেসে আসে একটা গান। খুব পুরনো সুর। কোনও কথা নেই, শুধু গুনগুন। যেন কেউ জলের তলা থেকে গাইছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Putul lying awake on a bed under a mosquito net at night, eyes open, listening, lantern turned low, a closed door to the next room with a thin line of light; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "চার দিন কেটে গেলো। কাল অষ্টমঙ্গলা। দাদা নতুন বউকে নিয়ে যাবে বউয়ের বাপের বাড়ি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "daytime on the veranda, Thakuma sitting with her prayer beads and watching Notun Bou suspiciously across the courtyard while relatives pack baskets and trunks for a journey; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA",
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "সেদিন সন্ধেবেলা বউদি আবার কলসি নিয়ে বেরোলো। এবার পুতুল চুপিচুপি পিছু নিলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "dusk, Putul tiptoeing behind a banana grove, following Notun Bou who walks ahead towards the pond with a brass pot on her hip; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL",
+      "BOU"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "জলে ছায়া"
+  },
+  {
+   "id": 19,
+   "narration_bn": "পুকুরঘাটে আলো মরে আসছে। শ্যাওড়া গাছটা কালো হয়ে দাঁড়িয়ে। জল একদম স্থির। আয়নার মতো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "wide view of the village pond at late dusk, perfectly still mirror-like water, the dark gnarled tree black against a fading pink sky, brick ghat steps going down into the water, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "বউদি ঘাটের শেষ সিঁড়িতে দাঁড়িয়ে কলসি ডোবালো। পুতুল এসে দাঁড়ালো ঠিক তার পাশে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.2,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "তারপর জলের দিকে তাকালো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.25,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "জলে পুতুলের মুখ। মাথার ওপর গোলাপি আকাশ। শ্যাওড়ার ডালপালা। আর পাশে? কেউ নেই। জলে শুধু একটা কলসি, যেন নিজে নিজেই ডুবছে।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s28",
+     "reuse": "s02",
+     "focus": [
+      0.62,
+      0.55
+     ],
+     "zoom": 1.7,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "পুতুলের নিঃশ্বাস আটকে গেলো। খুব আস্তে, ও মুখ তুলে তাকালো বউদির দিকে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "বউদি তাকিয়ে আছে ওর দিকেই। ঠোঁটে একটা হাসি। বললো, কী দেখছিস রে, পুতুল?",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "close-up of Notun Bou at dusk on the pond ghat staring straight down at the viewer with a slow eerie smile, her eyes glinting, wet loose hair, pink twilight behind; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "পুতুল কোনও উত্তর না দিয়ে ছুটলো। একবারও পিছনে না তাকিয়ে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Putul running in terror up the path from the pond towards the house at dusk, her plaits flying, the dark tree and a pale figure at the ghat behind her; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "মাকে বলতেই মা ধমক দিলেন। নতুন বউয়ের নামে এসব বলতে নেই। দাদা হেসে উড়িয়ে দিলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "in the lamp-lit courtyard, a stern Bengali mother in a blue sari scolding Putul with a raised finger, a young man in a white vest laughing beside her, Putul in tears; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ],
+   "chapter": "ঠাকুমার গল্প"
+  },
+  {
+   "id": 27,
+   "narration_bn": "শুধু ঠাকুমা কিছু বললেন না। পুতুলকে কোলের কাছে টেনে নিয়ে অনেকক্ষণ চুপ করে রইলেন।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Thakuma holding Putul close to her side on a mat by lantern light at night, stroking her hair, her own face grave and thoughtful; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "তারপর ফিসফিস করে বললেন, শাঁকচুন্নির কথা শুনেছিস?",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s33",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "যে বউ সাধ না মিটিয়ে মরে, সে নাকি শাঁকচুন্নি হয়। থাকে শ্যাওড়া গাছে। হাতে শাঁখা, পরনে লালপাড় শাড়ি। আর সুযোগ পেলেই নতুন বউয়ের রূপ ধরে ঢুকে পড়ে সংসারে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "a dark folk-tale vision: a pale ghostly woman in a white sari with a red border and white conch-shell bangles sitting high in the branches of a gnarled tree at night, long black hair hanging down, her face hidden, moonlight, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "আর আসল বউ? তাকে লুকিয়ে রাখে কোথাও। গাছের কোটরে, জলের ধারে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "ঠাকুমার গলা কেঁপে উঠলো। কাল অষ্টমঙ্গলা। ও যদি শিবুর সঙ্গে এ বাড়ির চৌকাঠ পেরোয়, লক্ষ্মীকে আর কোনওদিন ফিরে পাওয়া যাবে না।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s37",
+     "reuse": "s33",
+     "focus": [
+      0.42,
+      0.33
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "কিন্তু প্রমাণ চাই। ঠাকুমা বললেন, শাঁকচুন্নির হাত মানুষের মতো নয়। দরকার হলে সে হাত অনেক লম্বা করতে পারে। আজ রাতে চোখ খোলা রাখিস।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s35",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "রাতে রান্নাঘরে খাওয়ার পাট। হ্যারিকেনের আলো। বউদি একা বসে বঁটিতে আনাজ কুটছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "night inside a village kitchen with mud walls and clay ovens, Notun Bou sitting alone on the floor cutting vegetables on a curved iron blade, a hurricane lantern beside her, high wooden shelves with jars on the far wall; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BOU"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "লম্বা হাত"
+  },
+  {
+   "id": 34,
+   "narration_bn": "ঠাকুমা দরজা থেকে বললেন, নাতবউ, তাক থেকে নুনের বয়ামটা দাও তো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "Thakuma standing in the kitchen doorway at night holding a lantern, speaking calmly but watching closely, the dark kitchen beyond; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "তাকটা রান্নাঘরের ওই মাথায়, অনেক উঁচুতে। বউদি উঠলো না। একবার চারপাশে তাকালো। পুতুল তখন জানলার ফাঁকে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "Putul's eyes peeping through a gap in the wooden shutters of the kitchen window at night, lantern light falling across her face; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "তারপর বসে বসেই বউদি হাত বাড়ালো। আর হাতটা লম্বা হতে লাগলো। লম্বা, আরও লম্বা। সরু, সাদা, শাঁখা পরা একটা হাত, গোটা রান্নাঘর পেরিয়ে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "inside the dark lantern-lit kitchen, Notun Bou still sitting on the floor while her thin pale arm with white conch-shell bangles stretches impossibly long across the whole room towards a jar on a high shelf; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BOU"
+     ]
+    },
+    {
+     "id": "s43",
+     "reuse": "s42",
+     "focus": [
+      0.75,
+      0.3
+     ],
+     "zoom": 1.6,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "হাতটা নুনের বয়াম ছুঁতেই, বউদির মাথাটা ঘুরে গেলো জানলার দিকে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "close-up of Notun Bou's head turning sharply towards the window in the dark kitchen, her eyes catching the lantern light with a cold glint, long loose hair, the long arm still stretched behind her; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BOU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "বউদি হিসহিস করে বললো, দেখে ফেললি?",
+   "mood": "reveal",
+   "gap": 2.5,
+   "shots": [
+    {
+     "id": "s45",
+     "reuse": "s44",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "পুতুলের গলা দিয়ে একটা চিৎকার বেরিয়ে এলো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s41",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "ঠাকুমা যেন এর জন্যই তৈরি ছিলেন। আঁচলের তলা থেকে বার করলেন শাঁখ। আর ফুঁ দিলেন। একবার, দুবার, তিনবার।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "Thakuma standing in the kitchen doorway at night blowing a big white conch shell with all her strength, cheeks puffed, eyes fierce, lantern light; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.2,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "শাঁখের শব্দে বউদি দু হাতে কান চেপে ধরলো। একটা তীক্ষ্ণ, অমানুষিক চিৎকার। তারপর সে ছুটে বেরিয়ে গেলো খিড়কির দরজা দিয়ে, পুকুরের দিকে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "Notun Bou screaming with her hands over her ears, her face twisted and grey, fleeing through a back door into the dark towards the pond, her sari flying; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOU"
+     ]
+    }
+   ],
+   "chapter": "শ্যাওড়া গাছ"
+  },
+  {
+   "id": 42,
+   "narration_bn": "বাড়ির সবাই ছুটে এসেছে। মা, দাদা, জেঠা। দাদার মুখ সাদা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "family members rushing into the courtyard at night with lanterns, a young man in a white vest with a pale shocked face, women behind him, Putul clinging to Thakuma; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "ঠাকুমা হ্যারিকেন তুলে বললেন, চলো, শ্যাওড়া গাছের কাছে। দেরি কোরো না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "night, Thakuma leading the family with a raised hurricane lantern down the dark path through a banana grove towards the pond, Putul holding the end of her sari; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "পুকুরঘাট অন্ধকার। শ্যাওড়া গাছের মগডালে কী যেন একটা সাদা, নড়ছে। কেউ সেদিকে আলো ফেলতে সাহস পেলো না।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "night at the pond, a group with lanterns standing at the bottom of the gnarled tree, and high in its top branches a pale white shape faintly moving in the darkness, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "পুতুলের চোখ গেলো গাছের গোড়ায়। মোটা গুঁড়িতে একটা বড় কোটর। আর কোটরের ভেতর থেকে বেরিয়ে আছে একটা লালপাড়ের আঁচল।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "close-up of a dark hollow in the thick trunk of the gnarled tree at night, lit by a lantern, the red-bordered end of a white sari hanging out of it, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "দাদা দৌড়ে গিয়ে টেনে বার করলো। লক্ষ্মী। আসল লক্ষ্মী। ভিজে, অজ্ঞান, শরীর বরফের মতো ঠান্ডা। দু হাত খালি। শাঁখা নেই।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "Notun Bou lying unconscious and soaking wet on the pond bank at night in lantern light, her wrists bare with no bangles, Thakuma kneeling beside her, Putul staring; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BOU",
+      "THAKUMA",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "ঠাকুমা তার মুখে গঙ্গাজল ছিটিয়ে দিলেন। অনেকক্ষণ পরে লক্ষ্মী চোখ খুললো। প্রথম কথা বললো, পুতুলরানি, তুই এসেছিস?",
+   "mood": "farewell",
+   "gap": 2.0,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "Notun Bou opening her eyes weakly on the pond bank at night and reaching for Putul's hand with a faint warm smile, Putul crying with relief, lantern light; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOU",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "লক্ষ্মীর আর কিছু মনে নেই। শুধু মনে আছে, সেই সন্ধেয় ঘাটে কলসি ডোবাতেই জলে নিজের ছায়াটা হঠাৎ হেসে উঠেছিলো। তারপর সব অন্ধকার।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s55",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    },
+    {
+     "id": "s56",
+     "reuse": "s30",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ],
+   "chapter": "দুটো ছায়া"
+  },
+  {
+   "id": 49,
+   "narration_bn": "পরদিন ভোরবেলা শ্যাওড়া গাছের মগডালে দেখা গেলো একজোড়া সাদা শাঁখা। এত উঁচুতে, যেখানে কোনও মানুষ উঠতে পারে না।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "dawn light, a pair of white conch-shell bangles hanging on the thinnest topmost twig of the tall gnarled tree by the pond, pale sky behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "ঠাকুমা বললেন, ওগুলো ওখানেই থাক। কেউ ছুঁয়ো না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "dawn under the gnarled tree by the pond, Thakuma raising her hand firmly to stop a young man in a white vest who is reaching up towards the branches, Putul watching; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "PUTUL"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "সাত দিন পরে, এক সন্ধেবেলা, পুতুল আর বউদি আবার দাঁড়ালো পুকুরঘাটে। এবার সঙ্গে ঠাকুমা, হাতে শাঁখ।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "calm golden dusk at the pond ghat, Putul, Notun Bou with new white conch-shell bangles and Thakuma holding a conch standing together on the steps, peaceful; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "PUTUL",
+      "BOU",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "পুতুল ভয়ে ভয়ে জলের দিকে তাকালো। জলে দুটো মুখ। পুতুলের, আর বউদির। বউদি ছায়ার দিকে তাকিয়ে হাসলো। ছায়াটাও হাসলো, ঠিক একই সময়ে।",
+   "mood": "farewell",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s60",
+     "p": "the still pond water at golden dusk reflecting two smiling faces side by side, a young girl with plaits and a young bride with red sindoor, the tree branches above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "সেই থেকে চাটুজ্জেবাড়িতে নতুন বউ এলে, প্রথম সাত দিন সন্ধেবেলা তাকে কেউ একা পুকুরঘাটে যেতে দেয় না।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s24",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "বড়রা যা দেখে না, ছোটরা অনেক সময় ঠিক সেটাই দেখে। শুধু একজন কেউ যদি মন দিয়ে তাদের কথা শোনে।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s62",
+     "reuse": "s33",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "আপনার বাড়িতে নতুন বউ নিয়ে কি এমন কোনও পুরনো নিয়ম আছে? সন্ধেবেলা পুকুরঘাটে না যাওয়া, বা চুল খুলে না বেরোনো? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "PUTUL"
+   ],
+   "p": "a ghostly new bride with a grey-white face, glinting empty eyes and long wet loose black hair standing right behind Putul on the steps of a pond at dusk and leaning over her shoulder, the bride wearing a white sari with a broad red border, red sindoor and white conch-shell bangles, Putul's terrified face in front looking at the dark water, frightening but not gory; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "BOU"
+   ],
+   "p": "Notun Bou's eerie face turning towards the viewer with cold glinting eyes in a dark lantern-lit village kitchen, her thin pale arm with white conch-shell bangles stretching impossibly long across the room behind her, frightening but not gory; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "extreme close-up of Thakuma's fierce, frightened old face blowing a big white conch shell at night, lit by a hurricane lantern, and far behind her a dark gnarled tree by a pond with a pale shape in its branches; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   23,
+   24
+  ],
+  "title": "নতুন বউদির পাশে দাঁড়িয়ে জলে তাকালো পুতুল… ছায়া পড়েছে একজনের 😨"
+ },
+ "youtube": {
+  "title": "পুকুরঘাটে নামলো দুজন… কালো জলে ছায়া পড়লো একজনের 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo",
+  "description": "জ্যৈষ্ঠ, ১৯৫৬। নদিয়ার এক গ্রামে চাটুজ্জেবাড়িতে এসেছে নতুন বউ লক্ষ্মী। বিয়ের তিন দিন পরে এক সন্ধেয় খোলা ভেজা চুলে সে একা যায় পুকুরঘাটে, শ্যাওড়া গাছের তলায়। ফিরে আসে অন্য মানুষ হয়ে। দশ বছরের পুতুল তার পাশে ঘাটে দাঁড়িয়ে জলে তাকায়: জলে ছায়া পড়েছে শুধু একজনের। তাহলে এ বাড়িতে যে বউ ঘুরছে, সে কে? আর আসল লক্ষ্মী কোথায়?\n\nঠাকুমার নিয়ম: সন্ধেবেলা চুল খুলে পুকুরঘাটে যাবে না, নাতবউ।\n\nএই ভিডিওতে:\n• শাঁকচুন্নি: শাঁখা পরা, লালপাড় শাড়ির ভূতের লোকবিশ্বাস\n• শ্যাওড়া গাছ, পুকুরঘাট আর সন্ধের নিয়ম\n• পঞ্চাশের দশকের যৌথ পরিবার, বিয়েবাড়ি, পালকি আর অষ্টমঙ্গলা\n• শাঁখা পলা, তুলসীতলার প্রদীপ, সন্ধের শাঁখ আর উলু\n• জলে ছায়া, লম্বা হাত আর গাছের কোটর\n\nCHAPTERS\n\nRELATED\n\nআপনার বাড়িতে নতুন বউ নিয়ে কি এমন কোনও পুরনো নিয়ম আছে? সন্ধেবেলা পুকুরঘাটে না যাওয়া, বা চুল খুলে না বেরোনো? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nShankhachunni (shakchunni, the ghost of a married woman in Bengal folklore who wears white conch-shell bangles and lives in the shyora tree): in a joint family in a Nadia village in 1956, a new bride goes to the pond at dusk with her hair loose and comes back changed. The family's youngest daughter notices that the bride casts no reflection in the water. A Bengali horror story, bhuter golpo, shakchunni r golpo, gram banglar bhuter golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি গ্রামবাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#শাঁকচুন্নি #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #লোককথা #গল্পজানলা",
+  "tags": [
+   "শাঁকচুন্নি",
+   "শাঁকচুন্নির গল্প",
+   "জলে ছায়া নেই",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "নতুন বউয়ের গল্প",
+   "শ্যাওড়া গাছের ভূত",
+   "পুকুরঘাটের ভূত",
+   "ঠাকুমার গল্প",
+   "বাংলা ভূতের গল্প",
+   "shakchunni",
+   "shankhachunni",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "gram banglar bhuter golpo",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার বাড়িতে নতুন বউ নিয়ে কি এমন কোনও পুরনো নিয়ম আছে? ঠাকুমা দিদিমার মুখে শোনা কোনও শাঁকচুন্নির গল্প থাকলে কমেন্টে লিখে জানান 👇"
+ }
+}

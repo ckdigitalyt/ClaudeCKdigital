@@ -1,0 +1,61 @@
+{
+ "badge": "১৯৩৬ · পদ্মা",
+ "variants": [
+  {
+   "art": "tools/longform/goalondo_steamer/t1.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "lines": [
+    [
+     "ও আসবে",
+     "yellow"
+    ],
+    [
+     "বলেছে",
+     "white"
+    ]
+   ],
+   "title": "তিন বছর পর পুজোয় দেশে ফেরা… পদ্মার ঝড়ে আটকে স্টিমার, ঘাটে একা মা 😢 | সেকালের গল্প | গল্পজানলা"
+  },
+  {
+   "art": "tools/longform/goalondo_steamer/t2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "lines": [
+    [
+     "তাপু!",
+     "yellow"
+    ]
+   ],
+   "title": "মাঝপদ্মায় ঝড়, স্টিমার কাত… রেলিংয়ের দিকে গড়িয়ে গেলো ঠাকুমার উপহার 😲 | সেকালের গল্প | গল্পজানলা"
+  },
+  {
+   "art": "tools/longform/goalondo_steamer/t3.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "lines": [
+    [
+     "দুটো তাপু",
+     "yellow"
+    ],
+    [
+     "দেখছি!",
+     "white"
+    ]
+   ],
+   "title": "ঝড়ে ফেটে গেলো ঠাকুমার নতুন চশমার কাচ… তবু ঠাকুমা কেন হাসলেন? 😢 | সেকালের গল্প | গল্পজানলা"
+  }
+ ]
+}

@@ -1,0 +1,1227 @@
+{
+ "title": "প্রথম মাইনে",
+ "title_sub": "কলকাতা · ১৯৩৪",
+ "series": "sekal",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "HAREN": "Haren, a thin twenty-one-year-old Bengali clerk from a village with a gentle narrow face, oiled black hair neatly combed with a side parting and a faint moustache, wearing a starched white dhoti, a white long-sleeved cotton shirt buttoned to the collar, a grey woollen chador over one shoulder and worn black canvas shoes",
+  "MA": "Ma, Haren's widowed mother, a thin Bengali village woman of forty-five with a tired kind face and greying hair in a bun, wearing a plain borderless white widow's sari with the end over her head, no jewellery",
+  "BABA": "Baba, Haren's late father as remembered, a stout Bengali estate clerk of forty-five with a round smiling face, round steel spectacles and a thick moustache, wearing a white dhoti, a white shirt and a black buttoned coat",
+  "BOY": "Kalu, a thin ten-year-old Calcutta street boy with tangled dusty hair, hollow cheeks and big hungry eyes, wearing a torn faded blue half-sleeve shirt and ragged brown shorts, barefoot"
+ },
+ "img_dir": "tools/longform/prothom_maine",
+ "seed": 19,
+ "tail": 6.0,
+ "score_gain": 0.4,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "তিরিশটা রুপোর টাকা। জীবনের প্রথম মাইনে। মায়ের শাড়ি, ভাইয়ের বই, বাড়ির মানি অর্ডার। সন্ধেবেলা হরেনের কাছে পড়ে রইলো মাত্র দুটো পয়সা। সেই দুটো পয়সায় সে নিজের জন্য একটা জিনিস কিনলো। তারপর গঙ্গার ঘাটে বসে, একা, কাঁদলো অনেকক্ষণ। কী কিনেছিলো হরেন? আর কেন?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "close-up of a young man's open palm holding two small old copper coins in yellow gaslight at dusk, a white shirt cuff at the wrist, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Haren sitting alone on the stone steps of a river ghat on the Hooghly at dusk, wiping tears from his eyes, fog over the river, distant ship lights; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "thirty shining silver rupee coins stacked on a wooden office desk beside an open ledger and a brass inkpot, warm afternoon light, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প প্রায় একশো বছর আগের কলকাতার, এক সাধারণ কেরানির, একটা দিনের। চলুন, ফিরে যাই সেই দিনে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of Dalhousie Square in Calcutta in the 1930s on a misty winter morning: the long red colonial office building beside a large tank of still water, a tram passing, horse carriages, rickshaws, men in dhotis with umbrellas, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো চৌত্রিশ। শীতের এক সকাল। মাসের শেষ দিন। কুয়াশার মধ্যে ঘণ্টা বাজিয়ে চলেছে ট্রাম।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a misty winter morning street in old north Calcutta in the 1930s: an old electric tram with its bell, a water carrier with a leather bag spraying the road, a hand-pulled rickshaw, old houses with green shutters, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "কলকাতা · ১৯৩৪"
+  },
+  {
+   "id": 3,
+   "narration_bn": "বৈঠকখানার এক মেসবাড়ির ছোট্ট ঘরে ঘুম ভাঙলো হরেনের। চারজনের ঘর, একটা মাত্র জানলা। হরেনের একুশ বছর বয়স। বর্ধমানের গ্রাম থেকে এসেছে, ডালহৌসি স্কোয়ারের এক সাহেবি অফিসে কেরানির চাকরি নিয়ে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Haren waking up on a thin mat in a cramped room of an old Calcutta mess house, four simple beds, a tin trunk, a lantern on the window sill, morning light through iron bars; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "আজ তার জীবনের প্রথম মাইনের দিন। তিন বছর আগে বাবা মারা যাওয়ার পর থেকে সংসারে এমন দিন আর আসেনি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "Haren combing his hair before a small cracked mirror on the wall of the mess room, a faint hopeful smile, morning light; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ],
+   "chapter": "মাইনের দিন"
+  },
+  {
+   "id": 5,
+   "narration_bn": "বাবার মাইনের দিনটা ছিলো হরেনের ছোটবেলার সবচেয়ে প্রিয় দিন। কেন, সে কথা পরে বলছি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "a small faded framed photograph of Baba hanging on the peeling wall of the mess room beside a cracked mirror, a dry marigold garland on it, morning light; Baba in his white dhoti, white shirt, black buttoned coat and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "সকালে মেসের ঠাকুরের হাতের ডাল ভাত খেয়ে হরেন হাঁটা দিলো অফিসে। লালদিঘির ধার দিয়ে, রাইটার্স বিল্ডিংয়ের লাল দেওয়ালের পাশ দিয়ে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Haren walking briskly with other clerks in dhotis along the edge of the large tank in Dalhousie Square in the 1930s, the long red colonial building behind, morning sun; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "pan_right",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    },
+    {
+     "id": "s10",
+     "reuse": "s04",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "অফিসে সারি সারি টেবিল, খটখট টাইপরাইটার, কাঠের আলমারিতে মোটা মোটা খাতা। কাচের দরজার ওপারে বসেন বড়সাহেব।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "inside a 1930s British mercantile office in Calcutta: rows of wooden desks with Bengali clerks in white dhotis and shirts bent over ledgers, a typewriter, tall shuttered windows, a glass-panelled door to the British manager's cabin at the back, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বিকেলে বড়বাবু খাতা খুলে একে একে নাম ডাকলেন। হরেন দত্ত। হরেন কাঁপা হাতে সই করলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "an elderly Bengali head clerk with spectacles and a shawl sitting at a big desk with an open pay ledger, Haren bending to sign it with a dip pen, his hand trembling, afternoon light; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "বড়বাবু গুনে গুনে টেবিলে রাখলেন তিরিশটা রুপোর টাকা। ঠং ঠং শব্দ। রাজার মুখ খোদাই করা, চকচকে। জীবনে এতগুলো টাকা একসঙ্গে সে কখনও হাতে নেয়নি।",
+   "mood": "festive",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s14",
+     "reuse": "s12",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "বড়বাবু মুচকি হেসে বললেন, প্রথম মাইনে তো? সাবধানে নিয়ে যেও। ডালহৌসির পকেটমারের হাত কিন্তু খুব সাফ।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s12",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "হরেন টাকাগুলো একটা রুমালে বেঁধে কোমরে গুঁজলো। তারপর পকেট থেকে বার করলো একটা ভাঁজ করা কাগজ। একমাস ধরে রাতে লণ্ঠনের আলোয় লেখা একটা ফর্দ।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Haren at his office desk tying silver coins into a white handkerchief, then unfolding a small handwritten list on a sheet of paper, late afternoon window light; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ],
+   "chapter": "হরেনের ফর্দ"
+  },
+  {
+   "id": 12,
+   "narration_bn": "এক, মায়ের জন্য একটা শাড়ি। দুই, মন্টুর জন্য একটা ইংরেজি অভিধান। তিন, মেসের খরচ। চার, বাকি সব টাকা মানি অর্ডারে বাড়ি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "close-up of a small folded sheet of paper with a few short lines of neat handwriting in faded ink, held in a young man's fingers, unreadable, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "নিজের জন্য? ফর্দে কিছু নেই।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s16",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "অথচ মা চিঠিতে লিখেছিলেন, প্রথম মাইনে থেকে নিজের জন্য কিছু কিনিস, খোকা। একটা জামা, বা একজোড়া জুতো।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Ma sitting on the mud veranda of a village house, slowly writing a letter on a postcard with a pen, her face tender, soft afternoon light, a tulsi plant in the courtyard; Ma in her plain borderless white widow's sari with the end over her head, no jewellery",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "হরেন নিজের পায়ের দিকে তাকালো। ক্যাম্বিসের জুতোর ডগায় ফুটো। তারপর ফর্দটা ভাঁজ করে পকেটে রেখে দিলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "close-up of a pair of worn black canvas shoes with a hole at the toe under an office desk, the edge of a white dhoti above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "মেসের টাকা আলাদা করে বাঁধলো রুমালের এক কোণে। তারপর বেরিয়ে পড়লো।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Haren stepping out of a colonial office gateway into the busy evening street of Dalhousie Square, one hand pressed on his waist where the money is tied, trams and rickshaws passing; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "প্রথমে কাপড়ের দোকান। বড়বাজারের সরু গলিতে ভিড়, ঠেলাগাড়ি, মুটের হাঁক। দোকানে থরে থরে শাড়ি।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "a crowded narrow lane of the old cloth market in 1930s Calcutta in late afternoon: porters carrying bales on their heads, handcarts, cloth shops with folded saris stacked to the ceiling, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "সাদা থান",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "দোকানি একটা লালপাড় শাড়ি মেলে ধরলেন। বললেন, মায়ের জন্য? এইটা নিন বাবু। খুব মানাবে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "inside a cloth shop, a smiling plump shopkeeper in a vest and dhoti spreading out a white sari with a bright red border on the white-sheeted floor for Haren, who sits watching; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "হরেনের চোখে ভেসে উঠলো ছোটবেলার মা। লালপাড় শাড়ি, সিঁথিতে সিঁদুর, হাতে শাঁখা।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "a warm golden memory: a young smiling Bengali mother in a red-bordered white sari with red sindoor in her parting and white conch-shell bangles, holding a small boy's hand in a village courtyard, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "তারপর মনে পড়লো, তিন বছর ধরে মা পরেন শুধু সাদা থান।",
+   "mood": "hush",
+   "gap": 1.5,
+   "shots": [
+    {
+     "id": "s25",
+     "reuse": "s19",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "হরেন আস্তে আস্তে বললো, একটা থান দিন। সবচেয়ে নরমটা। শীতে যেন মায়ের গায়ে আরাম হয়।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s23",
+     "focus": [
+      0.6,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "দোকানি আর কিছু বললেন না। শান্তিপুরের মিহি সুতোর থান, কাগজে মুড়ে, সুতলি দিয়ে বেঁধে দিলেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "close-up of a folded soft white cotton sari being wrapped in brown paper and tied with jute string by a shopkeeper's hands on a white sheet, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "এবার কলেজ স্ট্রিট। হরেন উঠলো ট্রামে। সেকেন্ড ক্লাসে ঠাসাঠাসি ভিড়। অফিস ফেরত বাবুদের ঘাম আর নস্যির গন্ধ।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "inside a packed 1930s Calcutta tram car in the evening, office clerks in dhotis and shawls squeezed together holding the straps, Haren among them clutching a brown paper parcel; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ],
+   "chapter": "ট্রামে"
+  },
+  {
+   "id": 24,
+   "narration_bn": "হঠাৎ কোমরের কাছে একটা টান। হরেন চমকে হাত দিলো। রুমালের গিঁট আলগা। আর একটা সরু, রোগা হাত সরে যাচ্ছে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "close-up in a crowded tram: a small thin dirty hand slipping a loosened white handkerchief knot from a man's waist at the fold of his white dhoti, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "হরেন খপ করে হাতটা ধরে ফেললো।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Haren gripping the thin wrist of Kalu in the crowded tram, both staring at each other, Kalu terrified; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN",
+      "BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "একটা ছেলে। বছর দশেক বয়স। খালি পা, ছেঁড়া জামা, চোখ দুটো খিদেয় বসে গেছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s30",
+     "focus": [
+      0.65,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "ট্রামের লোকজন চেঁচিয়ে উঠলো, পকেটমার! পুলিশে দাও! কেউ একজন ছেলেটার চুলের মুঠি ধরতে গেলো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "angry passengers in a crowded tram shouting and pointing at Kalu, a man reaching for his hair, Haren holding Kalu back protectively; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN",
+      "BOY"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "হরেন কিন্তু ছেলেটার চোখের দিকে তাকিয়ে ছিলো। ওই খিদে সে চেনে। বাবা মারা যাওয়ার পরের শীতটা ওদের বাড়িতেও এমনই ছিলো।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s33",
+     "reuse": "s30",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s34",
+     "p": "a sad memory: a bare village kitchen in winter, an empty clay pot by a cold clay oven, Ma sitting beside it with her head bowed; Ma in her plain borderless white widow's sari with the end over her head, no jewellery",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "পরের স্টপে হরেন ছেলেটাকে নিয়ে নেমে গেলো। রুমাল খুলে তার হাতে দিলো একটা আনি। বললো, পেট ভরে খেয়ে নিস। আর কোনওদিন এ কাজ করিস না।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "on a pavement beside a tram stop in the evening, Haren pressing a small coin into Kalu's palm, bending to speak to him kindly, gas lamps lighting up; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN",
+      "BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "ছেলেটা কিছু বললো না। একবার তাকালো। তারপর ভিড়ের মধ্যে মিলিয়ে গেলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s35",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "কলেজ স্ট্রিটের ফুটপাতে পুরনো বইয়ের স্তূপ। অনেক দরদাম করে হরেন কিনলো একটা মোটা ইংরেজি থেকে বাংলা অভিধান। পুরনো, কিন্তু একটা পাতাও ছেঁড়া নয়।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "old book stalls on the pavement of College Street in 1930s Calcutta in the evening, piles of old books under lamplight, Haren holding up a thick old dictionary and bargaining with a bookseller; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ],
+   "chapter": "বই আর ডাকঘর"
+  },
+  {
+   "id": 32,
+   "narration_bn": "মন্টু বইটা পেয়ে কী করবে, হরেন জানে। প্রথমে গন্ধ শুঁকবে। তারপর নিজের নাম লিখবে প্রথম পাতায়।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "imagined scene: a thirteen-year-old Bengali village boy in a white vest and shorts sitting cross-legged on a mud veranda, holding a thick old book to his nose and smelling it with closed eyes, delighted, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "তারপর হরেন হাঁটলো ডালহৌসির বড় ডাকঘরের দিকে। বিরাট গম্বুজ, মোটা মোটা থাম। মানি অর্ডারের জানলায় লম্বা লাইন।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "the great domed General Post Office building of Calcutta with tall white columns in the evening, crowds on the steps, Haren climbing them with his parcels; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ফর্ম ভরলো। টাকার অঙ্ক। মায়ের নাম, গ্রামের নাম। আর ফর্মের নিচে ছোট্ট এক টুকরো জায়গা, দু লাইন খবর লেখার জন্য।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "Haren standing at a high wooden counter inside the post office hall, carefully filling in a printed money order form with a dip pen, his parcels beside him, lamplight; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "হরেন লিখলো, মা, আমার প্রথম মাইনে। সংক্রান্তিতে বাড়ি আসছি, তোমার থান আর মন্টুর বই নিয়ে। আমার জন্য ভেবো না।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s40",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.55,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "জানলার বাবু টাকা গুনে রসিদ দিলেন। রসিদটা বুকপকেটে রাখতেই হরেনের মনে হলো, বুকের ভারটা যেন একটু নামলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "a post office clerk behind a barred counter window counting silver coins and handing a small paper receipt to Haren, who smiles with relief; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "বাইরে এসে রুমাল খুলে গুনলো। মেসের টাকা আলাদা। আর বাকি? আঙুলের ফাঁকে মাত্র দুটো তামার পয়সা।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s43",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "শীতের সন্ধে নামছে। রাস্তায় জ্বলে উঠছে গ্যাসের আলো। হরেন হাঁটতে হাঁটতে চললো গঙ্গার দিকে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "a winter evening street near the river in 1930s Calcutta, a lamplighter lighting a gas street lamp with a long pole, Haren walking past with his parcels, fog; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "দুটো পয়সা"
+  },
+  {
+   "id": 39,
+   "narration_bn": "রাস্তার মোড়ে একটা ছোট্ট মিষ্টির দোকান। বড় কড়াইয়ে ফুটন্ত তেল, তাতে প্যাঁচ খেয়ে ভাসছে জিলিপি।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "a small sweet shop on a street corner at night, a man frying spiral orange jalebis in a huge black iron wok of bubbling oil over a fire, a tray of syrupy jalebis glistening under a lantern, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "হরেন থমকে দাঁড়ালো। আর মনে পড়ে গেলো বাবার মাইনের দিনগুলো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "Haren standing still in front of the sweet shop at night, staring at the frying jalebis, his face lit warm by the fire, lost in memory; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "বাবা ছিলেন বর্ধমানের এক জমিদারি কাছারির মুহুরি। মাসের শেষে সন্ধেবেলা বাড়ি ফিরতেন হাতে একটা শালপাতার ঠোঙা নিয়ে।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "a warm golden memory: Baba coming home through a village gate at dusk holding a small cone made of sal leaves, smiling broadly; Baba in his white dhoti, white shirt, black buttoned coat and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "ঠোঙায় গরম জিলিপি। হরেন আর মন্টু দৌড়ে যেত। বাবা দুজনের হাতে দুটো করে জিলিপি দিয়ে বলতেন, মাইনের দিন মিষ্টিমুখ করতে হয়।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "a warm golden memory on a village veranda at dusk: Baba laughing and handing jalebis from a sal-leaf cone to two excited little boys, a lantern hanging from the beam; Baba in his white dhoti, white shirt, black buttoned coat and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BABA"
+     ]
+    },
+    {
+     "id": "s49",
+     "reuse": "s48",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "বাবা চলে যাওয়ার পর তিন বছর ওদের বাড়িতে আর মাইনের দিন আসেনি। জিলিপিও না।",
+   "mood": "hush",
+   "gap": 1.5,
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s34",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "হরেন দোকানে গিয়ে দুটো পয়সা রাখলো। বললো, দুটো জিলিপি দিন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "Haren placing two copper coins on the counter of the sweet shop at night, the sweet-maker scooping two jalebis into a sal-leaf cone; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "শালপাতার ঠোঙায় দুটো গরম জিলিপি। ঠিক যেমন বাবা আনতেন।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "close-up of a small sal-leaf cone holding two hot glistening orange jalebis, held in a young man's hand in warm lamplight, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "বাবুঘাটের সিঁড়িতে বসলো হরেন। নদীর ওপর কুয়াশা। দূরে জাহাজের আলো। ওপারে হাওড়ার দিকে মিটমিট করছে বাতি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "the old riverside ghat with classical columns on the Hooghly at night in the 1930s, misty river, anchored ships with lights, the far bank twinkling, Haren a small figure sitting on the steps; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": [
+      "HAREN"
+     ]
+    }
+   ],
+   "chapter": "বাবুঘাটে"
+  },
+  {
+   "id": 47,
+   "narration_bn": "একটা জিলিপি মুখে দিলো। গরম রস গড়িয়ে পড়লো আঙুলে। আর হঠাৎ, কিছু বোঝার আগেই, চোখ দিয়ে জল নেমে এলো।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s54",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "আজ সে নিজে মাইনে পেয়েছে। অথচ হাতে জিলিপি তুলে দেওয়ার মানুষটা নেই।",
+   "mood": "hush",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s55",
+     "reuse": "s47",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "পাশে কার যেন পায়ের শব্দ। হরেন মুখ তুলে দেখলো, সেই ছেলেটা। ট্রামের সেই পকেটমার। একটু দূরে দাঁড়িয়ে, জিলিপির দিকে তাকিয়ে আছে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "Kalu standing shyly a few steps away on the dark ghat steps at night, staring at the sal-leaf cone, Haren looking up at him in surprise, fog over the river; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BOY",
+      "HAREN"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "হরেন চোখ মুছলো। দ্বিতীয় জিলিপিটা বাড়িয়ে দিয়ে বললো, আয়। মাইনের দিন মিষ্টিমুখ করতে হয়।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "Haren smiling through tears and holding out a jalebi to Kalu on the ghat steps at night, river mist and lamplight; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "HAREN",
+      "BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "ছেলেটা পাশে এসে বসলো। দুজনে চুপচাপ গঙ্গার দিকে তাকিয়ে জিলিপি খেলো। কেউ কারও নাম জিজ্ঞেস করলো না।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "Haren and Kalu sitting side by side on the ghat steps seen from behind, looking at the misty river and the ship lights, eating jalebis in silence; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "HAREN",
+      "BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "সেই থেকে, যতদিন চাকরি করেছে, মাইনের পরে ছুটিতে বাড়ি গেলে হরেনের হাতে থেকেছে একটা জিলিপির ঠোঙা। প্রথমে মন্টুর জন্য। পরে নিজের ছেলেমেয়েদের জন্য। আর প্রতিবার ঠোঙা খোলার আগে বলেছে, মাইনের দিন মিষ্টিমুখ করতে হয়।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s59",
+     "reuse": "s52",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    },
+    {
+     "id": "s60",
+     "reuse": "s48",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "প্রথম মাইনেতে কেউ কেনে জামা, কেউ ঘড়ি। হরেন কিনেছিলো বাবার একটা পুরনো অভ্যেস। দু পয়সা দামের।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s58",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "আপনার প্রথম মাইনে, বা বাবা মায়ের প্রথম মাইনের টাকায় কী কেনা হয়েছিলো? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s62",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "HAREN"
+   ],
+   "p": "close-up of Haren's face in warm yellow gaslight at dusk, eyes glistening with tears, holding up his open palm right beside his face with two large copper coins on it, brightly lit, misty Calcutta street dark behind; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "HAREN",
+    "BOY"
+   ],
+   "p": "close-up inside a crowded old tram at night: Haren gripping the thin wrist of Kalu, Kalu's terrified hungry face large in the foreground, Haren's face behind him full of pity, warm lamplight; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; Kalu in his torn faded blue half-sleeve shirt and ragged brown shorts, barefoot; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "HAREN"
+   ],
+   "p": "close-up of Haren on the river ghat steps at night smiling through tears, holding out a glistening orange jalebi in a sal-leaf cone, warm lantern light on his face and the sweet, misty river behind; Haren in his white dhoti, white long-sleeved cotton shirt buttoned to the collar, grey woollen chador over one shoulder and worn black canvas shoes; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   24,
+   25,
+   26,
+   27
+  ],
+  "title": "প্রথম মাইনের টাকা নিয়ে ট্রামে উঠতেই কোমরে টান… তারপর? 😲"
+ },
+ "youtube": {
+  "title": "প্রথম মাইনের তিরিশটা রুপোর টাকা… সন্ধেয় নিজের জন্য রইলো দু পয়সা 😢 | সেকালের গল্প | গল্পজানলা",
+  "description": "শীতের এক সন্ধে, ১৯৩৪। কলকাতা। বর্ধমানের গ্রাম থেকে আসা একুশ বছরের কেরানি হরেন ডালহৌসি স্কোয়ারের সাহেবি অফিসে পেয়েছে জীবনের প্রথম মাইনে, তিরিশটা রুপোর টাকা। মায়ের থান, ভাইয়ের অভিধান, বাড়ির মানি অর্ডার। সন্ধেবেলা তার কাছে পড়ে থাকে মাত্র দুটো পয়সা। সেই দু পয়সায় সে নিজের জন্য কী কিনলো? আর কেন বাবুঘাটে বসে কাঁদলো?\n\nবাবা বলতেন, মাইনের দিন মিষ্টিমুখ করতে হয়।\n\nএই ভিডিওতে:\n• সেকালের কেরানি জীবন: মেসবাড়ি, ডাল ভাত খেয়ে অফিস, বড়বাবু আর বড়সাহেব\n• ডালহৌসি স্কোয়ার, লালদিঘি, রাইটার্স বিল্ডিং আর বড় ডাকঘর\n• রুপোর টাকা, আনি, পয়সা আর মানি অর্ডারের ফর্ম\n• বড়বাজারের কাপড়ের দোকান, শান্তিপুরের থান, কলেজ স্ট্রিটের পুরনো বই\n• ট্রাম, গ্যাসের আলো, শালপাতার ঠোঙায় জিলিপি আর বাবুঘাট\n\nCHAPTERS\n\nRELATED\n\nআপনার প্রথম মাইনে, বা বাবা মায়ের প্রথম মাইনের টাকায় কী কেনা হয়েছিলো? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nProthom Maine (first salary): Calcutta, 1934. Haren, a young clerk from a Burdwan village, receives his first month's pay of thirty silver rupees at a British office in Dalhousie Square and walks through the city spending it: a white sari for his widowed mother, a dictionary for his brother, a money order home. Only two pice are left for himself. A Bengali emotional story, sekaler golpo, purono kolkata, old Calcutta clerk life.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের কলকাতার উপর ভিত্তি করে লেখা কাল্পনিক মানুষদের।\n\n#প্রথমমাইনে #পুরনোকলকাতা #সেকালেরগল্প #বাংলাগল্প #বাবা #গল্পজানলা",
+  "tags": [
+   "প্রথম মাইনে",
+   "প্রথম মাইনের গল্প",
+   "দুটো পয়সা",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "পুরনো কলকাতা",
+   "কেরানির গল্প",
+   "বাবার গল্প",
+   "মন ছুঁয়ে যাওয়া গল্প",
+   "ডালহৌসি স্কোয়ার",
+   "মেসবাড়ি",
+   "prothom maine",
+   "first salary story",
+   "bangla golpo",
+   "sekaler golpo",
+   "old bengal",
+   "old calcutta",
+   "bengali emotional story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার প্রথম মাইনে, বা বাবা মায়ের প্রথম মাইনের টাকায় কী কেনা হয়েছিলো? সেই দিনের গল্পটা কমেন্টে লিখে জানান 🙏"
+ }
+}
