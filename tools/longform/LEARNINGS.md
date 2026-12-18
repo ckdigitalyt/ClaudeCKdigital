@@ -6,3 +6,12 @@
   applied to new videos only: brighter thumbnail grade (ours mean luma 53 vs 71-129), art shows the countable
   impossibility, season-matched everyday-family settings for ghost titles, "how they lived without X" curiosity
   for sekal titles, scene sound beds + story sound effects, nightly competitor watch (reports/competitors.md).
+
+## 2026-12-18 — ElevenLabs cast (test, not yet in production)
+- Cast in tools/longform/cast.json: NARRATOR Subhajit (library), MOTHER Madhusmita, TEEN_GIRL Swati S, YOUNG_WOMAN
+  Girija, YOUNG_MAN Dipankar, BOY Indrani K (animated female voice: ElevenLabs blocks designing child voices),
+  GRANDMOTHER / GRANDFATHER / FATHER / GHOST designed (Voice Design, Kolkata accent). Owner: West Bengal voices only.
+- kanabhulo voiced in full with the cast: 9:00, 5.4k credits, ASR CER mean 7.7% (Maya 8.9%), no skipped words.
+- Speaker turns are voiced in one call each (smoother than sentence by sentence). Engine "eleven" in bvg/tts.py;
+  enable by putting it first in config.yaml tts.engines once the owner approves the sound.
+- The API key has no user_read permission: credit use can't be read over the API; ~5.4k credits per episode.
