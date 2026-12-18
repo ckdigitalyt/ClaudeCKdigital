@@ -153,6 +153,40 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
         return None
 
 
+EXTRA_SLOTS = [(1, 10, 0), (2, 15, 30)]  # extra Short n: (days after the episode, hour, minute IST)
+
+
+def upload_extra_shorts(name: str, out: Path, vid: str, meta: dict, cfg) -> list:
+    """More Shorts from other cliffhanger moments of the same episode (ep["extra_shorts"]), public on the
+    following days so the channel posts every day; each links to the full video."""
+    ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
+    from zoneinfo import ZoneInfo
+    from bvg.upload import upload
+    tz = ZoneInfo("Asia/Kolkata")
+    today = dt.datetime.now(tz).date()
+    tag = "#ভূতের_গল্প #bhutergolpo" if ep.get("series") == "bhoot" else "#সেকালের_গল্প #banglagolpo"
+    ids = []
+    for i, x in enumerate(ep.get("extra_shorts", [])[:len(EXTRA_SLOTS)]):
+        days, hh, mm = EXTRA_SLOTS[i]
+        when = dt.datetime.combine(today + dt.timedelta(days=days), dt.time(hh, mm), tz)
+        try:
+            o = out / f"extra{i + 1}"
+            subprocess.run([sys.executable, str(LF / "extra_short.py"), name, ",".join(map(str, x["scenes"])),
+                            x["title"], str(o)], check=True)
+            c2 = json.loads(json.dumps(cfg))
+            c2["youtube"]["publish_at"] = when.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+            desc = (f"পুরো গল্পটা দেখুন 👉 https://youtu.be/{vid}\n\n{meta['title']}\n\n"
+                    f"আরও গল্প শুনতে গল্পজানলা সাবস্ক্রাইব করুন 🔔\n#shorts #গল্পজানলা {tag}")
+            sid = upload(o / "short.mp4", out / "thumbnail.jpg", {"title": x["title"][:100], "description": desc,
+                         "tags": [t for t in meta["tags"] if len(t) < 30][:12]}, c2)
+            log.info("extra short %s public at %s", sid, c2["youtube"]["publish_at"])
+            comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
+            ids.append(sid)
+        except Exception as e:  # noqa: BLE001 - extras are optional
+            log.warning("extra short %d failed: %s", i + 1, e)
+    return ids
+
+
 def main():
     sys.path.insert(0, str(LF))
     if "--post-comments" in sys.argv:
@@ -215,9 +249,11 @@ def main():
                     k: sn[k] for k in keep if k in sn}}).execute()
         except Exception as e:  # noqa: BLE001
             log.warning("could not add the Short link to the description: %s", e)
+    extras = upload_extra_shorts(name, out, vid, meta, cfg)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
                  **({"short": short_id} if short_id else {}),
+                 **({"extra_shorts": extras} if extras else {}),
                  **({"pending_comments": PENDING[:]} if PENDING else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)

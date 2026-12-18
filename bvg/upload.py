@@ -36,6 +36,8 @@ def _service():
 
 
 def _publish_at(cfg) -> str | None:
+    if cfg["youtube"].get("publish_at"):  # an exact time (RFC 3339, UTC), e.g. for extra Shorts on later days
+        return cfg["youtube"]["publish_at"]
     hour = cfg["youtube"].get("publish_hour_local")
     if hour is None:
         return None

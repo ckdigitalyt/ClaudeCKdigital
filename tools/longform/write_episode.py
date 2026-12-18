@@ -64,7 +64,8 @@ RULES = """Rules for the JSON:
   half of the shots reuse an earlier picture with a clearly different framing. Spend new pictures where they
   matter: the cold open, every reveal and turning point, the climax and the ending each get a fresh picture;
   reuse only in quieter stretches (dialogue, reflection, returning to a place). Never show the same picture in
-  two shots in a row, reuse any one picture at most 3 times, and make each reuse a real reframing (zoom 1.3 or
+  two shots in a row unless the second is a real recut (zoom change of 0.25 or more, or a jump to another part of
+  the picture), reuse any one picture at most 3 times, and make each reuse a real reframing (zoom 1.3 or
   more on a different face, hand or object, or a pan across a different part). Reuses are written as
   {"id": "s31", "reuse": "s12", "focus": [x, y], "zoom": 1.3, "move": ...} with no "p" (a close-up of a face,
   a hand or an object in that picture, or the wide view again when the story returns to that place), ids "s01", "s02", ... in order. "p" is an English image prompt for that
@@ -90,6 +91,9 @@ RULES = """Rules for the JSON:
   the first turn, 25-50 seconds of narration in total, never the ending], "title": a 40-70 character hook that is
   not the long video's title, ending with one emoji}. The Short ends on the open question and sends viewers to the
   full story.
+- "extra_shorts": 2 more Shorts from OTHER cliffhanger moments in the middle of the story, same format as "short"
+  ({"scenes": [2-6 consecutive scene ids, 25-50 seconds], "title": a different 40-70 character hook + 1 emoji}),
+  not overlapping the main Short or each other, each ending on a question or a threat, never the ending.
 - "packaging": exactly 3 variants (A, B, C) of title + thumbnail, each built on a DIFFERENT emotional moment of
   the story: A = the central mystery or stakes (what the viewer must stay to find out), B = the peak moment itself,
   C = the emotional payoff or a surprising custom. Each variant:
@@ -142,8 +146,14 @@ def validate(ep):
             sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
     assert 54 <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
     assert 30 <= len(painted) <= 48, f"{len(painted)} new pictures (target 32-38)"
-    seq = [sh.get("reuse") or sh["id"] for s in ep["scenes"] for sh in s["shots"]]
-    assert all(a != b for a, b in zip(seq, seq[1:])), "the same picture twice in a row"
+    seq = [sh for s in ep["scenes"] for sh in s["shots"]]
+
+    def recut(a, b):  # same picture back to back is fine only as a real cut: punch-in/out or a jump to another part
+        fa, fb = a.get("focus") or [0.5, 0.45], b.get("focus") or [0.5, 0.45]
+        return (abs((a.get("zoom") or 1.0) - (b.get("zoom") or 1.0)) >= 0.25
+                or abs(fa[0] - fb[0]) + abs(fa[1] - fb[1]) >= 0.2)
+    assert all((a.get("reuse") or a["id"]) != (b.get("reuse") or b["id"]) or recut(a, b)
+               for a, b in zip(seq, seq[1:])), "the same picture twice in a row without a real reframing"
     from collections import Counter
     over = [k for k, n in Counter(sh["reuse"] for s in ep["scenes"] for sh in s["shots"] if sh.get("reuse")).items() if n > 3]
     assert not over, f"pictures reused more than 3 times: {over}"
@@ -163,6 +173,14 @@ def validate(ep):
     assert all(i in sc_ids for i in short["scenes"]) and sc_ids[-1] not in short["scenes"], short
     assert 20 <= sum(len(s["narration_bn"].split()) for s in ep["scenes"] if s["id"] in short["scenes"]) <= 130, \
         "short: 25-50 seconds of narration"
+    used = set(short["scenes"])
+    for x in ep.get("extra_shorts", []):
+        assert x.get("title") and 2 <= len(x.get("scenes", [])) <= 6, "extra_shorts"
+        assert all(i in sc_ids for i in x["scenes"]) and not set(sc_ids[-3:]) & set(x["scenes"]), x
+        assert not used & set(x["scenes"]), "extra_shorts overlap another Short"
+        used |= set(x["scenes"])
+        assert 20 <= sum(len(s["narration_bn"].split()) for s in ep["scenes"] if s["id"] in x["scenes"]) <= 130, \
+            "extra_shorts: 25-50 seconds of narration each"
 
 
 REVIEW = """You are the story editor of a Bengali YouTube story channel. Review the draft episode below as a strict
