@@ -183,13 +183,13 @@
    "mood": "dawn",
    "shots": [
     {
-     "reuse": "s09",
+     "reuse": "s07",
      "move": "push",
      "focus": [
-      0.62,
-      0.42
+      0.72,
+      0.4
      ],
-     "zoom": 1.45,
+     "zoom": 1.5,
      "id": "s10"
     }
    ],
@@ -276,11 +276,11 @@
    "mood": "mystery",
    "shots": [
     {
-     "reuse": "s01",
+     "reuse": "s13",
      "move": "push",
      "focus": [
       0.5,
-      0.45
+      0.42
      ],
      "zoom": 1.35,
      "id": "s15"
@@ -315,13 +315,13 @@
    "mood": "hush",
    "shots": [
     {
-     "reuse": "s16",
+     "reuse": "s08",
      "move": "push",
      "focus": [
-      0.65,
-      0.35
+      0.35,
+      0.36
      ],
-     "zoom": 1.45,
+     "zoom": 1.5,
      "id": "s17"
     }
    ],
@@ -1028,13 +1028,13 @@
    "mood": "farewell",
    "shots": [
     {
-     "reuse": "s01",
+     "reuse": "s07",
      "move": "pull",
      "focus": [
       0.5,
       0.5
      ],
-     "zoom": 1.1,
+     "zoom": 1.12,
      "id": "s56"
     }
    ],
