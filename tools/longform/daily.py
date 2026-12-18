@@ -87,6 +87,10 @@ def make_thumbnails(name: str, out: Path) -> None:
         spec_file.write_text(json.dumps(spec, ensure_ascii=False))
     subprocess.run([sys.executable, str(LF / "thumbnail.py"), str(spec_file), str(out / "thumbs")], check=True)
     shutil.copy(out / "thumbs" / "thumb_a.jpg", out / "thumbnail.jpg")
+    keep = LF / "thumbs" / name  # kept in the repo so the review can swap thumbnails later (ops.json)
+    keep.mkdir(parents=True, exist_ok=True)
+    for t in (out / "thumbs").glob("thumb_*.jpg"):
+        shutil.copy(t, keep / t.name)
     notes = ["# Packaging variants (YouTube Studio > video > Test & compare: title and thumbnail)", ""]
     for i, v in enumerate(spec.get("variants", [])):
         notes.append(f"{'ABC'[i]}: {v.get('title', '(video title)')}  ->  thumbs/thumb_{'abc'[i]}.jpg")
