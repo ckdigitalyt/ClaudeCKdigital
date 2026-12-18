@@ -1,0 +1,28 @@
+# Builds the ElevenLabs voice cast (library voices + Voice Design) and pushes previews and cast.json
+# to the branch "voice-test-results" (folder cast/).
+name: ElevenLabs cast setup
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Voices
+        run: python tools/voice_test/eleven_cast.py /tmp/pub/cast || true
+      - name: Publish
+        run: |
+          git config user.name "voice-test-bot"; git config user.email "voice-test-bot@users.noreply.github.com"
+          if git fetch -q origin voice-test-results; then git checkout -q -B voice-test-results FETCH_HEAD
+          else git checkout -q --orphan voice-test-results && git rm -rq --cached . ; fi
+          rm -rf cast && cp -r /tmp/pub/cast cast
+          git add cast && git commit -qm "ElevenLabs cast" && git push -q origin voice-test-results
