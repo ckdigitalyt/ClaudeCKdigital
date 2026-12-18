@@ -9,6 +9,14 @@
   "MA": "Ma, Tapu's mother, a Bengali woman of thirty with a gentle round face, red sindoor in her hair parting and a red bindi, wearing an indigo-blue cotton sari with a thin red border, white conch-shell and red bangles",
   "THAKUMA": "Thakuma, Baba's mother, a small bent Bengali widow of seventy with a deeply wrinkled loving face, weak, tired, squinting eyes and thin white hair, wearing a plain borderless white widow's sari with the end over her head"
  },
+ "voice_cast": {
+  "TAPU": "BOY",
+  "BABA": "FATHER",
+  "MA": "MOTHER",
+  "THAKUMA": "GRANDMOTHER",
+  "SARENG": "GRANDFATHER",
+  "NEIGHBOUR": "YOUNG_MAN"
+ },
  "img_dir": "tools/longform/goalondo_steamer",
  "seed": 29,
  "tail": 6.0,
@@ -54,6 +62,16 @@
      "at": 14.5,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "এবার আসবি তো?"
+    },
+    {
+     "who": "BABA",
+     "say": "এবার হলো না, মা।"
     }
    ]
   },
@@ -210,6 +228,12 @@
      "zoom": 1.5,
      "move": "push"
     }
+   ],
+   "lines": [
+    {
+     "who": "TAPU",
+     "say": "এটা আমি নিজের হাতে ঠাকুমাকে দেবো।"
+    }
    ]
   },
   {
@@ -253,7 +277,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "তিন বছর। ভাবতে পারো?"
+    }
+   ]
   },
   {
    "id": 9,
@@ -355,7 +385,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "তোর ঠাকুমা ঠিক এমন রাতে আমাকে কোলে নিয়ে পদ্মার গল্প বলতেন।"
+    }
+   ]
   },
   {
    "id": 13,
@@ -432,6 +468,12 @@
      "zoom": 1.5,
      "move": "push"
     }
+   ],
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "সন্ধের আগেই পৌঁছে যাবো। ঘাটে তোর ঠাকুমা নিশ্চয়ই দাঁড়িয়ে থাকবেন।"
+    }
    ]
   },
   {
@@ -506,6 +548,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "MA",
+     "say": "এমন ইলিশ কলকাতায় কোথায়?"
+    }
    ]
   },
   {
@@ -527,6 +575,12 @@
       "TAPU",
       "MA"
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "ঠাকুমাকে বলবি না।"
     }
    ]
   },
@@ -594,6 +648,12 @@
      "at": 4.0,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "SARENG",
+     "say": "সবাই নিচে যান! নোঙর ফেলো!"
     }
    ]
   },
@@ -867,6 +927,16 @@
      "pos": "top_left",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "NEIGHBOUR",
+     "say": "ঝড় আসছে, ঘরে চলো, মা।"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "ও আসবে বলেছে। আমি না থাকলে ঘাট চিনবে কী করে?"
+    }
    ]
   },
   {
@@ -1032,7 +1102,13 @@
      ]
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "মা।"
+    }
+   ]
   },
   {
    "id": 40,
@@ -1103,7 +1179,13 @@
      "move": "push"
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "এসেছিস? আমি জানতাম আসবি।"
+    }
+   ]
   },
   {
    "id": 43,
@@ -1122,7 +1204,13 @@
      "move": "pull"
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "আর আমার দাদুভাই? কোথায় সে?"
+    }
+   ]
   },
   {
    "id": 44,
@@ -1171,7 +1259,13 @@
      ]
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "TAPU",
+     "say": "ঠাকুমা, তোমার জন্য এনেছিলাম। ভেঙে গেছে।"
+    }
+   ]
   },
   {
    "id": 46,
@@ -1220,6 +1314,12 @@
      "at": 3.5,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "ভাঙা কে বললো? আমি তো দুটো তাপু দেখছি। একটার জায়গায় দুটো!"
     }
    ]
   },

@@ -8,6 +8,13 @@
   "BOU": "Notun Bou, the new bride, a delicate sixteen-year-old Bengali girl with a pale oval face, large kohl-lined eyes and long black hair, red sindoor in her hair parting and a red bindi, wearing a white cotton sari with a broad red border with the end over her head, white conch-shell bangles and red coral bangles on both wrists",
   "THAKUMA": "Thakuma, the family's grandmother, a small sharp-eyed Bengali widow of seventy-five with a deeply wrinkled face and thin white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a string of tulsi beads, no other jewellery"
  },
+ "voice_cast": {
+  "PUTUL": "TEEN_GIRL",
+  "BOU": "YOUNG_WOMAN",
+  "THAKUMA": "GRANDMOTHER",
+  "LAKSHMI": "MOTHER",
+  "BOU_GHOST": "GHOST"
+ },
  "img_dir": "tools/longform/shankhachunni",
  "seed": 23,
  "tail": 6.0,
@@ -221,6 +228,12 @@
      "zoom": 1.5,
      "move": "push"
     }
+   ],
+   "lines": [
+    {
+     "who": "BOU",
+     "say": "তুই আমার ছোট্ট ননদ। তোকে আমি পুতুলরানি বলে ডাকবো।"
+    }
    ]
   },
   {
@@ -281,6 +294,12 @@
      "at": 0.2,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "সন্ধেবেলা চুল খুলে পুকুরঘাটে যাবে না, নাতবউ। ঘাটের পাশে ওই পুরনো শ্যাওড়া গাছ। ওখানে ভালো জিনিস থাকে না।"
     }
    ]
   },
@@ -388,6 +407,16 @@
      "at": 7.3,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "PUTUL",
+     "say": "বউদি, আমার চুড়ি দুটো দেখো!"
+    },
+    {
+     "who": "BOU",
+     "say": "কীসের চুড়ি?"
     }
    ]
   },
@@ -698,6 +727,12 @@
    "amb": [
     "crickets",
     "frogs"
+   ],
+   "lines": [
+    {
+     "who": "BOU",
+     "say": "কী দেখছিস রে, পুতুল?"
+    }
    ]
   },
   {
@@ -793,6 +828,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "শাঁকচুন্নির কথা শুনেছিস?"
+    }
    ]
   },
   {
@@ -852,7 +893,13 @@
      "move": "push"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "কাল অষ্টমঙ্গলা। ও যদি শিবুর সঙ্গে এ বাড়ির চৌকাঠ পেরোয়, লক্ষ্মীকে আর কোনওদিন ফিরে পাওয়া যাবে না।"
+    }
+   ]
   },
   {
    "id": 32,
@@ -871,7 +918,13 @@
      "move": "push"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "শাঁকচুন্নির হাত মানুষের মতো নয়। দরকার হলে সে হাত অনেক লম্বা করতে পারে। আজ রাতে চোখ খোলা রাখিস।"
+    }
+   ]
   },
   {
    "id": 33,
@@ -912,6 +965,12 @@
      "chars": [
       "THAKUMA"
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "নাতবউ, তাক থেকে নুনের বয়ামটা দাও তো।"
     }
    ]
   },
@@ -1009,6 +1068,12 @@
      ],
      "zoom": 1.5,
      "move": "punch"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BOU_GHOST",
+     "say": "দেখে ফেললি?"
     }
    ]
   },
@@ -1133,6 +1198,12 @@
    "amb": [
     "crickets",
     "frogs"
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "চলো, শ্যাওড়া গাছের কাছে। দেরি কোরো না।"
+    }
    ]
   },
   {
@@ -1232,6 +1303,12 @@
    "amb": [
     "crickets",
     "frogs"
+   ],
+   "lines": [
+    {
+     "who": "LAKSHMI",
+     "say": "পুতুলরানি, তুই এসেছিস?"
+    }
    ]
   },
   {
@@ -1315,7 +1392,13 @@
      ]
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "ওগুলো ওখানেই থাক। কেউ ছুঁয়ো না।"
+    }
+   ]
   },
   {
    "id": 51,

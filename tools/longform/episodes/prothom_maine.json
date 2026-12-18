@@ -9,6 +9,14 @@
   "BABA": "Baba, Haren's late father as remembered, a stout Bengali estate clerk of forty-five with a round smiling face, round steel spectacles and a thick moustache, wearing a white dhoti, a white shirt and a black buttoned coat",
   "BOY": "Kalu, a thin ten-year-old Calcutta street boy with tangled dusty hair, hollow cheeks and big hungry eyes, wearing a torn faded blue half-sleeve shirt and ragged brown shorts, barefoot"
  },
+ "voice_cast": {
+  "HAREN": "YOUNG_MAN",
+  "MA": "MOTHER",
+  "BABA": "FATHER",
+  "BOY": "BOY",
+  "BOROBABU": "GRANDFATHER",
+  "SHOPKEEPER": "FATHER"
+ },
  "img_dir": "tools/longform/prothom_maine",
  "seed": 19,
  "tail": 6.0,
@@ -299,6 +307,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "BOROBABU",
+     "say": "প্রথম মাইনে তো? সাবধানে নিয়ে যেও। ডালহৌসির পকেটমারের হাত কিন্তু খুব সাফ।"
+    }
    ]
   },
   {
@@ -384,6 +398,12 @@
       "MA"
      ]
     }
+   ],
+   "lines": [
+    {
+     "who": "MA",
+     "say": "প্রথম মাইনে থেকে নিজের জন্য কিছু কিনিস, খোকা। একটা জামা, বা একজোড়া জুতো।"
+    }
    ]
   },
   {
@@ -467,6 +487,12 @@
       "HAREN"
      ]
     }
+   ],
+   "lines": [
+    {
+     "who": "SHOPKEEPER",
+     "say": "মায়ের জন্য? এইটা নিন বাবু। খুব মানাবে।"
+    }
    ]
   },
   {
@@ -528,6 +554,12 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "HAREN",
+     "say": "একটা থান দিন। সবচেয়ে নরমটা। শীতে যেন মায়ের গায়ে আরাম হয়।"
     }
    ]
   },
@@ -720,6 +752,12 @@
      "at": 5.9,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "HAREN",
+     "say": "পেট ভরে খেয়ে নিস। আর কোনওদিন এ কাজ করিস না।"
     }
    ]
   },
@@ -1025,6 +1063,12 @@
      "pos": "top_left",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "মাইনের দিন মিষ্টিমুখ করতে হয়।"
+    }
    ]
   },
   {
@@ -1072,6 +1116,12 @@
      "at": 3.5,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "HAREN",
+     "say": "দুটো জিলিপি দিন।"
     }
    ]
   },
@@ -1221,6 +1271,12 @@
      "at": 4.5,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "HAREN",
+     "say": "আয়। মাইনের দিন মিষ্টিমুখ করতে হয়।"
     }
    ]
   },
