@@ -128,7 +128,10 @@ RULES = """Rules for the JSON:
   setting first and the twist second, joined by "…" ("৯০-এর দশকে শীতের পিকনিক… গেলাম ছ'জন, ছবিতে উঠল সাতজন",
   "ঘটক বলেছিল বর ছাব্বিশ, শুভদৃষ্টিতে কনে দেখল পঞ্চাশের বুড়ো!"); concrete numbers, names and objects beat
   adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
-  label: "গ্রামবাংলার ভূতের গল্প | Bhuter Golpo" for "bhoot", "সেকালের গল্প | গল্পজানলা" for "sekal". At most 100
+  label: "<the ghost's Bengali name> | Bhuter Golpo" for "bhoot" (e.g. "কানাভুলো | Bhuter Golpo"), "সেকালের গল্প"
+  for "sekal". Start the sentence with the era, as the biggest channels do: the decade for "bhoot" ("৯০-এর
+  দশকে…", "৬০-এর দশকে…"), the year or "১০০ বছর আগে" for "sekal" ("১৯৩৪ সালে…"). Bengali only: no English
+  translation of the title. At most 100
   characters in all. Never promise anything the story does not show.
   For "bhoot" the setting half should be an everyday family moment most viewers lived as children (winter
   holidays at the mama-bari, sharing one quilt, a picnic, a village fair, load-shedding, exam night, a wedding
