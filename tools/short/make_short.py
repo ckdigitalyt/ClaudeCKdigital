@@ -270,7 +270,20 @@ def title_img(text):
     return box
 
 
-@lru_cache(maxsize=16)
+POP_AT = {"top_left": (0.25, 0.2), "top_right": (0.75, 0.2), "left": (0.24, 0.42), "right": (0.76, 0.42),
+          "center": (0.5, 0.36)}
+
+
+def drop_shadow_rgba(im):
+    from PIL import ImageFilter
+    sh = Image.new("RGBA", (im.width + 24, im.height + 24), (0, 0, 0, 0))
+    a = im.getchannel("A").filter(ImageFilter.GaussianBlur(8)).point(lambda v: int(v * 0.6))
+    sh.paste((0, 0, 0, 255), (12, 16), a)
+    sh.alpha_composite(im, (4, 4))
+    return sh
+
+
+@lru_cache(maxsize=64)
 def overlay_img(text, style):
     if style == "place":  # small place / date line, lower left, like a documentary caption
         f = font("HindSiliguri-SemiBold.ttf", 60)
@@ -281,6 +294,15 @@ def overlay_img(text, style):
         d.rectangle((0, 0, 7, im.height - 1), fill=(236, 200, 120, 240))  # gold bar on the left
         im.alpha_composite(t, (28, 15))
         return im
+    if style == "pop":  # an on-screen word or number that lands with the narration ("৩ বার!", "রাত ২টো")
+        f = font("BalooDa2.ttf", 118, "ExtraBold")
+        lines = [text_img(x, f, YELLOW if i == 0 else (255, 255, 255), stroke=11) for i, x in enumerate(text.split("\n"))]
+        im = Image.new("RGBA", (max(l.width for l in lines) + 30, sum(l.height for l in lines) + 30), (0, 0, 0, 0))
+        y = 10
+        for l in lines:
+            im.alpha_composite(l, (15, y))
+            y += l.height - 12
+        return drop_shadow_rgba(im)
     if style == "stamp":  # a date, typewriter-like, on the flashback
         f = font("NotoSerifBengali.ttf", 170)
         return text_img(text, f, (250, 232, 190), stroke=6, stroke_fill=(40, 24, 10))
@@ -457,6 +479,13 @@ def main(spec_path, out_path):
                 fade = min(1, (t - ov["t0"]) / 0.25, (ov["t1"] - t) / 0.25)
                 if ov.get("style") == "place":
                     pos = (70, int(H * 0.80) - o.height)
+                elif ov.get("style") == "pop":
+                    sc = 1.0 + 0.3 * max(0.0, 1 - (t - ov["t0"]) / 0.18) ** 2
+                    if sc > 1.001:
+                        o = o.resize((int(o.width * sc), int(o.height * sc)), Image.LANCZOS)
+                    px, py = POP_AT.get(ov.get("pos", "top_left"), POP_AT["top_left"])
+                    pos = (int(min(max(px * W - o.width / 2, 30), W - o.width - 30)),
+                           int(min(max(py * H - o.height / 2, 30), H * 0.72 - o.height)))  # stay above subtitles
                 elif ov.get("style") == "stamp":
                     sc = 1.25 - 0.25 * min(1, (t - ov["t0"]) / 0.2)
                     o = o.resize((int(o.width * sc), int(o.height * sc)), Image.LANCZOS)

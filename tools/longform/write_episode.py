@@ -21,6 +21,7 @@ MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
 SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll", "owl", "jackal", "footsteps", "heartbeat", "knock",
        "thunder", "dog_howl"}
 AMB = {"crickets", "wind", "rain", "water", "frogs"}
+POP_POS = {"top_left", "top_right", "left", "right", "center"}
 MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
 SERIES = {"bhoot", "sekal"}
 
@@ -67,7 +68,14 @@ RULES = """Rules for the JSON:
   every outdoor or night scene one, e.g. a night by the pond = ["crickets", "frogs"], river = "water"; optional
   "amb_gain" 0.05-0.14, default 0.09; leave it out in quiet indoor scenes and festive scenes), optional "place" (a short lower-third
   like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
-  chapter at least 4 scenes long; 7-9 chapters).
+  chapter at least 4 scenes long; 7-9 chapters), and optional "texts": on-screen words that pop up exactly when
+  the narrator says them, as the fastest-growing channels do: [{"text": 1-4 Bengali words, "say": the exact words of
+  "narration_bn" at which it appears (it pops up the moment the narrator says them), "at": a fallback in seconds
+  after the scene starts (number of words spoken before it / 2.1), "pos": top_left, top_right, left, right or center,
+  on the side AWAY from the main face in that picture, "dur": 2-3.5}]. Use 8-14 in an episode, at most one per
+  scene, only for what the viewer must not miss: the time ("রাত ২টো"), a count or the impossibility ("চারবার!",
+  "পা ছ'জোড়া!"), the old rule ("পেছন ফিরে তাকাস না!"), a key name or object ("লাল ফিতে"). Never in the cold
+  open's first 3 seconds, never on the card scene, never in the last scene.
 - "shots": 1-2 per scene, 60-78 in total, but only 32-38 NEW pictures (free image allowances are small): about
   half of the shots reuse an earlier picture with a clearly different framing. Spend new pictures where they
   matter: the cold open, every reveal and turning point, the climax and the ending each get a fresh picture;
@@ -156,6 +164,9 @@ def validate(ep):
         amb = s.get("amb") or []
         for k in ([amb] if isinstance(amb, str) else amb):
             assert k in AMB, k
+        assert len(s.get("texts", [])) <= 1, f'scene {s["id"]}: at most one on-screen text'
+        for x in s.get("texts", []):
+            assert 1 <= len(x["text"].split()) <= 4 and x.get("pos", "top_left") in POP_POS, x
         for sh in s["shots"]:
             assert sh["id"] not in ids, sh["id"]
             if sh.get("reuse"):  # a new framing of an earlier picture

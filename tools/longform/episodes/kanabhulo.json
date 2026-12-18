@@ -52,7 +52,16 @@
     }
    ],
    "chapter": "শুরু",
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "চারবার!",
+     "at": 11.2,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "চারবার।"
+    }
+   ]
   },
   {
    "id": 1,
@@ -140,7 +149,16 @@
      ]
     }
    ],
-   "chapter": "দিদার নিষেধ"
+   "chapter": "দিদার নিষেধ",
+   "texts": [
+    {
+     "text": "একা ফিরবি না!",
+     "at": 6.9,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "একা একা"
+    }
+   ]
   },
   {
    "id": 5,
@@ -169,7 +187,16 @@
      "move": "pull"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "কানাভুলো",
+     "at": 5.9,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "কানাভুলো"
+    }
+   ]
   },
   {
    "id": 6,
@@ -291,7 +318,16 @@
     }
    ],
    "chapter": "মাঠের পথ",
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "রাত ১টা",
+     "at": 4.0,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "রাত তখন"
+    }
+   ]
   },
   {
    "id": 11,
@@ -313,7 +349,16 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "২০ মিনিটের পথ",
+     "at": 4.5,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "কুড়ি মিনিটের"
+    }
+   ]
   },
   {
    "id": 12,
@@ -478,7 +523,16 @@
     }
    ],
    "chapter": "আবার বটতলা",
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "আবার সেই বটগাছ!",
+     "at": 8.3,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "সেই বটগাছ"
+    }
+   ]
   },
   {
    "id": 19,
@@ -531,7 +585,16 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "লাল ফিতে",
+     "at": 5.9,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "লাল ফিতেটা"
+    }
+   ]
   },
   {
    "id": 21,
@@ -628,7 +691,16 @@
      "move": "punch"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "তিনবার!",
+     "at": 5.0,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "তিনবার"
+    }
+   ]
   },
   {
    "id": 26,
@@ -804,7 +876,16 @@
     }
    ],
    "chapter": "চতুর্থবার",
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "চতুর্থবার!",
+     "at": 4.5,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "চতুর্থবার"
+    }
+   ]
   },
   {
    "id": 34,
@@ -838,6 +919,15 @@
       0.5,
       0.45
      ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "শিখা নেই, তবু আলো",
+     "at": 4.5,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "শিখা"
     }
    ]
   },
@@ -884,6 +974,15 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "বসে পড়, চোখ বন্ধ!",
+     "at": 5.9,
+     "pos": "right",
+     "dur": 2.8,
+     "say": "সেখানেই বসে"
     }
    ]
   },
@@ -1043,7 +1142,16 @@
      "move": "pan_left"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "উল্টো দিকে!",
+     "at": 4.5,
+     "pos": "top_right",
+     "dur": 2.8,
+     "say": "বাঁদিকে"
+    }
+   ]
   },
   {
    "id": 46,
@@ -1162,6 +1270,15 @@
       "MINU",
       "BULU"
      ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "৪টে গোল দাগ",
+     "at": 2.1,
+     "pos": "top_left",
+     "dur": 2.8,
+     "say": "চারটে গোল"
     }
    ]
   },
