@@ -49,6 +49,12 @@ tts:
   gemini_voice: Charon
   vits_repo: SYSPIN/vits_Bengali_Male     # IISc studio-recorded native speaker, MIT licence, CPU
   vits_length_scale: 1.1                 # >1 = slower, more deliberate storytelling pace
+  eleven:                                  # ElevenLabs: cast in tools/longform/cast.json, speakers per scene "lines"
+    model: eleven_v4
+    speed: 0.9                             # narrator
+    character_speed: 0.95
+    stability: 0.5
+    similarity: 0.75
   edge_voice: bn-IN-BashkarNeural          # best Edge voice in ASR round-trip tests
   edge_rate: "-4%"
   pauses:                                  # narrator holds, in seconds

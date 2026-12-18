@@ -17,6 +17,7 @@ Bengali caption track instead, which viewers can switch on and search can index.
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -31,7 +32,11 @@ def voice(ep, out: Path):
     from bvg.tts import synthesize
     cfg = load_config(None)
     cfg["tts"]["pauses"] = {"sentence": 0.5, "question": 0.6, "clause": 0.22, "semicolon": 0.35}
-    script = {"title": ep["title"], "scenes": [{"id": s["id"], "narration_bn": s["narration_bn"]} for s in ep["scenes"]]}
+    if os.environ.get("TTS_ENGINES"):  # e.g. TTS_ENGINES=eleven for a test voicing
+        cfg["tts"]["engines"] = os.environ["TTS_ENGINES"].split(",")
+    script = {"title": ep["title"], "voice_cast": ep.get("voice_cast", {}),
+              "scenes": [{"id": s["id"], "narration_bn": s["narration_bn"], **({"lines": s["lines"]} if s.get("lines") else {})}
+                         for s in ep["scenes"]]}
     synthesize(script, cfg, out / "clips")
     (out / "voiced.json").write_text(json.dumps(script, ensure_ascii=False, indent=1))
     return script

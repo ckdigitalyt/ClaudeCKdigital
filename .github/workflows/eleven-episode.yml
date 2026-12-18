@@ -1,0 +1,43 @@
+# Test voicing of one episode with the ElevenLabs cast (narration only, no video).
+# Pushes narration.mp3 + timings to the branch "voice-test-results" (folder eleven_ep/).
+name: ElevenLabs episode voice test
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: episode name in tools/longform/episodes
+        default: kanabhulo
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TTS_ENGINES: eleven
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt soundfile
+      - name: Voice
+        run: |
+          python tools/longform/build_episode.py tools/longform/episodes/${{ inputs.episode }}.json /tmp/ep --no-render 2>&1 | tee /tmp/ep_log.txt || true
+          mkdir -p /tmp/pub/eleven_ep
+          cp /tmp/ep/narration.mp3 /tmp/ep/voiced.json /tmp/ep/render.json /tmp/ep_log.txt /tmp/pub/eleven_ep/ 2>/dev/null || true
+          cp /tmp/ep/narration.wav /tmp/pub/eleven_ep/ 2>/dev/null || true
+          python - <<'P' >> /tmp/pub/eleven_ep/ep_log.txt || true
+          import os, requests
+          r = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
+          print("subscription", r.status_code, r.text[:600])
+          P
+      - name: Publish
+        run: |
+          git config user.name "voice-test-bot"; git config user.email "voice-test-bot@users.noreply.github.com"
+          git fetch -q origin voice-test-results && git checkout -q -B voice-test-results FETCH_HEAD
+          rm -rf eleven_ep && cp -r /tmp/pub/eleven_ep eleven_ep
+          git add eleven_ep && git commit -qm "ElevenLabs episode voice test" && git push -q origin voice-test-results
