@@ -8,6 +8,12 @@
   "THAMMA": "Thamma, her grandmother, a small calm Bengali widow of seventy-five with a soft wrinkled face, knowing eyes and thin white hair in a bun, wearing a plain white widow's sari with a thin grey border, the end over her shoulder, a string of tulsi beads",
   "BABA": "Baba, Tumpa's father, a stern Bengali man of forty-five with a square face, thick black-rimmed glasses, a moustache and receding hair, wearing a white cotton vest and a blue checked lungi at home"
  },
+ "voice_cast": {
+  "TUMPA": "TEEN_GIRL",
+  "THAMMA": "GRANDMOTHER",
+  "BABA": "FATHER",
+  "MA": "MOTHER"
+ },
  "img_dir": "tools/longform/boba_dhora",
  "seed": 31,
  "tail": 6.0,
@@ -124,6 +130,12 @@
      "at": 3.1,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "স্টার পেতেই হবে।"
     }
    ]
   },
@@ -416,7 +428,17 @@
      "fade": true
     }
    ],
-   "chapter": "দ্বিতীয় রাত"
+   "chapter": "দ্বিতীয় রাত",
+   "lines": [
+    {
+     "who": "MA",
+     "say": "রাত জেগে পড়লে অমন স্বপ্ন হয়।"
+    },
+    {
+     "who": "BABA",
+     "say": "ভূতের চিন্তা ছেড়ে অঙ্কটা করো।"
+    }
+   ]
   },
   {
    "id": 17,
@@ -756,6 +778,12 @@
      "pos": "top_left",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "বোবায় ধরেছিলো, না?"
+    }
    ]
   },
   {
@@ -775,7 +803,17 @@
      "move": "push"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "TUMPA",
+     "say": "তুমি জানলে কী করে?"
+    },
+    {
+     "who": "THAMMA",
+     "say": "আমাকেও ধরতো। চোদ্দো বছর বয়সে, বিয়ে হয়ে যখন এ বাড়িতে এলাম।"
+    }
+   ]
   },
   {
    "id": 33,
@@ -791,6 +829,12 @@
       0.5,
       0.45
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে বুকের ওপর এসে বসতো।"
     }
    ]
   },
@@ -809,6 +853,12 @@
      ],
      "zoom": 1.4,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "কেউ বলতো ভূত, কেউ বলতো শরীরের দোষ। কে ঠিক, আজও জানি না। শুধু জানি, ও আসে।"
     }
    ]
   },
@@ -836,6 +886,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "বোবা চাপে তার বুকে, যার মনে কথা জমে থাকে। কথা বলে ফেল, বউমা। ভার নেমে যাবে।"
+    }
    ]
   },
   {
@@ -858,7 +914,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "তোর বুকে কী জমে আছে রে?"
+    }
+   ]
   },
   {
    "id": 37,
@@ -958,6 +1020,12 @@
      ],
      "zoom": 1.3,
      "move": "pull"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "আজ ঘুমো। আমি আছি।"
     }
    ]
   },
@@ -1095,6 +1163,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "ওকে ছেড়ে দে। ও ছোট। আয়, আমার কাছে আয়। তুই তো আমার পুরনো চেনা।"
+    }
    ]
   },
   {
@@ -1153,7 +1227,13 @@
      "fade": true
     }
    ],
-   "chapter": "সকাল"
+   "chapter": "সকাল",
+   "lines": [
+    {
+     "who": "MA",
+     "say": "তিন দিন পরে মেয়েটা হাসছে।"
+    }
+   ]
   },
   {
    "id": 50,
@@ -1173,6 +1253,16 @@
       "THAMMA",
       "TUMPA"
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUMPA",
+     "say": "কাল রাতে কার সঙ্গে কথা বলছিলে?"
+    },
+    {
+     "who": "THAMMA",
+     "say": "স্বপ্ন দেখেছিস।"
     }
    ]
   },
@@ -1223,7 +1313,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "নম্বর নয়, তুই ভালো থাক। সেটাই আসল।"
+    }
+   ]
   },
   {
    "id": 53,

@@ -8,6 +8,13 @@
   "GINNIMA": "Ginnima, the zamindar's widowed mother, a stout fair-skinned Bengali woman of sixty-five with a proud stern face, sharp eyes and white hair in a tight bun, wearing a fine white widow's sari of soft cotton with the end over her head and a heavy bunch of iron keys tied to the end of her sari, a string of rudraksha beads",
   "BOUMA": "Bouma, the zamindar's young wife, a slender eighteen-year-old Bengali girl with a pale delicate face, large frightened eyes and long black hair, red sindoor in her parting, wearing a plain red cotton sari, white conch-shell and red bangles and a thin gold chain"
  },
+ "voice_cast": {
+  "SUKHI": "YOUNG_WOMAN",
+  "GINNIMA": "GRANDMOTHER",
+  "BOUMA": "TEEN_GIRL",
+  "PISHI": "MOTHER",
+  "MAID": "YOUNG_WOMAN"
+ },
  "img_dir": "tools/longform/dai_ma",
  "seed": 37,
  "tail": 6.0,
@@ -282,6 +289,12 @@
      "pos": "top_left",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "ওই দাই যেন আমার বাড়ির চৌকাঠ না মাড়ায়।"
+    }
    ]
   },
   {
@@ -402,7 +415,13 @@
      ]
     }
    ],
-   "amb": "rain"
+   "amb": "rain",
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "এই ঝড়ে? তোমাকেও হারাবো?"
+    }
+   ]
   },
   {
    "id": 15,
@@ -469,6 +488,12 @@
       "GINNIMA"
      ]
     }
+   ],
+   "lines": [
+    {
+     "who": "PISHI",
+     "say": "গিন্নিমা, সুখী ছাড়া এ বাচ্চা কেউ আনতে পারবে না।"
+    }
    ]
   },
   {
@@ -502,6 +527,12 @@
      "at": 5.9,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "ডাক ওকে।"
     }
    ]
   },
@@ -543,7 +574,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "SUKHI",
+     "say": "গিন্নিমা নিজে ডেকেছেন? আমাকে?"
+    }
+   ]
   },
   {
    "id": 21,
@@ -630,7 +667,13 @@
      ]
     }
    ],
-   "chapter": "আঁতুড়ঘর"
+   "chapter": "আঁতুড়ঘর",
+   "lines": [
+    {
+     "who": "SUKHI",
+     "say": "ভয় নেই মা। আমি এসেছি।"
+    }
+   ]
   },
   {
    "id": 25,
@@ -686,6 +729,12 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "SUKHI",
+     "say": "কেউ একজন আসুন। মেয়েটার মাথা কোলে নিন।"
     }
    ]
   },
@@ -927,6 +976,12 @@
       "GINNIMA"
      ]
     }
+   ],
+   "lines": [
+    {
+     "who": "SUKHI",
+     "say": "লক্ষ্মী এসেছেন, গিন্নিমা।"
+    }
    ]
   },
   {
@@ -982,6 +1037,12 @@
      "at": 4.0,
      "pos": "top_right",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "শাঁখ বাজাও। আমার নাতনি এসেছে।"
     }
    ]
   },
@@ -1081,6 +1142,12 @@
      "zoom": 1.5,
      "move": "push"
     }
+   ],
+   "lines": [
+    {
+     "who": "SUKHI",
+     "say": "এ কী করছেন গিন্নিমা? পাপ হবে।"
+    }
    ]
   },
   {
@@ -1125,6 +1192,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "পঁচিশ বছর আগে, এই বাড়িতে, আমার ছেলেকে যে হাত প্রথম ধরেছিলো, সে ছিলো তোমার মা। আমি সেদিনও তাকে খিড়কি দিয়ে বিদায় করেছিলাম। এক বাটি মুড়ি হাতে দিয়ে।"
+    }
    ]
   },
   {
@@ -1142,6 +1215,12 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "তোমার মা সেদিনও কিছু বলেনি। ঠিক তোমার মতো, মাথা নিচু করে চলে গিয়েছিলো।"
     }
    ]
   },
@@ -1162,6 +1241,12 @@
      "chars": [
       "GINNIMA"
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "আজ সেই ঋণ শোধ করছি। পুরোটা পারবো না। যতটুকু পারি।"
     }
    ]
   },

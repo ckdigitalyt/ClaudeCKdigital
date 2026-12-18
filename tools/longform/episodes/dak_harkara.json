@@ -8,6 +8,13 @@
   "KUSUM": "Kusum, a young Bengali village widow of twenty-one with a thin gentle face, large sad dark eyes and black hair tied in a plain knot, wearing a plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi, no sindoor",
   "PANDIT": "Pandit, the village schoolmaster who also keeps the little branch post office, a thin Bengali man of sixty with a shaved head with a small tuft at the back, white stubble and round steel-rimmed spectacles, wearing a white dhoti and a white cotton chador over his bare shoulders"
  },
+ "voice_cast": {
+  "JAGU": "YOUNG_MAN",
+  "KUSUM": "YOUNG_WOMAN",
+  "PANDIT": "GRANDFATHER",
+  "POSTMASTER": "FATHER",
+  "NITAI": "YOUNG_MAN"
+ },
  "img_dir": "tools/longform/dak_harkara",
  "seed": 13,
  "tail": 6.0,
@@ -65,6 +72,12 @@
      "at": 10.2,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "KUSUM",
+     "say": "আমার চিঠি এলো?"
     }
    ]
   },
@@ -247,6 +260,12 @@
      "pos": "top_right",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "POSTMASTER",
+     "say": "প্রাণ যায় যাক, ডাকের থলি যেন না যায়।"
+    }
    ]
   },
   {
@@ -285,6 +304,12 @@
      "at": 7.8,
      "pos": "top_left",
      "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "POSTMASTER",
+     "say": "জগু, অবশেষে এসেছে। শিমুলপুরের কুসুমের চিঠি। রেঙ্গুন থেকে।"
     }
    ]
   },
@@ -452,6 +477,16 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "KUSUM",
+     "say": "আমার চিঠি এলো, জগুদা?"
+    },
+    {
+     "who": "KUSUM",
+     "say": "কাল আসবে।"
     }
    ]
   },
@@ -1265,6 +1300,12 @@
      "pos": "top_left",
      "dur": 2.8
     }
+   ],
+   "lines": [
+    {
+     "who": "PANDIT",
+     "say": "দিদি, আমি বেঁচে আছি। অসুখে পড়েছিলাম, তাই লিখিনি। অঘ্রানে বাড়ি ফিরছি। তুই আর গাঁয়ের মুখে দাঁড়িয়ে থাকিস না।"
+    }
    ]
   },
   {
@@ -1313,6 +1354,16 @@
      ],
      "zoom": 1.6,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "JAGU",
+     "say": "আমি তো চিঠিটা প্রায় হারিয়ে ফেলেছিলাম।"
+    },
+    {
+     "who": "KUSUM",
+     "say": "হারাওনি তো, জগুদা।"
     }
    ]
   },
@@ -1383,6 +1434,12 @@
      ],
      "zoom": 1.5,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "দিদি বলেছে, তুমি না থাকলে আমার চিঠি কোনওদিন পৌঁছোতো না।"
     }
    ]
   },
