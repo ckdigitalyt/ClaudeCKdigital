@@ -89,7 +89,8 @@ RULES = """Rules for the JSON:
   key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
   (a little girl: TEEN_GIRL; a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
   someone speaks, "lines": [{"who": character key, "say": the exact words they speak, copied character for
-  character from "narration_bn"}], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.
+  character from "narration_bn"}, optional "tone": one of scared, crying, whispers, sad, angry, shouting,
+  laughing, excited, nervous, tired, softly — how the line is acted], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.
   Write dialogue so it reads as direct speech after a short lead-in ("দিদা বললেন, ফিরবি পাড়ার লোকের সঙ্গে।").
   Aim for 10-25 spoken lines in an episode: the voices are what make it feel like a radio play.
 - "shots": 1-2 per scene, 60-78 in total, but only 32-38 NEW pictures (free image allowances are small): about
@@ -199,6 +200,8 @@ def validate(ep):
             i = s["narration_bn"].find(ln["say"], pos)
             assert i >= 0, f'scene {s["id"]}: line not in narration (in order): {ln["say"][:30]}'
             pos = i + len(ln["say"])
+            assert ln.get("tone") in (None, "scared", "crying", "whispers", "sad", "angry", "shouting", "laughing",
+                                      "excited", "nervous", "tired", "softly"), ln
         assert len(s.get("texts", [])) <= 1, f'scene {s["id"]}: at most one on-screen text'
         for x in s.get("texts", []):
             assert 1 <= len(x["text"].split()) <= 4 and x.get("pos", "top_left") in POP_POS, x

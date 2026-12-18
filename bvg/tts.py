@@ -233,6 +233,11 @@ def _eleven_cast() -> dict:
     return {k: v["voice_id"] for k, v in json.loads(_CAST_FILE.read_text()).items()} if _CAST_FILE.exists() else {}
 
 
+@lru_cache(maxsize=1)
+def _eleven_fx() -> dict:
+    return {k: v.get("fx", {}) for k, v in json.loads(_CAST_FILE.read_text()).items()} if _CAST_FILE.exists() else {}
+
+
 def _ghost_fx(audio: np.ndarray, sr: int = SR) -> np.ndarray:
     """Lower, slower and hollow: pitch down ~8% by resampling, then two faint echoes."""
     n = int(len(audio) / 0.92)
@@ -244,7 +249,22 @@ def _ghost_fx(audio: np.ndarray, sr: int = SR) -> np.ndarray:
     return out / max(1.0, float(np.abs(out).max()) / 0.95)
 
 
-def e_eleven(text, cfg, out: Path, role: str | None = None):
+TONES = {"scared", "crying", "whispers", "sad", "angry", "shouting", "laughing", "excited", "nervous", "tired",
+         "softly"}
+
+
+def _role_fx(path: Path, fx: dict):
+    """Per-character effect from cast.json, e.g. {"pitch_st": 2} (formants follow: sounds younger/smaller)."""
+    st = float(fx.get("pitch_st", 0))
+    if not st:
+        return
+    tmp = path.with_suffix(".fx.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-af",
+                    f"rubberband=pitch={2 ** (st / 12):.5f}:formant={fx.get('formant', 'shifted')}", str(tmp)], check=True)
+    tmp.replace(path)
+
+
+def e_eleven(text, cfg, out: Path, role: str | None = None, tone: str | None = None):
     key = os.environ.get("ELEVENLABS_API_KEY")
     if not key:
         raise EngineUnavailable("ELEVENLABS_API_KEY not set")
@@ -254,9 +274,14 @@ def e_eleven(text, cfg, out: Path, role: str | None = None):
     if role not in cast:
         raise EngineUnavailable("no ElevenLabs cast (tools/longform/cast.json)")
     narr = role == "NARRATOR"
-    body = {"text": text, "model_id": t.get("model", "eleven_v4"), "language_code": "bn",
-            "voice_settings": {"stability": t.get("stability", 0.5), "similarity_boost": t.get("similarity", 0.75),
-                               "speed": t.get("speed", 0.9) if narr else t.get("character_speed", 0.95)}}
+    vs = {"stability": t.get("stability", 0.5), "similarity_boost": t.get("similarity", 0.8),
+          "speed": t.get("character_speed", 0.95), "use_speaker_boost": True}
+    if narr:  # tuned against the library preview the owner chose (speaker similarity 0.81 vs 0.79)
+        vs.update({"stability": t.get("narrator_stability", 0.7), "similarity_boost": t.get("narrator_similarity", 0.9),
+                   "speed": t.get("speed", 0.95)})
+    if tone and tone in TONES:  # ElevenLabs v3/v4 audio tag: acted, not read aloud
+        text = f"[{tone}] {text}"
+    body = {"text": text, "model_id": t.get("model", "eleven_v4"), "language_code": "bn", "voice_settings": vs}
     import time
     for attempt in range(5):
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{cast[role]}", json=body, timeout=300,
@@ -271,13 +296,14 @@ def e_eleven(text, cfg, out: Path, role: str | None = None):
             raise EngineUnavailable(f"elevenlabs {r.status_code}: {r.text[:200]}")
         r.raise_for_status()
         _pcm_to_file(r.content, 24000, out)
+        _role_fx(out, _eleven_fx().get(role, {}))
         if role in ("GHOST",) or role in t.get("fx_ghost", []):
             _write_wav(out, _ghost_fx(_to_float(out)))
         return
     raise RuntimeError(f"elevenlabs failed: {r.status_code} {r.text[:200]}")
 
 
-def _speaker_spans(scene, cast_map: dict) -> list[tuple[str, str]]:
+def _speaker_spans(scene, cast_map: dict) -> list[tuple[str, str, str | None]]:
     """Cut narration_bn at each "lines" entry ({"who": character or role, "say": exact substring})."""
     text, spans, pos = scene["narration_bn"], [], 0
     for ln in scene.get("lines", []):
@@ -286,11 +312,11 @@ def _speaker_spans(scene, cast_map: dict) -> list[tuple[str, str]]:
             log.warning("scene %s: line not found in narration: %s", scene.get("id"), ln["say"][:40])
             continue
         if text[pos:i].strip():
-            spans.append((text[pos:i].strip(), "NARRATOR"))
-        spans.append((ln["say"].strip(), cast_map.get(ln["who"], ln["who"])))
+            spans.append((text[pos:i].strip(), "NARRATOR", None))
+        spans.append((ln["say"].strip(), cast_map.get(ln["who"], ln["who"]), ln.get("tone")))
         pos = i + len(ln["say"])
     if text[pos:].strip():
-        spans.append((text[pos:].strip(), "NARRATOR"))
+        spans.append((text[pos:].strip(), "NARRATOR", None))
     return spans
 
 
@@ -421,10 +447,11 @@ def _gap_after(text: str, pc: dict, end_of_sentence: bool) -> float:
     return pc["semicolon"] if last in ";:" else pc["clause"]
 
 
-def _voice(engine, spoken, cfg, tmp: Path, label: str, role: str | None = None) -> np.ndarray:
+def _voice(engine, spoken, cfg, tmp: Path, label: str, role=None) -> np.ndarray:
+    role, tone = role if isinstance(role, tuple) else (role, None)
     for attempt in range(4):  # VITS sampling occasionally collapses to silence/garble: just resample
         if role:
-            ENGINES[engine](spoken, cfg, tmp, role=role)
+            ENGINES[engine](spoken, cfg, tmp, role=role, tone=tone)
         else:
             ENGINES[engine](spoken, cfg, tmp)
         audio = _to_float(tmp)
@@ -446,7 +473,8 @@ def _scene_files(scene, engine: str, cfg, outdir: Path) -> tuple[str, Path, Path
     if engine == "eleven":  # only the voices this scene uses: a cast change re-voices just those scenes
         cast, vc = _eleven_cast(), cfg.get("_voice_cast", {})
         roles = ["NARRATOR"] + [vc.get(ln["who"], ln["who"]) for ln in scene.get("lines", [])]
-        lines = json.dumps([scene.get("lines", []), [(r, cast.get(r)) for r in roles]], ensure_ascii=False)
+        lines = json.dumps([scene.get("lines", []), [(r, cast.get(r), _eleven_fx().get(r)) for r in roles]],
+                           ensure_ascii=False)
     key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|{lines}|"
                        f"{normalise_for_tts(scene['narration_bn'])}".encode()).hexdigest()[:16]
     return key, outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
@@ -465,9 +493,9 @@ def _scene_units(scene, engine: str, cfg) -> list[tuple[str, list[str], str | No
     if engine != "eleven":
         return [(x, phs, None) for x, phs in _scene_phrases(scene, engine, cfg)]
     out = []
-    for span, role in _speaker_spans(scene, cfg.get("_voice_cast", {})):  # one call per speaker turn: natural flow
+    for span, role, tone in _speaker_spans(scene, cfg.get("_voice_cast", {})):  # one call per speaker turn
         if re.search(r"[\u0980-\u09FF]", normalise_for_tts(span)):
-            out.append((span, [normalise_for_tts(span)], role))
+            out.append((span, [normalise_for_tts(span)], (role, tone)))
     return out
 
 

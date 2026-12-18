@@ -51,10 +51,12 @@ tts:
   vits_length_scale: 1.1                 # >1 = slower, more deliberate storytelling pace
   eleven:                                  # ElevenLabs: cast in tools/longform/cast.json, speakers per scene "lines"
     model: eleven_v4
-    speed: 0.9                             # narrator
+    speed: 0.95                            # narrator (tuned 2026-12-19 against the chosen library preview)
+    narrator_stability: 0.7
+    narrator_similarity: 0.9
     character_speed: 0.95
-    stability: 0.5
-    similarity: 0.75
+    stability: 0.5                         # characters: more expressive
+    similarity: 0.8
   edge_voice: bn-IN-BashkarNeural          # best Edge voice in ASR round-trip tests
   edge_rate: "-4%"
   pauses:                                  # narrator holds, in seconds
