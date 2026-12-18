@@ -134,7 +134,7 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
     title = ep["short"]["title"]
     tags = [t for t in meta["tags"] if len(t) < 30][:12]
     desc = (f"পুরো গল্পটা দেখুন 👉 https://youtu.be/{vid}\n\n{meta['title']}\n\n"
-            f"রোজ সন্ধ্যা ৭টায় নতুন গল্প, গল্পজানলায়।\n#shorts #গল্পজানলা "
+            f"আরও গল্প শুনতে গল্পজানলা সাবস্ক্রাইব করুন 🔔\n#shorts #গল্পজানলা "
             + ("#ভূতের_গল্প #bhutergolpo" if ep.get("series") == "bhoot" else "#সেকালের_গল্প #banglagolpo"))
     c2 = json.loads(json.dumps(cfg))
     c2["youtube"]["publish_hour_local"] = int(cfg["youtube"].get("publish_hour_local") or 19) + 2
