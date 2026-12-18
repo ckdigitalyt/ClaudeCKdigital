@@ -122,6 +122,15 @@ def plan(ep, phrases, scenes, total, out: Path):
         for k in ([amb] if isinstance(amb, str) else amb):  # a sound bed under the whole scene (crickets, rain, ...)
             sfx.append({"kind": k, "t": round(st["t0"], 2), "dur": round(span + 1.2, 2),
                         "gain": float(s.get("amb_gain", 0.09)), "bed": True})
+        for x in s.get("texts", []):  # on-screen words that land with the narration
+            t0 = st["t0"] + float(x.get("at", 0.3))
+            for ph in phrases:  # exact timing: the moment the narrator reaches the words in "say"
+                if x.get("say") and st["t0"] - 0.05 <= ph["t0"] < st["t1"] and x["say"] in ph["text"]:
+                    k = ph["text"].index(x["say"]) / max(1, len(ph["text"]))
+                    t0 = ph["t0"] + k * (ph["t1"] - ph["t0"])
+                    break
+            overlays.append({"text": x["text"], "t0": round(t0, 2), "t1": round(min(t0 + float(x.get("dur", 2.6)), st["t1"]), 2),
+                             "style": "pop", "pos": x.get("pos", "top_left")})
         if s.get("place"):
             overlays.append({"text": s["place"], "t0": st["t0"] + 0.4, "t1": min(st["t0"] + 4.8, st["t1"]), "style": "place"})
         if s.get("card"):
