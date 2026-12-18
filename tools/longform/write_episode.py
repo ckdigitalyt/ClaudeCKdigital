@@ -21,6 +21,8 @@ MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
 SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll", "owl", "jackal", "footsteps", "heartbeat", "knock",
        "thunder", "dog_howl"}
 AMB = {"crickets", "wind", "rain", "water", "frogs"}
+VOICES = {"NARRATOR", "MOTHER", "FATHER", "GRANDMOTHER", "GRANDFATHER", "TEEN_GIRL", "YOUNG_WOMAN", "YOUNG_MAN",
+          "BOY", "GHOST"}
 POP_POS = {"top_left", "top_right", "left", "right", "center"}
 MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
 SERIES = {"bhoot", "sekal"}
@@ -76,6 +78,13 @@ RULES = """Rules for the JSON:
   scene, only for what the viewer must not miss: the time ("রাত ২টো"), a count or the impossibility ("চারবার!",
   "পা ছ'জোড়া!"), the old rule ("পেছন ফিরে তাকাস না!"), a key name or object ("লাল ফিতে"). Never in the cold
   open's first 3 seconds, never on the card scene, never in the last scene.
+- Voices: every character who speaks has their own voice. Top-level "voice_cast" maps each speaking character
+  key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
+  (a little girl: TEEN_GIRL; a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
+  someone speaks, "lines": [{"who": character key, "say": the exact words they speak, copied character for
+  character from "narration_bn"}], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.
+  Write dialogue so it reads as direct speech after a short lead-in ("দিদা বললেন, ফিরবি পাড়ার লোকের সঙ্গে।").
+  Aim for 10-25 spoken lines in an episode: the voices are what make it feel like a radio play.
 - "shots": 1-2 per scene, 60-78 in total, but only 32-38 NEW pictures (free image allowances are small): about
   half of the shots reuse an earlier picture with a clearly different framing. Spend new pictures where they
   matter: the cold open, every reveal and turning point, the climax and the ending each get a fresh picture;
@@ -164,6 +173,12 @@ def validate(ep):
         amb = s.get("amb") or []
         for k in ([amb] if isinstance(amb, str) else amb):
             assert k in AMB, k
+        pos = 0
+        for ln in s.get("lines", []):
+            assert ep.get("voice_cast", {}).get(ln["who"]) in VOICES or ln["who"] in VOICES, f'scene {s["id"]}: {ln["who"]} has no voice'
+            i = s["narration_bn"].find(ln["say"], pos)
+            assert i >= 0, f'scene {s["id"]}: line not in narration (in order): {ln["say"][:30]}'
+            pos = i + len(ln["say"])
         assert len(s.get("texts", [])) <= 1, f'scene {s["id"]}: at most one on-screen text'
         for x in s.get("texts", []):
             assert 1 <= len(x["text"].split()) <= 4 and x.get("pos", "top_left") in POP_POS, x
