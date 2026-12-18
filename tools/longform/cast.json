@@ -10,9 +10,9 @@
   "source": "library"
  },
  "TEEN_GIRL": {
-  "voice_id": "q4yUdydpWxqfmkQH7gK7",
-  "name": "Swati S - Young Sweet",
-  "source": "library"
+  "voice_id": "VzLnbtnhiizWc6nuh24Y",
+  "name": "designed teen girl (audition 07)",
+  "source": "design"
  },
  "YOUNG_WOMAN": {
   "voice_id": "3DF5lO2rtqNp6A9emuj0",
@@ -26,8 +26,12 @@
  },
  "BOY": {
   "voice_id": "N6PAsaEqAXM8EIxJn9g3",
-  "name": "Indrani K - Energetic & Animated",
-  "source": "library"
+  "name": "Indrani K - Energetic & Animated, made younger (audition 10)",
+  "source": "library",
+  "fx": {
+   "pitch_st": 2,
+   "formant": "shifted"
+  }
  },
  "GRANDMOTHER": {
   "voice_id": "e24fEDlI4yhWYjObbZiw",
