@@ -1,0 +1,28 @@
+# Voices the cold open of স্কন্ধকাটা with several Gemini TTS voices (secret GEMINI_TTS_API_KEY) and pushes the mp3s
+# to the branch "voice-test-results" (folder gemini/), so they can be fetched without the Actions UI.
+name: Gemini voice test
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_TTS_API_KEY: ${{ secrets.GEMINI_TTS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests && sudo apt-get install -y ffmpeg >/dev/null
+      - name: Voices
+        run: python tools/voice_test/gemini_voices.py /tmp/pub/gemini || true
+      - name: Publish
+        run: |
+          git config user.name "voice-test-bot"; git config user.email "voice-test-bot@users.noreply.github.com"
+          if git fetch -q origin voice-test-results; then git checkout -q -B voice-test-results FETCH_HEAD
+          else git checkout -q --orphan voice-test-results && git rm -rq --cached . ; fi
+          rm -rf gemini && cp -r /tmp/pub/gemini gemini
+          git add gemini && git commit -qm "Gemini voice test" && git push -q origin voice-test-results
