@@ -7,6 +7,9 @@ on:
       episode:
         description: episode name in tools/longform/episodes
         default: kanabhulo
+      scenes:
+        description: "optional scene ids for a short preview, e.g. 3,4,5,6,37,38"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -26,7 +29,12 @@ jobs:
           pip install -r requirements.txt soundfile
       - name: Voice
         run: |
-          python tools/longform/build_episode.py tools/longform/episodes/${{ inputs.episode }}.json /tmp/ep --no-render 2>&1 | tee /tmp/ep_log.txt || true
+          EP=tools/longform/episodes/${{ inputs.episode }}.json
+          if [ -n "${{ inputs.scenes }}" ]; then
+            python -c "import json,sys; e=json.load(open('$EP')); keep={int(x) for x in sys.argv[1].split(',')}; e['scenes']=[s for s in e['scenes'] if s['id'] in keep]; e['scenes'][0]['chapter']=e['scenes'][0].get('chapter') or 'শুরু'; json.dump(e,open('/tmp/mini.json','w'),ensure_ascii=False)" "${{ inputs.scenes }}"
+            EP=/tmp/mini.json
+          fi
+          python tools/longform/build_episode.py $EP /tmp/ep --no-render 2>&1 | tee /tmp/ep_log.txt || true
           mkdir -p /tmp/pub/eleven_ep
           cp /tmp/ep/narration.mp3 /tmp/ep/voiced.json /tmp/ep/render.json /tmp/ep_log.txt /tmp/pub/eleven_ep/ 2>/dev/null || true
           cp /tmp/ep/narration.wav /tmp/pub/eleven_ep/ 2>/dev/null || true

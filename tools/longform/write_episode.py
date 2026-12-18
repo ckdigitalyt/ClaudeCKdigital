@@ -9,6 +9,7 @@ named protagonist, an open question paid off later, period detail, a reflective 
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -40,7 +41,13 @@ Every episode belongs to one of two series (field "series"):
   customs and objects, with a twist of feeling at the end (a secret revealed, a kindness returned, a reunion).
 What makes episodes work (learned from the channels that grow fastest in this niche):
 - Scene 0 is a cold open of 15-25 seconds from the most shocking or moving moment, ending on an open question that
-  is only answered near the end. Scene 1 sets the year and place and invites the viewer back in time.
+  is only answered near the end. Scene 1 (under the title card) is ONE short line that pulls the viewer in, in a
+  different shape every episode: a question to the viewer ("ঘুম ভেঙে দেখেছেন, শরীরটা আর নড়ছে না?"), a then-and-now
+  contrast ("আজ প্রথম মাইনে আসে ফোনের মেসেজে…"), a rumour still told ("হাওড়ার এক গ্রামে আজও লোকে এ গল্প বলে…"), a
+  rule that was broken, a secret the family keeps. Never the formula "এ গল্প … বছর আগের … চলুন, ফিরে যাই সেই রাতে".
+  Scene 2 starts inside the world with an image, a sound or a person, never with the date: the year and place
+  are already on screen in the "place" lower-third, so do not open with "উনিশশো …, … মাস।". Weave the season in
+  through details (খেজুর রসের হাঁড়ি, কুয়াশা, কালবৈশাখী) rather than naming the month in every story.
 - A concrete, countable hook works best: "গেলাম চারজন, ফিরলাম পাঁচজন", "মানুষ ডাকে তিনবার, নিশি দু'বার",
   "বাইশ জনকে খাইয়ে নিজে খেত পোড়া ভাত". Give the story one such image and return to it.
 - One named protagonist with a clear want or fear; show everything through their eyes.
@@ -129,9 +136,14 @@ RULES = """Rules for the JSON:
   "ঘটক বলেছিল বর ছাব্বিশ, শুভদৃষ্টিতে কনে দেখল পঞ্চাশের বুড়ো!"); concrete numbers, names and objects beat
   adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
   label: "<the ghost's Bengali name> | Bhuter Golpo" for "bhoot" (e.g. "কানাভুলো | Bhuter Golpo"), "সেকালের গল্প"
-  for "sekal". Start the sentence with the era, as the biggest channels do: the decade for "bhoot" ("৯০-এর
-  দশকে…", "৬০-এর দশকে…"), the year or "১০০ বছর আগে" for "sekal" ("১৯৩৪ সালে…"). Bengali only: no English
-  translation of the title. At most 100
+  for "sekal". Bengali only: no English translation of the title. Vary the opening
+  shape from episode to episode (the validator rejects a title whose first two words repeat any of the last 6, or
+  a third era opener in a row); pick the shape that suits the story:
+    era + everyday moment: "৯০-এর দশকে শীতের ছুটিতে মামার বাড়ি… এক লেপে পাঁচজন, পা ছ'জোড়া" (at most 1 in 3 titles)
+    time + place: "রাত দুটোয় রেলগেটের গুমটিঘরে…"; a count: "তিন রাত ঠিক দুটোয় দরজায় টোকা…"
+    a quoted line: "'এবার আসবি তো?' তিন বছর ঠাকুমার চিঠি…"; a question: "কানাভুলোয় ধরলে কী করতে হয়?…"
+    a person or relation: "নতুন বউদির ছায়া পড়ে না পুকুরের জলে…"; for "sekal" a then-and-now contrast:
+    "রেল আসার আগে চিঠি আসতো রানারের পিঠে…", "ফ্রিজ ছিল না, তবু…". At most 100
   characters in all. Never promise anything the story does not show.
   For "bhoot" the setting half should be an everyday family moment most viewers lived as children (winter
   holidays at the mama-bari, sharing one quilt, a picnic, a village fair, load-shedding, exam night, a wedding
@@ -209,6 +221,7 @@ def validate(ep):
     from collections import Counter
     over = [k for k, n in Counter(sh["reuse"] for s in ep["scenes"] for sh in s["shots"] if sh.get("reuse")).items() if n > 3]
     assert not over, f"pictures reused more than 3 times: {over}"
+    variety(ep)
     pk = ep["packaging"]
     assert len(pk) == 3, "3 packaging variants"
     for v in pk:
@@ -255,10 +268,49 @@ editor, then return the improved episode. Work through this checklist and fix ev
    sentence with a concrete, countable twist; series label after "|"); the description opens with a teaser,
    not keywords; the Short's scenes end on the open question and work without the rest of the story.
 8. Ending: one reflective line, then the comment question.
-9. Variety: the story, hook pattern and title must not repeat the channel's recent episodes (listed below);
+9. Variety: the story, hook pattern, title shape and the opening lines of scenes 1 and 2 must not repeat the
+   channel's recent episodes (listed below);
    YouTube does not monetise near-identical templated videos, so each episode needs its own idea.
 Keep the JSON format and every rule of the original instructions (word count, scene and shot counts, ids).
 Return only JSON: the full revised episode, plus "review_notes": a list of the changes you made and why."""
+
+
+ERA = re.compile(r"^\S*(?:-এর দশকে|সালে)|^\S+ বছর আগে|^\S+ বছর আগের")
+
+
+def _recent_eps(exclude_title: str, n: int = 6) -> list[dict]:
+    """The last n episodes in publishing order (published, then queued), other than this one."""
+    pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    names = list(pub) + [x for x in (LF / "queue.txt").read_text().split() if x not in pub]
+    eps = []
+    for x in names:
+        f = LF / "episodes" / f"{x}.json"
+        if f.exists():
+            e = json.loads(f.read_text())
+            if e.get("title") != exclude_title:
+                e["_yt"] = pub.get(x, {}).get("title") or e.get("youtube", {}).get("title", "")
+                eps.append(e)
+    return eps[-n:]
+
+
+def variety(ep):
+    """Titles and openings must not repeat the shape of the channel's recent episodes."""
+    words = lambda t, k=2: " ".join(re.sub(r"[‘’'\"…,?!।]", " ", t).split()[:k])
+    recent = _recent_eps(ep.get("title", ""))
+    sc = {s["id"]: s for s in ep["scenes"]}
+    s1, s2 = sc.get(1, {}).get("narration_bn", ""), sc.get(2, {}).get("narration_bn", "")
+    assert "ফিরে যাই" not in s1, "scene 1: no 'চলুন, ফিরে যাই…' formula; vary the opening line"
+    assert not re.match(r"^(উনিশশো|আঠারোশো|\S+ সাল)|^\S+ \S+, \S+ মাস", s2), "scene 2 must not open with the date"
+    for r in recent:
+        rs = {s["id"]: s["narration_bn"] for s in r["scenes"]}
+        assert words(s1, 3) != words(rs.get(1, ""), 3), f"scene 1 opens like a recent episode: {words(s1, 3)}"
+        assert words(s2, 2) != words(rs.get(2, ""), 2), f"scene 2 opens like a recent episode: {words(s2, 2)}"
+    titles = [v["title"] for v in ep.get("packaging", [])][:1] or [ep.get("youtube", {}).get("title", "")]
+    for t in titles:
+        for r in recent:
+            assert words(t) != words(r["_yt"]), f"title opens like a recent one: {r['_yt'][:40]}"
+        last = [r["_yt"] for r in recent[-2:]]
+        assert not (ERA.match(t) and len(last) == 2 and all(ERA.match(x) for x in last)), "third era opener in a row"
 
 
 def recent_titles(n: int = 12) -> str:
@@ -317,7 +369,7 @@ def write(topic: str, name: str) -> Path:
     if notes:
         (LF / "episodes" / f"{name}_review.md").write_text("# Script review\n\n" + "\n".join(f"- {n}" for n in notes) + "\n")
     ep["style"], ep["img_dir"] = example["style"], f"tools/longform/{name}"
-    ep.setdefault("seed", 3)
+    ep.setdefault("seed", int(hashlib.sha1(name.encode()).hexdigest(), 16) % 997)  # own picture/sound randomness
     pk, badge = ep.pop("packaging"), ep.pop("badge", "")
     ep["thumb_art"] = [{"id": f"t{i + 1}", "p": v["art"]["p"], "chars": v["art"].get("chars", [])}
                        for i, v in enumerate(pk)]

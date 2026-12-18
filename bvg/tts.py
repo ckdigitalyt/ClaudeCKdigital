@@ -384,7 +384,7 @@ BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
     return {"maya_cpu": t.get("maya_voice", "Siddhant"), "maya_modal": t.get("maya_voice", "Siddhant"), "maya_kaggle": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
-            "eleven": f"{json.dumps(t.get('eleven', {}), sort_keys=True)}|{json.dumps(_eleven_cast(), sort_keys=True)}",
+            "eleven": json.dumps(t.get('eleven', {}), sort_keys=True),
             "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 
@@ -442,8 +442,11 @@ def _voice(engine, spoken, cfg, tmp: Path, label: str, role: str | None = None) 
 
 def _scene_files(scene, engine: str, cfg, outdir: Path) -> tuple[str, Path, Path]:
     pc = _pacing(cfg)
-    lines = json.dumps([scene.get("lines", []), cfg.get("_voice_cast", {})], sort_keys=True,
-                       ensure_ascii=False) if engine == "eleven" else ""
+    lines = ""
+    if engine == "eleven":  # only the voices this scene uses: a cast change re-voices just those scenes
+        cast, vc = _eleven_cast(), cfg.get("_voice_cast", {})
+        roles = ["NARRATOR"] + [vc.get(ln["who"], ln["who"]) for ln in scene.get("lines", [])]
+        lines = json.dumps([scene.get("lines", []), [(r, cast.get(r)) for r in roles]], ensure_ascii=False)
     key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|{lines}|"
                        f"{normalise_for_tts(scene['narration_bn'])}".encode()).hexdigest()[:16]
     return key, outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"

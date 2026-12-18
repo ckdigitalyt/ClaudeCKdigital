@@ -22,3 +22,15 @@
 - Retitled the 3 public long videos to that shape; removed the English localisation on mechho_bhoot (English-UI
   viewers were shown the English title); fixed স্কন্দকাটা -> স্কন্ধকাটা. Queued episodes retitled the same way.
 - Series label is now the ghost's name ("কানাভুলো | Bhuter Golpo") or "সেকালের গল্প", leaving room for the hook.
+
+## 2026-12-18 — Owner feedback: variety, older grandmother, better music and sounds
+- Titles: no single formula. Shapes rotate (era, time+place, count, quoted line, question, person, then-and-now);
+  write_episode.variety() rejects a title whose first two words repeat any of the last 6, or a 3rd era opener in a row.
+- Openings: every script had "এ গল্প … চলুন, ফিরে যাই সেই রাতে" + "উনিশশো X, পৌষ মাস।". Rewritten for the queue;
+  the validator now rejects both (the place/year lower-third already shows the date).
+- Grandmother re-designed as ~80 years old (median pitch 157 Hz, breathy, slow); voice e24fEDlI4yhWYjObbZiw.
+- Music + sounds: ElevenLabs library in assets/eleven (15 music cues, 2-3 per mood; 6 looping beds; 11 effects),
+  ~18k credits once. Each episode rotates variants by publishing position, so consecutive videos never share a
+  cue; the outro theme stays the same (channel signature). Grow the library by 2-4 cues a week when credits allow.
+  Recorded music is levelled ~13 dB under the voice. Procedural sounds remain the fallback.
+- Production voice switched to ElevenLabs (owner approved the sound); Maya is the automatic fallback.

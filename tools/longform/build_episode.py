@@ -99,6 +99,18 @@ def assemble(ep, voiced, out: Path):
     return phrases, scenes, t
 
 
+def rotation(ep) -> int:
+    """Position of the episode in publishing order (published + queue): neighbours get different music variants."""
+    lf = ROOT / "tools" / "longform"
+    names = list(json.loads((lf / "published.json").read_text())) if (lf / "published.json").exists() else []
+    names += [n for n in (lf / "queue.txt").read_text().split() if n not in names]
+    for i, n in enumerate(names):
+        f = lf / "episodes" / f"{n}.json"
+        if f.exists() and json.loads(f.read_text()).get("title") == ep.get("title"):
+            return i
+    return int(ep.get("seed", 3))
+
+
 def plan(ep, phrases, scenes, total, out: Path):
     shots, cues, sfx, overlays, chapters = [], [], [], [], []
     card_t = None
@@ -165,6 +177,7 @@ def plan(ep, phrases, scenes, total, out: Path):
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
     spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
+            "rotation": rotation(ep),
             "audio": str((out / "narration.mp3").resolve()),
             "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
             "caption_style": "subtitle" if ep.get("burn_subs") else "none", "tail": tail, "grain": 0.0, "img_dir": ep["img_dir"],
@@ -246,7 +259,7 @@ def teaser(ep, phrases, scenes, spec, out: Path):
     cues[-1]["t1"] = t + tail
     sf.write(out / "short_narration.wav", np.concatenate(audio), sr)
     title = re.sub(r"[^\u0980-\u09FF\s,.!?…'’-]", "", sh_["title"]).strip()  # the caption font has no emoji
-    s_spec = {"score": "cues", "cues": cues, "sfx": sfx, "seed": ep.get("seed", 3), "score_gain": spec["score_gain"],
+    s_spec = {"score": "cues", "cues": cues, "sfx": sfx, "seed": ep.get("seed", 3), "rotation": spec.get("rotation"), "score_gain": spec["score_gain"],
               "duck_ratio": 4, "duck_release": 600, "audio": str((out / "short_narration.wav").resolve()),
               "title": title, "phrases": ph, "shots": shots, "tail": tail, "grain": 0.0,
               "overlays": [{"text": "পুরো গল্প দেখুন\nগল্পজানলা চ্যানেলে", "t0": round(t + 0.2, 2),
