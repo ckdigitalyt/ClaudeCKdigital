@@ -41,3 +41,10 @@
 - Applied: follow-up rule in PLAYBOOK (lesson 8), "a day in the life" sekal format, "দ্রষ্টব্য:" line in sekal
   descriptions (queued sekal episodes updated), plain no-emoji sekal titles as an alternate shape.
 - বোবায় ধরা's title no longer opens with "৯০-এর দশকে" (Moner Bhoot's signature).
+
+## 2026-12-19 — Child voices and narrator tuning
+- Narrator: v4 renders Subhajit brighter than his library sample (159 vs 137 Hz). stability 0.7 / similarity 0.9
+  / speaker boost / speed 0.95 is closest (ECAPA 0.81); pitch-shifting him down made it worse. Owner: "good now".
+- No Bengali child voices exist and designing them is blocked. মিনু = designed 18-year-old (330 Hz, audition 07);
+  বুলু = Indrani K + 2 semitones with shifted formants (cast.json "fx"), keeps her wide acting range.
+- Lines can carry "tone" (scared, crying, whispers, ...): sent as ElevenLabs audio tags, acted not read aloud.
