@@ -259,9 +259,13 @@ def _role_fx(path: Path, fx: dict):
     if not st:
         return
     tmp = path.with_suffix(".fx.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-af",
-                    f"rubberband=pitch={2 ** (st / 12):.5f}:formant={fx.get('formant', 'shifted')}", str(tmp)], check=True)
-    tmp.replace(path)
+    r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(path), "-af",
+                        f"rubberband=pitch={2 ** (st / 12):.5f}:formant={fx.get('formant', 'shifted')}", str(tmp)],
+                       capture_output=True, text=True)
+    if r.returncode == 0 and tmp.exists():
+        tmp.replace(path)
+    else:  # never lose the episode's voice over an effect: keep the plain take
+        log.warning("voice effect skipped (ffmpeg rubberband): %s", r.stderr[-200:])
 
 
 def e_eleven(text, cfg, out: Path, role: str | None = None, tone: str | None = None):
