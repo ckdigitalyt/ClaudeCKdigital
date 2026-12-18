@@ -28,10 +28,11 @@ SAMPLE = {
     "GRANDFATHER": "সে অনেক কাল আগের কথা রে। তখন এ গ্রামে না ছিলো আলো, না ছিলো পাকা রাস্তা। "
                    "হাট থেকে ফিরতে রাত হলে সবাই দল বেঁধে ফিরতো। একা ফেরার সাহস কারও ছিলো না।",
     "FATHER": "মিনু, বুলুর হাত ছাড়বি না। আমি লণ্ঠনটা নিয়ে আসছি। ভয় কী? এই তো আমি আছি। "
-              "চল, সবাই মিলে বাড়ি ফিরি।",
+              "সারারাত তোদের খুঁজেছি, গোটা গ্রাম খুঁজেছে। চল, সবাই মিলে বাড়ি ফিরি। মা খুব কাঁদছে রে।",
     "BOY": "দিদি, দিদি! আমরা বোধহয় ঘুরে গেছি। ওই দ্যাখো, আবার সেই বটগাছ! আমার খুব ভয় করছে। "
-           "চলো না, বাড়ি যাই।",
-    "GHOST": "ঘুরে দাঁড়াস না… আমার পিছু পিছু আয়… পথ আমি চিনি… অনেক বছর ধরে চিনি… আয়…",
+           "পা দুটো আর চলছে না দিদি। চলো না, বাড়ি যাই। দিদার কাছে যাবো, এক্ষুনি যাবো।",
+    "GHOST": "ঘুরে দাঁড়াস না… আমার পিছু পিছু আয়… পথ আমি চিনি… অনেক বছর ধরে চিনি… "
+             "এই মাঠ, এই বটগাছ, এই কুয়াশা… সব আমার… আয়… আর একটু… আর একটু কাছে আয়…",
 }
 DESIGN = {
     "GRANDMOTHER": "A 75-year-old Bengali grandmother from a village near Kolkata, West Bengal. Soft, slightly hoarse, "
@@ -63,7 +64,7 @@ def main(out: Path):
         "| can design/clone:", s.get("can_use_instant_voice_cloning"))
     mine = requests.get(API + "voices", headers=H, timeout=60).json().get("voices", [])
     for v in mine:
-        if v.get("name", "").startswith("bn-") or v.get("name", "").startswith("cast-"):
+        if v.get("name", "").startswith("bn-"):
             r = requests.delete(API + f"voices/{v['voice_id']}", headers=H, timeout=60)
             say("removed old voice", v["name"], r.status_code)
 
@@ -80,8 +81,12 @@ def main(out: Path):
     (out / "library_bn.json").write_text(json.dumps([{k: v.get(k) for k in keep} for v in lib], ensure_ascii=False, indent=1))
     say("bengali library voices:", len(lib))
 
+    have = {v["name"][5:]: v["voice_id"] for v in mine if v.get("name", "").startswith("cast-")}
     cast = {}
     for role, prefix in LIBRARY.items():
+        if role in have:
+            cast[role] = {"voice_id": have[role], "name": prefix, "source": "library"}
+            continue
         v = next((x for x in sorted(lib, key=lambda x: -(x.get("usage_character_count_1y") or 0))
                   if x["name"].startswith(prefix)), None)
         if not v:
@@ -98,6 +103,9 @@ def main(out: Path):
                 (out / f"{role}_library_preview.mp3").write_bytes(requests.get(v["preview_url"], timeout=60).content)
 
     for role, desc in DESIGN.items():
+        if role in have:
+            cast[role] = {"voice_id": have[role], "name": f"designed {role.lower()}", "source": "design"}
+            continue
         body = {"voice_description": desc, "text": SAMPLE[role], "model_id": "eleven_ttv_v3"}
         r = requests.post(API + "text-to-voice/design", headers=H, json=body, timeout=300)
         if r.status_code in (404, 405, 422):
