@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "library | design | save"
+        description: "library | design | save | tune"
         default: library
       role:
         description: "cast role for design/save"
@@ -32,6 +32,7 @@ jobs:
           case "${{ inputs.mode }}" in
             library) python tools/voice_test/eleven_assets.py library /tmp/pub/assets || true ;;
             design) python tools/voice_test/eleven_assets.py design "${{ inputs.role }}" /tmp/pub/design || true ;;
+            tune) python tools/voice_test/eleven_tune.py /tmp/pub/tune || true ;;
             save) python tools/voice_test/eleven_assets.py save "${{ inputs.role }}" "${{ inputs.gen_id }}" || true ;;
           esac
       - name: Publish
