@@ -19,8 +19,10 @@ import wave
 from pathlib import Path
 
 import numpy as np
+from functools import lru_cache
 
 SR = 48000
+MUSIC_RMS = 0.085  # recorded cues: loudness before the episode's score_gain (procedural cues peak at 0.5)
 XF = 1.5
 
 BHAIRAVI = [0, 1, 3, 5, 7, 8, 10, 12, 13, 15]
@@ -471,18 +473,83 @@ def _cue(mood, n, sa, rng, t0):
     return st
 
 
-def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59):
+# ---------------------------------------------------------------------------
+# recorded library (assets/eleven: ElevenLabs music + sound effects); procedural sounds are the fallback
+ASSETS = Path(__file__).resolve().parents[1] / "assets" / "eleven"
+
+
+@lru_cache(maxsize=48)
+def _asset(path: str) -> np.ndarray:
+    import subprocess
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "2", "-ar", str(SR), "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    return (np.frombuffer(pcm, np.int16).astype(np.float32) / 32768).reshape(-1, 2)
+
+
+def _variants(folder: str, kind: str) -> list[Path]:
+    d = ASSETS / folder
+    return sorted(d.glob(f"{kind}_*.mp3")) + ([d / f"{kind}.mp3"] if (d / f"{kind}.mp3").exists() else [])
+
+
+def _pick(files: list[Path], seed: int, salt: str) -> Path:
+    """Same episode -> same choice; neighbouring episodes (seeds) -> different variants."""
+    return files[seed % len(files)]  # rotation = publishing position: consecutive episodes always differ
+
+
+def _fit(x: np.ndarray, n: int, rng, xf: int = int(1.2 * SR)) -> np.ndarray:
+    """n samples from a recording: a random start, or looped with crossfades when it is too short."""
+    if len(x) >= n + SR:
+        a = int(rng.integers(0, len(x) - n))
+        return x[a:a + n].copy()
+    out = np.zeros((n + len(x), 2), np.float32)
+    pos = 0
+    while pos < n:
+        seg = x.copy()
+        if pos > 0:
+            f = min(xf, len(seg) // 3)
+            pos -= f  # overlap: the previous copy fades out while this one fades in
+            ramp = np.linspace(0, 1, f)[:, None]
+            out[pos:pos + f] *= 1 - ramp
+            seg[:f] *= ramp
+        out[pos:pos + len(seg)] += seg
+        pos += len(seg)
+    return out[:n]
+
+
+def music_cue(mood: str, n: int, seed: int, rng, used: dict) -> np.ndarray | None:
+    files = _variants("music", mood)
+    if not files:
+        return None
+    f = used.setdefault(mood, _pick(files, seed, mood))
+    return _fit(_asset(str(f)), n, rng)
+
+
+def sound(kind: str, n: int | None, seed: int, rng) -> np.ndarray | None:
+    files = _variants("sfx", kind)
+    if not files:
+        return None
+    x = _asset(str(_pick(files, seed, kind)))
+    return _fit(x, n, rng) if n else x.copy()
+
+
+def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59, rotation=None):
+    rot = seed if rotation is None else int(rotation)
     rng = np.random.default_rng(seed)
     n = int(duration * SR)
     mix = np.zeros((n, 2), np.float32)
     xf = int(XF * SR)
+    used: dict = {}
     for c in cues:
         a = max(0, int(c["t0"] * SR) - xf // 2)
         b = min(n, int(c["t1"] * SR) + xf // 2)
         if b <= a:
             continue
-        seg = _cue(c["mood"], b - a, sa, rng, c["t0"])
-        seg /= max(1e-6, np.percentile(np.abs(seg), 99.9)) / 0.5
+        rec = music_cue(c["mood"], b - a, rot, rng, used)
+        if rec is not None:  # recorded music: level by loudness, kept under the voice
+            seg = rec / (np.sqrt(np.mean(rec ** 2)) + 1e-9) * MUSIC_RMS
+        else:
+            seg = _cue(c["mood"], b - a, sa, rng, c["t0"])
+            seg /= max(1e-6, np.percentile(np.abs(seg), 99.9)) / 0.5
         seg *= float(c.get("gain", 1.0))
         e = np.ones(b - a, np.float32)
         k = min(xf, (b - a) // 2)
@@ -492,7 +559,18 @@ def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59):
             e[-k:] = np.linspace(1, 0, k)
         mix[a:b] += seg * e[:, None]
     for s in sfx:
-        x = SFX[s["kind"]](rng, s["dur"]) if "dur" in s else SFX[s["kind"]](rng)
+        rec = sound(s["kind"], int(s["dur"] * SR) if (s.get("bed") or s["kind"] in AMBIENCE) and "dur" in s else None,
+                    rot, rng)
+        if rec is not None:
+            x = rec.mean(1)
+            if "dur" in s and not (s.get("bed") or s["kind"] in AMBIENCE):
+                x = x[: int(s["dur"] * SR)]
+            k = min(len(x) // 4, int(0.6 * SR))
+            if k:
+                x[:k] *= np.linspace(0, 1, k)
+                x[-k:] *= np.linspace(1, 0, k)
+        else:
+            x = SFX[s["kind"]](rng, s["dur"]) if "dur" in s else SFX[s["kind"]](rng)
         if s.get("bed") or s["kind"] in AMBIENCE:  # beds are levelled by loudness (RMS), not by their peaks
             x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * float(s.get("gain", 0.09)) / 3
         else:

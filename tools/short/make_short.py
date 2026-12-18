@@ -360,7 +360,8 @@ def sound(spec, total, voice: Path, out: Path):
         from bvg.score import render_score
         import soundfile as sf
         tmpm = out.with_suffix(".score.wav")
-        render_score(spec["cues"], spec.get("sfx", []), total, tmpm, seed=spec.get("seed", 3))
+        render_score(spec["cues"], spec.get("sfx", []), total, tmpm, seed=spec.get("seed", 3),
+                     rotation=spec.get("rotation"))
         sc, _ = sf.read(tmpm, dtype="float32")
         tmpm.unlink()
         music = np.zeros((n, 2), np.float32)
