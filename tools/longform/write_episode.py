@@ -98,11 +98,19 @@ RULES = """Rules for the JSON:
   label: "গ্রামবাংলার ভূতের গল্প | Bhuter Golpo" for "bhoot", "সেকালের গল্প | গল্পজানলা" for "sekal". At most 100
   characters in all. Never promise anything the story does not show.
   Thumbnail text rules: 2-5 Bengali words in total, never repeating the title's words; it adds the missing half
-  (title = stakes, thumbnail = the moment, or the reverse); keep each line short so the letters are huge.
+  (title = stakes, thumbnail = the moment, or the reverse); keep each line short so the letters are huge. The
+  strongest text is often a short spoken line from the story's scariest or most moving moment, as if the figure
+  in the picture says it ("একটা মাছ দিবি?"); avoid regional words a Kolkata or Dhaka viewer may not know.
   Art prompt rules: one dominant subject in extreme close-up with a strong readable emotion (fear, awe, tears,
-  shock), placed in the right 55% of the frame, the left 40% dark and plain for text; dramatic warm light, deep
+  shock), placed in the right 55% of the frame, the left 40% dark and plain for text; dramatic light, deep
   shadows, rich saturated colours; restate the characters' clothing; 1-3 characters, named in "chars".
-- "badge": 1-3 words that fix the time and place, like "১৯৩০ · কলকাতা"."""
+  For "bhoot", variant A MUST show the ghost or threat itself, clearly visible and frightening but never gory
+  (a gaunt figure, a glowing eye, long wet hair, a reaching hand), alone or right behind its victim: a scared
+  face without the threat does not get clicked. Ask for realistic painted faces, "not cartoon, not chibi";
+  children must look their real age, never like toddlers. Small props (a basket, a letter) vanish at phone size:
+  make the one object that matters large and lit.
+- "badge": 1-3 words that fix the time and place, like "১৯৩০ · কলকাতা" (shown on "sekal" thumbnails only;
+  a ghost thumbnail stays uncluttered)."""
 
 
 def validate(ep):
@@ -238,6 +246,8 @@ def write(topic: str, name: str) -> Path:
     variants = [{"art": f"tools/longform/{name}/t{i + 1}.jpg", "focus": [0.5, 0.4], "text_side": "left",
                  "lines": v["lines"], "title": v["title"], **({"mark": v["mark"]} if v.get("mark") else {})}
                 for i, v in enumerate(pk)]
+    if ep.get("series") == "bhoot":  # the ghost and the line carry it; a date badge is clutter
+        badge = ""
     (LF / "episodes" / f"{name}_thumb.json").write_text(json.dumps({"badge": badge, "variants": variants},
                                                                    ensure_ascii=False, indent=1))
     return LF / "episodes" / f"{name}.json"
