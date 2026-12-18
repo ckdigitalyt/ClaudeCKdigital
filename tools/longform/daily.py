@@ -27,6 +27,10 @@ log = logging.getLogger("daily")
 
 def next_episode() -> str | None:
     done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
+    from zoneinfo import ZoneInfo
+    today = dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+    if any(v.get("date") == today for v in done.values()):  # one long story a day (and the day's image quota)
+        return None
     for name in (LF / "queue.txt").read_text().split():
         if name not in done and (LF / "episodes" / f"{name}.json").exists():
             return name
