@@ -43,7 +43,7 @@ def main(out: Path):
     lib = requests.get(API + "shared-voices", headers=H, timeout=60,
                        params={"language": "bn", "page_size": 60, "sort": "usage_character_count_1y"}).json().get("voices", [])
     (out / "voices.json").write_text(json.dumps([{k: v.get(k) for k in ("name", "gender", "age", "accent", "use_case",
-                                                  "descriptive", "voice_id", "public_owner_id", "usage_character_count_1y")}
+                                                  "descriptive", "voice_id", "public_owner_id", "usage_character_count_1y", "preview_url")}
                                                  for v in lib], ensure_ascii=False, indent=1))
     say("bengali library voices:", len(lib))
     picks = [v for v in lib if v.get("gender") == "male" and v.get("use_case") in ("narrative_story", "narration", "characters_animation", "informative_educational")][:4]
@@ -57,11 +57,22 @@ def main(out: Path):
         say("add library voice", v["name"], v.get("gender"), v.get("accent"), v.get("use_case"), "->", "ok" if vid else r.text[:200])
         if vid:
             voices.append((v["name"], vid))
+    for v in picks:  # the library's own preview clips (free to download) so the voices can be heard anyway
+        if v.get("preview_url"):
+            safe = "".join(c if c.isalnum() else "_" for c in v["name"])[:30]
+            r = requests.get(v["preview_url"], timeout=60)
+            if r.ok:
+                (out / f"preview_{safe}.mp3").write_bytes(r.content)
+    probe = requests.post(API + f"text-to-speech/{voices[0][1]}", headers=H, timeout=120,
+                          json={"text": "পরীক্ষা।", "model_id": model}) if voices else None
+    if probe is not None and probe.status_code == 402:  # free plan: library voices are not allowed over the API
+        say("library voices need a paid plan: using built-in voices instead")
+        voices = []
     if len(voices) < 3:  # fall back to built-in voices (v3/v4 speak Bengali with any voice)
         for v in requests.get(API + "voices", headers=H, timeout=60).json().get("voices", []):
             if v.get("category") == "premade" and len(voices) < 5:
                 voices.append((v["name"], v["voice_id"]))
-    for name, vid in voices[:6]:
+    for name, vid in voices[:4]:
         body = {"text": TEXT, "model_id": model, "language_code": "bn"}
         r = requests.post(API + f"text-to-speech/{vid}", headers=H, timeout=300, json=body,
                           params={"output_format": "mp3_44100_128"})
