@@ -88,6 +88,11 @@ def upload(video: Path, thumbnail: Path, meta: dict, cfg, srt: Path | None = Non
             raise
     vid = resp["id"]
     log.info("uploaded https://youtu.be/%s (privacy=%s, publishAt=%s)", vid, status["privacyStatus"], publish_at)
+    if status["containsSyntheticMedia"] and not resp.get("status", {}).get("containsSyntheticMedia"):
+        try:  # videos.insert can drop the AI-disclosure flag; set it again (keeping the schedule)
+            yt.videos().update(part="status", body={"id": vid, "status": status}).execute()
+        except HttpError as e:
+            log.warning("could not set the altered/synthetic content flag: %s", e)
     try:
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumbnail), mimetype="image/jpeg")).execute()
     except HttpError as e:  # needs a phone-verified channel

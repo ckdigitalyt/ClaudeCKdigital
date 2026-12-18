@@ -508,7 +508,7 @@
    "mood": "reveal",
    "shots": [
     {
-     "p": "extreme close-up of Biltu's terrified eye pressed to a narrow crack in a wooden door at night, red light on his face; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "p": "night, seen from inside the dark brick cabin: Biltu pressing one eye to a narrow crack between the planks of the closed wooden door, half his face lit red by the signal lamp outside, terrified, holding his breath; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot, no text, no letters, no numbers",
      "chars": [
       "BILTU"
      ],
@@ -745,10 +745,8 @@
    "mood": "mystery",
    "shots": [
     {
-     "p": "night in fog outside the small brick cabin, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory, slowly raising one thin wet arm and pointing toward the railway line, Biltu in the doorway frozen, red lantern light; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
-     "chars": [
-      "BILTU"
-     ],
+     "p": "night in fog beside a small brick railway cabin with a red lantern, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all: the shawl's neck opening is empty and you see the fog straight through it, no head, no face, no shadow or outline of a head; his right arm stretched straight out sideways, one hand with one finger pointing along the railway line; eerie, no blood, no wound, nothing gory, no text, no letters, no numbers",
+     "chars": [],
      "move": "push",
      "focus": [
       0.55,
@@ -841,7 +839,7 @@
    "mood": "reveal",
    "shots": [
     {
-     "p": "night on the railway line in fog, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory, standing between the rails with both arms spread wide, blocking Lakkhi who recoils holding her child and lantern, a train headlight glaring behind them; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles",
+     "p": "night on the railway line in fog, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all: the shawl's neck opening is empty and you see the fog straight through it, no head, no face, no skull, no shadow or outline of a head; eerie, no blood, no wound, nothing gory, standing between the rails with both empty hands open and arms spread wide, holding nothing, blocking Lakkhi who recoils holding her child and lantern, a train headlight glaring behind them; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists",
      "chars": [
       "LAKKHI"
      ],
@@ -926,7 +924,7 @@
    "mood": "dawn",
    "shots": [
     {
-     "p": "pale winter dawn at the level crossing, Keshab Kaka stopping short in recognition in front of Lakkhi who sits on the cabin step wrapped in a blanket with her sleeping child, Biltu beside her; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "p": "pale winter dawn at the level crossing, Keshab Kaka stopping short in recognition in front of Lakkhi who sits on the cabin step wrapped in a blanket with her sleeping child, Biltu beside her; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists, nothing held against her chest; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
      "chars": [
       "KESHAB",
       "LAKKHI",
@@ -967,7 +965,7 @@
    "mood": "hush",
    "shots": [
     {
-     "p": "close-up at dawn of Lakkhi holding her sleeping feverish little son wrapped in a shawl, tears on her cheeks, soft pale light; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles",
+     "p": "close-up at dawn of Lakkhi holding her sleeping feverish little son wrapped in a shawl, tears on her cheeks, soft pale light; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists, nothing held against her chest",
      "chars": [
       "LAKKHI"
      ],
