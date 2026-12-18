@@ -1,0 +1,65 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/skondhokata/t1.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.46,
+   "lines": [
+    [
+     "গেটটা খোলো",
+     "yellow"
+    ],
+    [
+     "বাবু",
+     "white"
+    ]
+   ],
+   "title": "রাত দুটোয় রেলগেটে এসে দাঁড়ালো একটা লোক… তার মাথা নেই 😨 | স্কন্দকাটার গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/skondhokata/t2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.46,
+   "lines": [
+    [
+     "দরজা",
+     "yellow"
+    ],
+    [
+     "খুলিস না!",
+     "white"
+    ]
+   ],
+   "title": "পরপর তিন রাত গুমটির দরজায় তিনটে টোকা… চতুর্থ রাতে খোকা দরজা খুললো 😨 | স্কন্দকাটার গল্প"
+  },
+  {
+   "art": "tools/longform/skondhokata/t3.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.46,
+   "lines": [
+    [
+     "মেয়েটা",
+     "yellow"
+    ],
+    [
+     "অপেক্ষা করছে",
+     "white"
+    ]
+   ],
+   "title": "কুড়ি বছর ধরে রেলগেটে টোকা দিতো এক মাথাহীন লোক… কেন? 😢 | স্কন্দকাটার গল্প"
+  }
+ ]
+}

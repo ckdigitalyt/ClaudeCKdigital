@@ -1,0 +1,1134 @@
+{
+ "title": "স্কন্দকাটা",
+ "title_sub": "বাঁকুড়ার রেলগেট · ১৯৭২",
+ "series": "bhoot",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "HARU": "Haru Mondal, a lean dark-skinned Bengali railway gateman of thirty-five with a thin moustache and short oiled black hair, wearing a faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler round his neck",
+  "BILTU": "Biltu, a lanky ten-year-old Bengali village boy, tall for his age with a narrow face and realistic proportions (not cartoon, not chibi, not cute) with big dark eyes and messy black hair, wearing a brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+  "KESHAB": "Keshab Kaka, a thin Bengali man in his late sixties with white stubble, a deeply wrinkled face and thick spectacles, wearing a white dhoti, a grey woollen shawl and a brown woollen cap",
+  "LAKKHI": "Lakkhi, a thin young Bengali village woman of about twenty-five with a worried face, wearing a faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles and red sindoor in her hair parting, empty-handed"
+ },
+ "img_dir": "tools/longform/skondhokata",
+ "seed": 13,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "narration_bn": "পরপর তিন রাত। ঠিক রাত দুটোয় রেলগেটের গুমটিঘরের দরজায় পড়তো তিনটে টোকা। ঠক, ঠক, ঠক। চতুর্থ রাতে বিল্টু দরজাটা খুলেছিলো। বাইরে দাঁড়িয়ে ছিলো একটা লোক। গায়ে ভেজা চাদর, কাঁধে চালের বস্তা। আর চাদরের ওপরে কিছু নেই। লোকটার মাথা নেই।",
+   "gap": 1.4,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, the closed wooden door of a small brick railway gate-keeper's cabin seen from inside, thick white fog glowing through the gaps around the door, a red kerosene signal lantern on a hook beside it, cold blue darkness, tension, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s01"
+    },
+    {
+     "p": "Biltu holding the door of a small brick cabin open at night, frozen in terror, eyes huge, mouth open, red lantern light on his face, thick fog outside; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "BILTU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s02"
+    },
+    {
+     "p": "night, seen from inside a doorway, standing in thick fog just outside the door: a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory; red lantern light from inside falling on the wet shawl",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s03"
+    }
+   ],
+   "chapter": "শুরু",
+   "id": 0
+  },
+  {
+   "narration_bn": "এ গল্প পঞ্চাশ বছরেরও আগের, বাঁকুড়ার এক রেলগেটের, এক কুয়াশার রাতের। চলুন, ফিরে যাই সেই রাতে।",
+   "gap": 3.6,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "wide view at winter dusk of a lonely railway level crossing in rural West Bengal in the early 1970s: a single railway line running straight through harvested paddy fields, a striped iron swing gate across a dirt road, a tiny brick gate-keeper's cabin with a tin roof, a wooden telegraph pole, palm trees and mist on the horizon, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s04"
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ],
+   "id": 1
+  },
+  {
+   "narration_bn": "উনিশশো বাহাত্তর, পৌষ মাস। হারু মণ্ডল সবে রেলের চাকরি পেয়েছে। গেটম্যানের চাকরি।",
+   "gap": 0.8,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "bright winter morning, Haru standing proudly beside the striped iron gate of a level crossing among paddy fields, hand on the gate, smiling shyly; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler",
+     "chars": [
+      "HARU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s05"
+    }
+   ],
+   "place": "বাঁকুড়া · ১৯৭২",
+   "chapter": "রেলগেটের গুমটি",
+   "id": 2
+  },
+  {
+   "narration_bn": "ধানখেতের মাঝখান দিয়ে চলে গেছে রেললাইন। লাইনের ওপর একটা রেলগেট, আর পাশে ছোট্ট একটা ইটের গুমটিঘর।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "reuse": "s04",
+     "move": "pan_right",
+     "focus": [
+      0.62,
+      0.5
+     ],
+     "zoom": 1.35,
+     "id": "s06"
+    }
+   ],
+   "id": 3
+  },
+  {
+   "narration_bn": "গুমটিতে একটা কাঠের বেঞ্চ, একটা কেরোসিনের স্টোভ, আর দেওয়ালে ঝোলানো লাল সবুজ কাচের সিগন্যাল লণ্ঠন।",
+   "gap": 0.7,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "inside a tiny brick railway gate-keeper's cabin: a wooden bench, a small brass kerosene stove, an old black telephone and a bell box on the wall, two kerosene signal lanterns with red and green glass hanging on hooks, a small barred window, warm dim light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s07"
+    }
+   ],
+   "id": 4
+  },
+  {
+   "narration_bn": "সে মাসে বিল্টুর মা গেছেন মামাবাড়ি, ছোটমামার বিয়েতে। তাই দশ বছরের বিল্টু রাতে থাকে বাবার সঙ্গে, ওই গুমটিতে।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "evening inside the small brick cabin, Haru and Biltu sitting on the wooden bench sharing puffed rice from a bowl, a hurricane lantern between them, Biltu excited; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s08"
+    }
+   ],
+   "id": 5
+  },
+  {
+   "narration_bn": "বিল্টুর তো মজাই মজা। রাত জেগে ট্রেন দেখা। স্টেশন থেকে ঘণ্টি বাজলেই বাবা লোহার গেট টেনে বন্ধ করে, আর বিল্টু উঁচু করে ধরে থাকে লণ্ঠন।",
+   "gap": 0.8,
+   "mood": "festive",
+   "shots": [
+    {
+     "p": "night at the level crossing, Haru pulling the heavy striped iron gate shut across the road, Biltu beside him proudly holding up a signal lantern glowing red, the distant headlight of a train far down the line; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s09"
+    }
+   ],
+   "id": 6
+  },
+  {
+   "narration_bn": "বাবা শিখিয়েছিলো, সবুজ আলো মানে লাইন পরিষ্কার। আর লাল আলো মানে বিপদ। লাইনে লাল আলো দুলতে দেখলে যেকোনো ড্রাইভার ব্রেক কষবেই।",
+   "gap": 0.8,
+   "mood": "dawn",
+   "shots": [
+    {
+     "reuse": "s07",
+     "move": "push",
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": 1.5,
+     "id": "s10"
+    }
+   ],
+   "id": 7
+  },
+  {
+   "narration_bn": "রেলগেটের পাশেই কেশবকাকার চায়ের দোকান। বুড়ো মানুষ। একসময় নিজেও ছিলো এই গেটেরই গেটম্যান।",
+   "gap": 0.7,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "a tiny roadside tea stall of bamboo and tin beside the railway gate on a winter afternoon, a clay oven, a big aluminium kettle, clay cups (bhaar), Keshab Kaka pouring tea; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles",
+     "chars": [
+      "KESHAB"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s11"
+    }
+   ],
+   "chapter": "কেশবকাকার গল্প",
+   "id": 8
+  },
+  {
+   "narration_bn": "প্রথম দিনই কেশবকাকা চায়ের ভাঁড় এগিয়ে দিয়ে নিচু গলায় বললো, শীতের রাতে দুটো দশের মালগাড়িটার দিকে খেয়াল রেখো, হারু।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "close-up of Keshab Kaka at his tea stall leaning forward and handing a clay cup of tea, speaking in a low grave voice, steam rising, eyes serious behind thick spectacles; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles",
+     "chars": [
+      "KESHAB"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s12"
+    }
+   ],
+   "id": 9
+  },
+  {
+   "narration_bn": "কুড়ি বছর আগে, এমনই এক কুয়াশার রাতে, নিতাই নামে একটা লোক চালের বস্তা কাঁধে লাইন পার হচ্ছিলো। ওপারের গ্রামে তার ছোট্ট মেয়েটার তখন ধুম জ্বর।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "a foggy winter night twenty years earlier, painted in faded sepia tones like a memory: a poor village man seen from behind hurrying across a railway line with a jute rice sack on his shoulder, wrapped in a dark-brown shawl, a far-off headlight in the fog, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s13"
+    }
+   ],
+   "id": 10
+  },
+  {
+   "narration_bn": "কুয়াশায় মালগাড়িটা সে দেখতে পায়নি। পরদিন সকালে লাইনের পাশে পাওয়া গেলো নিতাইয়ের দেহ। মাথাটা আর কোনওদিন পাওয়া যায়নি।",
+   "gap": 1.4,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "grey dawn in fog, an abandoned torn jute rice sack lying on the stones beside a railway line, spilled rice grains on the sleepers, a few villagers' legs and lanterns at the edge of the frame, solemn, nothing gory, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "id": "s14"
+    }
+   ],
+   "id": 11
+  },
+  {
+   "narration_bn": "সেই থেকে কুয়াশার রাতে, দুটো দশের মালগাড়ির আগে, কেউ একজন এসে গুমটির দরজায় টোকা দেয়। গেট খুলতে বলে।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s13",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.35,
+     "id": "s15"
+    }
+   ],
+   "id": 12
+  },
+  {
+   "narration_bn": "কেশবকাকা হারুর হাত চেপে ধরলো। দরজা খুলবে না। মুখ দেখতে চাইবে না। আর লাল বাতিটা কিছুতেই নিভতে দেবে না।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "Keshab Kaka gripping Haru's wrist tightly across the tea stall counter, both faces serious in the late afternoon light, Haru uneasy; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler",
+     "chars": [
+      "KESHAB",
+      "HARU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s16"
+    }
+   ],
+   "id": 13
+  },
+  {
+   "narration_bn": "হারু কিছু বললো না। শুধু বিল্টুর গলার মাফলারটা ঠিক করে দিলো। কিন্তু বিল্টু দেখলো, বাবার কপালে একটা চিন্তার ভাঁজ।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s08",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.36
+     ],
+     "zoom": 1.5,
+     "id": "s17"
+    }
+   ],
+   "id": 14
+  },
+  {
+   "narration_bn": "সে রাতে কুয়াশা নামলো সন্ধে থেকেই। ধানখেত, রেললাইন, সিগন্যালের খুঁটি, সব ঢেকে গেলো সাদা চাদরে।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night at the lonely level crossing completely swallowed by thick white fog, only the dim red glow of a signal lantern on the cabin wall and the faint outline of the iron gate visible, the rails disappearing into whiteness, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s18"
+    }
+   ],
+   "chapter": "প্রথম রাত",
+   "id": 15
+  },
+  {
+   "narration_bn": "রাত দুটো বাজতে পাঁচ মিনিট। স্টেশন থেকে ঘণ্টি বাজলো। মালগাড়ি ছেড়েছে। হারু লণ্ঠন হাতে বেরিয়ে গেট বন্ধ করে এলো।",
+   "gap": 0.7,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "close-up of an old railway bell box and black telephone on the brick wall of the cabin at night, its small brass bell ringing, a hand reaching for a lantern hook below, warm lamp light, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s19"
+    },
+    {
+     "reuse": "s09",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.3,
+     "id": "s20"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.6,
+     "gain": 0.14
+    }
+   ],
+   "id": 16
+  },
+  {
+   "narration_bn": "তারপর গুমটির দরজায় পড়লো তিনটে টোকা। ঠক, ঠক, ঠক।",
+   "gap": 1.6,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s01",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.5,
+     "id": "s21"
+    }
+   ],
+   "id": 17
+  },
+  {
+   "narration_bn": "হারু চেঁচিয়ে উঠলো, কে? কোনও উত্তর নেই। জানলার শিকের ফাঁক দিয়ে দেখলো, বাইরে শুধু কুয়াশা।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "night, Haru peering out through the small barred window of the brick cabin into thick fog, a hurricane lantern raised beside his face, tense; Biltu behind him clutching a blanket; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "id": "s22"
+    }
+   ],
+   "id": 18
+  },
+  {
+   "narration_bn": "দূরে হুইসল বাজলো। মালগাড়িটা গুমগুম করে চলে গেলো। আর ভোরবেলা দরজার সামনে বিল্টু দেখলো, ভেজা মাটিতে খালি পায়ের ছাপ। ছাপগুলো এসেছে রেললাইনের দিক থেকে।",
+   "gap": 1.2,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night, a long dark goods train thundering through the foggy level crossing, its headlight beam cutting the fog, the closed striped gate and the tiny cabin in the foreground, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s23"
+    },
+    {
+     "p": "cold grey dawn, wet bare footprints in the soft mud leading from the railway line straight to the closed wooden door of the small brick cabin, dew on the grass, fog, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "id": "s24"
+    }
+   ],
+   "id": 19
+  },
+  {
+   "narration_bn": "পরের রাতে আবার ঠিক দুটোয় তিনটে টোকা। এবার বাইরে থেকে ভেসে এলো একটা ভাঙা, ফ্যাসফেসে গলা।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s01",
+     "move": "pan_left",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "zoom": 1.3,
+     "id": "s25"
+    }
+   ],
+   "chapter": "দ্বিতীয় রাত",
+   "id": 20
+  },
+  {
+   "narration_bn": "গেটটা খোলো বাবু। ওপারে যাবো। মেয়েটা অপেক্ষা করছে।",
+   "gap": 1.6,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s18",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "id": "s26"
+    }
+   ],
+   "id": 21
+  },
+  {
+   "narration_bn": "হারুর হাত চলে গেলো দরজার খিলে। বিল্টু বাবার জামা খামচে ধরলো। ফিসফিস করে বললো, বাবা, কেশবকাকা বলেছিলো।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "close-up at night of Haru's hand on the wooden latch of the cabin door, about to slide it open, and Biltu's small hand clutching the khaki sleeve to stop him, red lantern light; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s27"
+    }
+   ],
+   "id": 22
+  },
+  {
+   "narration_bn": "হারু থেমে গেলো। দরজার ফাটলে চোখ রাখলো বিল্টু। কুয়াশার মধ্যে একটা চাদর জড়ানো কাঁধ। একটা চালের বস্তা। আর কাঁধের ওপরে, যেখানে মাথা থাকার কথা, সেখানে শুধু কুয়াশা।",
+   "gap": 1.8,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night, seen from inside the dark brick cabin: Biltu pressing one eye to a narrow crack between the planks of the closed wooden door, half his face lit red by the signal lamp outside, terrified, holding his breath; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot, no text, no letters, no numbers",
+     "chars": [
+      "BILTU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s28"
+    },
+    {
+     "p": "night, seen through a narrow vertical crack in a wooden door: in thick fog outside, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s29"
+    }
+   ],
+   "id": 23
+  },
+  {
+   "narration_bn": "তৃতীয় রাতেও একই টোকা, একই গলা। গেটটা খোলো বাবু, মেয়েটা অপেক্ষা করছে। হারু সারা রাত লাল বাতিটার পাশে বসে রইলো। দরজা খুললো না।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "night inside the small brick cabin, Haru sitting rigid on the bench beside a glowing red signal lantern, wrapped in a blanket, staring at the closed door, sweat on his face, Biltu asleep against him; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "id": "s30"
+    }
+   ],
+   "id": 24
+  },
+  {
+   "narration_bn": "সকালে হারু গেলো কেশবকাকার কাছে। জিজ্ঞেস করলো, নিতাইয়ের সেই মেয়েটা এখন কোথায়? কেশবকাকা মাথা নাড়লো। বললো, বিয়ে হয়ে কাছেই কোথাও আছে শুনেছি। তারপর আর খোঁজ রাখিনি।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s12",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.4,
+     "id": "s31"
+    }
+   ],
+   "id": 25
+  },
+  {
+   "narration_bn": "পরদিন জ্বরে হারুর গা পুড়ে যাচ্ছে। তবু ডিউটি ছাড়ার উপায় নেই। রাতে বিল্টুকে বললো, ঘণ্টি বাজলে আমায় ডেকে দিস।",
+   "gap": 0.8,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "evening in the small brick cabin, Haru lying on the bench shivering with high fever under a thick grey blanket, eyes half closed, Biltu sitting beside him with a worried face holding a brass glass of water; Haru in his faded khaki cotton uniform shirt and khaki trousers with a small brass railway badge on the chest and a grey woollen muffler; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "HARU",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s32"
+    }
+   ],
+   "chapter": "চতুর্থ রাত",
+   "id": 26
+  },
+  {
+   "narration_bn": "রাত দেড়টা। বাবা কম্বলের নিচে জ্বরে বেহুঁশ। স্টোভের আঁচ নিভে এসেছে। বিল্টু একা জেগে বসে, লাল লণ্ঠনের দিকে তাকিয়ে।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "late night inside the cabin, Biltu sitting alone hugging his knees on the floor, staring at a glowing red signal lantern on the wall, his feverish father asleep under a blanket behind him, the stove gone dark, fog at the window; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "id": "s33"
+    }
+   ],
+   "id": 27
+  },
+  {
+   "narration_bn": "বাইরে কুয়াশা এত ঘন যে গেটের ওপারটাও দেখা যায় না। দূরে কোথাও একটা শেয়াল ডেকে উঠে হঠাৎ থেমে গেলো।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s18",
+     "move": "pan_left",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.3,
+     "id": "s34"
+    }
+   ],
+   "id": 28
+  },
+  {
+   "narration_bn": "দুটো বাজতে পাঁচ। ঘণ্টি বাজলো। বিল্টু বাবাকে ঠেলে ডাকলো। বাবা উঠলো না।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s19",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "id": "s35"
+    },
+    {
+     "reuse": "s32",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.4,
+     "id": "s36"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.3,
+     "gain": 0.14
+    }
+   ],
+   "id": 29
+  },
+  {
+   "narration_bn": "বিল্টু নিজেই লণ্ঠন হাতে বেরোলো। দুহাতে প্রাণপণ টেনে ভারী লোহার গেটটা বন্ধ করলো। হাত কাঁপছে, বুক ধড়ফড় করছে।",
+   "gap": 0.8,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night in thick fog, small Biltu straining with both hands to drag the heavy striped iron railway gate shut, a red signal lantern hanging from his wrist, his breath steaming; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "BILTU"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s37"
+    }
+   ],
+   "id": 30
+  },
+  {
+   "narration_bn": "গুমটিতে ফিরতেই দরজায় ঠক। ঠক। ঠক। আর সেই গলা। খোকা, দরজাটা খোল। মেয়েটা আর অপেক্ষা করতে পারবে না।",
+   "gap": 1.2,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s01",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.2,
+     "id": "s38"
+    }
+   ],
+   "id": 31
+  },
+  {
+   "narration_bn": "কেন কে জানে, এবার গলাটা শুনে আর ভয় লাগলো না বিল্টুর। মনে হলো, কেউ কাঁদছে। বিল্টু খিলটা খুলে দিলো।",
+   "gap": 1.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "reuse": "s02",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.15,
+     "id": "s39"
+    }
+   ],
+   "id": 32
+  },
+  {
+   "narration_bn": "বাইরে দাঁড়িয়ে একটা লোক। গায়ে ভেজা বাদামি চাদর, কাঁধে চালের বস্তা। আর চাদরের ওপরে কিছু নেই।",
+   "gap": 2.2,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s03",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "id": "s40"
+    }
+   ],
+   "id": 33
+  },
+  {
+   "narration_bn": "বিল্টুর গলা দিয়ে আওয়াজ বেরোলো না। লোকটা আস্তে একটা হাত তুললো। আঙুল দিয়ে দেখালো, রেললাইনের দিকে।",
+   "gap": 1.0,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night in fog beside a small brick railway cabin with a red lantern, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all: the shawl's neck opening is empty and you see the fog straight through it, no head, no face, no shadow or outline of a head; his right arm stretched straight out sideways, one hand with one finger pointing along the railway line; eerie, no blood, no wound, nothing gory, no text, no letters, no numbers",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "id": "s41"
+    }
+   ],
+   "id": 34
+  },
+  {
+   "narration_bn": "কুয়াশার মধ্যে, লাইনের ঠিক মাঝখানে, একটা টিমটিমে হ্যারিকেন। একটা বউ, কোলে একটা বাচ্চা। বন্ধ গেটের নিচ দিয়ে গলে লাইন পার হচ্ছে।",
+   "gap": 0.9,
+   "mood": "mystery",
+   "shots": [
+    {
+     "p": "night in thick fog, Lakkhi stepping across the railway line holding a small hurricane lantern, a feverish small child wrapped in a shawl on her hip, having ducked under the closed striped gate, unaware of danger; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles",
+     "chars": [
+      "LAKKHI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s42"
+    }
+   ],
+   "chapter": "দুটো দশের মালগাড়ি",
+   "id": 35
+  },
+  {
+   "narration_bn": "আর দূরে, কুয়াশা চিরে এগিয়ে আসছে একটা হেডলাইটের আলো। দুটো দশের মালগাড়ি।",
+   "gap": 1.0,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night, looking down a straight railway line into thick fog, the blinding round headlight of an approaching goods train piercing the fog, the rails glinting, menace, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s43"
+    }
+   ],
+   "id": 36
+  },
+  {
+   "narration_bn": "বউটা কিছুই দেখতে পাচ্ছে না। ছেলের কান্না আর কুয়াশায় কিছু শুনতেও পাচ্ছে না।",
+   "gap": 0.7,
+   "mood": "mystery",
+   "shots": [
+    {
+     "reuse": "s42",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.45,
+     "id": "s44"
+    }
+   ],
+   "id": 37
+  },
+  {
+   "narration_bn": "বিল্টু লাল লণ্ঠনটা তুলে নিয়ে দৌড়োলো। চেঁচাতে চেঁচাতে, লণ্ঠন মাথার ওপর দোলাতে দোলাতে।",
+   "gap": 0.6,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night in fog, Biltu running barefoot along the railway line toward the camera, swinging a red signal lantern high above his head and shouting, the red glow streaking in the fog; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "BILTU"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "id": "s45"
+    }
+   ],
+   "id": 38
+  },
+  {
+   "narration_bn": "আর তখনই, বিল্টুরও আগে, মাথাহীন লোকটা পৌঁছে গেলো লাইনে। দুহাত ছড়িয়ে দাঁড়ালো বউটার সামনে।",
+   "gap": 1.2,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night on the railway line in fog, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all: the shawl's neck opening is empty and you see the fog straight through it, no head, no face, no skull, no shadow or outline of a head; eerie, no blood, no wound, nothing gory, standing between the rails with both empty hands open and arms spread wide, holding nothing, blocking Lakkhi who recoils holding her child and lantern, a train headlight glaring behind them; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists",
+     "chars": [
+      "LAKKHI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s46"
+    }
+   ],
+   "id": 39
+  },
+  {
+   "narration_bn": "বউটা চমকে পিছিয়ে গেলো। হোঁচট খেয়ে পড়লো লাইনের পাশের ঘাসে, ছেলেকে বুকে আঁকড়ে।",
+   "gap": 0.6,
+   "mood": "reveal",
+   "shots": [
+    {
+     "p": "night, Lakkhi fallen on the wet grass beside the railway embankment clutching her child to her chest, her hurricane lantern rolled aside, terrified face lit by a blinding train headlight; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles",
+     "chars": [
+      "LAKKHI"
+     ],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s47"
+    }
+   ],
+   "id": 40
+  },
+  {
+   "narration_bn": "লাল আলো দেখে ড্রাইভার প্রাণপণ ব্রেক কষলো। চাকার তীক্ষ্ণ আর্তনাদ। আর হেডলাইটের আলোয় এক পলকের জন্য বিল্টু দেখলো, লাইনের ওপর দাঁড়িয়ে আছে চাদর জড়ানো সেই শরীর।",
+   "gap": 1.6,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s43",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "id": "s48"
+    },
+    {
+     "reuse": "s46",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.4,
+     "id": "s49"
+    }
+   ],
+   "id": 41
+  },
+  {
+   "narration_bn": "মালগাড়িটা থামলো অনেকটা দূরে গিয়ে। লাইন ফাঁকা। শুধু কুয়াশা। আর রেলের পাথরের ওপর পড়ে আছে একটা পুরনো, ভেজা চালের বস্তা।",
+   "gap": 2.0,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "night after the storm of noise, an empty railway line in thick fog, the red tail lamp of a stopped goods train far away, and on the stones between the rails one old wet jute rice sack, silence, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "id": "s50"
+    }
+   ],
+   "id": 42
+  },
+  {
+   "narration_bn": "ভোরে খবর পেয়ে ছুটে এলো কেশবকাকা। জ্বর গায়েই উঠে এসেছে হারুও। বউটাকে দেখেই থমকে দাঁড়ালো। ফিসফিস করে বললো, লক্ষ্মী না?",
+   "gap": 0.9,
+   "mood": "dawn",
+   "shots": [
+    {
+     "p": "pale winter dawn at the level crossing, Keshab Kaka stopping short in recognition in front of Lakkhi who sits on the cabin step wrapped in a blanket with her sleeping child, Biltu beside her; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists, nothing held against her chest; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "KESHAB",
+      "LAKKHI",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s51"
+    }
+   ],
+   "chapter": "ভোর",
+   "id": 43
+  },
+  {
+   "narration_bn": "লক্ষ্মী। নিতাইয়ের মেয়ে। কুড়ি বছর আগে যার জ্বরের রাতে নিতাই লাইন পার হতে গিয়েছিলো।",
+   "gap": 1.2,
+   "mood": "reveal",
+   "shots": [
+    {
+     "reuse": "s13",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "id": "s52"
+    }
+   ],
+   "id": 44
+  },
+  {
+   "narration_bn": "আজ লক্ষ্মীর ছেলের জ্বর। ডাক্তারবাবু থাকেন লাইনের ওপারে। তাই মাঝরাতে ছেলে কোলে বেরিয়ে পড়েছিলো সে। সেই একই লাইন দিয়ে।",
+   "gap": 0.9,
+   "mood": "hush",
+   "shots": [
+    {
+     "p": "close-up at dawn of Lakkhi holding her sleeping feverish little son wrapped in a shawl, tears on her cheeks, soft pale light; Lakkhi in her faded green cotton sari with a red border, a brown shawl, thin white and red bangles on her wrists, nothing held against her chest",
+     "chars": [
+      "LAKKHI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "id": "s53"
+    }
+   ],
+   "id": 45
+  },
+  {
+   "narration_bn": "কেশবকাকা অনেকক্ষণ চুপ করে রইলো। তারপর বললো, কুড়ি বছর ধরে নিতাই একটা কথাই বলতে আসতো। মেয়েটা অপেক্ষা করছে। আমরা কেউ বুঝিনি।",
+   "gap": 1.4,
+   "mood": "farewell",
+   "shots": [
+    {
+     "p": "dawn, close-up of Keshab Kaka's old face, eyes wet behind thick spectacles, looking at the railway line, mist behind; Keshab Kaka in his white dhoti, grey woollen shawl, brown woollen cap and thick spectacles",
+     "chars": [
+      "KESHAB"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "id": "s54"
+    }
+   ],
+   "id": 46
+  },
+  {
+   "narration_bn": "লক্ষ্মী ভেজা বস্তাটা বুকে জড়িয়ে অনেকক্ষণ কাঁদলো। বললো, বাবা সে রাতে ঠিক এমনই একটা বস্তা নিয়ে বেরিয়েছিলো।",
+   "gap": 1.4,
+   "mood": "farewell",
+   "shots": [
+    {
+     "p": "dawn beside the railway line, Lakkhi kneeling on the gravel hugging an old wet jute rice sack to her chest and weeping, her child asleep on a shawl beside her, Biltu standing quietly; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot",
+     "chars": [
+      "LAKKHI",
+      "BILTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "id": "s55"
+    }
+   ],
+   "id": 47
+  },
+  {
+   "narration_bn": "সেই রাতের পর গুমটির দরজায় আর কোনওদিন টোকা পড়েনি।",
+   "gap": 1.4,
+   "mood": "farewell",
+   "shots": [
+    {
+     "reuse": "s07",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.12,
+     "id": "s56"
+    }
+   ],
+   "id": 48
+  },
+  {
+   "narration_bn": "শুধু প্রতি পৌষে, কুয়াশার প্রথম রাতে, রেলগেটের পাশে কেউ একটা প্রদীপ জ্বেলে রেখে যায়। আর হারু গেটম্যান সারা রাত লাল বাতিটা জ্বালিয়ে রাখে।",
+   "gap": 2.2,
+   "mood": "farewell",
+   "shots": [
+    {
+     "p": "a foggy winter night years later, a small clay oil lamp (pradip) burning at the foot of the striped iron railway gate, and behind it the small brick cabin with a red signal lantern glowing in its window, peaceful and sad, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "id": "s57"
+    }
+   ],
+   "id": 49
+  },
+  {
+   "narration_bn": "আপনার এলাকায় রেললাইন বা রেলগেট নিয়ে কোনও গা ছমছমে গল্প শুনেছেন? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "gap": 1.0,
+   "mood": "outro",
+   "shots": [
+    {
+     "reuse": "s04",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "id": "s58"
+    }
+   ],
+   "id": 50
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   20,
+   21,
+   23
+  ],
+  "title": "রাত দুটোয় দরজায় তিনটে টোকা… বাইরে যে দাঁড়িয়ে, তার মাথা নেই 😨"
+ },
+ "youtube": {
+  "title": "রাত দুটোয় রেলগেটে এসে দাঁড়ালো একটা লোক… তার মাথা নেই 😨 | স্কন্দকাটার গল্প | Bhuter Golpo",
+  "description": "পৌষের রাত, ১৯৭২। বাঁকুড়ার এক নির্জন রেলগেট। নতুন গেটম্যান হারু আর তার দশ বছরের ছেলে বিল্টু রাত কাটায় ছোট্ট গুমটিঘরে। পরপর তিন রাত, ঠিক দুটো দশের মালগাড়ির আগে, দরজায় পড়ে তিনটে টোকা। বাইরে থেকে ভাঙা গলায় কে বলে, গেটটা খোলো বাবু, মেয়েটা অপেক্ষা করছে। চতুর্থ রাতে বিল্টু দরজা খুললো… বাইরে দাঁড়িয়ে একটা লোক, যার মাথা নেই।\n\nবুড়ো কেশবকাকা বলেছিলো: দরজা খুলবি না, মুখ দেখতে চাইবি না, আর লাল বাতিটা কিছুতেই নিভতে দিবি না।\n\nএই ভিডিওতে:\n• স্কন্দকাটা: গ্রামবাংলার মাথাহীন ভূতের লোকবিশ্বাস\n• সত্তরের দশকের রেলগেট, গুমটিঘর আর লাল-সবুজ সিগন্যাল লণ্ঠন\n• কুয়াশার রাত, দুটো দশের মালগাড়ি আর গুমটির দরজায় তিনটে টোকা\n• কুড়ি বছর আগের এক জ্বরের রাতের গল্প, আর এক বাবার অপেক্ষা\n\nCHAPTERS\n\nRELATED\n\nআপনার এলাকায় রেললাইন বা রেলগেট নিয়ে কোনও গা ছমছমে গল্প শুনেছেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nSkondhokata (skandhakata, the headless ghost of Bengal folklore): on a foggy winter night in 1972, a railway gateman and his ten-year-old son hear three knocks on their level-crossing cabin door before the 2:10 goods train. A Bengali horror story with an emotional ending: bhuter golpo, gram banglar bhuter golpo, rail line ghost story, Bengali ghost story.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি গ্রামবাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক কাহিনি।\n\n#স্কন্দকাটা #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #রেলগেট #গল্পজানলা",
+  "tags": [
+   "স্কন্দকাটা",
+   "স্কন্দকাটার গল্প",
+   "মাথাহীন ভূত",
+   "মাথা কাটা ভূত",
+   "রেলগেটের ভূত",
+   "রেললাইনের ভূতের গল্প",
+   "ভূতের গল্প",
+   "বাংলা ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "শীতের রাতের ভূতের গল্প",
+   "skondhokata",
+   "skandhakata",
+   "headless ghost bengali",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার এলাকায় রেললাইন বা রেলগেট নিয়ে কোনও গা ছমছমে গল্প শুনেছেন? স্কন্দকাটা বা মাথাহীন ভূতের কথা ঠাকুমা-দিদিমার মুখে শুনেছেন? কমেন্টে লিখে জানান 👇"
+ },
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "terrifying night scene: on the right side of the picture, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory, standing close to the viewer in thick fog beside a striped iron railway gate, lit from below by a red signal lantern hanging from its hand; the left 40 percent of the picture is dark empty fog over a railway line; realistic painted figure, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+   "chars": []
+  },
+  {
+   "id": "t2",
+   "p": "on the right side of the picture, close-up of Biltu's terrified face as he holds open the door of a small brick cabin at night, red lantern light on his face, and right behind the doorway outside, half hidden in fog, a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory; the left 40 percent is a dark plain wall; realistic painted faces, not cartoon, the boy looks ten years old; Biltu in his brown hand-knitted sweater over a blue-and-white striped shirt, grey shorts and a red woollen muffler, barefoot; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+   "chars": [
+    "BILTU"
+   ]
+  },
+  {
+   "id": "t3",
+   "p": "night on a foggy railway line, on the right side of the picture a headless man's body standing upright: a soaked dark-brown woollen shawl wrapped high around the shoulders, an old jute rice sack on one shoulder, a wet white dhoti, bare muddy feet, and above the shoulders nothing at all, only fog where the head should be; eerie, no blood, no wound, nothing gory, standing between the rails with both arms spread to block the blinding headlight of an oncoming train, protecting a young village woman with a child behind it; the left 40 percent is dark fog; realistic painted figures, not cartoon; Lakkhi in her faded green cotton sari with a red border, a brown shawl, white shankha and red pola bangles; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text",
+   "chars": [
+    "LAKKHI"
+   ]
+  }
+ ]
+}

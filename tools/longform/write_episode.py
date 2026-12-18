@@ -60,8 +60,12 @@ RULES = """Rules for the JSON:
   bell, crowd, fire, drum_roll, with "at" seconds and "gain" 0.08-0.3), optional "place" (a short lower-third
   like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
   chapter at least 4 scenes long; 7-9 chapters).
-- "shots": 1-2 per scene, 60-78 in total, but only 40-46 NEW pictures (the free allowance is about 58 images a
-  day): about a third of the shots reuse an earlier picture with a different framing, written as
+- "shots": 1-2 per scene, 60-78 in total, but only 32-38 NEW pictures (free image allowances are small): about
+  half of the shots reuse an earlier picture with a clearly different framing. Spend new pictures where they
+  matter: the cold open, every reveal and turning point, the climax and the ending each get a fresh picture;
+  reuse only in quieter stretches (dialogue, reflection, returning to a place). Never show the same picture in
+  two shots in a row, reuse any one picture at most 3 times, and make each reuse a real reframing (zoom 1.3 or
+  more on a different face, hand or object, or a pan across a different part). Reuses are written as
   {"id": "s31", "reuse": "s12", "focus": [x, y], "zoom": 1.3, "move": ...} with no "p" (a close-up of a face,
   a hand or an object in that picture, or the wide view again when the story returns to that place), ids "s01", "s02", ... in order. "p" is an English image prompt for that
   moment: setting, action, light; name each character in it and restate what they wear. "chars" lists the
@@ -137,7 +141,12 @@ def validate(ep):
             assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
             sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
     assert 54 <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
-    assert 34 <= len(painted) <= 48, f"{len(painted)} new pictures (target 40-46)"
+    assert 30 <= len(painted) <= 48, f"{len(painted)} new pictures (target 32-38)"
+    seq = [sh.get("reuse") or sh["id"] for s in ep["scenes"] for sh in s["shots"]]
+    assert all(a != b for a, b in zip(seq, seq[1:])), "the same picture twice in a row"
+    from collections import Counter
+    over = [k for k, n in Counter(sh["reuse"] for s in ep["scenes"] for sh in s["shots"] if sh.get("reuse")).items() if n > 3]
+    assert not over, f"pictures reused more than 3 times: {over}"
     pk = ep["packaging"]
     assert len(pk) == 3, "3 packaging variants"
     for v in pk:

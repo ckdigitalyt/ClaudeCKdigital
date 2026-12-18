@@ -1,0 +1,64 @@
+{
+ "badge": "১৯৯১ · বর্ধমান",
+ "variants": [
+  {
+   "art": "tools/longform/boba_dhora/t1.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "নড়তে",
+     "yellow"
+    ],
+    [
+     "পারছি না!",
+     "white"
+    ]
+   ],
+   "title": "রাত দুটোয় ঘুম ভাঙতেই শরীর পাথর… বুকের ওপর বসে আছে কে? 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/boba_dhora/t2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "ঠাকুমা…",
+     "yellow"
+    ]
+   ],
+   "title": "প্রথম রাতে পায়ের কাছে, তারপর হাঁটুতে… তারপর বুকে 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/boba_dhora/t3.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": null,
+   "lines": [
+    [
+     "পুরনো চেনা",
+     "yellow"
+    ],
+    [
+     "তুই",
+     "white"
+    ]
+   ],
+   "title": "ঠাকুমা ছায়াটাকে বললেন, ওকে ছেড়ে দে… আয় আমার কাছে 😨 | গ্রামবাংলার ভূতের গল্প | Bhuter Golpo"
+  }
+ ]
+}

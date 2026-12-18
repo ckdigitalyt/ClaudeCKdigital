@@ -1,0 +1,1203 @@
+{
+ "title": "গোয়ালন্দের স্টিমার",
+ "title_sub": "পুজোর ছুটি · ১৯৩৬",
+ "series": "sekal",
+ "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "characters": {
+  "TAPU": "Tapu, a lively nine-year-old Bengali boy with a round face, big bright eyes and short black hair, wearing a new white half-sleeve cotton shirt, navy-blue shorts and new brown leather sandals",
+  "BABA": "Baba, Tapu's father, a slim Bengali office clerk of thirty-five with a kind tired face, round steel spectacles and a thin moustache, wearing a white dhoti, an off-white cotton panjabi and a brown cotton chador over one shoulder",
+  "MA": "Ma, Tapu's mother, a Bengali woman of thirty with a gentle round face, red sindoor in her hair parting and a red bindi, wearing an indigo-blue cotton sari with a thin red border, white conch-shell and red bangles",
+  "THAKUMA": "Thakuma, Baba's mother, a small bent Bengali widow of seventy with a deeply wrinkled loving face, weak, tired, squinting eyes and thin white hair, wearing a plain borderless white widow's sari with the end over her head"
+ },
+ "img_dir": "tools/longform/goalondo_steamer",
+ "seed": 29,
+ "tail": 6.0,
+ "score_gain": 0.4,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "তিন বছর, তিনটে পুজো। প্রতি বছর ঠাকুমার চিঠি আসতো, এবার আসবি তো? আর প্রতিবার বাবা লিখতেন, এবার হলো না, মা। চতুর্থ বছরে ওরা রওনা দিলো। কিন্তু সন্ধের মুখে, পদ্মার মাঝখানে, আছড়ে পড়লো ঝড়। আর দূরে গ্রামের ছোট্ট ঘাটে, লণ্ঠন হাতে দাঁড়িয়ে রইলেন এক বুড়ি মা। ভোর অবধি কি তিনি অপেক্ষা করবেন?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "night storm on the wide Padma river, an old paddle steamer with a tall funnel rolling in huge waves, rain lashing, lightning splitting black clouds, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Thakuma standing alone at a small village river ghat at night holding up a hurricane lantern, rain and wind whipping her white sari, staring out across the dark river; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ গল্প নব্বই বছর আগের, পুজোর ছুটিতে কলকাতা থেকে পূর্ববঙ্গের গ্রামে ফেরার গল্প। চলুন, ফিরে যাই সেই যাত্রায়।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "wide view of the great Padma river in autumn, white kash flowers on the sandbanks, a distant paddle steamer with a plume of black smoke, wooden sailing boats, endless water and sky, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "উনিশশো ছত্রিশ, আশ্বিন মাস। কলকাতার ইস্কুলে পুজোর ছুটি পড়েছে। নয় বছরের তাপুর আর তর সইছে না।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Tapu running out of a school gate in old Calcutta in autumn sunshine with other boys, throwing his cloth school bag in the air, joyful; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "TAPU"
+     ]
+    }
+   ],
+   "place": "কলকাতা · ১৯৩৬"
+  },
+  {
+   "id": 3,
+   "narration_bn": "কারণ এবার ওরা যাচ্ছে দেশের বাড়ি। পদ্মার ওপারে, বাবার গ্রামে। যেখানে থাকেন ঠাকুমা। তাপু তাঁকে শেষ দেখেছিলো ছ বছর বয়সে। মনে আছে শুধু একটা নরম আঁচল, আর নারকেল নাড়ুর গন্ধ।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "Tapu sitting on the floor of a Calcutta flat looking at an old family photograph of a village house with a thatched roof by a river, Ma behind him smiling; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "ঠাকুমার চিঠিগুলো লিখে দেয় পাশের বাড়ির ছেলে। কারণ ঠাকুমার চোখের জোর কমে গেছে। কাছের লেখা সব ঝাপসা। ছেলের চিঠিও আর নিজে পড়তে পারেন না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "in a village courtyard, Thakuma sitting on a mat listening intently while a teenage village boy in a vest reads a letter aloud to her, her weak eyes squinting far away; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "chapter": "ঠাকুমার জন্য"
+  },
+  {
+   "id": 5,
+   "narration_bn": "তাই এবার বাবা কলকাতার দোকান থেকে কিনেছেন একজোড়া চশমা। গোল কাচ, সোনালি ফ্রেম। যাতে ঠাকুমা আবার নিজের চোখে ছেলের চিঠি পড়তে পারেন।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "inside an old optician's shop in Calcutta, Baba holding up a pair of round gold-rimmed spectacles to the light, Tapu standing on tiptoe beside him, glass cases behind; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "চশমাটা রাখা হলো একটা ছোট্ট টিনের বাক্সে। আর বাক্সের দায়িত্ব নিলো তাপু। বললো, এটা আমি নিজের হাতে ঠাকুমাকে দেবো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "close-up of a boy's hands placing a pair of round gold-rimmed spectacles into a small painted tin box lined with red cloth, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s09",
+     "reuse": "s07",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মা বাঁধলেন বিছানার বান্ডিল, ট্রাঙ্ক, আর হাঁড়িভর্তি কলকাতার সন্দেশ। ঠাকুমার জন্য নতুন থান। গ্রামের সবার জন্য কিছু না কিছু।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Ma packing a black tin trunk and tying a rolled bedding bundle with leather straps in a lamp-lit room, a clay pot of sweets beside her, Tapu sitting on the trunk; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MA",
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বাবা শুধু একবার বললেন, তিন বছর। ভাবতে পারো? মা কিছু বললেন না। শুধু বাবার হাতে হাত রাখলেন।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Baba sitting by a window at night with a guilty, wistful face, Ma placing her hand gently on his, a lantern on the sill; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "পরদিন সন্ধেবেলা শেয়ালদা স্টেশন। পুজোর ভিড়ে পা রাখার জায়গা নেই। লাল জামা পরা কুলি, মাথায় ট্রাঙ্ক। সবাই চলেছে দেশে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "a crowded old railway station platform in Calcutta in the 1930s in the evening, families with trunks and bedding rolls, porters in red shirts carrying luggage on their heads, a black steam locomotive puffing smoke under the iron roof, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ইস্টবেঙ্গল মেল",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "হুইসেল বাজিয়ে ছাড়লো ইস্টবেঙ্গল মেল। গন্তব্য গোয়ালন্দ ঘাট। তাপু জানলায় মুখ রেখে বসে রইলো, টিনের বাক্সটা কোলে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Tapu at the barred window of an old train compartment at night, the small tin box on his lap, wind in his hair, sparks and smoke outside, Baba and Ma on the wooden bench beside him; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "BABA",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "অন্ধকারে জোনাকি, ঝিমোনো স্টেশন, চা গরম চা গরম ডাক। কখন যেন চোখ জুড়িয়ে এলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "a small sleepy railway station at night seen from a train window, a tea vendor with a kettle and clay cups under a lamp, fireflies over dark fields beyond, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "মাঝরাতে একবার ঘুম ভাঙতেই তাপু দেখলো, বাবা জেগে বসে আছেন, জানলার বাইরে তাকিয়ে। বললেন, তোর ঠাকুমা ঠিক এমন রাতে আমাকে কোলে নিয়ে পদ্মার গল্প বলতেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Baba sitting awake by the train window at night looking out at the dark fields, Tapu half asleep leaning against his arm, a dim lamp in the compartment; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "ভোরে মায়ের ডাকে ঘুম ভাঙলো। ট্রেন থেমেছে একেবারে নদীর ধারে। সামনে জল আর জল। আর জেটিতে দাঁড়িয়ে আছে একটা বিরাট স্টিমার।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "dawn at a river railway terminus, the train stopped right at the water's edge, a large white paddle steamer with a tall black funnel waiting at a jetty, crowds with luggage walking down a gangway, mist over the huge river, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "দোতলা ডেক, মোটা কালো চোঙা, দুপাশে বিরাট চাকা। ভোঁ করে বাঁশি বাজতেই তাপুর বুক কেঁপে উঠলো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "reuse": "s16",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s18",
+     "p": "Tapu holding the white railing on the upper deck of the paddle steamer, gaping in delight as it pulls away, Baba beside him pointing at the river; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "বাবা বললেন, সন্ধের আগেই পৌঁছে যাবো। ঘাটে তোর ঠাকুমা নিশ্চয়ই দাঁড়িয়ে থাকবেন।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s18",
+     "focus": [
+      0.62,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "স্টিমার থামে এক ঘাট থেকে আরেক ঘাটে। নামে চালের বস্তা, ওঠে পাটের গাঁট। ঘাটে ঘাটে ফেরিওয়ালা আর হাঁকডাক।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "the paddle steamer moored at a small busy river station ghat, porters carrying jute bales up the gangway, hawkers with baskets on the bank, village boys watching, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "পদ্মা এত চওড়া, ওপার দেখা যায় না। ঘোলা জলে ঢেউ, দূরে পাল তোলা নৌকো, চরে সাদা কাশফুল।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "reuse": "s03",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ],
+   "chapter": "পদ্মার বুকে"
+  },
+  {
+   "id": 18,
+   "narration_bn": "দুপুরে ডেকের এক কোণে খাওয়া। পদ্মার টাটকা ইলিশের ঝোল আর গরম ভাত। মা বললেন, এমন ইলিশ কলকাতায় কোথায়?",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "lunch on the deck of the paddle steamer, Baba, Ma and Tapu sitting on a mat eating rice and hilsa curry from enamel plates, Ma smiling, the wide river shining behind; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MA",
+      "TAPU",
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "আর বাবা চুপিচুপি স্টিমারের রান্নাঘর থেকে আনিয়ে নিলেন এক বাটি মুরগির ঝোল। তাপুর কানে কানে বললেন, ঠাকুমাকে বলবি না।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Baba secretly sliding a small bowl of red chicken curry towards Tapu on the steamer deck with a finger on his lips, Tapu grinning, Ma pretending not to see; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "TAPU",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "মা দেখেও না দেখার ভান করলেন। তিনজনেই হাসতে লাগলো। তাপুর মনে হলো, জীবনে এর চেয়ে ভালো দিন আর হয় না।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "reuse": "s22",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "বিকেলে আকাশের রং বদলে গেলো। পশ্চিমে জমছে কালো মেঘ। মাঝিরা নৌকো নিয়ে পাড়ের দিকে ছুটছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "late afternoon on the Padma, a huge wall of black storm clouds rising in the west, small sailing boats hurrying to the bank, the paddle steamer small against the dark sky, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "ঝড়"
+  },
+  {
+   "id": 22,
+   "narration_bn": "সারেং চেঁচিয়ে উঠলো, সবাই নিচে যান! নোঙর ফেলো! আর তারপরেই এলো ঝড়।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "an old bearded steamer captain in a white cap shouting orders on the bridge as the first gusts hit, crew running to throw the anchor chain, passengers scrambling, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "হাওয়ার শোঁ শোঁ গর্জন। বৃষ্টি যেন চাবুক। ঢেউ আছড়ে পড়ছে ডেকের ওপর। স্টিমার দুলছে দোলনার মতো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "move": "push"
+    },
+    {
+     "id": "s28",
+     "reuse": "s01",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "নিচের ডেকে লোকে গাদাগাদি। কেউ কাঁদছে, কেউ ঠাকুরের নাম করছে। লণ্ঠনগুলো দুলছে এদিক ওদিক।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "the crowded lower deck of a steamer in a storm at night, frightened passengers huddled together, women praying, swinging lanterns casting wild shadows, water sloshing on the floor, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "হঠাৎ একটা বিরাট ঢেউ। স্টিমার কাত হয়ে গেলো। আর তাপুর কোল থেকে ছিটকে গেলো টিনের বাক্সটা।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "the small painted tin box sliding across a wet tilted steamer deck towards the open railing in the storm, lantern light, rain, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "বাক্সটা গড়িয়ে যাচ্ছে রেলিংয়ের দিকে, যার ওপারে কালো, ফুঁসে ওঠা পদ্মা। তাপু কিছু না ভেবে ঝাঁপিয়ে পড়লো।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Tapu diving across the wet deck in the storm, arms outstretched for the tin box just at the edge of the railing, black waves beyond, rain; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "আঙুলে লাগলো বাক্সের কোণ। আর ঠিক তখনই, পেছন থেকে একটা শক্ত হাত তাপুর জামার কলার চেপে ধরলো। বাবা।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Baba gripping Tapu by the collar of his shirt and pulling him back from the railing in the storm, Tapu clutching the tin box to his chest, both drenched; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "বাবা তাপুকে বুকে চেপে ধরে কাঁপতে লাগলেন। মুখে কোনও কথা নেই।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s33",
+     "reuse": "s32",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "বাক্সটা তখনও তাপুর বুকে চাপা। ভেতরে কী অবস্থা, খুলে দেখার সাহস হলো না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Tapu huddled against Ma on the crowded lower deck of the steamer in the storm, eyes shut tight, clutching the small tin box to his chest, a lantern swinging above; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "সারারাত চললো ঝড়। ভোর অবধি স্টিমার নড়লো না।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s29",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "আর ঠিক সেই সময়, অনেক দূরে, পদ্মার পাড়ের এক ছোট্ট ঘাটে, তখনও দাঁড়িয়ে ছিলেন একজন।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s02",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.2,
+     "move": "push"
+    }
+   ],
+   "chapter": "ঘাটের লণ্ঠন"
+  },
+  {
+   "id": 32,
+   "narration_bn": "ঠাকুমা ঘাটে এসেছিলেন দুপুরবেলা। স্টিমার আসার কথা বিকেলে। বিকেল গেলো, সন্ধে গেলো। স্টিমার এলো না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "afternoon at a small village river ghat with a tin-roofed shed, Thakuma sitting on a wooden bench with an unlit lantern beside her, looking out over the empty river; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "পাড়ার লোকে বললো, ঝড় আসছে, ঘরে চলো, মা। ঠাকুমা নড়লেন না। বললেন, ও আসবে বলেছে। আমি না থাকলে ঘাট চিনবে কী করে?",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "village men with umbrellas pleading with Thakuma at the ghat in the rising wind at dusk, Thakuma shaking her head firmly, clutching her lantern; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ঝড় এলো। ঘাটের টিনের চালা উড়ে যাওয়ার জোগাড়। ঠাকুমা আঁচল দিয়ে আড়াল করে রাখলেন লণ্ঠনের শিখাটুকু।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s39",
+     "reuse": "s01",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    },
+    {
+     "id": "s40",
+     "p": "Thakuma crouched under a shaking tin shed at a river ghat in a night storm, shielding a hurricane lantern's flame with the end of her white sari, rain blowing in; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "রাত বাড়লো। লণ্ঠনের তেল কমে আসছে। ঠাকুমা শিখাটা আরও কমিয়ে দিলেন, যাতে ভোর অবধি চলে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "close-up of an old woman's wrinkled hand turning down the wick of a hurricane lantern to a tiny flame at night, the end of a white sari, rain behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "পাশের বাড়ির ছেলেটা পরে বলেছিলো, তিন বছর ধরে প্রতি পুজোয় ঠাকুমা এভাবেই একবার ঘাটে এসে বসতেন। যদি হঠাৎ এসে পড়ে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s06",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    },
+    {
+     "id": "s43",
+     "reuse": "s37",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "ভোরের দিকে ঝড় থামলো। আকাশ ধোয়া, নদী শান্ত। ভোঁ বাজিয়ে আবার চলতে শুরু করলো স্টিমার।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "a calm pale dawn on the Padma after the storm, washed sky with pink clouds, the paddle steamer moving again on smooth water, a plume of smoke, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ভোরের ঘাট"
+  },
+  {
+   "id": 38,
+   "narration_bn": "তাপু রেলিং ধরে দাঁড়িয়ে। দূরে পাড়ে একটা ছোট্ট ঘাট। আর সেখানে, ভোরের আলোর মধ্যে, টিমটিম করছে একটা হলুদ আলো।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "Tapu at the steamer railing at dawn pointing excitedly at the far bank, a tiny yellow lantern light glowing at a small ghat in the distance; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "বাবা চশমা খুলে চোখ মুছলেন। ফিসফিস করে বললেন, মা।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s45",
+     "focus": [
+      0.75,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s47",
+     "p": "close-up of Baba at the railing at dawn, taking off his round spectacles and wiping his eyes, his face trembling; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "স্টিমার ঘাটে ভিড়তেই দেখা গেলো, সাদা থানে ভিজে জবজবে এক বুড়ি মানুষ। হাতে লণ্ঠন। তেল প্রায় শেষ, শিখা কাঁপছে। তবু নেভেনি।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "dawn at the small village ghat, Thakuma standing soaked in her sari on the muddy steps holding up a lantern with a tiny dying flame, the steamer's gangway coming down in front of her; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "বাবা তক্তা দিয়ে নেমে প্রায় দৌড়ে গিয়ে ঠাকুমার পায়ে পড়লেন। ঠাকুমা দু হাতে ছেলের মুখ ছুঁয়ে ছুঁয়ে দেখলেন। কাছের মুখ ঝাপসা, তাই দু হাতে ছুঁয়ে দেখলেন।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "Baba kneeling at Thakuma's feet on the muddy ghat at dawn while she runs both trembling hands over his face, tears on her cheeks, the lantern on the ground; Baba in his white dhoti, off-white cotton panjabi, brown chador over one shoulder and round steel spectacles; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "তারপর বললেন, এসেছিস? আমি জানতাম আসবি।",
+   "mood": "farewell",
+   "gap": 2.0,
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s49",
+     "focus": [
+      0.6,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "মা প্রণাম করতেই ঠাকুমা দু হাত বাড়িয়ে খুঁজতে লাগলেন। আর আমার দাদুভাই? কোথায় সে?",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s51",
+     "reuse": "s49",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "তাপু এগিয়ে এলো। হাতে সেই টিনের বাক্স। খুলতেই বুকটা ধক করে উঠলো। ঝড়ের রাতে একটা কাচ ফেটে গেছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "close-up of the open tin box in a boy's hands, the round gold-rimmed spectacles inside with one lens cracked across, morning light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "ফাটা কাচ"
+  },
+  {
+   "id": 45,
+   "narration_bn": "তাপু মাথা নিচু করে বললো, ঠাকুমা, তোমার জন্য এনেছিলাম। ভেঙে গেছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "Tapu holding out the open tin box to Thakuma on the ghat at sunrise, head bowed, ashamed, Thakuma bending towards him; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "ঠাকুমা চশমাটা চোখে দিলেন। একটা কাচ গোটা, একটা ফাটা। অনেকক্ষণ তাকিয়ে রইলেন নাতির মুখের দিকে।",
+   "mood": "hush",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "Thakuma putting on the round gold-rimmed spectacles with one cracked lens at sunrise and peering closely at Tapu's face, holding his chin gently; Thakuma in her plain borderless white widow's sari with the end over her head; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA",
+      "TAPU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "তারপর হেসে ফেললেন। বললেন, ভাঙা কে বললো? আমি তো দুটো তাপু দেখছি। একটার জায়গায় দুটো!",
+   "mood": "festive",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "extreme close-up of Thakuma laughing with tears in her eyes behind the cracked spectacles in warm sunrise light, deep wrinkles full of joy; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "ঘাটশুদ্ধ লোক হেসে উঠলো। মা আঁচলে চোখ মুছলেন। আর তাপু ঠাকুমার গলা জড়িয়ে ধরলো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "Tapu hugging Thakuma around the neck on the sunny ghat, Ma wiping her eyes with the end of her sari, villagers laughing around them, the steamer behind; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; Thakuma in her plain borderless white widow's sari with the end over her head; Ma in her indigo-blue cotton sari with a thin red border, red sindoor and bindi, white conch-shell and red bangles",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TAPU",
+      "THAKUMA",
+      "MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "সেই পুজোয় ঠাকুমা ফাটা কাচের চশমা চোখে দিয়ে, তিন বছরের পুরনো সব চিঠি নিজে পড়লেন। একটা একটা করে, বারবার।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "Thakuma sitting on the veranda of her village house in autumn afternoon light, wearing the cracked spectacles, reading a bundle of old letters by herself, smiling, white kash flowers outside; Thakuma in her plain borderless white widow's sari with the end over her head",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "সেই চশমা আজও আছে তাপুর বাড়ির আলমারিতে। ফাটা কাচটা কেউ কোনওদিন বদলায়নি।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "an old pair of round gold-rimmed spectacles with one cracked lens resting on a folded white cloth inside a wooden glass-fronted cabinet, beside a faded family photograph, soft light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "দূরত্ব মাপা হয় মাইলে, নদীতে, বছরে। কিন্তু কেউ যদি লণ্ঠন জ্বেলে অপেক্ষা করে, তাহলে ফেরার পথ কখনও খুব দূর হয় না।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s59",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    },
+    {
+     "id": "s60",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "আপনার পরিবারের কেউ কি পুজোয় গোয়ালন্দের স্টিমারে দেশের বাড়ি যেতেন? সেই যাত্রার কোন গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s16",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "extreme close-up of Thakuma's old wrinkled face at night lit warmly by the hurricane lantern she holds up beside her face, rain on her white sari over her head, squinting eyes full of hope and tears, dark stormy river behind; Thakuma in her plain borderless white widow's sari with the end over her head; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "TAPU"
+   ],
+   "p": "Tapu diving across a wet tilted steamer deck in a night storm, terrified face lit by lightning, reaching for a small painted tin box sliding to the edge, huge black waves beyond the railing; Tapu in his new white half-sleeve shirt, navy-blue shorts and brown leather sandals; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "extreme close-up of Thakuma laughing with tears in her eyes in warm sunrise light, wearing round gold-rimmed spectacles with one lens visibly cracked, deep joyful wrinkles; Thakuma in her plain borderless white widow's sari with the end over her head; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   23,
+   24,
+   25
+  ],
+  "title": "ঝড়ের রাতে পদ্মায় স্টিমার কাত… হাত থেকে ছিটকে গেলো ঠাকুমার উপহার 😲"
+ },
+ "youtube": {
+  "title": "তিন বছর পর পুজোয় দেশে ফেরা… পদ্মার ঝড়ে আটকে স্টিমার, ঘাটে একা মা 😢 | সেকালের গল্প | গল্পজানলা",
+  "description": "আশ্বিন, ১৯৩৬। পুজোর ছুটিতে কলকাতা থেকে দেশের বাড়ি চলেছে নয় বছরের তাপু আর তার মা বাবা। শেয়ালদা থেকে ইস্টবেঙ্গল মেলে গোয়ালন্দ, তারপর স্টিমারে পদ্মা। তিন বছর ঠাকুমা ছেলের মুখ দেখেননি। তাপুর টিনের বাক্সে ঠাকুমার জন্য একজোড়া চশমা। কিন্তু সন্ধের মুখে মাঝপদ্মায় আছড়ে পড়ে ঝড়, আর দূরের এক ঘাটে লণ্ঠন হাতে দাঁড়িয়ে থাকেন এক বুড়ি মা। ভোর অবধি কি তিনি অপেক্ষা করবেন?\n\nঠাকুমা বলেছিলেন: ও আসবে বলেছে। আমি না থাকলে ঘাট চিনবে কী করে?\n\nএই ভিডিওতে:\n• পুজোর ছুটিতে দেশের বাড়ি: শেয়ালদা স্টেশন, লাল জামা কুলি, বিছানার বান্ডিল\n• ইস্টবেঙ্গল মেল, গোয়ালন্দ ঘাট আর পদ্মার স্টিমার\n• স্টিমারের ডেকে পদ্মার ইলিশের ঝোল আর বিখ্যাত মুরগির ঝোল\n• আশ্বিনের ঝড়, সারেং, নোঙর আর দুলতে থাকা লণ্ঠন\n• ঘাটে লণ্ঠন হাতে অপেক্ষা, কাশফুল আর ফাটা কাচের চশমা\n\nCHAPTERS\n\nRELATED\n\nআপনার পরিবারের কেউ কি পুজোয় গোয়ালন্দের স্টিমারে দেশের বাড়ি যেতেন? সেই যাত্রার কোন গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nGoalondo Steamer: in the Puja holidays of 1936 a Calcutta family travels home to their village in East Bengal, by the East Bengal Mail from Sealdah to Goalondo Ghat and then by paddle steamer on the Padma, with hilsa curry and the famous steamer chicken curry on the deck. A storm stops the steamer for a night while the grandmother, who has not seen her son for three years, waits at the ghat with a lantern. A Bengali emotional story, sekaler golpo, bangla golpo, purbo banglar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের পুজোর যাত্রার উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#গোয়ালন্দ #পদ্মা #সেকালেরগল্প #বাংলাগল্প #পুজোরছুটি #গল্পজানলা",
+  "tags": [
+   "গোয়ালন্দের স্টিমার",
+   "গোয়ালন্দ ঘাট",
+   "পদ্মার ঝড়",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "পুজোয় দেশের বাড়ি",
+   "পূর্ববঙ্গ",
+   "ইস্টবেঙ্গল মেল",
+   "ঠাকুমার গল্প",
+   "মন ছুঁয়ে যাওয়া গল্প",
+   "goalondo steamer",
+   "goalundo ghat",
+   "padma river",
+   "bangla golpo",
+   "sekaler golpo",
+   "old bengal",
+   "bengali emotional story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার পরিবারের কেউ কি পুজোয় গোয়ালন্দের স্টিমারে দেশের বাড়ি যেতেন? ঠাকুমা দাদুর মুখে শোনা সেই যাত্রার গল্প কমেন্টে লিখে জানান 🙏"
+ }
+}
