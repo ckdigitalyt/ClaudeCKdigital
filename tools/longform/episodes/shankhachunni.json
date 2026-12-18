@@ -54,7 +54,11 @@
      ]
     }
    ],
-   "chapter": "শুরু"
+   "chapter": "শুরু",
+   "amb": [
+    "crickets",
+    "frogs"
+   ]
   },
   {
    "id": 1,
@@ -79,7 +83,8 @@
      "at": 1.0,
      "gain": 0.1
     }
-   ]
+   ],
+   "amb": "water"
   },
   {
    "id": 2,
@@ -246,6 +251,10 @@
       0.45
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -268,7 +277,11 @@
      "fade": true
     }
    ],
-   "chapter": "সেই সন্ধে"
+   "chapter": "সেই সন্ধে",
+   "amb": [
+    "crickets",
+    "frogs"
+   ]
   },
   {
    "id": 10,
@@ -286,6 +299,10 @@
      "zoom": 1.35,
      "move": "push"
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -379,7 +396,8 @@
      "at": 1.6,
      "gain": 0.1
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 15,
@@ -395,6 +413,13 @@
       0.5,
       0.5
      ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 7.1,
+     "gain": 0.16
     }
    ]
   },
@@ -460,7 +485,11 @@
      "fade": true
     }
    ],
-   "chapter": "জলে ছায়া"
+   "chapter": "জলে ছায়া",
+   "amb": [
+    "crickets",
+    "frogs"
+   ]
   },
   {
    "id": 19,
@@ -477,6 +506,10 @@
       0.5
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -495,6 +528,10 @@
      "zoom": 1.2,
      "move": "push"
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -513,7 +550,8 @@
      "zoom": 1.25,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 22,
@@ -541,6 +579,10 @@
      "zoom": 1.7,
      "move": "punch"
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -559,7 +601,8 @@
      "zoom": 1.6,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 24,
@@ -579,6 +622,10 @@
       "BOU"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -599,6 +646,10 @@
       "PUTUL"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -641,7 +692,8 @@
       "PUTUL"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 28,
@@ -659,7 +711,8 @@
      "zoom": 1.6,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 29,
@@ -676,7 +729,8 @@
       0.4
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 30,
@@ -694,6 +748,10 @@
      "zoom": 1.6,
      "move": "push"
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -712,7 +770,8 @@
      "zoom": 1.4,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 32,
@@ -730,7 +789,8 @@
      "zoom": 1.3,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 33,
@@ -926,7 +986,8 @@
      ]
     }
    ],
-   "chapter": "শ্যাওড়া গাছ"
+   "chapter": "শ্যাওড়া গাছ",
+   "amb": "water"
   },
   {
    "id": 42,
@@ -947,7 +1008,8 @@
       "THAKUMA"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 43,
@@ -968,6 +1030,10 @@
       "PUTUL"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -985,6 +1051,10 @@
       0.35
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1002,7 +1072,8 @@
       0.5
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 46,
@@ -1024,6 +1095,10 @@
       "PUTUL"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1045,6 +1120,10 @@
       "PUTUL"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1074,7 +1153,11 @@
      "move": "push"
     }
    ],
-   "chapter": "দুটো ছায়া"
+   "chapter": "দুটো ছায়া",
+   "amb": [
+    "crickets",
+    "frogs"
+   ]
   },
   {
    "id": 49,
@@ -1092,7 +1175,8 @@
      ],
      "fade": true
     }
-   ]
+   ],
+   "amb": "water"
   },
   {
    "id": 50,
@@ -1113,7 +1197,8 @@
       "PUTUL"
      ]
     }
-   ]
+   ],
+   "amb": "water"
   },
   {
    "id": 51,
@@ -1135,6 +1220,10 @@
       "THAKUMA"
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1152,6 +1241,10 @@
       0.5
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1170,6 +1263,10 @@
      "zoom": 1.15,
      "move": "pull"
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -1188,7 +1285,8 @@
      "zoom": 1.2,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 55,
@@ -1206,7 +1304,8 @@
      "zoom": 1.1,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "water"
   }
  ],
  "thumb_art": [

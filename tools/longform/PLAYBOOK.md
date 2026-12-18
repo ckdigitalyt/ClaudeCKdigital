@@ -33,6 +33,28 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 7. **Search is long-tail.** "ভূতের গল্প" / "bhuter golpo" is saturated; specific searchable phrases (the creature's
    name, "রেলগেটের ভূত", "গ্রামের ভূতের গল্প") in title, first description lines and tags win slowly but forever.
 
+## What the fastest-growing Bengali story channels show (researched 2026-12-18; live data in reports/competitors.md)
+| Channel | Started | Result by 18 Dec 2026 | What wins |
+|---|---|---|---|
+| মনের ভূত (Moner Bhoot) | 14 Nov 2026 | 42.9k subs, 14.6M views, ~450k views per video | flat cartoon, one recurring child hero; titles "nostalgic family moment… one countable impossibility 😨" |
+| ROOTS বাংলা | 31 Oct 2026 | 30.1k subs, 4.6M views | bright retro-comic posters; history curiosities (pirates, thugs, food history); big outliers, many flops |
+| হারানো পথ | 25 Nov 2026 | 4.9k subs, 1.4M views | ink-line comic style; old journeys and pilgrimages with a year |
+| কথার শিকড় | Dec 2026 (old channel, new content) | 2.4k subs, 0.77M views | painterly; "how Bengalis lived without X" (no fridge, no electricity, dak-harkara) |
+Lessons, all already built into the writer rules:
+1. **Ghost stories are the biggest prize.** The one ghost channel got 3-10x the views of the history channels.
+2. **One title shape wins for ghost stories:** an everyday childhood or family moment, then ONE countable or
+   visible impossibility ("এক লেপে পাঁচজন, পা ছ'জোড়া" 2.2M). Moner Bhoot found it on day 13 and has used it on
+   every video since, which raised its typical video from ~150k to ~450k. Use the season (winter now).
+3. **One look on every thumbnail,** bright and readable: 2-3 huge words, the impossible detail shown and
+   numbered. Ours were the darkest of all (mean luma 53 vs 71-129); thumbnail.py now lifts shadows.
+4. **Sound:** scene sound beds (crickets, frogs, rain, wind, water) and story effects (knock, owl, jackals,
+   footsteps, heartbeat, thunder) are now part of every episode ("amb" / "sfx" in the episode JSON).
+5. **Shorts are minor for all four** (mostly 2k-15k views; long videos 100k+). Long videos are the engine.
+6. **Series in parts** (Moner Bhoot's 3-part নিশির ডাক: 1.7M, 0.7M, 0.5M) bring binge viewing.
+7. Comments show many Bangladeshi viewers (নানা বাড়ি, পানি): keep vocabulary understandable on both sides.
+Do not copy their signature phrases ("৯০-এর দশকে"), characters or art style: being a visible clone loses viewers
+and invites reports. Take the principles, keep our own painted look.
+
 ## Strategy that follows from it
 - **Lead with ghost stories (2:1 bhoot:sekal)** — the biggest Bengali story-audio demand. Re-balance only with data.
 - **Packaging is the main lever**: swap weak videos to variant B/C (rules below); learn which hook patterns win
@@ -53,7 +75,10 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 2. **Publish time**: 19:00 IST now. If returning-viewer activity in the report peaks later, test 20:30 for a week.
 3. **Title pattern test**: alternate weeks of "spoken line first" vs "situation + question" titles; compare 7-day views.
 4. **Shorts opening**: start on the scariest frame vs the cold open; compare views per Short.
-5. **Length**: if average view % on 8–9 min videos is > 45 %, test 11–13 min episodes (more watch time per click).
+5. **Recurring child heroes**: if কানাভুলো (Minu and Bulu) beats the ghost median, bring the same siblings back
+   in later ghost stories as a recurring pair (consistent faces and clothes = a recognisable channel).
+6. **Two-part story**: once one ghost video clearly beats the rest, write a 2-part sequel; compare part-2 views.
+7. **Length**: if average view % on 8–9 min videos is > 45 %, test 11–13 min episodes (more watch time per click).
 Stop or reverse any change that lowers 7-day views per video over two comparable weeks.
 
 ## Review checklist (every 2 days)
@@ -61,6 +86,8 @@ Stop or reverse any change that lowers 7-day views per video over two comparable
    daily, report or comments workflow? Read its log (`gh api .../actions/runs/ID/jobs`, then the job's logs URL) and fix
    the cause in the repo. Check that `published.json` gained an entry every day and the queue has ≥ 4 waiting.
 2. **Read `reports/latest.md`** (and older `reports/*.json` for trends). Note: analytics lag 1–2 days.
+   Then `reports/competitors.md`: which competitor titles got ★ this week? Note new winning shapes or topics in
+   LEARNINGS.md and steer `topics.txt` / writer rules toward the principle (never copy a title or story).
 3. **Packaging swaps (the main lever).** For each long video 3–10 days old: if its views are below half the median of
    the other long videos of the same age bracket, or clearly the weakest of the last 5, switch to its next variant
    (B, then C) by appending to `ops.json`:

@@ -5,7 +5,7 @@
 EPISODE.json (see tools/longform/episodes/biye_1930.json):
   title, title_sub, style, characters, char_base, img_dir, seed
   scenes: [{id, narration_bn, gap (silence after, s), mood, mood2, mood2_at (0..1 of the scene),
-            sfx: [{kind, at (s from scene start), gain}], place (lower-third text), chapter (chapter name),
+            sfx: [{kind, at (s from scene start), gain}], amb (sound bed(s) under the scene: crickets|wind|rain|water|frogs), amb_gain, place (lower-third text), chapter (chapter name),
             card (true: the title card plays in this scene's trailing gap),
             shots: [{id, p, chars, move, focus, zoom, fade, w (relative length)}]}]
   youtube: {title, description (CHAPTERS placeholder), tags}
@@ -118,12 +118,27 @@ def plan(ep, phrases, scenes, total, out: Path):
             cues.append({"t0": st["t0"], "t1": st["t1"], "mood": s.get("mood", "dawn"), "gain": s.get("mood_gain", 1.0)})
         for f in s.get("sfx", []):
             sfx.append({**{k: v for k, v in f.items() if k != "at"}, "t": round(st["t0"] + f.get("at", 0), 2)})
+        amb = s.get("amb") or []
+        for k in ([amb] if isinstance(amb, str) else amb):  # a sound bed under the whole scene (crickets, rain, ...)
+            sfx.append({"kind": k, "t": round(st["t0"], 2), "dur": round(span + 1.2, 2),
+                        "gain": float(s.get("amb_gain", 0.09)), "bed": True})
         if s.get("place"):
             overlays.append({"text": s["place"], "t0": st["t0"] + 0.4, "t1": min(st["t0"] + 4.8, st["t1"]), "style": "place"})
         if s.get("card"):
             card_t = [st["speech_end"] + 0.15, st["t1"] - 0.05]
         if s.get("chapter"):
             chapters.append((st["t0"] if chapters else 0.0, s["chapter"]))
+    beds, rest = {}, []
+    for f in sfx:  # one continuous bed across neighbouring scenes with the same sound (no fade dip at each cut)
+        if f.get("bed"):
+            last = beds.setdefault(f["kind"], [])
+            if last and f["t"] <= last[-1]["t"] + last[-1]["dur"] + 0.1:
+                last[-1]["dur"] = round(f["t"] + f["dur"] - last[-1]["t"], 2)
+                continue
+            last.append(dict(f))
+        else:
+            rest.append(f)
+    sfx = sorted(rest + [f for v in beds.values() for f in v], key=lambda f: f["t"])
     merged = []  # join neighbouring cues with the same mood
     for c in cues:
         if merged and merged[-1]["mood"] == c["mood"] and merged[-1].get("gain", 1.0) == c.get("gain", 1.0):
@@ -209,7 +224,9 @@ def teaser(ep, phrases, scenes, spec, out: Path):
                 shots.append(d)
         cues += [{**c, "t0": round(max(c["t0"], a0) + off, 2), "t1": round(min(c["t1"], a1) + off, 2)}
                  for c in spec["cues"] if c["t0"] < a1 and c["t1"] > a0]
-        sfx += [{**f, "t": round(f["t"] + off, 2)} for f in spec.get("sfx", []) if a0 <= f["t"] < a1]
+        sfx += [{**f, "t": round(f["t"] + off, 2)} for f in spec.get("sfx", []) if not f.get("bed") and a0 <= f["t"] < a1]
+        sfx += [{**f, "t": round(max(f["t"], a0) + off, 2), "dur": round(min(f["t"] + f["dur"], a1 + 0.4) - max(f["t"], a0), 2)}
+                for f in spec.get("sfx", []) if f.get("bed") and min(f["t"] + f["dur"] - 1.2, a1) - max(f["t"], a0) >= 2.0]
         t += a1 - a0
     tail = 3.2
     cues[-1]["t1"] = t + tail
