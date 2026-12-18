@@ -45,6 +45,7 @@
 ## 2026-12-19 — Child voices and narrator tuning
 - Narrator: v4 renders Subhajit brighter than his library sample (159 vs 137 Hz). stability 0.7 / similarity 0.9
   / speaker boost / speed 0.95 is closest (ECAPA 0.81); pitch-shifting him down made it worse. Owner: "good now".
-- No Bengali child voices exist and designing them is blocked. মিনু = designed 18-year-old (330 Hz, audition 07);
-  বুলু = Indrani K + 2 semitones with shifted formants (cast.json "fx"), keeps her wide acting range.
+- No Bengali child voices exist and designing them is blocked. Auditioned 10 options; the owner chose
+  মিনু = Snigdha - Warm, Soft (library, TEEN_GIRL) and বুলু = Indrani K unshifted (BOY). Use these roles for every
+  similar character in future episodes. (cast.json "fx" pitch shift exists but is unused.)
 - Lines can carry "tone" (scared, crying, whispers, ...): sent as ElevenLabs audio tags, acted not read aloud.

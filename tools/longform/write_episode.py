@@ -87,7 +87,9 @@ RULES = """Rules for the JSON:
   open's first 3 seconds, never on the card scene, never in the last scene.
 - Voices: every character who speaks has their own voice. Top-level "voice_cast" maps each speaking character
   key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
-  (a little girl: TEEN_GIRL; a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
+  (the cast is fixed, so the same kind of character always sounds the same across episodes: TEEN_GIRL for any girl
+  of about 8-17, like মিনু or পুতুল; BOY for any boy under 13, like বুলু or তাপু; GRANDMOTHER for any old woman
+  (দিদা, ঠাকুমা, গিন্নিমা); a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
   someone speaks, "lines": [{"who": character key, "say": the exact words they speak, copied character for
   character from "narration_bn"}, optional "tone": one of scared, crying, whispers, sad, angry, shouting,
   laughing, excited, nervous, tired, softly — how the line is acted], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.
