@@ -153,6 +153,19 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
         return None
 
 
+def fb_reel(video: Path, title: str, vid: str, series: str | None, when) -> str | None:
+    """The same Short as a Facebook Page Reel, scheduled for when (after the full video is public)."""
+    try:
+        import facebook
+        rid = facebook.reel(video, facebook.caption(title, vid, series), int(when.timestamp()))
+        if rid:
+            log.info("facebook reel %s scheduled for %s", rid, when)
+        return rid
+    except Exception as e:  # noqa: BLE001 - Facebook is optional
+        log.warning("facebook reel failed: %s", e)
+        return None
+
+
 EXTRA_SLOTS = [(1, 10, 0), (2, 15, 30)]  # extra Short n: (days after the episode, hour, minute IST)
 
 
@@ -182,6 +195,7 @@ def upload_extra_shorts(name: str, out: Path, vid: str, meta: dict, cfg) -> list
             log.info("extra short %s public at %s", sid, c2["youtube"]["publish_at"])
             comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
             ids.append(sid)
+            fb_reel(o / "short.mp4", x["title"], vid, ep.get("series"), when)
         except Exception as e:  # noqa: BLE001 - extras are optional
             log.warning("extra short %d failed: %s", i + 1, e)
     return ids
@@ -249,11 +263,18 @@ def main():
                     k: sn[k] for k in keep if k in sn}}).execute()
         except Exception as e:  # noqa: BLE001
             log.warning("could not add the Short link to the description: %s", e)
+    fb_main = None
+    if short_id:  # Facebook Reel of the main Short at 19:30 IST, once the full video's link works
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Asia/Kolkata")
+        fb_main = fb_reel(out / "short.mp4", ep["short"]["title"], vid, ep.get("series"),
+                          dt.datetime.combine(dt.datetime.now(tz).date(), dt.time(19, 30), tz))
     extras = upload_extra_shorts(name, out, vid, meta, cfg)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
                  **({"short": short_id} if short_id else {}),
                  **({"extra_shorts": extras} if extras else {}),
+                 **({"fb_reel": fb_main} if fb_main else {}),
                  **({"pending_comments": PENDING[:]} if PENDING else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)
