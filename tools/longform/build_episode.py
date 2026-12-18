@@ -230,7 +230,7 @@ def metadata(ep, chapters, out: Path):
     def mmss(x):
         return f"{int(x // 60)}:{int(x % 60):02d}"
     ch = "\n".join(f"{mmss(t)} {name}" for t, name in chapters)
-    sub = ("রোজ সন্ধ্যা ৭টায় নতুন গল্প। গল্পজানলা সাবস্ক্রাইব করে রাখুন 🔔 "
+    sub = ("নতুন গল্প এলেই জানতে গল্পজানলা সাবস্ক্রাইব করে রাখুন 🔔 "
            "https://www.youtube.com/@golpojanla?sub_confirmation=1")
     desc = y["description"].replace("CHAPTERS", "অধ্যায়:\n" + ch).replace("SUBSCRIBE", sub)
     if "RELATED" in desc:
