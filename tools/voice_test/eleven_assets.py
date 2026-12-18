@@ -109,6 +109,33 @@ def save(role: str, gen_id: str):
     say("saved", role, cast[role]["voice_id"])
 
 
+def addlib(role: str, prefix: str):
+    """Make a library voice (name prefix) the cast voice for ROLE, removing the role's previous voice."""
+    cast = json.loads(CAST.read_text())
+    lib = []
+    for page in range(4):
+        r = requests.get(API + "shared-voices", headers=H, timeout=60,
+                         params={"language": "bn", "page_size": 100, "page": page}).json()
+        lib += r.get("voices", [])
+        if not r.get("has_more"):
+            break
+    v = next((x for x in lib if x["name"].startswith(prefix)), None)
+    if not v:
+        say("library voice not found:", prefix)
+        return
+    old = cast.get(role, {}).get("voice_id")
+    if old:
+        say("removed old", role, requests.delete(API + f"voices/{old}", headers=H, timeout=60).status_code)
+    r = requests.post(API + f"voices/add/{v['public_owner_id']}/{v['voice_id']}", headers=H, timeout=60,
+                      json={"new_name": f"cast-{role}"})
+    if not r.ok:
+        say("add FAILED", r.status_code, r.text[:300])
+        return
+    cast[role] = {"voice_id": r.json()["voice_id"], "name": v["name"], "source": "library"}
+    CAST.write_text(json.dumps(cast, ensure_ascii=False, indent=1) + "\n")
+    say("saved", role, v["name"], cast[role]["voice_id"])
+
+
 if __name__ == "__main__":
     mode = sys.argv[1]
     out = Path(sys.argv[-1])
@@ -118,6 +145,10 @@ if __name__ == "__main__":
         design(sys.argv[2], out)
     elif mode == "save":
         save(sys.argv[2], sys.argv[3])
+        out = Path("/tmp/pub/assets")
+    elif mode == "addlib":
+        addlib(sys.argv[2], sys.argv[3])
+        out = Path("/tmp/pub/assets")
         out = Path("/tmp/pub/assets")
     out.mkdir(parents=True, exist_ok=True)
     (out / "log.txt").write_text("\n".join(log) + "\n")
