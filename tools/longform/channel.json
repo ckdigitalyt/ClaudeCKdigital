@@ -1,5 +1,9 @@
 {
  "channel_id": "UCGykA8oNawjt27equRGBOFw",
  "handle": "@golpojanla",
- "playlist_id": "PLJMnd6l6FJ48"
+ "playlist_id": "PLJMnd6l6FJ48",
+ "series_playlists": {
+  "bhoot": "PLai91YkTrnWE",
+  "sekal": "PLYKXx8MJ5vpk"
+ }
 }

@@ -89,13 +89,40 @@ def make_thumbnails(name: str, out: Path) -> None:
     (out / "packaging.md").write_text("\n".join(notes) + "\n")
 
 
-def comment(vid: str, text: str) -> None:
+PENDING: list = []  # comments YouTube refused because the video is still scheduled (private)
+
+
+def comment(vid: str, text: str) -> bool:
     try:
         from bvg.upload import _service
         _service().commentThreads().insert(part="snippet", body={"snippet": {
             "videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
-    except Exception as e:  # noqa: BLE001 - a comment is optional
-        log.warning("could not post the comment: %s", e)
+        return True
+    except Exception as e:  # noqa: BLE001 - a comment is optional; retried by --post-comments once public
+        log.warning("could not post the comment yet: %s", e)
+        PENDING.append([vid, text])
+        return False
+
+
+def post_pending_comments() -> None:
+    """Evening run: post the comments that waited for their videos to go public."""
+    from bvg.upload import _service
+    f = LF / "published.json"
+    pub = json.loads(f.read_text()) if f.exists() else {}
+    for name, v in pub.items():
+        left = []
+        for vid, text in v.get("pending_comments", []):
+            st = _service().videos().list(part="status", id=vid).execute().get("items", [])
+            if st and st[0]["status"]["privacyStatus"] == "public" and comment(vid, text):
+                log.info("comment posted on %s", vid)
+            else:
+                left.append([vid, text])
+        PENDING.clear()
+        if left:
+            v["pending_comments"] = left
+        else:
+            v.pop("pending_comments", None)
+    f.write_text(json.dumps(pub, ensure_ascii=False, indent=2) + "\n")
 
 
 def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
@@ -124,6 +151,9 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
 
 def main():
     sys.path.insert(0, str(LF))
+    if "--post-comments" in sys.argv:
+        post_pending_comments()
+        return
     name = sys.argv[sys.argv.index("--episode") + 1] if "--episode" in sys.argv else next_episode()
     if not name and "--auto-write" in sys.argv:  # free-LLM fallback only on request: scripts are written and
         name = new_episode()                     # reviewed by Claude and queued ahead (tools/longform/queue.txt)
@@ -157,19 +187,34 @@ def main():
     meta = json.loads((out / "meta.json").read_text())
     vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
     chan = json.loads((LF / "channel.json").read_text()) if (LF / "channel.json").exists() else {}
-    if chan.get("playlist_id"):
+    for pl in (chan.get("playlist_id"), (chan.get("series_playlists") or {}).get(ep.get("series"))):
+        if not pl:
+            continue
         try:
             from bvg.upload import _service
             _service().playlistItems().insert(part="snippet", body={"snippet": {
-                "playlistId": chan["playlist_id"], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+                "playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
         except Exception as e:  # noqa: BLE001
-            log.warning("could not add to the playlist: %s", e)
+            log.warning("could not add to the playlist %s: %s", pl, e)
     if meta.get("comment"):
         comment(vid, meta["comment"])
     short_id = upload_short(name, out, vid, meta, cfg)
+    if short_id:  # point the full video's description at its Short too
+        try:
+            from bvg.upload import _service
+            sn = _service().videos().list(part="snippet", id=vid).execute()["items"][0]["snippet"]
+            line = f"▶ ছোট্ট ঝলক (Short): https://youtube.com/shorts/{short_id}\n"
+            if "আরও গল্প:\n" in sn["description"]:
+                sn["description"] = sn["description"].replace("আরও গল্প:\n", "আরও গল্প:\n" + line, 1)
+                keep = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
+                _service().videos().update(part="snippet", body={"id": vid, "snippet": {
+                    k: sn[k] for k in keep if k in sn}}).execute()
+        except Exception as e:  # noqa: BLE001
+            log.warning("could not add the Short link to the description: %s", e)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
-                 **({"short": short_id} if short_id else {})}
+                 **({"short": short_id} if short_id else {}),
+                 **({"pending_comments": PENDING[:]} if PENDING else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)
     prepaint(name)
