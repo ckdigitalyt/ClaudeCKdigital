@@ -5,7 +5,8 @@
                                                    changes decided by the review), then mark them done
 
 ops.json: [{"video": "ID", "title": "...", "thumbnail": "tools/longform/thumbs/NAME/thumb_b.jpg",
-            "tags": [...], "why": "...", "done": false}]
+            "tags": [...], "why": "...", "done": false},
+           {"reply_to": "COMMENT_THREAD_ID", "text": "warm Bengali reply", "done": false}]
 Needs YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (the refresh token carries the yt-analytics scope).
 """
 from __future__ import annotations
@@ -85,9 +86,25 @@ def collect(H: dict) -> dict:
         print("analytics unavailable:", e)
     for v in vids:
         v.update(an.get(v["id"], {}))
+    me = ch["id"]
+    comments = []
+    try:  # recent viewer comments, so the review can answer them (replies raise engagement and loyalty)
+        r = requests.get(API + "commentThreads", headers=H, timeout=30, params={
+            "part": "snippet,replies", "allThreadsRelatedToChannelId": me, "maxResults": 50, "order": "time"}).json()
+        for t in r.get("items", []):
+            top = t["snippet"]["topLevelComment"]["snippet"]
+            if top.get("authorChannelId", {}).get("value") == me:
+                continue
+            replied = any(c["snippet"].get("authorChannelId", {}).get("value") == me
+                          for c in t.get("replies", {}).get("comments", []))
+            comments.append({"thread": t["id"], "video": t["snippet"]["videoId"], "author": top["authorDisplayName"],
+                             "text": top["textOriginal"][:500], "at": top["publishedAt"], "replied": replied,
+                             "likes": top.get("likeCount", 0)})
+    except Exception as e:  # noqa: BLE001
+        print("comments unavailable:", e)
     return {"date": today.isoformat(), "channel": {k: int(v) for k, v in ch["statistics"].items()
                                                     if k in ("subscriberCount", "viewCount", "videoCount")},
-            "videos": vids, "daily": daily, "traffic_sources_28d": src}
+            "videos": vids, "daily": daily, "traffic_sources_28d": src, "comments": comments}
 
 
 def markdown(rep: dict) -> str:
@@ -109,6 +126,9 @@ def markdown(rep: dict) -> str:
                        f"{v.get('subs', '')} | {v['likes']} | {v['comments']} | {v['privacy']} | "
                        f"[{v['title'][:60]}](https://youtu.be/{v['id']}) |")
         out.append("")
+    todo = [c for c in rep.get("comments", []) if not c["replied"]]
+    out += ["## Viewer comments without a reply from the channel", ""]
+    out += [f"- `{c['thread']}` on {c['video']} by {c['author']} ({c['at'][:10]}): {c['text'][:200]}" for c in todo] or ["(none)"]
     return "\n".join(out) + "\n"
 
 
@@ -121,6 +141,13 @@ def apply_ops(H: dict) -> None:
         if op.get("done"):
             continue
         try:
+            if op.get("reply_to"):
+                r = requests.post(API + "comments", headers=H, params={"part": "snippet"}, timeout=30,
+                                  json={"snippet": {"parentId": op["reply_to"], "textOriginal": op["text"]}})
+                r.raise_for_status()
+                op["done"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+                print("reply posted:", op["reply_to"])
+                continue
             vid = op["video"]
             if op.get("title") or op.get("tags"):
                 sn = requests.get(API + "videos", headers=H, params={"part": "snippet", "id": vid},

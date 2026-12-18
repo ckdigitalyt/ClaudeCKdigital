@@ -12,6 +12,50 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 | Saturday 14:17 | write episodes so 7 are queued | scheduled task "write next week's scripts" |
 | every 2 days 22:23 | review (this playbook) | scheduled task "Golpo Janla review" |
 
+## How YouTube decides who sees a video (the model every decision uses)
+1. **Every video is tested on a small seed audience** (Browse/home, Suggested, Shorts feed). If those viewers click
+   and keep watching, the audience widens in steps; if not, the video stalls. New channels get small seeds for the
+   first weeks, so early growth is slow and lumpy, then one video "catches" and lifts the rest.
+2. **Click × satisfaction.** Click-through (title + thumbnail) earns the impression; watch time, average view %
+   and what viewers do next (watch another video, subscribe, return) decide whether YouTube keeps showing it.
+   A clickbait title that the story does not pay off lowers satisfaction and kills reach. So packaging must be
+   strong AND honest.
+3. **Audience match, not topic.** YouTube shows a video to people who watched similar videos. A channel with one
+   clear identity (Bengali ghost/horror audio stories) gets found faster than a mixed one. Mixing in another
+   series costs reach until each series has its own viewers.
+4. **Session time.** Videos that lead into more watching (series playlists, related links, a binge of similar
+   stories, long compilations people play at night) are favoured in Suggested.
+5. **Shorts are a separate feed**: judged on viewed-vs-swiped-away in the first second and on completion/loops.
+   They bring discovery and subscribers, rarely direct long-video views; a Short that ends on an open question
+   with "পুরো গল্প" in the comment/description is the bridge.
+6. **Early signals matter.** The first 24–48 h of a long video (from subscribers and returning viewers) set the
+   seed result, so a steady publishing rhythm that trains returning viewers matters more than volume.
+7. **Search is long-tail.** "ভূতের গল্প" / "bhuter golpo" is saturated; specific searchable phrases (the creature's
+   name, "রেলগেটের ভূত", "গ্রামের ভূতের গল্প") in title, first description lines and tags win slowly but forever.
+
+## Strategy that follows from it
+- **Lead with ghost stories (2:1 bhoot:sekal)** — the biggest Bengali story-audio demand. Re-balance only with data.
+- **Packaging is the main lever**: swap weak videos to variant B/C (rules below); learn which hook patterns win
+  (a spoken line from the ghost? a child in danger? a number/countdown?) and write them into LEARNINGS.md.
+- **Binge structure**: every description links the series playlist and 2 related stories; keep it.
+- **Answer every genuine viewer comment** (warm, short Bengali, ask a follow-up question) via `ops.json`
+  `{"reply_to": THREAD_ID, "text": "..."}`. Comments without replies are listed at the end of `reports/latest.md`.
+  Never generic, never spam, never ask for likes/subs in replies.
+- **Shorts**: the first second must already be scary or surprising; titles are a question or threat. If Shorts
+  views per Short stay < 100 after 2 weeks, test Shorts that start on the most frightening frame.
+
+## Experiments roadmap (run one at a time; record result in LEARNINGS.md)
+1. **Weekly night compilation** (after ≥ 5 ghost episodes are public): one 35–60 min long video
+   "রাতে শোনার ৫টি ভূতের গল্প | গল্পজানলা" made by concatenating the week's rendered ghost videos (the daily run keeps
+   each video as a 7-day GitHub artifact: `longform-NAME-RUN`), new thumbnail from existing art, chapters per story.
+   Long night-listening sessions are a large Bengali audience; build it as a workflow on Sunday and skip that day's
+   extra Shorts to stay inside the 10,000-unit API quota.
+2. **Publish time**: 19:00 IST now. If returning-viewer activity in the report peaks later, test 20:30 for a week.
+3. **Title pattern test**: alternate weeks of "spoken line first" vs "situation + question" titles; compare 7-day views.
+4. **Shorts opening**: start on the scariest frame vs the cold open; compare views per Short.
+5. **Length**: if average view % on 8–9 min videos is > 45 %, test 11–13 min episodes (more watch time per click).
+Stop or reverse any change that lowers 7-day views per video over two comparable weeks.
+
 ## Review checklist (every 2 days)
 1. **Health.** `gh api "repos/ckdigitalyt/ClaudeCKdigital/actions/runs?per_page=30"`: any failed run of the
    daily, report or comments workflow? Read its log (`gh api .../actions/runs/ID/jobs`, then the job's logs URL) and fix
@@ -28,7 +72,9 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 5. **Retention.** If long videos' average view % < 30, study where (shorter cold open, faster first turn, fewer
    scenic shots early) and tighten the RULES in `write_episode.py`; if Shorts' views stay tiny while long videos grow,
    fine — Shorts are discovery.
+5b. **Comments.** Reply to every genuine viewer comment listed in `reports/latest.md` (ops.json `reply_to`).
 6. **Topics.** Note the top 3 videos' themes in `tools/longform/LEARNINGS.md` (append, dated) so the writer uses them.
+6b. **Experiments.** Advance the experiments roadmap one step when its precondition is met; record results.
 7. **Commit** on a `claude/...` branch, open a PR into main, merge it. Keep changes small and explained.
 8. **Tell the owner** in 3–5 short lines: subscribers / views now vs last review, what changed and why.
 
