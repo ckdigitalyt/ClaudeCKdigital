@@ -2,29 +2,46 @@
  "badge": "১৯৭৮ · হুগলি",
  "variants": [
   {
-   "art": "tools/longform/mechho_bhoot/t1.jpg",
+   "art": "tools/longform/mechho_bhoot/t4.jpg",
    "focus": [
-    0.62,
+    0.6,
+    0.4
+   ],
+   "text_side": "left",
+   "text_w": 0.46,
+   "badge": null,
+   "lines": [
+    [
+     "একটা মাছ",
+     "yellow"
+    ],
+    [
+     "দিবি?",
+     "white"
+    ]
+   ],
+   "title": "বারোটা মাছ ধরে বাড়ি ফিরলো একটা… বাকিগুলো নিলো কে? 😨 | মেছো ভূতের গল্প | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/mechho_bhoot/t5.jpg",
+   "focus": [
+    0.6,
     0.4
    ],
    "text_side": "left",
    "text_w": 0.42,
+   "badge": null,
    "lines": [
     [
-     "খালুই",
+     "একটা মাছ",
      "yellow"
     ],
     [
-     "খালি!",
+     "দিবি?",
      "white"
     ]
    ],
-   "mark": "?",
-   "mark_at": [
-    0.46,
-    0.72
-   ],
-   "title": "বারোটা মাছ ধরে বাড়ি ফিরলো একটা… বাকিগুলো নিলো কে? 😨 | মেছো ভূতের গল্প | Bhuter Golpo"
+   "title": "মাঝরাতে দিঘির জল থেকে উঠে এলো কে… হাত বাড়ালো মাছের খালুইয়ে 😨 | মেছো ভূতের গল্প"
   },
   {
    "art": "tools/longform/mechho_bhoot/t2.jpg",
@@ -45,26 +62,6 @@
     ]
    ],
    "title": "মাঝরাতে ঘুমের ঘোরে ছোটকা নামছে দিঘির জলে… হাতে একটা মাছ 😨 | মেছো ভূতের গল্প"
-  },
-  {
-   "art": "tools/longform/mechho_bhoot/t3.jpg",
-   "focus": [
-    0.62,
-    0.4
-   ],
-   "text_side": "left",
-   "text_w": 0.44,
-   "lines": [
-    [
-     "প্রথম মাছ",
-     "yellow"
-    ],
-    [
-     "ওর ভাগ",
-     "white"
-    ]
-   ],
-   "title": "ঠাকুমা বলেছিল প্রথম মাছটা ঘাটে রেখে আসতে… কেউ শোনেনি 😨 | মেছো ভূতের গল্প"
   }
  ]
 }
