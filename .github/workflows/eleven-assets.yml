@@ -5,13 +5,13 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "library | design | save | tune"
+        description: "library | design | save | tune | addlib"
         default: library
       role:
         description: "cast role for design/save"
         default: GRANDMOTHER
       gen_id:
-        description: "generated_voice_id to save (save mode)"
+        description: "generated_voice_id (save) or library voice name prefix (addlib)"
         default: ""
 permissions:
   contents: write
@@ -32,6 +32,8 @@ jobs:
           case "${{ inputs.mode }}" in
             library) python tools/voice_test/eleven_assets.py library /tmp/pub/assets || true ;;
             design) python tools/voice_test/eleven_assets.py design "${{ inputs.role }}" /tmp/pub/design || true ;;
+            addlib) python tools/voice_test/eleven_assets.py addlib "${{ inputs.role }}" "${{ inputs.gen_id }}" || true
+                    mkdir -p /tmp/pub/addlib && cp tools/longform/cast.json /tmp/pub/addlib/ && cp /tmp/pub/assets/log.txt /tmp/pub/addlib/ || true ;;
             tune) python tools/voice_test/eleven_tune.py /tmp/pub/tune || true ;;
             save) python tools/voice_test/eleven_assets.py save "${{ inputs.role }}" "${{ inputs.gen_id }}" || true ;;
           esac

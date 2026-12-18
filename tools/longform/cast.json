@@ -26,12 +26,8 @@
  },
  "BOY": {
   "voice_id": "N6PAsaEqAXM8EIxJn9g3",
-  "name": "Indrani K - Energetic & Animated, made younger (audition 10)",
-  "source": "library",
-  "fx": {
-   "pitch_st": 2,
-   "formant": "shifted"
-  }
+  "name": "Indrani K - Energetic & Animated (audition 09)",
+  "source": "library"
  },
  "GRANDMOTHER": {
   "voice_id": "e24fEDlI4yhWYjObbZiw",
