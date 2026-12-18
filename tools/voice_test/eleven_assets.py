@@ -89,18 +89,22 @@ def design(role: str, out: Path):
     (out / f"{role}_previews.json").write_text(json.dumps(ids, indent=1))
 
 
+DESC = {"TEEN_GIRL": "A young Bengali girl's light, clear, youthful voice, earnest and brave, West Bengal Bengali accent."}
+
+
 def save(role: str, gen_id: str):
     cast = json.loads(CAST.read_text())
     old = cast.get(role, {}).get("voice_id")
     r = requests.post(API + "text-to-voice", headers=H, timeout=120,
-                      json={"voice_name": f"cast-{role}", "voice_description": DESIGN.get(role, [role])[0][:900],
+                      json={"voice_name": f"cast-{role}", "voice_description": DESIGN.get(role, [DESC.get(role, f"Bengali story character voice: {role.lower()}, Kolkata accent")])[0][:900],
                             "generated_voice_id": gen_id})
     if not r.ok:
         say("save FAILED", r.status_code, r.text[:300])
         return
     if old:
         say("removed old", role, requests.delete(API + f"voices/{old}", headers=H, timeout=60).status_code)
-    cast[role] = {"voice_id": r.json()["voice_id"], "name": f"designed {role.lower()} (aged)", "source": "design"}
+    cast[role] = {**{k: v for k, v in cast.get(role, {}).items() if k == "fx"},
+                  "voice_id": r.json()["voice_id"], "name": f"designed {role.lower()}", "source": "design"}
     CAST.write_text(json.dumps(cast, ensure_ascii=False, indent=1) + "\n")
     say("saved", role, cast[role]["voice_id"])
 
