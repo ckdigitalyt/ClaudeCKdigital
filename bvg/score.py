@@ -10,7 +10,8 @@ cues: [{"t0", "t1", "mood"}], mood one of
     reveal    swelling pad + temple bell                         (the big moment)
     farewell  slow shehnai in raga Bhairavi over a pad           (sadness, goodbye)
     outro     tanpura + pad, gentle                              (call to action / end card)
-Cues crossfade over 1.5 s. sfx: [{"t", "kind": conch|ulu|bell|crowd|fire|drum_roll, "gain", "dur"}].
+Cues crossfade over 1.5 s. sfx: [{"t", "kind": conch|ulu|bell|crowd|fire|drum_roll|owl|jackal|footsteps|heartbeat|knock|thunder|dog_howl
+     or an ambience bed crickets|wind|rain|water|frogs, "gain", "dur"}].
 """
 from __future__ import annotations
 
@@ -198,6 +199,168 @@ SFX = {"conch": sfx_conch, "ulu": sfx_ulu, "crowd": sfx_crowd, "fire": sfx_fire,
        "bell": lambda rng, dur=4.0: bell(523.25, dur)}
 
 
+# ------------------------------------------------------------------ ambience (long beds under a whole scene)
+def _fade(x, a=1.2, r=1.5):
+    return (x * _env(len(x), a, r)).astype(np.float32)
+
+
+def amb_crickets(rng, dur=20.0):
+    """Night insects (ঝিঁঝি): several crickets chirping at their own pulse rates over a faint hiss."""
+    n = int(dur * SR)
+    t = _t(n)
+    out = 0.04 * _band(rng.standard_normal(n).astype(np.float32), 3000, 9000)
+    for _ in range(int(rng.integers(5, 9))):
+        f = rng.uniform(3800, 6200)
+        rate = rng.uniform(2.2, 5.5)            # chirps per second
+        pulses = rng.integers(3, 6)            # pulses inside one chirp
+        ph0 = rng.uniform(0, 1)
+        cyc = (t * rate + ph0) % 1.0
+        gate = (cyc < pulses * 0.045) * np.sin(np.pi * cyc / 0.045) ** 2
+        swell = 0.6 + 0.4 * np.sin(2 * np.pi * rng.uniform(0.03, 0.09) * t + rng.uniform(0, 6))
+        out += rng.uniform(0.25, 0.8) * np.sin(2 * np.pi * f * t) * gate * swell
+    return _fade(out)
+
+
+def amb_wind(rng, dur=20.0):
+    n = int(dur * SR)
+    t = _t(n)
+    w = _lowpass(rng.standard_normal(n).astype(np.float32), 500)
+    g = 0.5 + 0.5 * np.sin(2 * np.pi * 0.07 * t + 2 * np.sin(2 * np.pi * 0.023 * t)) ** 2
+    whistle = _band(rng.standard_normal(n).astype(np.float32), 700, 1100) * g ** 3 * 0.5
+    return _fade((w * (0.4 + 0.6 * g) + whistle).astype(np.float32), 2.0, 2.0)
+
+
+def amb_rain(rng, dur=20.0):
+    n = int(dur * SR)
+    s = 0.6 * _band(rng.standard_normal(n).astype(np.float32), 400, 8000)
+    for i in rng.integers(0, n - 800, int(dur * 120)):   # individual drops
+        L = int(rng.integers(80, 500))
+        s[i:i + L] += rng.uniform(0.1, 0.6) * rng.standard_normal(L) * np.exp(-np.arange(L) / (L / 5))
+    return _fade(s, 1.5, 1.5)
+
+
+def amb_water(rng, dur=20.0):
+    """River / pond lapping: slow low swells plus small bubbling."""
+    n = int(dur * SR)
+    t = _t(n)
+    s = _lowpass(rng.standard_normal(n).astype(np.float32), 350) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.18 * t) ** 2)
+    for i in rng.integers(0, n - 3000, int(dur * 6)):
+        L = int(rng.integers(1200, 2800))
+        f = rng.uniform(300, 900)
+        tt = np.arange(L) / SR
+        s[i:i + L] += 0.25 * np.sin(2 * np.pi * f * (1 + 2 * tt) * tt) * np.exp(-tt * 18)
+    return _fade(s, 1.5, 1.5)
+
+
+def amb_frogs(rng, dur=20.0):
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    for _ in range(int(rng.integers(3, 6))):
+        f, rate = rng.uniform(180, 420), rng.uniform(0.5, 1.6)
+        pos = int(rng.uniform(0, 1.5) * SR)
+        while pos < n - SR:
+            L = int(rng.uniform(0.12, 0.25) * SR)
+            tt = np.arange(L) / SR
+            croak = np.sign(np.sin(2 * np.pi * f * tt)) * (0.5 + 0.5 * np.sin(2 * np.pi * 28 * tt))
+            out[pos:pos + L] += rng.uniform(0.3, 0.7) * _lowpass(croak.astype(np.float32), 1400) * _env(L, 0.01, 0.05)
+            pos += int(SR / rate * rng.uniform(0.7, 1.3))
+    return _fade(out)
+
+
+def sfx_owl(rng, dur=3.0):
+    """Two soft hoots (পেঁচা)."""
+    out = np.zeros(int(dur * SR), np.float32)
+    for k, (st, L, f) in enumerate([(0.0, 0.35, 420), (0.75, 0.9, 400)]):
+        n = int(L * SR)
+        tt = np.arange(n) / SR
+        fr = f * (1 + 0.04 * np.sin(np.pi * tt / L))
+        h = np.sin(2 * np.pi * np.cumsum(fr) / SR) + 0.15 * rng.standard_normal(n) * 0.2
+        out[int(st * SR):int(st * SR) + n] += h * np.sin(np.pi * tt / L) ** 1.5
+    return out
+
+
+def sfx_jackal(rng, dur=5.0):
+    """Distant jackals (শেয়ালের ডাক): a few rising-falling howls overlapping."""
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    for v in range(int(rng.integers(3, 5))):
+        st = int(rng.uniform(0, 1.2) * SR)
+        L = min(n - st, int(rng.uniform(1.6, 3.0) * SR))
+        tt = np.arange(L) / SR
+        x = tt / tt[-1]
+        f = rng.uniform(550, 800) * (1 + 0.6 * np.clip(np.sin(np.pi * x), 0, 1) ** 0.7) * (1 + 0.012 * np.sin(2 * np.pi * 6 * tt))
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        s = np.sin(ph) + 0.35 * np.sin(2 * ph) + 0.12 * np.sin(3 * ph)
+        out[st:st + L] += rng.uniform(0.5, 1.0) * s * np.clip(np.sin(np.pi * x), 0, 1) ** 0.8
+    return _lowpass(out, 2500) * _env(n, 0.3, 0.8)
+
+
+def sfx_footsteps(rng, dur=4.0, rate=1.7):
+    """Footsteps on dry leaves / mud."""
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    pos = int(0.1 * SR)
+    while pos < n - SR // 3:
+        L = int(rng.uniform(0.12, 0.2) * SR)
+        b = _band(rng.standard_normal(L).astype(np.float32), 150, 3500) * np.exp(-np.arange(L) / (L / 4))
+        out[pos:pos + L] += rng.uniform(0.6, 1.0) * b
+        pos += int(SR / rate * rng.uniform(0.9, 1.1))
+    return out
+
+
+def sfx_heartbeat(rng, dur=4.0, bpm=78):
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    pos = 0
+    while pos < n - SR // 2:
+        for off, g in ((0, 1.0), (0.16, 0.7)):
+            L = int(0.12 * SR)
+            tt = np.arange(L) / SR
+            p0 = pos + int(off * SR)
+            out[p0:p0 + L] += g * np.sin(2 * np.pi * 55 * tt) * np.exp(-tt * 30)
+        pos += int(60 / bpm * SR)
+    return out
+
+
+def sfx_knock(rng, dur=2.0, count=3):
+    """Knocks on a wooden door (দরজায় টোকা)."""
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    for k in range(count):
+        p = int((0.05 + k * 0.42) * SR)
+        L = int(0.09 * SR)
+        tt = np.arange(L) / SR
+        hit = (np.sin(2 * np.pi * 180 * tt) + 0.6 * np.sin(2 * np.pi * 420 * tt)) * np.exp(-tt * 45)
+        hit += 0.3 * rng.standard_normal(L) * np.exp(-tt * 120)
+        out[p:p + L] += hit
+    return out
+
+
+def sfx_thunder(rng, dur=5.0):
+    n = int(dur * SR)
+    t = _t(n)
+    s = _lowpass(rng.standard_normal(n).astype(np.float32), 180)
+    crack = _band(rng.standard_normal(int(0.3 * SR)).astype(np.float32), 800, 6000) * np.exp(-np.arange(int(0.3 * SR)) / (0.06 * SR))
+    s[:len(crack)] += 0.8 * crack
+    return (s * np.exp(-t / (dur / 2.5)) * _env(n, 0.02, 1.0)).astype(np.float32)
+
+
+def sfx_dog_howl(rng, dur=3.5):
+    n = int(dur * SR)
+    tt = _t(n)
+    x = tt / tt[-1]
+    f = 480 * (1 + 0.35 * np.sin(np.pi * x)) * (1 + 0.01 * np.sin(2 * np.pi * 5 * tt))
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    s = np.sin(ph) + 0.4 * np.sin(2 * ph) + 0.15 * np.sin(3 * ph)
+    return _lowpass((s * np.clip(np.sin(np.pi * x), 0, 1) ** 0.6).astype(np.float32), 2200)
+
+
+SFX.update({"crickets": amb_crickets, "wind": amb_wind, "rain": amb_rain, "water": amb_water, "frogs": amb_frogs,
+            "owl": sfx_owl, "jackal": sfx_jackal, "footsteps": sfx_footsteps, "heartbeat": sfx_heartbeat,
+            "knock": sfx_knock, "thunder": sfx_thunder, "dog_howl": sfx_dog_howl})
+AMBIENCE = {"crickets", "wind", "rain", "water", "frogs"}
+
+
 # ------------------------------------------------------------------ cue renderers
 def _tanpura(n, sa, rng, gain=0.16):
     out = np.zeros((n, 2), np.float32)
@@ -330,7 +493,10 @@ def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59):
         mix[a:b] += seg * e[:, None]
     for s in sfx:
         x = SFX[s["kind"]](rng, s["dur"]) if "dur" in s else SFX[s["kind"]](rng)
-        x = x / (np.abs(x).max() + 1e-9) * float(s.get("gain", 0.25))
+        if s.get("bed") or s["kind"] in AMBIENCE:  # beds are levelled by loudness (RMS), not by their peaks
+            x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * float(s.get("gain", 0.09)) / 3
+        else:
+            x = x / (np.abs(x).max() + 1e-9) * float(s.get("gain", 0.25))
         p = int(s["t"] * SR)
         e = min(n, p + len(x))
         if p < n:

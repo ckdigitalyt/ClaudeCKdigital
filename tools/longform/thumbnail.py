@@ -48,6 +48,10 @@ def cover(img, w, h, fx=0.5, fy=0.5):
 
 
 def grade(img):
+    # lift the shadows first: our night paintings came out far darker (mean luma ~53) than the thumbnails that win
+    # Bengali story feeds (70-130), and a dark thumbnail disappears in a dark-mode feed
+    lut = [int(255 * (i / 255) ** 0.78) for i in range(256)]
+    img = img.point(lut * 3)
     img = ImageEnhance.Contrast(img).enhance(1.18)
     img = ImageEnhance.Color(img).enhance(1.22)
     img = img.filter(ImageFilter.UnsharpMask(radius=2.2, percent=70, threshold=2))
@@ -55,7 +59,7 @@ def grade(img):
     v = Image.new("L", (W // 8, H // 8), 0)
     ImageDraw.Draw(v).ellipse((-W // 40, -H // 30, W // 8 + W // 40, H // 8 + H // 30), fill=255)
     v = v.filter(ImageFilter.GaussianBlur(9)).resize((W, H), Image.BICUBIC)
-    return Image.composite(img, ImageEnhance.Brightness(img).enhance(0.45), v)
+    return Image.composite(img, ImageEnhance.Brightness(img).enhance(0.62), v)
 
 
 def fit(text, max_w, max_h, size=230):

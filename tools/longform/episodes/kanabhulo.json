@@ -51,7 +51,8 @@
      ]
     }
    ],
-   "chapter": "শুরু"
+   "chapter": "শুরু",
+   "amb": "crickets"
   },
   {
    "id": 1,
@@ -76,7 +77,8 @@
      "at": 1.0,
      "gain": 0.12
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 2,
@@ -166,7 +168,8 @@
      "zoom": 1.2,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 6,
@@ -264,7 +267,8 @@
       0.45
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 10,
@@ -286,7 +290,8 @@
      ]
     }
    ],
-   "chapter": "মাঠের পথ"
+   "chapter": "মাঠের পথ",
+   "amb": "crickets"
   },
   {
    "id": 11,
@@ -307,7 +312,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 12,
@@ -328,6 +334,14 @@
       "BULU"
      ]
     }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 3.8,
+     "gain": 0.12
+    }
    ]
   },
   {
@@ -345,6 +359,10 @@
       0.5
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -366,7 +384,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 15,
@@ -384,7 +403,8 @@
      "zoom": 1.3,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 16,
@@ -405,7 +425,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 17,
@@ -423,7 +444,8 @@
      "zoom": 1.3,
      "move": "pan_right"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 18,
@@ -455,7 +477,8 @@
      "move": "push"
     }
    ],
-   "chapter": "আবার বটতলা"
+   "chapter": "আবার বটতলা",
+   "amb": "crickets"
   },
   {
    "id": 19,
@@ -485,7 +508,8 @@
       "MINU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 20,
@@ -506,7 +530,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 21,
@@ -524,7 +549,8 @@
      "zoom": 1.15,
      "move": "pan_left"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 22,
@@ -542,7 +568,8 @@
      "zoom": 1.6,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 23,
@@ -559,7 +586,8 @@
       0.45
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 24,
@@ -580,7 +608,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 25,
@@ -598,7 +627,8 @@
      "zoom": 1.4,
      "move": "punch"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 26,
@@ -620,7 +650,8 @@
      ]
     }
    ],
-   "chapter": "দিদার গল্প"
+   "chapter": "দিদার গল্প",
+   "amb": "crickets"
   },
   {
    "id": 27,
@@ -638,7 +669,8 @@
      "zoom": 1.5,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 28,
@@ -655,7 +687,8 @@
       0.45
      ]
     }
-   ]
+   ],
+   "amb": "water"
   },
   {
    "id": 29,
@@ -673,7 +706,8 @@
      "zoom": 1.6,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "water"
   },
   {
    "id": 30,
@@ -690,6 +724,10 @@
       0.5
      ]
     }
+   ],
+   "amb": [
+    "crickets",
+    "frogs"
    ]
   },
   {
@@ -710,7 +748,8 @@
       "MINU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 32,
@@ -726,6 +765,14 @@
       0.5,
       0.5
      ]
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 4.8,
+     "gain": 0.16
     }
    ]
   },
@@ -756,7 +803,8 @@
      "move": "punch"
     }
    ],
-   "chapter": "চতুর্থবার"
+   "chapter": "চতুর্থবার",
+   "amb": "crickets"
   },
   {
    "id": 34,
@@ -773,7 +821,8 @@
       0.42
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 35,
@@ -817,7 +866,8 @@
       0.4
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 37,
@@ -853,7 +903,8 @@
      "zoom": 1.4,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 39,
@@ -874,7 +925,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 40,
@@ -892,7 +944,8 @@
      "zoom": 1.5,
      "move": "push"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 41,
@@ -913,7 +966,8 @@
       "BULU"
      ]
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 42,
@@ -931,7 +985,8 @@
      "zoom": 1.25,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 43,
@@ -949,7 +1004,8 @@
      ]
     }
    ],
-   "chapter": "উল্টো পথ"
+   "chapter": "উল্টো পথ",
+   "amb": "crickets"
   },
   {
    "id": 44,
@@ -967,7 +1023,8 @@
      "zoom": 1.2,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 45,
@@ -985,7 +1042,8 @@
      "zoom": 1.45,
      "move": "pan_left"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 46,
@@ -1175,7 +1233,8 @@
      "zoom": 1.15,
      "move": "pull"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 55,

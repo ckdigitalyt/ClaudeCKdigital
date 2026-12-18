@@ -132,6 +132,44 @@ def markdown(rep: dict) -> str:
     return "\n".join(out) + "\n"
 
 
+def competitors(H: dict) -> str:
+    """Latest uploads of the fast-growing Bengali story channels in tools/longform/channel.json "competitors",
+    with views per day, so each review can see which titles, topics and thumbnails are winning right now."""
+    ids = json.loads((LF / "channel.json").read_text()).get("competitors", [])
+    out = [f"# Competitor watch {dt.date.today().isoformat()}", "",
+           "Views per day since publishing; ★ = more than twice the channel's median. Thumbnails: open the links.", ""]
+    now = dt.datetime.now(dt.timezone.utc)
+    for cid in ids:
+        try:
+            ch = requests.get(API + "channels", headers=H, timeout=30, params={
+                "part": "snippet,statistics,contentDetails", "id": cid}).json()["items"][0]
+            up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+            items = requests.get(API + "playlistItems", headers=H, timeout=30, params={
+                "part": "contentDetails", "playlistId": up, "maxResults": 20}).json()["items"]
+            vs = requests.get(API + "videos", headers=H, timeout=30, params={
+                "part": "snippet,statistics,contentDetails",
+                "id": ",".join(i["contentDetails"]["videoId"] for i in items)}).json()["items"]
+            rows = []
+            for v in vs:
+                age = max(0.5, (now - dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00")))
+                          .total_seconds() / 86400)
+                rows.append((v["snippet"]["publishedAt"][:10], int(v["statistics"].get("viewCount", 0)) / age,
+                             int(v["statistics"].get("viewCount", 0)), iso_secs(v["contentDetails"]["duration"]),
+                             v["snippet"]["title"], v["id"]))
+            med = sorted(r[1] for r in rows)[len(rows) // 2] if rows else 0
+            st = ch["statistics"]
+            out += [f"## {ch['snippet']['title']} — {st.get('subscriberCount')} subs, {st.get('viewCount')} views", "",
+                    "| published | views/day | views | length | title |", "|---|---|---|---|---|"]
+            for r in sorted(rows, reverse=True):
+                star = " ★" if med and r[1] > 2 * med else ""
+                out.append(f"| {r[0]} | {r[1]:.0f}{star} | {r[2]} | {r[3] // 60}:{r[3] % 60:02d} | "
+                           f"[{r[4][:90].replace('|', '/')}](https://youtu.be/{r[5]}) |")
+            out.append("")
+        except Exception as e:  # noqa: BLE001
+            out += [f"## {cid}: unavailable ({str(e)[:100]})", ""]
+    return "\n".join(out) + "\n"
+
+
 def apply_ops(H: dict) -> None:
     f = LF / "ops.json"
     if not f.exists():
@@ -179,6 +217,10 @@ def main():
     REP.mkdir(exist_ok=True)
     (REP / f"{rep['date']}.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1))
     (REP / "latest.md").write_text(markdown(rep))
+    try:
+        (REP / "competitors.md").write_text(competitors(H))
+    except Exception as e:  # noqa: BLE001
+        print("competitor watch failed:", e)
     print(markdown(rep)[:3000])
 
 

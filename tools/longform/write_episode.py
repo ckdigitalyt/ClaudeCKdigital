@@ -18,7 +18,9 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 LF = ROOT / "tools/longform"
 MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
-SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll"}
+SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll", "owl", "jackal", "footsteps", "heartbeat", "knock",
+       "thunder", "dog_howl"}
+AMB = {"crickets", "wind", "rain", "water", "frogs"}
 MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
 SERIES = {"bhoot", "sekal"}
 
@@ -59,7 +61,11 @@ RULES = """Rules for the JSON:
 - Every scene: "id", "narration_bn", "gap" (seconds of silence after: 0.7 normal, 1.0-1.5 emotional, 2.0-2.5 after
   the peak, 3.6 after scene 1 where the title card plays, with "card": true), "mood" (one of mystery, dawn,
   festive, hush, reveal, farewell, outro; may add "mood2" and "mood2_at"), optional "sfx" (kinds: conch, ulu,
-  bell, crowd, fire, drum_roll, with "at" seconds and "gain" 0.08-0.3), optional "place" (a short lower-third
+  bell, crowd, fire, drum_roll, owl, jackal, footsteps, heartbeat, knock, thunder, dog_howl, with "at" seconds and
+  "gain" 0.08-0.3; use them where the story names the sound: knocks on the door, an owl, jackals, steps behind),
+  "amb" (the place's sound bed under the whole scene, one or two of crickets, wind, rain, water, frogs; give
+  every outdoor or night scene one, e.g. a night by the pond = ["crickets", "frogs"], river = "water"; optional
+  "amb_gain" 0.05-0.14, default 0.09; leave it out in quiet indoor scenes and festive scenes), optional "place" (a short lower-third
   like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
   chapter at least 4 scenes long; 7-9 chapters).
 - "shots": 1-2 per scene, 60-78 in total, but only 32-38 NEW pictures (free image allowances are small): about
@@ -107,13 +113,25 @@ RULES = """Rules for the JSON:
   adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
   label: "গ্রামবাংলার ভূতের গল্প | Bhuter Golpo" for "bhoot", "সেকালের গল্প | গল্পজানলা" for "sekal". At most 100
   characters in all. Never promise anything the story does not show.
+  For "bhoot" the setting half should be an everyday family moment most viewers lived as children (winter
+  holidays at the mama-bari, sharing one quilt, a picnic, a village fair, load-shedding, exam night, a wedding
+  night, the last train) and match the season of publication (December-February: শীতের রাত, লেপ, খেজুর রস,
+  পিকনিক, মেলা; monsoon: বৃষ্টির রাত, পুকুর, বান); the twist half is ONE countable or visible impossibility
+  ("এক লেপে পাঁচজন, পা ছ'জোড়া", "সাতজন মানুষ, দেওয়ালে চারটে ছায়া"). In 2026 this exact shape took a new Bengali
+  ghost channel from 0 to 14 million views in five weeks.
+  For "sekal" the setting half should carry the real-life curiosity people click for: how Bengalis lived or
+  managed without something we take for granted, a forgotten job, a journey that took weeks ("ফ্রিজ ছিল না…",
+  "রেলের আগে পায়ে হেঁটে পুরী…", "ডাক-হরকরা রাতের জঙ্গলে ঘুঙুর বেঁধে ছুটত কেন?"), then the human twist.
   Thumbnail text rules: 2-5 Bengali words in total, never repeating the title's words; it adds the missing half
   (title = stakes, thumbnail = the moment, or the reverse); keep each line short so the letters are huge. The
   strongest text is often a short spoken line from the story's scariest or most moving moment, as if the figure
   in the picture says it ("একটা মাছ দিবি?"); avoid regional words a Kolkata or Dhaka viewer may not know.
   Art prompt rules: one dominant subject in extreme close-up with a strong readable emotion (fear, awe, tears,
-  shock), placed in the right 55% of the frame, the left 40% dark and plain for text; dramatic light, deep
-  shadows, rich saturated colours; restate the characters' clothing; 1-3 characters, named in "chars".
+  shock), placed in the right 55% of the frame, the left 40% plain and calm for text (a soft misty deep-blue or
+  warm-brown background, not pitch black); warm lantern or firelight on the faces, bright readable colours, the
+  whole picture clear at a glance and never murky (the winning thumbnails in this niche are 30-100% brighter than
+  dark night paintings); when the hook is a count or an impossible detail (six pairs of feet, two brides, one
+  shadow for two people), SHOW that detail plainly in the art and put the number in the thumbnail text; restate the characters' clothing; 1-3 characters, named in "chars".
   For "bhoot", variant A MUST show the ghost or threat itself, clearly visible and frightening but never gory
   (a gaunt figure, a glowing eye, long wet hair, a reaching hand), alone or right behind its victim: a scared
   face without the threat does not get clicked. Ask for realistic painted faces, "not cartoon, not chibi";
@@ -134,7 +152,10 @@ def validate(ep):
         assert s.get("mood") in MOODS and s.get("shots"), s.get("id")
         assert re.search(r"[ঀ-৿]", s["narration_bn"])
         for f in s.get("sfx", []):
-            assert f["kind"] in SFX
+            assert f["kind"] in SFX, f["kind"]
+        amb = s.get("amb") or []
+        for k in ([amb] if isinstance(amb, str) else amb):
+            assert k in AMB, k
         for sh in s["shots"]:
             assert sh["id"] not in ids, sh["id"]
             if sh.get("reuse"):  # a new framing of an earlier picture
