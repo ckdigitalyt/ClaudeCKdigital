@@ -15,3 +15,10 @@
 - Speaker turns are voiced in one call each (smoother than sentence by sentence). Engine "eleven" in bvg/tts.py;
   enable by putting it first in config.yaml tts.engines once the owner approves the sound.
 - The API key has no user_read permission: credit use can't be read over the API; ~5.4k credits per episode.
+
+## 2026-12-18 — Titles: era first, Bengali only
+- Moner Bhoot's top 12 (0.5-2.2M views each) open with the era and an everyday moment ("৯০-এর দশকে শীতের ছুটিতে
+  মামার বাড়ি… এক লেপে পাঁচজন, পা ছ'জোড়া 😨"); কথার শিকড় / হারানো পথ open with the year ("১৯৩৬ সালে…", "২০০ বছর আগে…").
+- Retitled the 3 public long videos to that shape; removed the English localisation on mechho_bhoot (English-UI
+  viewers were shown the English title); fixed স্কন্দকাটা -> স্কন্ধকাটা. Queued episodes retitled the same way.
+- Series label is now the ghost's name ("কানাভুলো | Bhuter Golpo") or "সেকালের গল্প", leaving room for the hook.
