@@ -21,7 +21,7 @@ H = {"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}
 
 # role -> library voice name prefix (West Bengal voices, chosen by ear from previews / names)
 LIBRARY = {"NARRATOR": "Subhajit - Grounded", "MOTHER": "Madhusmita", "TEEN_GIRL": "Swati S - Young Sweet",
-           "YOUNG_WOMAN": "Girija", "YOUNG_MAN": "Dipankar"}
+           "YOUNG_WOMAN": "Girija", "YOUNG_MAN": "Dipankar", "BOY": "Indrani K"}
 SAMPLE = {
     "GRANDMOTHER": "ওরে বুলু, শোন। সন্ধে নামলে বটতলার দিকে তাকাবি না। আমার ঠাকুমা বলতেন, ওখানে কানাভুলো থাকে। "
                    "চেনা পথকে অচেনা করে দেয়। যা বলছি মন দিয়ে শোন, বাবা।",
@@ -43,8 +43,6 @@ DESIGN = {
                    "Clean studio recording.",
     "FATHER": "A 40-year-old Bengali father from West Bengal, India. Warm, steady, reassuring baritone, natural "
               "conversational Kolkata Bengali accent, not Bangladeshi. Clean studio recording.",
-    "BOY": "A young Bengali boy's voice, bright, light and high-pitched, innocent and a little scared, speaking natural "
-           "Kolkata (West Bengal, India) Bengali, not Bangladeshi. Clean studio recording.",
     "GHOST": "An eerie, ancient ghost speaking Bengali in a low, breathy, slow whisper with a slightly nasal tone, "
              "cold and hollow, as in old Bengali ghost tales. Kolkata Bengali accent. Clean recording, no music.",
 }
@@ -59,6 +57,7 @@ def main(out: Path):
         print(log[-1], flush=True)
 
     s = requests.get(API + "user/subscription", headers=H, timeout=60).json()
+    say("subscription raw:", json.dumps({k: v for k, v in s.items() if not isinstance(v, (dict, list))}))
     say("plan:", s.get("tier"), "| credits:", s.get("character_count"), "/", s.get("character_limit"),
         "| voice slots:", s.get("voice_slots_used"), "/", s.get("voice_limit"),
         "| can design/clone:", s.get("can_use_instant_voice_cloning"))
