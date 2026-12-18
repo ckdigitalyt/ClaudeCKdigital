@@ -1,12 +1,12 @@
 # গল্পজানলা · Golpo Janla — brand kit
 
-**Idea:** a lit window at night. Every story is a lantern-lit window into old Bengal.
+**Idea:** a lit window at night (no crescent moon anywhere in the brand or the pictures; a full moon is fine). Every story is a lantern-lit window into old Bengal.
 
 ## Files
 | File | Use |
 |---|---|
 | `logo.png` (800×800) | Profile picture everywhere: YouTube, Facebook, Instagram. A tight circle-safe crop with a gold ring, readable at 32 px. |
-| `logo_painting.png` | The full original painting (window, moon, bamboo), for posts and about pages, not for the avatar. |
+| `logo_painting.png` | The full painting (window, bamboo, night sky; the crescent was removed), for posts and about pages, not for the avatar. |
 | `watermark.png` (150×150, round, transparent) | YouTube video watermark (subscribe button), shown for the whole video. |
 | `banner.jpg` (2560×1440) | YouTube banner. Its text sits inside the 1546×423 safe area, so it shows on phone, desktop and TV. |
 | `../../output/social/facebook_cover.jpg` | Facebook cover. |
