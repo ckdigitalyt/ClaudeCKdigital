@@ -34,3 +34,10 @@
   cue; the outro theme stays the same (channel signature). Grow the library by 2-4 cues a week when credits allow.
   Recorded music is levelled ~13 dB under the voice. Procedural sounds remain the fallback.
 - Production voice switched to ElevenLabs (owner approved the sound); Maya is the automatic fallback.
+
+## 2026-12-18 — Fifth reference channel: সেকালনামা (UCLOrx04shewVMIf9eupskxw)
+- 15 Nov 2026 start, 3.5M views, 17.8k subs, ~1.5 videos a day. Kalighat-pat art. "জমিদারের একদিন" (1.2M) was
+  followed by 24 zamindar videos: double down on a winner. Lists sources and flags hearsay in descriptions.
+- Applied: follow-up rule in PLAYBOOK (lesson 8), "a day in the life" sekal format, "দ্রষ্টব্য:" line in sekal
+  descriptions (queued sekal episodes updated), plain no-emoji sekal titles as an alternate shape.
+- বোবায় ধরা's title no longer opens with "৯০-এর দশকে" (Moner Bhoot's signature).

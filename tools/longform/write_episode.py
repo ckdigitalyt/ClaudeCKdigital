@@ -132,18 +132,23 @@ RULES = """Rules for the JSON:
   {"title": ..., "lines": [[1-2 words, "yellow"], [1-3 words, "white"]], "art": {"p": English prompt, "chars": [...]},
    "mark": "?" or omitted}.
   Title rules (what works in this niche): a full spoken sentence of 45-85 characters before "| " with the
-  setting first and the twist second, joined by "…" ("৯০-এর দশকে শীতের পিকনিক… গেলাম ছ'জন, ছবিতে উঠল সাতজন",
+  setting first and the twist second, joined by "…" ("শীতের পিকনিকে গেলাম ছ'জন… ছবিতে উঠল সাতজন",
   "ঘটক বলেছিল বর ছাব্বিশ, শুভদৃষ্টিতে কনে দেখল পঞ্চাশের বুড়ো!"); concrete numbers, names and objects beat
   adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
   label: "<the ghost's Bengali name> | Bhuter Golpo" for "bhoot" (e.g. "কানাভুলো | Bhuter Golpo"), "সেকালের গল্প"
   for "sekal". Bengali only: no English translation of the title. Vary the opening
   shape from episode to episode (the validator rejects a title whose first two words repeat any of the last 6, or
   a third era opener in a row); pick the shape that suits the story:
-    era + everyday moment: "৯০-এর দশকে শীতের ছুটিতে মামার বাড়ি… এক লেপে পাঁচজন, পা ছ'জোড়া" (at most 1 in 3 titles)
+    era + everyday moment: "৭০-এর দশকে শীতের রাতে মাছ ধরা… ধরা হলো বারোটা, বাড়ি এলো একটা" (at most 1 in 3
+    titles; never "৯০-এর দশকে", which is another channel's signature)
     time + place: "রাত দুটোয় রেলগেটের গুমটিঘরে…"; a count: "তিন রাত ঠিক দুটোয় দরজায় টোকা…"
     a quoted line: "'এবার আসবি তো?' তিন বছর ঠাকুমার চিঠি…"; a question: "কানাভুলোয় ধরলে কী করতে হয়?…"
     a person or relation: "নতুন বউদির ছায়া পড়ে না পুকুরের জলে…"; for "sekal" a then-and-now contrast:
-    "রেল আসার আগে চিঠি আসতো রানারের পিঠে…", "ফ্রিজ ছিল না, তবু…". At most 100
+    "রেল আসার আগে চিঠি আসতো রানারের পিঠে…", "ফ্রিজ ছিল না, তবু…".
+    For "sekal" a plain sentence of vivid concrete details without an emoji also works ("রুপোর থালায় একান্ন
+    পদ সাজিয়ে জামাইকে খাওয়াতেন শাশুড়ি…"); alternate it with the emoji form.
+  For "sekal", end the description with a line "দ্রষ্টব্য: …" that says which people are invented, which details
+  are hearsay ("শোনা যায়") and which come from real accounts: history viewers trust channels that say so. At most 100
   characters in all. Never promise anything the story does not show.
   For "bhoot" the setting half should be an everyday family moment most viewers lived as children (winter
   holidays at the mama-bari, sharing one quilt, a picnic, a village fair, load-shedding, exam night, a wedding
