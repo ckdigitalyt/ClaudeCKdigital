@@ -1,0 +1,119 @@
+"""ElevenLabs assets: music + sound library (assets/eleven/library.json) and voice re-designs.
+
+    python tools/voice_test/eleven_assets.py library OUT        # generate every missing file in the library
+    python tools/voice_test/eleven_assets.py design ROLE OUT     # 2 prompts x 3 previews for ROLE (not saved)
+    python tools/voice_test/eleven_assets.py save ROLE GEN_ID    # save a preview as the cast voice for ROLE
+Existing files in assets/eleven/ are never regenerated (credits).
+"""
+import base64
+import json
+import os
+import sys
+from pathlib import Path
+
+import requests
+
+API = "https://api.elevenlabs.io/v1/"
+H = {"xi-api-key": os.environ["ELEVENLABS_API_KEY"]}
+ROOT = Path(__file__).resolve().parents[2]
+LIB = ROOT / "assets" / "eleven"
+CAST = ROOT / "tools" / "longform" / "cast.json"
+log = []
+
+
+def say(*a):
+    print(*a, flush=True)
+    log.append(" ".join(str(x) for x in a))
+
+
+def library(out: Path):
+    spec = json.loads((LIB / "library.json").read_text())
+    (out / "music").mkdir(parents=True, exist_ok=True)
+    (out / "sfx").mkdir(parents=True, exist_ok=True)
+    for name, prompt in spec["music"].items():
+        if (LIB / "music" / f"{name}.mp3").exists():
+            continue
+        body = {"prompt": prompt, "music_length_ms": int(spec["music_seconds"] * 1000), "model_id": "music_v1",
+                "force_instrumental": True}
+        r = requests.post(API + "music", headers=H, json=body, timeout=600, params={"output_format": "mp3_44100_128"})
+        if not r.ok and "force_instrumental" in r.text:
+            body.pop("force_instrumental")
+            r = requests.post(API + "music", headers=H, json=body, timeout=600, params={"output_format": "mp3_44100_128"})
+        if r.ok and len(r.content) > 20000:
+            (out / "music" / f"{name}.mp3").write_bytes(r.content)
+            say("music", name, "ok", len(r.content))
+        else:
+            say("music", name, "FAILED", r.status_code, r.text[:300])
+    for name, (text, dur, loop) in spec["sfx"].items():
+        if (LIB / "sfx" / f"{name}.mp3").exists():
+            continue
+        r = None
+        for model in ("eleven_text_to_sound_v3", "eleven_text_to_sound_v2"):
+            body = {"text": text, "duration_seconds": dur, "prompt_influence": 0.5, "model_id": model}
+            if loop:
+                body["loop"] = True
+            r = requests.post(API + "sound-generation", headers=H, json=body, timeout=300,
+                              params={"output_format": "mp3_44100_128"})
+            if r.ok:
+                break
+            say("sfx", name, model, r.status_code, r.text[:200])
+        if r is not None and r.ok:
+            (out / "sfx" / f"{name}.mp3").write_bytes(r.content)
+            say("sfx", name, "ok", len(r.content))
+
+
+DESIGN = {"GRANDMOTHER": [
+    "A very old Bengali grandmother, about eighty years old, frail and thin voice with a gentle age tremble, slightly "
+    "hoarse and crackly, slow and soft-spoken, warm but tired, speaking Kolkata (West Bengal, India) Bengali. "
+    "Clearly elderly, not middle-aged. Clean studio recording.",
+    "An elderly village widow from West Bengal in her late seventies, low, husky, breathy old-woman voice, a little "
+    "shaky, unhurried, telling old stories at night, Kolkata Bengali accent, not Bangladeshi. Clean recording, no music."]}
+SAMPLE = {"GRANDMOTHER": "ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না। আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, "
+                         "রাতে তার দিকে তাকাবি না। ওখানে কানাভুলো থাকে। শুনছিস তো, মিনু? আমার কথাটা মনে রাখিস।"}
+
+
+def design(role: str, out: Path):
+    out.mkdir(parents=True, exist_ok=True)
+    ids = {}
+    for k, desc in enumerate(DESIGN[role], 1):
+        body = {"voice_description": desc, "model_id": "eleven_ttv_v3", "text": SAMPLE[role], "guidance_scale": 5}
+        r = requests.post(API + "text-to-voice/design", headers=H, json=body, timeout=300)
+        if not r.ok:
+            say("design", role, k, "FAILED", r.status_code, r.text[:300])
+            continue
+        for j, p in enumerate(r.json().get("previews", []), 1):
+            f = out / f"{role}_v{k}_{j}.mp3"
+            f.write_bytes(base64.b64decode(p["audio_base_64"]))
+            ids[f.stem] = p["generated_voice_id"]
+            say("preview", f.name, p["generated_voice_id"])
+    (out / f"{role}_previews.json").write_text(json.dumps(ids, indent=1))
+
+
+def save(role: str, gen_id: str):
+    cast = json.loads(CAST.read_text())
+    old = cast.get(role, {}).get("voice_id")
+    r = requests.post(API + "text-to-voice", headers=H, timeout=120,
+                      json={"voice_name": f"cast-{role}", "voice_description": DESIGN.get(role, [role])[0][:900],
+                            "generated_voice_id": gen_id})
+    if not r.ok:
+        say("save FAILED", r.status_code, r.text[:300])
+        return
+    if old:
+        say("removed old", role, requests.delete(API + f"voices/{old}", headers=H, timeout=60).status_code)
+    cast[role] = {"voice_id": r.json()["voice_id"], "name": f"designed {role.lower()} (aged)", "source": "design"}
+    CAST.write_text(json.dumps(cast, ensure_ascii=False, indent=1) + "\n")
+    say("saved", role, cast[role]["voice_id"])
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1]
+    out = Path(sys.argv[-1])
+    if mode == "library":
+        library(out)
+    elif mode == "design":
+        design(sys.argv[2], out)
+    elif mode == "save":
+        save(sys.argv[2], sys.argv[3])
+        out = Path("/tmp/pub/assets")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "log.txt").write_text("\n".join(log) + "\n")
