@@ -40,6 +40,7 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 | ROOTS বাংলা | 31 Oct 2026 | 30.1k subs, 4.6M views | bright retro-comic posters; history curiosities (pirates, thugs, food history); big outliers, many flops |
 | হারানো পথ | 25 Nov 2026 | 4.9k subs, 1.4M views | ink-line comic style; old journeys and pilgrimages with a year |
 | কথার শিকড় | Dec 2026 (old channel, new content) | 2.4k subs, 0.77M views | painterly; "how Bengalis lived without X" (no fridge, no electricity, dak-harkara) |
+| সেকালনামা | 15 Nov 2026 | 17.8k subs, 3.5M views, 50 videos (~1.5 a day) | Kalighat-pat paintings; "a day in the life" history (জমিদারের একদিন 1.2M) then 24 follow-ups in the same world; sources and "শোনা যায়" notes in every description; long plain titles, no emoji |
 Lessons, all already built into the writer rules:
 1. **Ghost stories are the biggest prize.** The one ghost channel got 3-10x the views of the history channels.
 2. **One title shape wins for ghost stories:** an everyday childhood or family moment, then ONE countable or
@@ -52,6 +53,17 @@ Lessons, all already built into the writer rules:
 5. **Shorts are minor for all four** (mostly 2k-15k views; long videos 100k+). Long videos are the engine.
 6. **Series in parts** (Moner Bhoot's 3-part নিশির ডাক: 1.7M, 0.7M, 0.5M) bring binge viewing.
 7. Comments show many Bangladeshi viewers (নানা বাড়ি, পানি): keep vocabulary understandable on both sides.
+8. **Double down on a winner** (সেকালনামা): after জমিদারের একদিন (1.2M) they made 24 zamindar videos; several
+   passed 100k-450k. When one of ours gets ★ (2x the channel median), queue 2-3 follow-ups in the same world
+   (other characters, other customs, a sequel) within 10 days, each a full story of its own.
+9. **"A day in the life"** of a vanished role (জমিদার, ডাক হরকরা, পালকি-বেহারা, কবিরাজ) is a top sekal format.
+10. **Trust for history:** they list sources and say what is hearsay or invented ("শোনা যায়", "কাল্পনিক
+    পরিবার"). Our sekal descriptions now end with a "দ্রষ্টব্য:" line saying the same.
+11. Sekal titles there are long plain sentences of vivid concrete details, no emoji ("রুপোর থালায় একান্ন পদ
+    সাজিয়ে জামাইকে খাওয়াতেন শাশুড়ি…"). Test sekal titles without 😢.
+12. Their recent 25-minute videos get fewer views per day than their 10-minute ones; keep ours at 8-9 min.
+Art is a signature for each: Moner Bhoot flat cartoon, সেকালনামা Kalighat pat, হারানো পথ ink comic. Ours must
+be distinct from all of them (the style test weighs this).
 Do not copy their signature phrases ("৯০-এর দশকে"), characters or art style: being a visible clone loses viewers
 and invites reports. Take the principles, keep our own painted look.
 
