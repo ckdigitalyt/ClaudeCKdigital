@@ -224,6 +224,76 @@ def e_gtts(text, cfg, out: Path):
     gTTS(text=text, lang="bn").save(str(out))
 
 
+# --- ElevenLabs (eleven_v4): one voice per character, from tools/longform/cast.json ---
+_CAST_FILE = Path(__file__).resolve().parents[1] / "tools" / "longform" / "cast.json"
+
+
+@lru_cache(maxsize=1)
+def _eleven_cast() -> dict:
+    return {k: v["voice_id"] for k, v in json.loads(_CAST_FILE.read_text()).items()} if _CAST_FILE.exists() else {}
+
+
+def _ghost_fx(audio: np.ndarray, sr: int = SR) -> np.ndarray:
+    """Lower, slower and hollow: pitch down ~8% by resampling, then two faint echoes."""
+    n = int(len(audio) / 0.92)
+    low = np.interp(np.linspace(0, len(audio) - 1, n), np.arange(len(audio)), audio).astype(np.float32)
+    out = np.concatenate([low, np.zeros(int(0.45 * sr), np.float32)])
+    for d, g in ((0.11, 0.32), (0.23, 0.18), (0.37, 0.09)):
+        k = int(d * sr)
+        out[k:k + len(low)] += g * low
+    return out / max(1.0, float(np.abs(out).max()) / 0.95)
+
+
+def e_eleven(text, cfg, out: Path, role: str | None = None):
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        raise EngineUnavailable("ELEVENLABS_API_KEY not set")
+    t = cfg["tts"].get("eleven", {})
+    cast = _eleven_cast()
+    role = role if role in cast else "NARRATOR"
+    if role not in cast:
+        raise EngineUnavailable("no ElevenLabs cast (tools/longform/cast.json)")
+    narr = role == "NARRATOR"
+    body = {"text": text, "model_id": t.get("model", "eleven_v4"), "language_code": "bn",
+            "voice_settings": {"stability": t.get("stability", 0.5), "similarity_boost": t.get("similarity", 0.75),
+                               "speed": t.get("speed", 0.9) if narr else t.get("character_speed", 0.95)}}
+    import time
+    for attempt in range(5):
+        r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{cast[role]}", json=body, timeout=300,
+                          headers={"xi-api-key": key}, params={"output_format": "pcm_24000"})
+        if r.status_code in (429, 500, 502, 503):
+            time.sleep(6 * (attempt + 1))
+            continue
+        if r.status_code == 400 and "language_code" in r.text and "language_code" in body:
+            body.pop("language_code")
+            continue
+        if r.status_code in (401, 402, 403) or (r.status_code == 400 and "quota" in r.text):
+            raise EngineUnavailable(f"elevenlabs {r.status_code}: {r.text[:200]}")
+        r.raise_for_status()
+        _pcm_to_file(r.content, 24000, out)
+        if role in ("GHOST",) or role in t.get("fx_ghost", []):
+            _write_wav(out, _ghost_fx(_to_float(out)))
+        return
+    raise RuntimeError(f"elevenlabs failed: {r.status_code} {r.text[:200]}")
+
+
+def _speaker_spans(scene, cast_map: dict) -> list[tuple[str, str]]:
+    """Cut narration_bn at each "lines" entry ({"who": character or role, "say": exact substring})."""
+    text, spans, pos = scene["narration_bn"], [], 0
+    for ln in scene.get("lines", []):
+        i = text.find(ln["say"], pos)
+        if i < 0:
+            log.warning("scene %s: line not found in narration: %s", scene.get("id"), ln["say"][:40])
+            continue
+        if text[pos:i].strip():
+            spans.append((text[pos:i].strip(), "NARRATOR"))
+        spans.append((ln["say"].strip(), cast_map.get(ln["who"], ln["who"])))
+        pos = i + len(ln["say"])
+    if text[pos:].strip():
+        spans.append((text[pos:].strip(), "NARRATOR"))
+    return spans
+
+
 # --- Maya 2 Native on a remote GPU: every sentence of a video goes in ONE batch ---
 #   maya_kaggle: free Kaggle T4 (bvg/maya_kaggle.py), no credit card; maya_modal: Modal (bvg/modal_maya.py)
 _PREFETCH: dict[tuple[str, str], list[bytes]] = {}  # (engine, spoken text) -> takes of int16 mono PCM @ 24 kHz
@@ -306,7 +376,7 @@ def _maya_engine(engine):
 
 
 ENGINES = {"maya_cpu": _maya_engine("maya_cpu"), "maya_kaggle": _maya_engine("maya_kaggle"), "maya_modal": _maya_engine("maya_modal"), "google_chirp": e_google_chirp, "gemini": e_gemini, "vits": e_vits,
-           "edge": e_edge, "gtts": e_gtts}
+           "eleven": e_eleven, "edge": e_edge, "gtts": e_gtts}
 BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 
 
@@ -314,6 +384,7 @@ BATCH_PREFETCH = {e: _maya_prefetch_for(e) for e in _MAYA_REMOTE}
 def _voice_id(engine: str, cfg) -> str:
     t = cfg["tts"]
     return {"maya_cpu": t.get("maya_voice", "Siddhant"), "maya_modal": t.get("maya_voice", "Siddhant"), "maya_kaggle": t.get("maya_voice", "Siddhant"), "google_chirp": t.get("chirp_voice", ""), "gemini": t.get("gemini_voice", ""),
+            "eleven": f"{json.dumps(t.get('eleven', {}), sort_keys=True)}|{json.dumps(_eleven_cast(), sort_keys=True)}",
             "vits": f"{t.get('vits_repo', '')}:{t.get("vits_length_scale", 1.1)}",
             "edge": f"{t.get('edge_voice', '')}{t.get('edge_rate', '')}", "gtts": "bn"}[engine]
 
@@ -343,18 +414,23 @@ def _phrases(spoken: str, engine: str, pc: dict) -> list[str]:
 
 def _gap_after(text: str, pc: dict, end_of_sentence: bool) -> float:
     last = text.rstrip()[-1:] if text.strip() else ""
+    if end_of_sentence and last in ",;:":
+        return pc["clause"] + 0.05
     if end_of_sentence:
         return pc["question"] if last in "?!" else pc["sentence"]
     return pc["semicolon"] if last in ";:" else pc["clause"]
 
 
-def _voice(engine, spoken, cfg, tmp: Path, label: str) -> np.ndarray:
+def _voice(engine, spoken, cfg, tmp: Path, label: str, role: str | None = None) -> np.ndarray:
     for attempt in range(4):  # VITS sampling occasionally collapses to silence/garble: just resample
-        ENGINES[engine](spoken, cfg, tmp)
+        if role:
+            ENGINES[engine](spoken, cfg, tmp, role=role)
+        else:
+            ENGINES[engine](spoken, cfg, tmp)
         audio = _to_float(tmp)
         tmp.unlink(missing_ok=True)
         cps = len(spoken) / max(len(audio) / SR, 1e-3)
-        if len(audio) >= SR * 0.25 and 5 <= cps <= 28:
+        if len(audio) >= SR * 0.25 and (3 if role == "GHOST" else 5) <= cps <= 28:
             fade = min(len(audio) // 4, int(0.012 * SR))  # no clicks at the trimmed edges
             audio = audio.copy()
             audio[:fade] *= np.linspace(0, 1, fade)
@@ -366,7 +442,9 @@ def _voice(engine, spoken, cfg, tmp: Path, label: str) -> np.ndarray:
 
 def _scene_files(scene, engine: str, cfg, outdir: Path) -> tuple[str, Path, Path]:
     pc = _pacing(cfg)
-    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|"
+    lines = json.dumps([scene.get("lines", []), cfg.get("_voice_cast", {})], sort_keys=True,
+                       ensure_ascii=False) if engine == "eleven" else ""
+    key = hashlib.sha1(f"{engine}|{_voice_id(engine, cfg)}|{json.dumps(pc, sort_keys=True)}|{lines}|"
                        f"{normalise_for_tts(scene['narration_bn'])}".encode()).hexdigest()[:16]
     return key, outdir / f"tts_{key}.wav", outdir / f"tts_{key}.json"
 
@@ -379,18 +457,29 @@ def _scene_phrases(scene, engine: str, cfg) -> list[list[str]]:
     return [(x, _phrases(normalise_for_tts(x), engine, pc)) for x in sents]
 
 
+def _scene_units(scene, engine: str, cfg) -> list[tuple[str, list[str], str | None]]:
+    """(sentence, phrases, speaker role). Only ElevenLabs gives characters their own voices."""
+    if engine != "eleven":
+        return [(x, phs, None) for x, phs in _scene_phrases(scene, engine, cfg)]
+    out = []
+    for span, role in _speaker_spans(scene, cfg.get("_voice_cast", {})):  # one call per speaker turn: natural flow
+        if re.search(r"[\u0980-\u09FF]", normalise_for_tts(span)):
+            out.append((span, [normalise_for_tts(span)], role))
+    return out
+
+
 def _synth_scene(scene, engine: str, cfg, outdir: Path) -> dict:
     pc = _pacing(cfg)
     key, wav, meta = _scene_files(scene, engine, cfg, outdir)
     if wav.exists() and meta.exists():
         return json.loads(meta.read_text())
     pieces, bounds, t = [], [], 0.0
-    sp = _scene_phrases(scene, engine, cfg)
-    sents = [x for x, _ in sp]
-    for k, (sent, phrases) in enumerate(sp):
+    sp = _scene_units(scene, engine, cfg)
+    sents = [x for x, _, _ in sp]
+    for k, (sent, phrases, role) in enumerate(sp):
         start = t
         for j, ph in enumerate(phrases):
-            audio = _voice(engine, ph, cfg, outdir / f"tmp_{key}_{k}_{j}.audio", f"sentence {k}.{j}")
+            audio = _voice(engine, ph, cfg, outdir / f"tmp_{key}_{k}_{j}.audio", f"sentence {k}.{j}", role)
             pieces.append(audio)
             t += len(audio) / SR
             last_of_sentence = j == len(phrases) - 1
@@ -415,6 +504,7 @@ def synthesize(script, cfg, outdir: Path, only_ids: set[int] | None = None):
     """Voice every scene with the first engine that can do ALL of them (consistent voice)."""
     outdir.mkdir(parents=True, exist_ok=True)
     chain = cfg["tts"].get("engines", ["vits", "edge", "gtts"])
+    cfg = {**cfg, "_voice_cast": script.get("voice_cast", {})}
     if script.get("tts_engine") in chain:  # keep the voice already used for this video
         chain = chain[chain.index(script["tts_engine"]):]
     for engine in chain:

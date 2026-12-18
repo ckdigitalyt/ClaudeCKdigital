@@ -8,6 +8,12 @@
   "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
   "DIDA": "Dida, their grandmother, a small Bengali widow of seventy with a wrinkled, sharp-eyed face and thin white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck"
  },
+ "voice_cast": {
+  "DIDA": "GRANDMOTHER",
+  "MINU": "TEEN_GIRL",
+  "BULU": "BOY",
+  "GREAT_UNCLE": "GRANDFATHER"
+ },
  "img_dir": "tools/longform/kanabhulo",
  "seed": 17,
  "tail": 6.0,
@@ -158,6 +164,12 @@
      "dur": 2.8,
      "say": "একা একা"
     }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না।"
+    }
    ]
   },
   {
@@ -196,6 +208,12 @@
      "dur": 2.8,
      "say": "কানাভুলো"
     }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, রাতে তার দিকে তাকাবি না। ওখানে কানাভুলো থাকে।"
+    }
    ]
   },
   {
@@ -217,6 +235,16 @@
       "DIDA",
       "MINU"
      ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "কানাভুলো আবার কী?"
+    },
+    {
+     "who": "DIDA",
+     "say": "যে পথ ভোলায়। চেনা পথকে অচেনা করে দেয়।"
     }
    ]
   },
@@ -358,6 +386,12 @@
      "dur": 2.8,
      "say": "কুড়ি মিনিটের"
     }
+   ],
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "ভয় কী? কুড়ি মিনিটের তো পথ। আলের ওপর দিয়ে সোজা গেলেই বাড়ি।"
+    }
    ]
   },
   {
@@ -471,7 +505,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "ও কাকা, একটু দাঁড়াও!"
+    }
+   ]
   },
   {
    "id": 17,
@@ -563,7 +603,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "এ কী করে হয়?"
+    }
+   ]
   },
   {
    "id": 20,
@@ -593,6 +639,12 @@
      "pos": "top_right",
      "dur": 2.8,
      "say": "লাল ফিতেটা"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দিদি, আমরা বোধহয় ঘুরে গেছি।"
     }
    ]
   },
@@ -779,7 +831,13 @@
      "move": "push"
     }
    ],
-   "amb": "water"
+   "amb": "water",
+   "lines": [
+    {
+     "who": "GREAT_UNCLE",
+     "say": "আগে আগে একটা লোক লণ্ঠন হাতে হাঁটছিলো। আমি শুধু তার পিছু নিয়েছিলাম।"
+    }
+   ]
   },
   {
    "id": 30,
@@ -984,6 +1042,12 @@
      "dur": 2.8,
      "say": "সেখানেই বসে"
     }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ভুলোয় ধরলে যেখানে আছিস, সেখানেই বসে পড়বি। চোখ বন্ধ করবি। আর জোরে জোরে বলবি নিজের নাম, বাবার নাম, গ্রামের নাম।"
+    }
    ]
   },
   {
@@ -1003,7 +1067,13 @@
      "move": "push"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ভুলো চোখ ভোলায়। নাম ভোলাতে পারে না।"
+    }
+   ]
   },
   {
    "id": 39,
@@ -1025,7 +1095,13 @@
      ]
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "আমার নাম মিনু। বাবার নাম হরিপদ ঘোষ। আমাদের গ্রাম কেশবপুর।"
+    }
+   ]
   },
   {
    "id": 40,
@@ -1044,7 +1120,13 @@
      "move": "push"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "আমার নাম বুলু। বাবার নাম হরিপদ ঘোষ। গ্রাম কেশবপুর।"
+    }
+   ]
   },
   {
    "id": 41,
@@ -1123,7 +1205,13 @@
      "move": "pull"
     }
    ],
-   "amb": "crickets"
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "তারপর হাঁটবি সেই দিকে, যেদিকে মন যেতে চায় না।"
+    }
+   ]
   },
   {
    "id": 45,
@@ -1331,6 +1419,12 @@
      ],
      "zoom": 1.3,
      "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "বসে পড়, চোখ বন্ধ কর, আর নিজের নামটা বল।"
     }
    ]
   },
