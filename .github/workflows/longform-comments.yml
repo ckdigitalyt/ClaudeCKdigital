@@ -1,0 +1,35 @@
+name: Post comments once episodes are public
+
+on:
+  schedule:
+    - cron: "37 15 * * *"   # 15:37 UTC = 21:07 IST: after the video (19:00) and its Short (21:00) go public
+  workflow_dispatch:
+
+permissions:
+  contents: write   # updates tools/longform/published.json
+
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Post waiting comments
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python tools/longform/daily.py --post-comments
+      - name: Record
+        run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add tools/longform/published.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: posted waiting comments $(date -u +%F)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*5)); done

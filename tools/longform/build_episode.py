@@ -160,11 +160,17 @@ def related(ep, n: int = 3) -> str:
     chan = json.loads((lf / "channel.json").read_text()) if (lf / "channel.json").exists() else {}
     items = []
     for name, v in reversed(list(pub.items())):
+        if v.get("private"):  # taken down: a link to it would be dead
+            continue
         f = lf / "episodes" / f"{name}.json"
         series = json.loads(f.read_text()).get("series") if f.exists() else None
         items.append((series != ep.get("series"), v))
     items.sort(key=lambda x: x[0])  # stable: same series first, newest first within each
     lines = [f"▶ {v['title'].split('|')[0].strip()}: https://youtu.be/{v['video']}" for _, v in items[:n]]
+    series_pl = (chan.get("series_playlists") or {}).get(ep.get("series"))
+    if series_pl:
+        label = "সব ভূতের গল্প" if ep.get("series") == "bhoot" else "সব সেকালের গল্প"
+        lines.append(f"▶ {label} এক প্লেলিস্টে: https://www.youtube.com/playlist?list={series_pl}")
     if chan.get("playlist_id"):
         lines.append(f"▶ সব গল্প এক প্লেলিস্টে: https://www.youtube.com/playlist?list={chan['playlist_id']}")
     return ("আরও গল্প:\n" + "\n".join(lines)) if lines else ""
