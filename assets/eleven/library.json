@@ -1,0 +1,107 @@
+{
+ "music": {
+  "mystery_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Eerie night in rural Bengal: low esraj drone, distant bansuri phrases, soft tanpura, slow, minor raga Bhairavi feel, dark and suspenseful.",
+  "mystery_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Haunted village night: deep cello-like drone, sparse santoor plucks with long reverb, faint low frame drum heartbeat, creeping tension.",
+  "mystery_3": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Misty field at midnight: breathy bansuri, low harmonium pad, occasional sarod notes, uneasy and mysterious, slow tempo.",
+  "hush_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Quiet tender moment: solo sarod with soft tanpura drone, slow alaap, warm and intimate.",
+  "hush_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Gentle hushed night inside a village home: soft bansuri and light tanpura, very calm, nostalgic.",
+  "hush_3": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Soft santoor and harmonium, slow and still, a grandmother's story by lantern light, warm and calm.",
+  "reveal_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Rising dread: low strings swell, slow building dhol pulses and dissonant esraj, peaks then fades, horror reveal underscore.",
+  "reveal_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Ghostly reveal: shimmering high drone, deep sub booms far apart, cold whispery textures, Indian horror film underscore.",
+  "dawn_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Morning in a Bengal village after a long night: bansuri in raga Bhairav, birds-like flute phrases, light tanpura, relief and hope.",
+  "dawn_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Soft sitar and tanpura at sunrise, gentle and hopeful, slow.",
+  "festive_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Village fair in Bengal: light dhol and kartal, shehnai melody, cheerful but soft under narration.",
+  "festive_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Old Bengali jatra theatre band: harmonium, clarinet and dhol, nostalgic folk tune, light and playful, soft.",
+  "farewell_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Emotional ending: slow esraj melody over harmonium, bittersweet, tender, Bengali folk feel.",
+  "farewell_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Heartfelt memory: solo violin and soft tanpura in a Bengali baul-like melody, slow, moving.",
+  "outro_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Warm signature closing theme for a Bengali storytelling channel: bansuri melody with soft dotara and tanpura, memorable gentle motif, calm."
+ },
+ "music_seconds": 50,
+ "sfx": {
+  "crickets_1": [
+   "Night crickets chirping in a Bengal village field, dense steady chorus, distant, calm, no other sounds",
+   20,
+   true
+  ],
+  "crickets_2": [
+   "Crickets and cicadas at night near bamboo grove, natural field recording, steady",
+   20,
+   true
+  ],
+  "frogs": [
+   "Frogs croaking by a village pond at night after rain, steady chorus, natural field recording",
+   20,
+   true
+  ],
+  "wind": [
+   "Cold night wind blowing over open fields and through trees, soft steady whoosh",
+   20,
+   true
+  ],
+  "rain": [
+   "Steady monsoon rain on tin roof and banana leaves, natural",
+   20,
+   true
+  ],
+  "water": [
+   "Gentle river water lapping against a wooden boat and bank, steady",
+   20,
+   true
+  ],
+  "owl": [
+   "A single owl hooting twice at night in the distance",
+   4,
+   false
+  ],
+  "jackal": [
+   "A pack of jackals howling in the distance at night in rural India",
+   6,
+   false
+  ],
+  "footsteps": [
+   "Slow footsteps on dry harvested paddy stubble and straw at night, behind the listener",
+   5,
+   false
+  ],
+  "heartbeat": [
+   "Slow human heartbeat, deep and close",
+   5,
+   false
+  ],
+  "knock": [
+   "Three slow knocks on an old wooden door at night",
+   3,
+   false
+  ],
+  "thunder": [
+   "Distant rolling thunder",
+   6,
+   false
+  ],
+  "dog_howl": [
+   "A lone village dog howling far away at night",
+   4,
+   false
+  ],
+  "conch": [
+   "A Bengali conch shell (shankha) blown, long clear tone",
+   4,
+   false
+  ],
+  "bell": [
+   "A small brass temple bell ringing a few times",
+   4,
+   false
+  ],
+  "crowd": [
+   "Murmuring crowd at an Indian village fair at night, soft",
+   8,
+   false
+  ],
+  "fire": [
+   "Crackling wood fire, close and warm",
+   8,
+   false
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+# ElevenLabs assets, published to the branch "voice-test-results" in a folder named after the mode:
+# library (music + sound files to copy into assets/eleven/), design (voice previews), save (updated cast.json).
+name: ElevenLabs assets
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "library | design | save"
+        default: library
+      role:
+        description: "cast role for design/save"
+        default: GRANDMOTHER
+      gen_id:
+        description: "generated_voice_id to save (save mode)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Run
+        run: |
+          case "${{ inputs.mode }}" in
+            library) python tools/voice_test/eleven_assets.py library /tmp/pub/assets || true ;;
+            design) python tools/voice_test/eleven_assets.py design "${{ inputs.role }}" /tmp/pub/design || true ;;
+            save) python tools/voice_test/eleven_assets.py save "${{ inputs.role }}" "${{ inputs.gen_id }}" || true ;;
+          esac
+      - name: Publish
+        run: |
+          M="${{ inputs.mode }}"
+          mkdir -p /tmp/pub/$M
+          [ "$M" = save ] && cp tools/longform/cast.json /tmp/pub/save/cast.json && cp /tmp/pub/assets/log.txt /tmp/pub/save/ || true
+          [ "$M" = library ] && cp -r /tmp/pub/assets/. /tmp/pub/library/ || true
+          git config user.name "voice-test-bot"; git config user.email "voice-test-bot@users.noreply.github.com"
+          git fetch -q origin voice-test-results && git checkout -q -B voice-test-results FETCH_HEAD
+          rm -rf "$M" && cp -r "/tmp/pub/$M" "$M" && git add "$M"
+          git commit -qm "ElevenLabs assets: $M" && git push -q origin voice-test-results
