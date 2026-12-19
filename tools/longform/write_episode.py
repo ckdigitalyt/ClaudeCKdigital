@@ -61,8 +61,14 @@ What makes episodes work (learned from the channels that grow fastest in this ni
 Output only JSON in exactly the format of the example."""
 
 RULES = """Rules for the JSON:
-- "characters": 2 or 3 people, NAME in capitals -> one sentence: name, age, face, hair, and exact clothing and
-  colours (this text is the reference for every image, so be specific). If the protagonist changes clothes, add a
+- "characters": 2 or 3 people, NAME in capitals -> one sentence: name, age as a number ("a ten-year-old boy"),
+  face, hair, then ", wearing" and the exact clothing and colours of that year and place (this text is the
+  reference for every image, so be specific). A widow: plain borderless white sari, no bangles, no sindoor; a
+  married woman: sindoor, white shankha and red pola bangles; a child is drawn small, as a child.
+- "setting": one line naming the place, district, state and year for every picture, e.g. "a village in Howrah
+  district, West Bengal, India, winter 1965"; the prompts must also only show things of that year and place
+  (mud-and-thatch or old brick houses, hurricane lanterns, dhoti and chador; no wristwatches, electric poles,
+  plastic or modern clothes unless the story has them). If the protagonist changes clothes, add a
   second entry such as "RANU_DAY" and map it in "char_base" to the first.
 - "series": "bhoot" or "sekal" (see above).
 - Night skies in image prompts: if a moon is shown, write "a full moon" (or "no moon, starless sky"); never a
@@ -75,7 +81,12 @@ RULES = """Rules for the JSON:
   "gain" 0.08-0.3; use them where the story names the sound: knocks on the door, an owl, jackals, steps behind),
   "amb" (the place's sound bed under the whole scene, one or two of crickets, wind, rain, water, frogs; give
   every outdoor or night scene one, e.g. a night by the pond = ["crickets", "frogs"], river = "water"; optional
-  "amb_gain" 0.05-0.14, default 0.09; leave it out in quiet indoor scenes and festive scenes), optional "place" (a short lower-third
+  "amb_gain" 0.12-0.3, default 0.2, so the bed is clearly heard, about as loud as the music; leave it out in
+  quiet indoor scenes and festive scenes). Sound design, thought through: a night outdoors is never silent: the
+  bed runs unbroken through every scene in that place, and every 30-45 seconds of a night stretch gets one
+  distant spot sound tied to the story (an owl in a pause, jackals far off when fear rises, a dog howling in the
+  next village, footsteps on stubble behind them, a knock); just before a reveal drop the music for the scene
+  ("mood_gain": 0.3) so only the crickets and the voice remain, then let the reveal hit, optional "place" (a short lower-third
   like "উত্তর কলকাতা · ১৯৩০" on the first real scene) and "chapter" (5-6 chapters, the first on scene 0, each
   chapter at least 4 scenes long; 7-9 chapters), and optional "texts": on-screen words that pop up exactly when
   the narrator says them, as the fastest-growing channels do: [{"text": 1-4 Bengali words, "say": the exact words of
@@ -105,7 +116,11 @@ RULES = """Rules for the JSON:
   {"id": "s31", "reuse": "s12", "focus": [x, y], "zoom": 1.3, "move": ...} with no "p" (a close-up of a face,
   a hand or an object in that picture, or the wide view again when the story returns to that place), ids "s01", "s02", ... in order. "p" is an English image prompt for that
   moment: setting, action, light; name each character in it and restate what they wear. "chars" lists the
-  characters in it (max 3). "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
+  characters in it (max 3; prefer 1-2: with 3 references the model mixes up faces and ages). Unnamed people:
+  whenever two or more appear (villagers, old men, women at the ghat), describe EACH one differently in the
+  prompt, left to right: age, build, face, hair or baldness, beard or moustache, spectacles, clothing colour, so
+  no two look alike. Frame people with their whole heads in the picture and room above them; a close-up reuse
+  ("zoom" 1.3+) puts "focus" on the face, never above it. "move" one of push, pull, pan_left, pan_right, punch; "focus" [x, y] on faces; "fade":
   true on the first shot of a new time of day; "w" relative length.
 - "style": copy the example's style string exactly. "img_dir": "tools/longform/NAME".
 - "youtube": "title" = the title of packaging variant A (below).
@@ -218,6 +233,20 @@ def validate(ep):
             ids.add(sh["id"])
             assert all(c in ep["characters"] for c in sh.get("chars", [])), sh
             sh["move"] = sh.get("move") if sh.get("move") in MOVES else "push"
+    assert ep.get("setting") and re.search(r"1[6-9]\d\d|20\d\d", ep["setting"]), "setting: place, district, state and year"
+    for c, d in ep["characters"].items():
+        assert re.search(r"\d+|year-old|of (twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety)", d) and " wearing" in d, \
+            f"character {c}: give the age and then ', wearing' the clothes"
+    quiet = 0.0  # a tense night or storm stretch needs a spot sound every 30-45 s
+    for s in ep["scenes"]:
+        amb = s.get("amb") or []
+        amb = [amb] if isinstance(amb, str) else amb
+        if set(amb) & {"crickets", "frogs", "wind", "rain"} and s["mood"] in ("mystery", "hush", "reveal"):
+            sec = len(s["narration_bn"].split()) / 2.1 + float(s.get("gap", 0.7))
+            quiet = 0.0 if s.get("sfx") else quiet + sec
+            assert quiet <= 60, f'scene {s["id"]}: over a minute of night with no spot sound (owl, jackal, dog, steps)'
+        else:
+            quiet = 0.0
     assert 54 <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
     assert 30 <= len(painted) <= 48, f"{len(painted)} new pictures (target 32-38)"
     seq = [sh for s in ep["scenes"] for sh in s["shots"]]

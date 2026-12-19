@@ -189,6 +189,63 @@ def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
+# Bengal village life gets these right in every picture (owner review, 19 Dec 2026: a widow in red bangles,
+# a ten-year-old painted as a grown man, three identical old men, heads cut off at the top).
+CULTURE = ("Authentic West Bengal (India), not generic India: Bengali faces, clothes and houses of the stated year; "
+           "a Hindu widow wears a plain borderless white sari, no bangles, no sindoor and no jewellery except tulsi beads; a married "
+           "woman wears sindoor in her hair parting and white shankha with red pola bangles; village men wear a dhoti "
+           "with a fatua, panjabi or bare chest and a chador or gamchha; nothing newer than the stated year (in old "
+           "stories no wristwatches, plastic, zips, printed T-shirts or electric lights) unless the scene names them")
+HEADROOM = ("Frame everyone with their whole head and hair inside the picture and clear space above the heads; "
+            "nobody cut off at the top edge")
+PEOPLE = ("man", "men", "woman", "women", "boy", "girl", "people", "villager", "crowd", "person", "child",
+          "children", "figure", "face", "widow", "priest", "family", "couple", "porter", "boatman")
+
+
+def core(desc: str) -> str:
+    """A character's identity without the outfit: 'Bulu, her brother, a skinny ten-year-old boy with ...'."""
+    return desc.split(", wearing")[0].split(" wearing ")[0]
+
+
+def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
+    style, chars, props = spec["style"], spec.get("characters", {}), spec.get("props", {})
+    names = sh.get("chars", [])
+    pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
+    setting = spec.get("setting")
+    where = f" Setting: {setting}." if setting else ""
+    people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
+    extra = (f" {HEADROOM}. {CULTURE}." if people else f" {CULTURE}.")
+    if names or pnames:
+        who = " ".join(f"Image {i + 1} shows {core(chars[n])}." for i, n in enumerate(names))
+        who += "".join(f" Image {len(names) + i + 1} shows {props[k]['desc']}." for i, k in enumerate(pnames))
+        ages = " ".join(f"{n.title()} must look exactly the age given, as in image {i + 1}." for i, n in enumerate(names))
+        prompt = (f"{who} Scene: {sh['p']}.{where} Keep each person's face, age, hair and features exactly as in their "
+                  f"reference image; clothing as in the reference unless the scene says otherwise. {ages}{extra} "
+                  f"Style: {style}")
+    else:
+        prompt = f"Scene: {sh['p']}.{where}{extra} Style: {style}"
+    if sh.get("thumb"):
+        prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + THUMB_STYLE
+    return prompt
+
+
+def contact_sheet(spec: dict, out: Path) -> None:
+    """OUTDIR/_sheet.jpg: every picture of the episode, labelled, for the review before release."""
+    from PIL import ImageDraw
+    fs = [out / f"{sh['id']}.jpg" for sh in spec["shots"] if (out / f"{sh['id']}.jpg").exists()]
+    if not fs:
+        return
+    c, w, h = 8, 384, 256
+    sheet = Image.new("RGB", (c * w, h * ((len(fs) + c - 1) // c)), (16, 16, 16))
+    d = ImageDraw.Draw(sheet)
+    for i, f in enumerate(fs):
+        x, y = (i % c) * w, (i // c) * h
+        sheet.paste(Image.open(f).convert("RGB").resize((w - 4, h - 4)), (x + 2, y + 2))
+        d.rectangle((x + 2, y + 2, x + 52, y + 22), fill=(0, 0, 0))
+        d.text((x + 6, y + 5), f.stem, fill=(255, 220, 0))
+    sheet.save(out / "_sheet.jpg", quality=85)
+
+
 def main():
     spec_path, out = Path(sys.argv[1]), Path(sys.argv[2])
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
@@ -233,27 +290,22 @@ def main():
         f = out / f"{sh['id']}.jpg"
         if only is not None and sh["id"] not in only:
             continue
-        if f.exists() and not force:
+        prompt = shot_prompt(sh, spec, out)
+        side = f.with_suffix(".txt")  # the prompt each picture was made from: an edited prompt repaints the shot
+        if f.exists() and not force and (not side.exists() or side.read_text() == prompt):
             continue
         names = sh.get("chars", [])
         pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
         refs = [out / "chars" / f"{n}.png" for n in names] + [ROOT / props[k]["img"] for k in pnames]
-        if names or pnames:
-            who = " ".join(f"Image {i + 1} shows {chars[n].split(',')[0]}." for i, n in enumerate(names))
-            who += "".join(f" Image {len(names) + i + 1} shows {props[k]['desc']}." for i, k in enumerate(pnames))
-            prompt = (f"{who} Scene: {sh['p']}. Keep each person's face, hair and features exactly as in their reference "
-                      f"image; clothing as in the reference unless the scene says otherwise. Style: {style}")
-        else:
-            prompt = f"Scene: {sh['p']}. Style: {style}"
-        if sh.get("thumb"):
-            prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + THUMB_STYLE
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
             run(prompt, refs, *sh.get("size", [1536, 1024])).save(f, quality=94)
+            side.write_text(prompt)
             made += 1
         except Exception as e:  # noqa: BLE001
             print("  FAILED", sh["id"], e, flush=True)
     print(f"done: {made} images generated", flush=True)
+    contact_sheet(spec, out)
 
 
 if __name__ == "__main__":
