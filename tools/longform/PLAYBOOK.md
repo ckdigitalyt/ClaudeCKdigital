@@ -53,9 +53,10 @@ Lessons, all already built into the writer rules:
 5. **Shorts are minor for all four** (mostly 2k-15k views; long videos 100k+). Long videos are the engine.
 6. **Series in parts** (Moner Bhoot's 3-part নিশির ডাক: 1.7M, 0.7M, 0.5M) bring binge viewing.
 7. Comments show many Bangladeshi viewers (নানা বাড়ি, পানি): keep vocabulary understandable on both sides.
-8. **Double down on a winner** (সেকালনামা): after জমিদারের একদিন (1.2M) they made 24 zamindar videos; several
-   passed 100k-450k. When one of ours gets ★ (2x the channel median), queue 2-3 follow-ups in the same world
-   (other characters, other customs, a sequel) within 10 days, each a full story of its own.
+8. **Double down on a winner, briefly** (সেকালনামা, re-checked 19 Dec): after জমিদারের একদিন (1.25M) they made
+   about 35 zamindar/babu videos. The first week rode the hit (median 87k); after that the median fell to about 6k
+   and only follow-ups with their own strong hook passed 60k. When one of ours gets ★ (2x the channel median),
+   queue 1-2 follow-ups in the same world within a week, each with its own conflict; never a run of 20.
 9. **"A day in the life"** of a vanished role (জমিদার, ডাক হরকরা, পালকি-বেহারা, কবিরাজ) is a top sekal format.
 10. **Trust for history:** they list sources and say what is hearsay or invented ("শোনা যায়", "কাল্পনিক
     পরিবার"). Our sekal descriptions now end with a "দ্রষ্টব্য:" line saying the same.
