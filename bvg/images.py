@@ -63,8 +63,9 @@ def p_cloudflare(prompt, seed, cfg):
     import sys as _sys  # owner allows no Cloudflare charges: share the free-budget counter with images_cf
     _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/longform"))
     import images_cf as _ic
-    used = _ic._usage()
-    if used < 0 or used + 60 > _ic.CF_DAILY_BUDGET:
+    import datetime as _dt
+    days = _ic._usage()
+    if days is None or not _ic.allowed(days, _dt.datetime.now(_dt.timezone.utc).date(), 60):
         return None
     _ic._usage(60)
     r = requests.post(
