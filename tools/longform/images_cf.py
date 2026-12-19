@@ -275,7 +275,9 @@ CULTURE = ("Authentic West Bengal (India), not generic India: Bengali faces, clo
            "a Hindu widow wears a plain borderless white sari, no bangles, no sindoor and no jewellery except tulsi beads; a married "
            "woman wears sindoor in her hair parting and white shankha with red pola bangles; village men wear a dhoti "
            "with a fatua, panjabi or bare chest and a chador or gamchha; nothing newer than the stated year (in old "
-           "stories no wristwatches, plastic, zips, printed T-shirts or electric lights) unless the scene names them")
+           "stories no wristwatches, plastic, zips, printed T-shirts or electric lights) unless the scene names them; "
+           "the Bengal plains are flat: no hills or mountains unless the setting names them; village houses are mud, "
+           "thatch, tin or old brick, never Western")
 HEADROOM = ("Frame everyone with their whole head and hair inside the picture and clear space above the heads; "
             "nobody cut off at the top edge")
 PEOPLE = ("man", "men", "woman", "women", "boy", "girl", "people", "villager", "crowd", "person", "child",
@@ -372,7 +374,8 @@ def main():
             continue
         prompt = shot_prompt(sh, spec, out)
         side = f.with_suffix(".txt")  # the prompt each picture was made from: an edited prompt repaints the shot
-        if f.exists() and not force and (not side.exists() or side.read_text() == prompt):
+        # repaint only when the shot's own text changed, not when a rule shared by every shot was edited
+        if f.exists() and not force and (not side.exists() or sh["p"] in side.read_text()):
             continue
         names = sh.get("chars", [])
         pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]

@@ -48,6 +48,7 @@ def font(name, size, var=None):
 def load_shot(sh) -> Image.Image:
     img = Image.open(ROOT / sh["img"]).convert("RGB")
     img = img.crop((0, 0, img.width, int(img.height * 0.955)))  # generator watermark strip at the bottom
+    img = night_lift(img)
     grade = sh.get("grade", "none")
     if grade == "sepia":
         g = ImageOps.grayscale(img)
@@ -81,6 +82,18 @@ def load_shot(sh) -> Image.Image:
         base = bg
     base = base.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
     return base
+
+
+def night_lift(img):
+    """Murky night pictures (mean luma under ~0.24) are lifted toward 0.30 with a gentle gamma, so faces read on
+    a phone while it still looks like night (owner review, Dec 2026: several night shots were near-black)."""
+    import numpy as np
+    a = np.asarray(img).astype(np.float32) / 255.0
+    lum = float((0.299 * a[..., 0] + 0.587 * a[..., 1] + 0.114 * a[..., 2]).mean())
+    if lum >= 0.24:
+        return img
+    g = float(np.clip(np.log(0.30) / np.log(max(lum, 0.04)), 0.62, 1.0))
+    return Image.fromarray((np.power(a, g) * 255).clip(0, 255).astype(np.uint8))
 
 
 def cover(img, w, h, fx=0.5, fy=0.3):

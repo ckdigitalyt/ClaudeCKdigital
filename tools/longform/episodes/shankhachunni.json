@@ -42,11 +42,14 @@
     },
     {
      "id": "s02",
-     "p": "the still dark water of a pond at dusk seen from above, reflecting a pink sky, the branches of a gnarled tree and only one small girl's frightened face in a pink frock, beside her reflection an empty space where a brass pot floats alone, no text, no letters, no numbers",
+     "p": "Putul standing dry on the brick steps of a village pond at dusk, looking down at the still water in fright; in the water below, her own reflection is the only one, and beside it, where the new bride's reflection should be, there is only empty pink sky reflected and a brass pot floating alone; a gnarled tree over the pond; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons",
      "move": "push",
      "focus": [
       0.5,
       0.5
+     ],
+     "chars": [
+      "PUTUL"
      ]
     },
     {
@@ -149,7 +152,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "a decorated wooden palanquin with red curtains carried by bearers arriving at the gate of the village house, women blowing conch shells and ululating, marigold garlands, no text, no letters, no numbers",
+     "p": "a decorated wooden palanquin with red curtains and marigold garlands set down at the gate of a mud-walled, tin-roofed village house in the evening; four bearers in white dhotis, each different (a wiry old man with a grey beard, a stocky young man with a moustache, a tall thin man with a shaved head, a dark heavyset man with a red gamchha); on the veranda two village women in red-bordered white saris blow conch shells and a plump older woman ululates, all with pleasant ordinary faces, an oil lamp at the door, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -158,7 +161,7 @@
     },
     {
      "id": "s08",
-     "p": "Notun Bou sitting shyly on the veranda in morning light, her conch-shell and red bangles shining on her wrists, a gentle smile; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "p": "Notun Bou sitting shyly on the mud veranda of a thatched village house in morning light, her white conch-shell and red bangles shining, a gentle smile; behind her flat green paddy fields, banana and coconut trees and a pond under a wide sky, no hills; Notun Bou in her white cotton sari with a broad red border, red sindoor in her parting and a red bindi",
      "move": "push",
      "focus": [
       0.5,
@@ -744,7 +747,7 @@
    "shots": [
     {
      "id": "s31",
-     "p": "Putul running in terror up the path from the pond towards the house at dusk, her plaits flying, the dark tree and a pale figure at the ghat behind her; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "p": "Putul, a small ten-year-old girl, running in terror up the path from the pond towards the house at dusk, eyes wide with fear, mouth open in a scream, tears on her cheeks, her plaits flying; the dark gnarled tree and a pale figure at the ghat far behind her; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -1246,7 +1249,7 @@
    "shots": [
     {
      "id": "s52",
-     "p": "close-up of a dark hollow in the thick trunk of the gnarled tree at night, lit by a lantern, the red-bordered end of a white sari hanging out of it, no text, no letters, no numbers",
+     "p": "close-up at night of a hollow in the thick trunk of the gnarled tree beside the pond, lit warm by a hurricane lantern held up by a man's hand; inside the hollow, rough bark and the red-bordered end of a white sari hanging out over the edge; behind, the dark pond and thatched huts, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
