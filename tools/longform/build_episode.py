@@ -17,6 +17,7 @@ Bengali caption track instead, which viewers can switch on and search can index.
 from __future__ import annotations
 
 import json
+import random
 import os
 import subprocess
 import sys
@@ -25,6 +26,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 SR = 48000
+
+
+# Night sound that breathes (owner, 19 Dec 2026: a cricket bed at one level for minutes is monotonous).
+BED_MOOD = {"hush": 1.15, "mystery": 1.0, "dawn": 0.8, "farewell": 0.75, "reveal": 0.4, "festive": 0.6, "outro": 0.7}
+NIGHT = {"crickets", "frogs"}
+SPOTS = [("owl", 0.07, 0.12), ("jackal", 0.05, 0.09), ("dog_howl", 0.04, 0.07), ("owl", 0.05, 0.09)]
+
+
+def night_spots(sfx: list, pauses: list, rng: random.Random) -> list:
+    """Distant owls, jackals and dogs in the pauses of long night stretches: one every 30-55 s, never within
+    20 s of a sound the script already placed, never the same kind twice in a row, panned left or right."""
+    taken = [f["t"] for f in sfx]
+    out, last_t, last_kind, gap = [], -1e9, None, rng.uniform(30, 55)
+    for a, b in pauses:
+        if a - last_t < gap or any(abs(a - x) < 20 for x in taken):
+            continue
+        kind, g0, g1 = rng.choice([s for s in SPOTS if s[0] != last_kind])
+        out.append({"kind": kind, "t": round(a + rng.uniform(0, max(0.0, b - a - 0.5)) * 0.5, 2),
+                    "gain": round(rng.uniform(g0, g1), 3), "pan": round(rng.choice([0.2, 0.3, 0.7, 0.8]), 2)})
+        last_t, last_kind, gap = a, kind, rng.uniform(30, 55)
+    return out
 
 
 def voice(ep, out: Path):
@@ -112,7 +134,8 @@ def rotation(ep) -> int:
 
 
 def plan(ep, phrases, scenes, total, out: Path):
-    shots, cues, sfx, overlays, chapters = [], [], [], [], []
+    shots, cues, sfx, overlays, chapters, pauses = [], [], [], [], [], []
+    brng = random.Random(int(ep.get("seed", 3)) * 7919 + 1)
     card_t = None
     for s, st in zip(ep["scenes"], scenes):
         span = st["t1"] - st["t0"]
@@ -137,9 +160,13 @@ def plan(ep, phrases, scenes, total, out: Path):
         for f in s.get("sfx", []):
             sfx.append({**{k: v for k, v in f.items() if k != "at"}, "t": round(st["t0"] + f.get("at", 0), 2)})
         amb = s.get("amb") or []
+        lvl = BED_MOOD.get(s.get("mood"), 1.0) * brng.uniform(0.78, 1.15)  # insects hush when danger is near
         for k in ([amb] if isinstance(amb, str) else amb):  # a sound bed under the whole scene (crickets, rain, ...)
             sfx.append({"kind": k, "t": round(st["t0"], 2), "dur": round(span + 1.2, 2),
-                        "gain": float(s.get("amb_gain", 0.2)), "bed": True})  # about as loud as the music
+                        "gain": float(s.get("amb_gain", 0.2)), "bed": True,  # about as loud as the music
+                        "levels": [[round(st["t0"], 2), round(lvl, 2)]]})
+        if set([amb] if isinstance(amb, str) else amb) & NIGHT and st["t1"] - st["speech_end"] >= 0.8:
+            pauses.append((st["speech_end"] + 0.15, st["t1"]))  # a quiet moment for a distant night sound
         for x in s.get("texts", []):  # on-screen words that land with the narration
             t0 = st["t0"] + float(x.get("at", 0.3))
             for ph in phrases:  # exact timing: the moment the narrator reaches the words in "say"
@@ -161,10 +188,12 @@ def plan(ep, phrases, scenes, total, out: Path):
             last = beds.setdefault(f["kind"], [])
             if last and f["t"] <= last[-1]["t"] + last[-1]["dur"] + 0.1:
                 last[-1]["dur"] = round(f["t"] + f["dur"] - last[-1]["t"], 2)
+                last[-1]["levels"] += f["levels"]
                 continue
             last.append(dict(f))
         else:
             rest.append(f)
+    rest += night_spots(rest, pauses, brng)
     sfx = sorted(rest + [f for v in beds.values() for f in v], key=lambda f: f["t"])
     merged = []  # join neighbouring cues with the same mood
     for c in cues:
@@ -174,7 +203,8 @@ def plan(ep, phrases, scenes, total, out: Path):
             merged.append(dict(c))
     tail = float(ep.get("tail", 6.0))
     merged[-1]["t1"] = total + tail
-    end = ep.get("endcard", "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন")
+    end = ep.get("endcard", ("পরের ভিডিওতে আবার নতুন ভূতের গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন" if ep.get("series") == "bhoot"
+                             else "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন"))
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
     spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),

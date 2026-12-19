@@ -80,3 +80,11 @@ Root causes and fixes (all future pictures):
 - Today's কানাভুলো was patched without new pictures (all free image quotas spent): s10 -> the veranda
   picture of Dida, Minu and child Bulu; s62 -> the lantern-carrier by the bil; a louder cricket bed plus owl,
   dog and jackal mixed onto the finished audio; re-uploaded in place of the first upload.
+
+## 2026-12-19 · Night ambience that breathes (owner: a steady cricket level is monotonous)
+- Each scene sets the bed level by mood (hush 1.15, mystery 1.0, reveal 0.4: insects fall silent when danger
+  is near) with +-20% random variation; levels are joined by 2.5 s ramps, then a slow two-sine swell (+-30%,
+  11-29 s periods) and a 3-5 s lull about once a minute. On কানাভুলো the bed now ranges ~14 dB over a stretch.
+- build_episode adds distant owls, jackals and dog howls by itself in the pauses of night stretches: one every
+  30-55 s, panned left/right, never within 20 s of a scripted sound, never the same kind twice in a row.
+- The end card now fits the series (ghost episodes no longer say "ফিরব সেকালে").
