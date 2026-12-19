@@ -157,11 +157,15 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
 
 
 # ---------------------------------------------------------------- spend guard (owner, 19 Dec 2026)
-# The account is on Workers Paid ($5/month) only to lift the hard daily stop; the owner allows NO usage-based
-# charges. So Cloudflare is used only within the free 10,000 neurons a UTC day: every image is counted in
-# cf_usage.json on branch voice-test-results (shared by all runs) and Cloudflare is skipped at 9,000.
-CF_DAILY_BUDGET = 9000
-CF_PAUSED_UNTIL = "2026-12-20"  # UTC date: the free allowance of 19 Dec was already spent before the counter existed
+# Owner's limit: at most $7 a month in all = the $5 Workers Paid plan + at most $2 of usage. Usage is free up to
+# 10,000 neurons a UTC day, then $0.011 per 1,000. Every image is counted per UTC day in cf_usage.json on branch
+# voice-test-results (shared by all runs); the overage of the billing period (from the 19th) may not pass
+# CF_PERIOD_OVERAGE (kept under $2 for estimation error), nor CF_DAY_OVERAGE in one day (so it lasts the month).
+FREE_PER_DAY = 10000
+CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
+CF_DAY_OVERAGE = 12000      # neurons ~ $0.13 a day at most
+BILLING_DAY = 19
+SEED = {"2026-12-19": 15300}  # spent before the counter existed (10k free + ~5.3k extra, estimated)
 _USAGE_URL = "https://api.github.com/repos/{repo}/contents/cf_usage.json?ref=voice-test-results"
 
 
@@ -170,19 +174,34 @@ def _neurons(w: int, h: int, refs: int) -> int:
     return int(max(60, 190 * (w * h) / (1536 * 1024)) + 10 * refs)
 
 
-def _usage(add: int = 0) -> int:
-    """Neurons spent today (UTC), optionally adding `add`; -1 if the counter cannot be read (then no Cloudflare)."""
+def _period_start(d):
+    import datetime as _dt
+    if d.day >= BILLING_DAY:
+        return d.replace(day=BILLING_DAY)
+    m = d.replace(day=1) - _dt.timedelta(days=1)
+    return m.replace(day=min(BILLING_DAY, 28 if m.month == 2 else 30))
+
+
+def allowed(days: dict, today, cost: int) -> bool:
+    """May one more image of `cost` neurons run today without passing the owner's limit?"""
+    start = _period_start(today).isoformat()
+    over = sum(max(0, n - FREE_PER_DAY) for d, n in days.items() if start <= d < today.isoformat())
+    t = int(days.get(today.isoformat(), 0)) + cost
+    t_over = max(0, t - FREE_PER_DAY)
+    return t_over == 0 or (t_over <= CF_DAY_OVERAGE and over + t_over <= CF_PERIOD_OVERAGE)
+
+
+def _usage(add: int = 0):
+    """The per-day counter as a dict (after adding `add` to today), or None if it cannot be read/written."""
     import datetime as _dt
     if os.environ.get("GITHUB_ACTIONS") != "true":  # the counter can only be written from a workflow
-        return -1
-    if _dt.datetime.now(_dt.timezone.utc).date().isoformat() < CF_PAUSED_UNTIL:
-        return CF_DAILY_BUDGET
+        return None
     tok, repo = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"), os.environ.get("GITHUB_REPOSITORY", "ckdigitalyt/ClaudeCKdigital")
     if not tok:
-        return -1
+        return None
     hdr = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
     url = _USAGE_URL.format(repo=repo)
-    today = _dt.datetime.now(_dt.timezone.utc).date().isoformat()
+    today = _dt.datetime.now(_dt.timezone.utc).date()
     for _ in range(4):
         r = requests.get(url, headers=hdr, timeout=30)
         sha, data = None, {}
@@ -190,28 +209,30 @@ def _usage(add: int = 0) -> int:
             sha = r.json()["sha"]
             data = json.loads(base64.b64decode(r.json()["content"]).decode() or "{}")
         elif r.status_code != 404:
-            return -1
-        used = int(data.get(today, 0))
+            return None
+        days = {**SEED, **data.get("days", {})}
         if not add:
-            return used
-        data = {today: used + add}  # only today matters
-        body = {"message": f"cf usage {today}: {used + add}", "branch": "voice-test-results",
-                "content": base64.b64encode(json.dumps(data).encode()).decode(), **({"sha": sha} if sha else {})}
-        w = requests.put(url.split("?")[0], headers=hdr, json=body, timeout=30)
-        if w.ok:
-            return used + add
+            return days
+        days[today.isoformat()] = int(days.get(today.isoformat(), 0)) + add
+        keep = (_period_start(today) - _dt.timedelta(days=40)).isoformat()
+        days = {d: n for d, n in days.items() if d >= keep}
+        body = {"message": f"cf usage {today}: {days[today.isoformat()]}", "branch": "voice-test-results",
+                "content": base64.b64encode(json.dumps({"days": days}, indent=1).encode()).decode(),
+                **({"sha": sha} if sha else {})}
+        if requests.put(url.split("?")[0], headers=hdr, json=body, timeout=30).ok:
+            return days
         time.sleep(2)  # another run wrote at the same time: read again
-    return -1
-
+    return None
 
 def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     cost = _neurons(w, h, len(refs))
-    used = _usage()
-    if used < 0 or used + cost > CF_DAILY_BUDGET:
+    import datetime as _dt
+    days = _usage()
+    if days is None or not allowed(days, _dt.datetime.now(_dt.timezone.utc).date(), cost):
         DEAD.add("cf")
-        raise RuntimeError(f"Cloudflare skipped: free daily budget ({used}/{CF_DAILY_BUDGET} neurons used today)"
-                           if used >= 0 else "Cloudflare skipped: usage counter unavailable (no GITHUB_TOKEN)")
+        raise RuntimeError("Cloudflare skipped: owner's $7/month limit reached for now" if days is not None
+                           else "Cloudflare skipped: usage counter unavailable")
     files = {}
     for i, r in enumerate(refs[:4]):
         im = Image.open(r).convert("RGB")
@@ -229,7 +250,8 @@ def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
             if r.status_code == 200:
                 img = (r.json().get("result") or {}).get("image")
                 if img:
-                    _usage(cost)
+                    if _usage(cost) is None:
+                        DEAD.add("cf")  # could not record it: stop rather than spend blind
                     return Image.open(io.BytesIO(base64.b64decode(img))).convert("RGB")
             last = f"HTTP {r.status_code}: {r.text[:300]}"
             if r.status_code == 429 or "4006" in r.text:  # daily neuron allowance used up
