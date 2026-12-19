@@ -95,3 +95,14 @@ Root causes and fixes (all future pictures):
   $5: Cloudflare images stay inside the free 10,000 neurons per UTC day (guard in images_cf.py, counter
   voice-test-results/cf_usage.json, stop at 9,000). Anything that would cost more needs the owner's OK first.
 - Budget per day ≈ 47 shots; spend it on the next episode first, fixes second. কানাভুলো was not remade.
+
+## 2026-12-19 · First picture review (শাঁকচুন্নি, style C)
+- Good: Putul, the bride and Thakuma keep their faces and ages across shots; style C reads well.
+- Fixed by prompt: s02 (the model put the girl IN the pond: say "standing dry on the steps" and describe the
+  reflection), s07 (brutish men blowing conches: conch is blown by women; describe each bearer), s08 (mountains
+  behind Nadia), s31 ("terror" came out as anger: spell out wide eyes, open mouth, tears), s52 (a black void and
+  Western houses: describe what is inside the hollow and the thatched huts behind).
+- Rules added for every picture: Bengal plains are flat (no hills unless the setting says so); houses mud,
+  thatch, tin or old brick, never Western. A rule shared by all shots no longer repaints every shot (only a
+  shot whose own text changed is repainted).
+- Murky night pictures are lifted at render time (mean luma < 0.24 -> ~0.30): faces read, still night.
