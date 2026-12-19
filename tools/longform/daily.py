@@ -173,6 +173,9 @@ def fb_reel(video: Path, title: str, vid: str, series: str | None, when) -> str 
 EXTRA_SLOTS = [(1, 10, 0), (2, 15, 30)]  # extra Short n: (days after the episode, hour, minute IST)
 
 
+FB_EXTRA: list = []
+
+
 def upload_extra_shorts(name: str, out: Path, vid: str, meta: dict, cfg) -> list:
     """More Shorts from other cliffhanger moments of the same episode (ep["extra_shorts"]), public on the
     following days so the channel posts every day; each links to the full video."""
@@ -199,7 +202,9 @@ def upload_extra_shorts(name: str, out: Path, vid: str, meta: dict, cfg) -> list
             log.info("extra short %s public at %s", sid, c2["youtube"]["publish_at"])
             comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
             ids.append(sid)
-            fb_reel(o / "short.mp4", x["title"], vid, ep.get("series"), when)
+            rid = fb_reel(o / "short.mp4", x["title"], vid, ep.get("series"), when)
+            if rid:
+                FB_EXTRA.append(rid)  # recorded so a re-upload can relink their captions (relink.py)
         except Exception as e:  # noqa: BLE001 - extras are optional
             log.warning("extra short %d failed: %s", i + 1, e)
     return ids
@@ -279,6 +284,7 @@ def main():
                  **({"short": short_id} if short_id else {}),
                  **({"extra_shorts": extras} if extras else {}),
                  **({"fb_reel": fb_main} if fb_main else {}),
+                 **({"fb_extra_reels": FB_EXTRA[:]} if FB_EXTRA else {}),
                  **({"pending_comments": PENDING[:]} if PENDING else {})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("published https://youtu.be/%s", vid)
