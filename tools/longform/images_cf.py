@@ -156,8 +156,62 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     raise RuntimeError(" | ".join(errs) or "no provider left")
 
 
+# ---------------------------------------------------------------- spend guard (owner, 19 Dec 2026)
+# The account is on Workers Paid ($5/month) only to lift the hard daily stop; the owner allows NO usage-based
+# charges. So Cloudflare is used only within the free 10,000 neurons a UTC day: every image is counted in
+# cf_usage.json on branch voice-test-results (shared by all runs) and Cloudflare is skipped at 9,000.
+CF_DAILY_BUDGET = 9000
+CF_PAUSED_UNTIL = "2026-12-20"  # UTC date: the free allowance of 19 Dec was already spent before the counter existed
+_USAGE_URL = "https://api.github.com/repos/{repo}/contents/cf_usage.json?ref=voice-test-results"
+
+
+def _neurons(w: int, h: int, refs: int) -> int:
+    """Conservative estimate: ~180 neurons for a 1536x1024 shot with references (measured 160-180)."""
+    return int(max(60, 190 * (w * h) / (1536 * 1024)) + 10 * refs)
+
+
+def _usage(add: int = 0) -> int:
+    """Neurons spent today (UTC), optionally adding `add`; -1 if the counter cannot be read (then no Cloudflare)."""
+    import datetime as _dt
+    if os.environ.get("GITHUB_ACTIONS") != "true":  # the counter can only be written from a workflow
+        return -1
+    if _dt.datetime.now(_dt.timezone.utc).date().isoformat() < CF_PAUSED_UNTIL:
+        return CF_DAILY_BUDGET
+    tok, repo = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN"), os.environ.get("GITHUB_REPOSITORY", "ckdigitalyt/ClaudeCKdigital")
+    if not tok:
+        return -1
+    hdr = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
+    url = _USAGE_URL.format(repo=repo)
+    today = _dt.datetime.now(_dt.timezone.utc).date().isoformat()
+    for _ in range(4):
+        r = requests.get(url, headers=hdr, timeout=30)
+        sha, data = None, {}
+        if r.ok:
+            sha = r.json()["sha"]
+            data = json.loads(base64.b64decode(r.json()["content"]).decode() or "{}")
+        elif r.status_code != 404:
+            return -1
+        used = int(data.get(today, 0))
+        if not add:
+            return used
+        data = {today: used + add}  # only today matters
+        body = {"message": f"cf usage {today}: {used + add}", "branch": "voice-test-results",
+                "content": base64.b64encode(json.dumps(data).encode()).decode(), **({"sha": sha} if sha else {})}
+        w = requests.put(url.split("?")[0], headers=hdr, json=body, timeout=30)
+        if w.ok:
+            return used + add
+        time.sleep(2)  # another run wrote at the same time: read again
+    return -1
+
+
 def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
+    cost = _neurons(w, h, len(refs))
+    used = _usage()
+    if used < 0 or used + cost > CF_DAILY_BUDGET:
+        DEAD.add("cf")
+        raise RuntimeError(f"Cloudflare skipped: free daily budget ({used}/{CF_DAILY_BUDGET} neurons used today)"
+                           if used >= 0 else "Cloudflare skipped: usage counter unavailable (no GITHUB_TOKEN)")
     files = {}
     for i, r in enumerate(refs[:4]):
         im = Image.open(r).convert("RGB")
@@ -175,10 +229,14 @@ def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
             if r.status_code == 200:
                 img = (r.json().get("result") or {}).get("image")
                 if img:
+                    _usage(cost)
                     return Image.open(io.BytesIO(base64.b64decode(img))).convert("RGB")
             last = f"HTTP {r.status_code}: {r.text[:300]}"
             if r.status_code == 429 or "4006" in r.text:  # daily neuron allowance used up
                 DEAD.add("cf")
+                break
+            if "neurons" in r.text.lower() and "upgrade" not in r.text.lower():
+                DEAD.add("cf")  # anything that smells of billing: stop, never retry into charges
                 break
             if r.status_code in (401, 403):
                 break

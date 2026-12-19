@@ -60,6 +60,13 @@ def p_cloudflare(prompt, seed, cfg):
     acc, tok = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
     if not (acc and tok):
         return None
+    import sys as _sys  # owner allows no Cloudflare charges: share the free-budget counter with images_cf
+    _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/longform"))
+    import images_cf as _ic
+    used = _ic._usage()
+    if used < 0 or used + 60 > _ic.CF_DAILY_BUDGET:
+        return None
+    _ic._usage(60)
     r = requests.post(
         f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell",
         headers={"Authorization": f"Bearer {tok}"},
