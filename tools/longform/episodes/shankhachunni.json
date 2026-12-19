@@ -2,7 +2,7 @@
  "title": "শাঁকচুন্নি",
  "title_sub": "নদিয়ার গ্রাম · ১৯৫৬",
  "series": "bhoot",
- "style": "1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
  "characters": {
   "PUTUL": "Putul, a thin ten-year-old Bengali village girl with a sharp curious face, big dark watchful eyes and two short black plaits tied with white ribbons, wearing a faded pink cotton frock with puff sleeves and two green glass bangles, barefoot",
   "BOU": "Notun Bou, the new bride, a delicate sixteen-year-old Bengali girl with a pale oval face, large kohl-lined eyes and long black hair, red sindoor in her hair parting and a red bindi, wearing a white cotton sari with a broad red border with the end over her head, white conch-shell bangles and red coral bangles on both wrists",
@@ -15,7 +15,7 @@
   "LAKSHMI": "MOTHER",
   "BOU_GHOST": "GHOST"
  },
- "img_dir": "tools/longform/shankhachunni",
+ "img_dir": "tools/longform/shankhachunni_c",
  "seed": 23,
  "tail": 6.0,
  "score_gain": 0.36,

@@ -62,8 +62,8 @@ def run_nvidia(prompt: str, w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
-THUMB_STYLE = (". Rich hand-painted Indian oil painting, cinematic dramatic lighting, deep shadows, warm saturated "
-               "colours, high contrast, sharp detail on the face")
+THUMB_STYLE = (". Cinematic 2D animated film still, extreme close-up, bright and clear even in a night scene, strong "
+               "rim light on the face, saturated colour, high contrast, sharp detail on the face and eyes")
 HF_SPACE = "black-forest-labs/FLUX.2-klein-4B"
 DEAD: set[str] = set()  # providers whose daily allowance ran out during this run
 
@@ -246,7 +246,7 @@ def main():
         else:
             prompt = f"Scene: {sh['p']}. Style: {style}"
         if sh.get("thumb"):
-            prompt = prompt.replace("Scene: ", "A YouTube thumbnail painting. ", 1) + THUMB_STYLE
+            prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + THUMB_STYLE
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
             run(prompt, refs, *sh.get("size", [1536, 1024])).save(f, quality=94)
