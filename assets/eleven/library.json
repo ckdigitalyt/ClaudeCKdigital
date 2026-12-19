@@ -14,7 +14,11 @@
   "festive_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Old Bengali jatra theatre band: harmonium, clarinet and dhol, nostalgic folk tune, light and playful, soft.",
   "farewell_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Emotional ending: slow esraj melody over harmonium, bittersweet, tender, Bengali folk feel.",
   "farewell_2": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Heartfelt memory: solo violin and soft tanpura in a Bengali baul-like melody, slow, moving.",
-  "outro_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Warm signature closing theme for a Bengali storytelling channel: bansuri melody with soft dotara and tanpura, memorable gentle motif, calm."
+  "outro_1": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Warm signature closing theme for a Bengali storytelling channel: bansuri melody with soft dotara and tanpura, memorable gentle motif, calm.",
+  "mystery_4": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Lonely night road between paddy fields in old Bengal: slow solo esraj over a very low tanpura drone, long silences between phrases, faint temple bell far away, unresolved and uneasy, evolving slowly over two minutes.",
+  "mystery_5": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Dark pond at night under a full moon: soft low dotara plucks, breathy bansuri in the low register, gentle frame-drum heartbeat at times, suspense without melody hooks, changing colour slowly.",
+  "hush_4": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. A grandmother telling a story by a hurricane lantern on a winter night: soft harmonium chords and a slow sarod melody, intimate, warm but a little sad, very sparse, gentle variation over two minutes.",
+  "reveal_3": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Something is not right: low drone that slowly thickens, tremolo strings rising very slowly, a single deep dhak stroke now and then, tension builds and then fades back down, no jump scare."
  },
  "music_seconds": 50,
  "sfx": {
@@ -103,5 +107,11 @@
    8,
    false
   ]
+ },
+ "music_lengths": {
+  "mystery_4": 120,
+  "mystery_5": 120,
+  "hush_4": 120,
+  "reveal_3": 90
  }
 }

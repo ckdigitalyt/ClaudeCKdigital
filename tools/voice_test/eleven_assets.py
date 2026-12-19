@@ -33,7 +33,8 @@ def library(out: Path):
     for name, prompt in spec["music"].items():
         if (LIB / "music" / f"{name}.mp3").exists():
             continue
-        body = {"prompt": prompt, "music_length_ms": int(spec["music_seconds"] * 1000), "model_id": "music_v1",
+        secs = spec.get("music_lengths", {}).get(name, spec["music_seconds"])  # longer tracks for the main moods
+        body = {"prompt": prompt, "music_length_ms": int(secs * 1000), "model_id": "music_v1",
                 "force_instrumental": True}
         r = requests.post(API + "music", headers=H, json=body, timeout=600, params={"output_format": "mp3_44100_128"})
         if not r.ok and "force_instrumental" in r.text:
