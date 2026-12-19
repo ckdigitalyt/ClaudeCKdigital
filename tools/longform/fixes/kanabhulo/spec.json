@@ -1,0 +1,17 @@
+{
+ "episode": "kanabhulo",
+ "variants": 3,
+ "shots": [
+  {
+   "id": "s10",
+   "p": "The reference image shows Dida (the old widow in white), Minu (the fifteen-year-old girl in the yellow sari) and Bulu (the small ten-year-old boy in the cream sweater and green muffler). Scene: the same three people sitting on the mud veranda of a village house in Howrah, West Bengal, 1965, late afternoon light: little Bulu, still clearly a small ten-year-old child, laughing out loud, Dida beside him looking at him gravely without smiling, Minu glancing between them. Keep each person's face, age, hair and clothes exactly as in the reference image. Dida wears no bangles and no jewellery except tulsi beads. Leave clear space above everyone's head; full heads in frame. Style: 1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text",
+   "refs": [
+    "tools/longform/fixes/kanabhulo/ref_family.jpg"
+   ]
+  },
+  {
+   "id": "s62",
+   "p": "Scene: in morning light under a huge banyan tree in a harvested paddy field in rural Howrah, West Bengal, 1965, three very different old village men look up uneasily at something hanging in the branches: on the left a thin bald man of eighty with a long white beard and a brown woollen shawl, leaning on a bamboo stick; in the middle a short plump man of sixty-five with a thick grey moustache, no beard, round steel-rimmed spectacles, white dhoti and grey shawl, shaking his head; on the right a tall gaunt dark-skinned man of seventy, clean-shaven with a hollow face and cropped white hair, a checked gamchha over a bare shoulder. Three clearly different faces, ages and builds. Full heads in frame with space above. no text, no letters, no numbers. Style: 1930s Indian calendar-art painting, rich gouache with soft glowing light, warm ochre, vermilion and deep teal palette, fine painterly brushwork, nostalgic old Bengal, cinematic wide composition, no text"
+  }
+ ]
+}
