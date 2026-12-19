@@ -6,6 +6,11 @@
 - **Opus 5.5** (`claude-opus-5-5`) only where deeper reasoning changes the result: architecture, hard debugging
   (after a Sonnet attempt fails or the cause is unclear), security reviews, performance work, major refactors,
   difficult decisions, and planning a change across several files.
+- **Story scripts are Opus-only** (owner, 19 Dec 2026: a good script matters most). Writing, rewriting, editing
+  and reviewing episode narration, scenes and titles always run on Opus 5.5, including reviewer subagents
+  (`model: "opus"`). A Sonnet session that finds a script needs work notes it in LEARNINGS.md or fires the weekly
+  writer task (`trig_01EvGjLq2SmSncJVbXjDuHdD`) and does not edit the script itself. Picture prompts (`"p"`),
+  comment replies and packaging swaps between already-written title variants are not script writing.
 - Big changes: plan with Opus, implement and test with Sonnet (a subagent with `model: "sonnet"` when the work is
   large enough to be worth a cold start), go back to Opus on repeated failure or an architectural problem.
 - A session cannot switch its own model. Say which model fits before substantial work; if it is not the one
