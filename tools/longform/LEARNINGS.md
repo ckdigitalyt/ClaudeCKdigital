@@ -106,3 +106,8 @@ Root causes and fixes (all future pictures):
   thatch, tin or old brick, never Western. A rule shared by all shots no longer repaints every shot (only a
   shot whose own text changed is repainted).
 - Murky night pictures are lifted at render time (mean luma < 0.24 -> ~0.30): faces read, still night.
+
+## 2026-12-19 · Music rotation
+- Each cue of a mood now takes the next track of that mood (`music_cue` counts cues per mood), so one episode no longer repeats the same loop scene after scene.
+- Added longer tracks for the moods used most: mystery_4, mystery_5, hush_4 (~110 s) and reveal_3 (~83 s). Lead and tail silence trimmed so loops have no gaps. Mystery now has 5 tracks, hush 4, reveal 3.
+- Cost about 6.75k ElevenLabs credits (estimate); credits are shared with the voices, so make new tracks only for the main moods.
