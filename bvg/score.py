@@ -532,6 +532,27 @@ def sound(kind: str, n: int | None, seed: int, rng) -> np.ndarray | None:
     return _fit(x, n, rng) if n else x.copy()
 
 
+def bed_shape(n: int, t0: float, levels, rng) -> np.ndarray:
+    """A bed's loudness over time, so a long night never sits at one level: the scene levels (insects hush
+    before a reveal, fill the silence in a hush) joined by 2.5 s ramps, times a slow swell of +-30% made of
+    two sines of 11-29 s, and now and then a short lull where the crickets nearly stop."""
+    t = np.arange(n) / SR
+    env = np.ones(n, np.float32)
+    if levels:
+        pts = sorted((max(0.0, a - t0), float(g)) for a, g in levels)
+        xs, ys = [], []
+        for i, (a, g) in enumerate(pts):  # hold each scene's level, ramp into the next one
+            xs += [a, (pts[i + 1][0] - 2.5) if i + 1 < len(pts) else t[-1] + 1]
+            ys += [g, g]
+        env = np.interp(t, np.maximum.accumulate(np.array(xs)), np.array(ys)).astype(np.float32)
+    p1, p2 = rng.uniform(11, 19), rng.uniform(19, 29)
+    sw = 1 + 0.18 * np.sin(2 * np.pi * t / p1 + rng.uniform(0, 6.3)) + 0.12 * np.sin(2 * np.pi * t / p2 + rng.uniform(0, 6.3))
+    for _ in range(int(t[-1] // 70)):  # a lull every minute or so: 3-5 s down to a third
+        c, w = rng.uniform(5, max(6, t[-1] - 5)), rng.uniform(1.5, 2.5)
+        sw *= 1 - 0.65 * np.exp(-((t - c) / w) ** 2)
+    return (env * sw).astype(np.float32)
+
+
 def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59, rotation=None):
     rot = seed if rotation is None else int(rotation)
     rng = np.random.default_rng(seed)
@@ -573,6 +594,7 @@ def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59, rotation=Non
             x = SFX[s["kind"]](rng, s["dur"]) if "dur" in s else SFX[s["kind"]](rng)
         if s.get("bed") or s["kind"] in AMBIENCE:  # beds are levelled by loudness (RMS), not by their peaks
             x = x / (np.sqrt(np.mean(x ** 2)) + 1e-9) * float(s.get("gain", 0.09)) / 3
+            x = x * bed_shape(len(x), s["t"], s.get("levels"), rng)
         else:
             x = x / (np.abs(x).max() + 1e-9) * float(s.get("gain", 0.25))
         p = int(s["t"] * SR)
