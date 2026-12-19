@@ -517,10 +517,15 @@ def _fit(x: np.ndarray, n: int, rng, xf: int = int(1.2 * SR)) -> np.ndarray:
 
 
 def music_cue(mood: str, n: int, seed: int, rng, used: dict) -> np.ndarray | None:
+    """Each cue of a mood takes the NEXT track of that mood (owner, Dec 2026: one 50 s track under every
+    mystery scene of an episode was repetitive); the episode's rotation picks where the cycle starts, so
+    neighbouring episodes still open differently."""
     files = _variants("music", mood)
     if not files:
         return None
-    f = used.setdefault(mood, _pick(files, seed, mood))
+    k = used.get(mood, -1) + 1
+    used[mood] = k
+    f = files[(seed + k) % len(files)]
     return _fit(_asset(str(f)), n, rng)
 
 
