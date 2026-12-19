@@ -1,0 +1,46 @@
+name: Paint an episode's pictures (review before release)
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode name (default: next in the queue)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  paint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests pillow gradio_client
+      - name: Pick
+        id: pick
+        run: |
+          EP="${{ inputs.episode }}"
+          if [ -z "$EP" ]; then EP=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_episode() or '')" | tail -1); fi
+          echo "episode=$EP" >> "$GITHUB_OUTPUT"
+          echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$EP.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
+      # same cache key family as the daily run, so its restore picks these pictures up
+      - uses: actions/cache@v4
+        with:
+          path: ${{ steps.pick.outputs.img_dir }}
+          key: lf-img-${{ steps.pick.outputs.episode }}-${{ github.run_id }}
+          restore-keys: lf-img-${{ steps.pick.outputs.episode }}-
+      - name: Paint
+        run: python tools/longform/images_cf.py "tools/longform/episodes/${{ steps.pick.outputs.episode }}.json" "${{ steps.pick.outputs.img_dir }}" || true
+      - name: Publish the contact sheet and pictures (branch voice-test-results, sheets/)
+        run: |
+          D="${{ steps.pick.outputs.img_dir }}"; E="${{ steps.pick.outputs.episode }}"
+          mkdir -p /tmp/pub/$E && cp "$D"/_sheet.jpg /tmp/pub/$E/ 2>/dev/null; cp "$D"/*.jpg /tmp/pub/$E/ 2>/dev/null || true
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for k in 1 2 3; do git fetch -q origin voice-test-results && break; sleep 5; done; git checkout -q -f -B voice-test-results FETCH_HEAD
+          mkdir -p sheets && rm -rf "sheets/$E" && cp -r "/tmp/pub/$E" "sheets/$E" && git add sheets
+          git commit -qm "pictures: $E" && for k in 1 2 3; do git push -q origin voice-test-results && break; sleep 5; done || true
