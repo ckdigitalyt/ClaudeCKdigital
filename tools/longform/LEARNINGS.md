@@ -135,3 +135,8 @@ Root causes and fixes (all future pictures):
 - For us: keep story-first episodes (a person and stakes); food and household topics travel well (paan);
   a zamindar-house story about the end of zamindari (West Bengal Estates Acquisition Act, 1953) is a strong
   candidate; follow a hit with 1-2 sequels, not a series.
+- Packaging check (19 Dec) against পুরনো পাতা (story-format sekal, median 28k: "[emotional twist] 😢 সেকালের X-এর
+  একদিন"), the food-history hits (500-730k: "হাজার বছর আগে বাঙালি কী খেত?", "১০০ বছর আগে বিয়েতে কী খেত বাঙালি?")
+  and paan-history videos (max 3.4k: titles and thumbnails that only say "পান" / "পানের ইতিহাস"). Rules: name the
+  food in the first words, ask a question about "বাঙালি"; thumbnail = one big emotional face or an abundant
+  close-up of the food, 2-3 huge words in yellow and white. A topic label alone does not sell.
