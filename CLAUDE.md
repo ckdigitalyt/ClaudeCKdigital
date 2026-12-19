@@ -1,0 +1,21 @@
+# Working rules for Claude in this repository
+
+## Model use (owner's rule, 19 Dec 2026: keep Pro usage low without lowering quality)
+- **Sonnet 5.5** (`claude-sonnet-5-5`) by default: routine coding and fixes, tests, docs, small changes, daily checks,
+  picture reviews, reports, comment replies, ops.json updates.
+- **Opus 5.5** (`claude-opus-5-5`) only where deeper reasoning changes the result: architecture, hard debugging
+  (after a Sonnet attempt fails or the cause is unclear), security reviews, performance work, major refactors,
+  difficult decisions, and planning a change across several files.
+- Big changes: plan with Opus, implement and test with Sonnet (a subagent with `model: "sonnet"` when the work is
+  large enough to be worth a cold start), go back to Opus on repeated failure or an architectural problem.
+- A session cannot switch its own model. Say which model fits before substantial work; if it is not the one
+  running, tell the owner to pick it with `/model`. Never claim a switch that did not happen.
+- Never trade correctness, security, reliability or testing for tokens: run `python -m pytest -q` and check the
+  output of every change. Do not reopen an approved plan without new evidence; read only the files a task needs.
+
+## Channel rules
+The channel's playbook, standing decisions and history are in `tools/longform/PLAYBOOK.md` and
+`tools/longform/LEARNINGS.md`; read the parts a task touches before changing the pipeline.
+- Never force-push or re-create the branch `voice-test-results`: it holds the Cloudflare spend counter
+  (`cf_usage.json`). Workflows write only their own folder on it.
+- Cloudflare spend is capped at $7/month in code (`tools/longform/images_cf.py`); more needs the owner's approval.
