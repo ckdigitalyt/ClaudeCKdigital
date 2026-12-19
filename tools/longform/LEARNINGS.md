@@ -60,3 +60,23 @@
   THUMB_STYLE is now animated close-up, not oil painting. কানাভুলো (built 19 Dec) is the last calendar-art episode.
 - shankhachunni had been pre-painted in the old style; its img_dir moved to shankhachunni_c so the old cache is not
   restored (cache deletion is not possible from here).
+
+## 2026-12-19 · Owner review of কানাভুলো: pictures and sound
+Found: heads cut at the top; Bulu (10) painted as a grown man in one shot and ages drifting elsewhere; three
+identical old men; a widow in red bangles and a wristwatch on a 1965 village man (period/place); crickets too faint.
+Root causes and fixes (all future pictures):
+- The prompt named each referenced person only by name ("Image 1 shows Bulu."), so the age lived only in the
+  reference picture. Now the full identity (age, face, hair) goes in, plus "must look exactly the age given".
+- Episodes carry "setting" (place, district, state, year) in every prompt, and a CULTURE line (widow: white
+  borderless sari, no bangles/sindoor; married: sindoor, shankha-pola; dhoti/fatua/chador; nothing newer than
+  the year). The writer must give the setting and the age as a number; the validator checks both.
+- Headroom line in every prompt with people; the video crop keeps more of the top (cover fy 0.45 -> 0.3).
+- Unnamed groups: the writer must describe each person differently, left to right.
+- Prefer 1-2 named people per new picture: with 3 references FLUX klein mixes faces and ages.
+- Sound: bed default 0.09 -> 0.2 (about as loud as the music) and music at 0.8 under a bed; a tense night or
+  storm stretch needs a spot sound (owl, jackal, dog, steps, thunder) at least once a minute (validator).
+- Review before release: images_cf writes _sheet.jpg; the daily run pushes it to voice-test-results/sheets/,
+  and editing a shot's prompt repaints it on the next run (the prompt is kept beside each picture).
+- Today's কানাভুলো was patched without new pictures (all free image quotas spent): s10 -> the veranda
+  picture of Dida, Minu and child Bulu; s62 -> the lantern-carrier by the bil; a louder cricket bed plus owl,
+  dog and jackal mixed onto the finished audio; re-uploaded in place of the first upload.

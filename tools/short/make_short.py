@@ -53,7 +53,7 @@ def load_shot(sh) -> Image.Image:
         g = ImageOps.grayscale(img)
         img = ImageOps.colorize(g, black=(38, 24, 12), white=(250, 226, 180), mid=(150, 108, 64))
         img = ImageEnhance.Contrast(img).enhance(1.08)
-    base = cover(img, int(W * 1.22), int(H * 1.22), sh.get("crop_fx", 0.5))
+    base = cover(img, int(W * 1.22), int(H * 1.22), sh.get("crop_fx", 0.5), sh.get("crop_fy", 0.3))
     if grade == "bw_photo":  # faded B&W print with a white border, tilted, on another image
         bg = cover(Image.open(ROOT / sh["bg"]).convert("RGB"), int(W * 1.22), int(H * 1.22))
         bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(6))).enhance(0.55)
@@ -83,11 +83,12 @@ def load_shot(sh) -> Image.Image:
     return base
 
 
-def cover(img, w, h, fx=0.5):
+def cover(img, w, h, fx=0.5, fy=0.3):
+    """fy: where the vertical slice sits (0 = top). 0.3 keeps more of the top, where heads are (0.45 cut them)."""
     s = max(w / img.width, h / img.height)
     img = img.resize((math.ceil(img.width * s), math.ceil(img.height * s)), Image.LANCZOS)
     x = min(max(int(fx * img.width - w / 2), 0), img.width - w)  # fx: centre of the slice kept (portrait from wide)
-    y = int((img.height - h) * 0.45)
+    y = int((img.height - h) * fy)
     return img.crop((x, y, x + w, y + h))
 
 

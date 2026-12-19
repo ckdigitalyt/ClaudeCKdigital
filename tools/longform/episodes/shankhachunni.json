@@ -3,6 +3,7 @@
  "title_sub": "নদিয়ার গ্রাম · ১৯৫৬",
  "series": "bhoot",
  "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a village in Nadia district, West Bengal, India, early summer 1956",
  "characters": {
   "PUTUL": "Putul, a thin ten-year-old Bengali village girl with a sharp curious face, big dark watchful eyes and two short black plaits tied with white ribbons, wearing a faded pink cotton frock with puff sleeves and two green glass bangles, barefoot",
   "BOU": "Notun Bou, the new bride, a delicate sixteen-year-old Bengali girl with a pale oval face, large kohl-lined eyes and long black hair, red sindoor in her hair parting and a red bindi, wearing a white cotton sari with a broad red border with the end over her head, white conch-shell bangles and red coral bangles on both wrists",
@@ -1228,6 +1229,13 @@
    "amb": [
     "crickets",
     "frogs"
+   ],
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 2.0,
+     "gain": 0.12
+    }
    ]
   },
   {
@@ -1345,6 +1353,13 @@
    "amb": [
     "crickets",
     "frogs"
+   ],
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 3.0,
+     "gain": 0.1
+    }
    ]
   },
   {

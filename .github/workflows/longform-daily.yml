@@ -113,6 +113,20 @@ jobs:
           path: ${{ steps.pick.outputs.next_img_dir }}
           key: lf-img-${{ steps.pick.outputs.next }}-${{ github.run_id }}
 
+      - name: Publish the picture contact sheets for review (branch voice-test-results, sheets/)
+        if: always() && steps.pick.outputs.episode != ''
+        run: |
+          mkdir -p /tmp/sheets
+          for d in "${{ steps.pick.outputs.img_dir }}" "${{ steps.pick.outputs.next_img_dir }}"; do
+            [ -n "$d" ] && [ -f "$d/_sheet.jpg" ] && cp "$d/_sheet.jpg" "/tmp/sheets/$(basename "$d").jpg"; done
+          ls /tmp/sheets/*.jpg >/dev/null 2>&1 || exit 0
+          cd "$(mktemp -d)" && git init -q && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for k in 1 2 3; do git fetch -q origin voice-test-results && break; sleep 5; done
+          git checkout -q -f -B voice-test-results FETCH_HEAD
+          mkdir -p sheets && cp /tmp/sheets/*.jpg sheets/ && git add sheets
+          git commit -qm "contact sheets $(date -u +%F)" && for k in 1 2 3; do git push -q origin voice-test-results && break; sleep 5; done || true
+
       - name: Keep the video (7 days)
         if: always() && steps.pick.outputs.episode != ''
         uses: actions/upload-artifact@v4

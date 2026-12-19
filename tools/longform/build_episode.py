@@ -132,13 +132,14 @@ def plan(ep, phrases, scenes, total, out: Path):
             m = st["t0"] + span * float(s.get("mood2_at", 0.5))
             cues += [{"t0": st["t0"], "t1": m, "mood": s["mood"]}, {"t0": m, "t1": st["t1"], "mood": s["mood2"]}]
         else:
-            cues.append({"t0": st["t0"], "t1": st["t1"], "mood": s.get("mood", "dawn"), "gain": s.get("mood_gain", 1.0)})
+            cues.append({"t0": st["t0"], "t1": st["t1"], "mood": s.get("mood", "dawn"),
+                         "gain": s.get("mood_gain", 0.8 if s.get("amb") else 1.0)})  # music steps back for the night
         for f in s.get("sfx", []):
             sfx.append({**{k: v for k, v in f.items() if k != "at"}, "t": round(st["t0"] + f.get("at", 0), 2)})
         amb = s.get("amb") or []
         for k in ([amb] if isinstance(amb, str) else amb):  # a sound bed under the whole scene (crickets, rain, ...)
             sfx.append({"kind": k, "t": round(st["t0"], 2), "dur": round(span + 1.2, 2),
-                        "gain": float(s.get("amb_gain", 0.09)), "bed": True})
+                        "gain": float(s.get("amb_gain", 0.2)), "bed": True})  # about as loud as the music
         for x in s.get("texts", []):  # on-screen words that land with the narration
             t0 = st["t0"] + float(x.get("at", 0.3))
             for ph in phrases:  # exact timing: the moment the narrator reaches the words in "say"
