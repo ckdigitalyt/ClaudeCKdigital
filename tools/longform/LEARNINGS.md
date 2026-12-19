@@ -49,3 +49,14 @@
   মিনু = Snigdha - Warm, Soft (library, TEEN_GIRL) and বুলু = Indrani K unshifted (BOY). Use these roles for every
   similar character in future episodes. (cast.json "fx" pitch shift exists but is unused.)
 - Lines can carry "tone" (scared, crying, whispers, ...): sent as ElevenLabs audio tags, acted not read aloud.
+
+## 2026-12-19 · Image style switched to C (owner's choice)
+- Style test (4 styles x 2 scenes + thumbnail mocks, compared with the 5 reference channels): C, a stylised 2D
+  animated film still, read best at phone size (bright moonlight, clearly visible ghost) and looks like none of the
+  reference channels (Moner Bhoot flat cartoon, সেকালনামা Kalighat pat, হারানো পথ ink comic, ROOTS retro poster,
+  কথার শিকড় painterly). A (calendar-art gouache) was too dim; D (folk) came out as B plus a border.
+- The owner approved C. All unbuilt episodes and the writer's example now carry the C style string, with
+  "realistic body proportions, every character looks their stated age" added (raw C made a 15-year-old look 11).
+  THUMB_STYLE is now animated close-up, not oil painting. কানাভুলো (built 19 Dec) is the last calendar-art episode.
+- shankhachunni had been pre-painted in the old style; its img_dir moved to shankhachunni_c so the old cache is not
+  restored (cache deletion is not possible from here).
