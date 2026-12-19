@@ -1,12 +1,10 @@
 # Re-voices a saved narration with Maya 2 on the runner's CPU (bvg/maya_cpu.py); engine maya_kaggle via
-# workflow_dispatch input. Results and logs go to the branch voice-test-results.
+# workflow_dispatch input. Results and logs go to the folder maya/ of the branch voice-test-results.
 # The result (narration.mp3, timing.json) and the logs are pushed to the branch "voice-test-results",
 # also when a step fails, so the outcome can be read without access to the Actions UI.
 name: Maya voice test
 on:
-  push:
-    paths: ["tools/voice_test/**", "bvg/maya_cpu.py", "bvg/maya_kaggle.py", "bvg/maya_kaggle_kernel.py", ".github/workflows/maya-voice-test.yml"]
-  workflow_dispatch:
+  workflow_dispatch:  # by hand only (Maya is not the production voice); a push once wiped voice-test-results
     inputs:
       engine:
         description: maya_cpu or maya_kaggle
@@ -62,8 +60,11 @@ jobs:
         if: always()
         run: |
           echo "job status: ${{ job.status }}, commit ${GITHUB_SHA}" > /tmp/pub/logs/status.txt
-          cd /tmp/pub && git init -q -b voice-test-results
+          D=$(mktemp -d) && cd "$D" && git init -q && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add . && git commit -q -m "Maya voice test for ${GITHUB_SHA::7}: ${{ job.status }}"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" voice-test-results
+          for k in 1 2 3 4; do  # into its own folder only: the branch also holds the Cloudflare spend counter
+            git fetch -q origin voice-test-results && git checkout -q -f -B voice-test-results FETCH_HEAD
+            rm -rf maya && cp -r /tmp/pub maya && git add -A maya
+            git commit -q -m "Maya voice test for ${GITHUB_SHA::7}: ${{ job.status }}" || exit 0
+            git push -q origin voice-test-results && break; sleep 5; done

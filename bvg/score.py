@@ -529,6 +529,27 @@ def music_cue(mood: str, n: int, seed: int, rng, used: dict) -> np.ndarray | Non
     return _fit(_asset(str(f)), n, rng)
 
 
+SIGNATURE = ASSETS / "music" / "signature.mp3"
+
+
+def signature_len() -> float | None:
+    """Seconds of the channel's closing theme, or None when there is none."""
+    if not SIGNATURE.exists():
+        return None
+    return len(_asset(str(SIGNATURE))) / SR
+
+
+def signature(voice_rms: float, below_db: float = 5.0) -> np.ndarray | None:
+    """The channel's closing theme (owner, Dec 2026: a signature at the end of every video). Played whole from
+    its first note, after the last line, a few dB under the narration's loudness so it is heard as music,
+    not as a bed; peaks kept under 0.95."""
+    if not SIGNATURE.exists():
+        return None
+    x = _asset(str(SIGNATURE))
+    x = x * (voice_rms * 10 ** (-below_db / 20) / (np.sqrt(np.mean(x ** 2)) + 1e-9))
+    return x / max(1.0, np.abs(x).max() / 0.95)
+
+
 def sound(kind: str, n: int | None, seed: int, rng) -> np.ndarray | None:
     files = _variants("sfx", kind)
     if not files:
