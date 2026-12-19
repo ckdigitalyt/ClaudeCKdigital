@@ -111,3 +111,13 @@ Root causes and fixes (all future pictures):
 - Each cue of a mood now takes the next track of that mood (`music_cue` counts cues per mood), so one episode no longer repeats the same loop scene after scene.
 - Added longer tracks for the moods used most: mystery_4, mystery_5, hush_4 (~110 s) and reveal_3 (~83 s). Lead and tail silence trimmed so loops have no gaps. Mystery now has 5 tracks, hush 4, reveal 3.
 - Cost about 6.75k ElevenLabs credits (estimate); credits are shared with the voices, so make new tracks only for the main moods.
+
+## 2026-12-19 · Signature ending
+- Every long video now ends with the same closing theme (`assets/eleven/music/signature.mp3`, 14 s, esraj + tanpura + santoor):
+  it starts ~0.5 s after the last line, plays whole from its first note, is not ducked, sits ~3 dB under the voice and
+  rings out under the end card. The tail grows to fit it (~15 s), also time for YouTube end-screen elements (5-20 s).
+- The story music gives way to it 1.5 s after the last line. Shorts keep their 3 s end (they loop; no sting).
+- To change the signature, replace the one file; never rotate it (recognition comes from repetition).
+- Incident: the old Maya test workflow ran on a push to tools/voice_test/ and force-pushed voice-test-results,
+  wiping the Cloudflare spend counter. Both force-pushing workflows now write only their own folder; Maya is
+  dispatch-only; the counter keeps per-day floors (SEED). Never force-push that branch.
