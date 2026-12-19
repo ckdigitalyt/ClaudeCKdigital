@@ -165,7 +165,9 @@ FREE_PER_DAY = 10000
 CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
 CF_DAY_OVERAGE = 12000      # neurons ~ $0.13 a day at most
 BILLING_DAY = 19
-SEED = {"2026-12-19": 15300}  # spent before the counter existed (10k free + ~5.3k extra, estimated)
+# Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
+# (the counter file is now never wiped; a day's count is the larger of this and the file).
+SEED = {"2026-12-19": 21913}
 _USAGE_URL = "https://api.github.com/repos/{repo}/contents/cf_usage.json?ref=voice-test-results"
 
 
@@ -210,7 +212,9 @@ def _usage(add: int = 0):
             data = json.loads(base64.b64decode(r.json()["content"]).decode() or "{}")
         elif r.status_code != 404:
             return None
-        days = {**SEED, **data.get("days", {})}
+        days = dict(data.get("days", {}))
+        for d, v in SEED.items():
+            days[d] = max(int(days.get(d, 0)), v)
         if not add:
             return days
         days[today.isoformat()] = int(days.get(today.isoformat(), 0)) + add

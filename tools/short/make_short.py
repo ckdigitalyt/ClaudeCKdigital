@@ -411,14 +411,31 @@ def sound(spec, total, voice: Path, out: Path):
     with wave.open(str(tmp), "wb") as w:
         w.setnchannels(2), w.setsampwidth(2), w.setframerate(SR)
         w.writeframes((np.clip(bed, -1, 1) * 32767).astype(np.int16).tobytes())
+    voice, pan = str(ROOT / spec["audio"]), "c0=c0|c1=c0"
+    if spec.get("sting"):  # the channel's closing theme, added to the voice track so it is not ducked and the bed is
+        from bvg.score import signature, _asset
+        v = _asset(voice)
+        fr = np.sqrt(np.mean(v[: len(v) // 2400 * 2400, 0].reshape(-1, 2400) ** 2, 1))  # 50 ms frames
+        sig = signature(float(np.sqrt(np.mean(fr[fr > 0.01] ** 2))))
+        if sig is not None:
+            v = np.repeat(v[:, :1], 2, 1)
+            p = int(spec["sting"]["t0"] * SR)
+            v = np.concatenate([v, np.zeros((max(0, p + len(sig) - len(v)), 2), np.float32)])
+            v[p:p + len(sig)] += sig
+            voice, pan = str(out.with_suffix(".voice.wav")), "c0=c0|c1=c1"
+            with wave.open(voice, "wb") as w:
+                w.setnchannels(2), w.setsampwidth(2), w.setframerate(SR)
+                w.writeframes((np.clip(v, -1, 1) * 32767).astype(np.int16).tobytes())
     # voice up front; bed ducked under it (sidechain), loudness normalised for Shorts (-14 LUFS)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(ROOT / spec["audio"]), "-i", str(tmp), "-filter_complex",
-                    "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,apad,asplit=2[v][sc];"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", voice, "-i", str(tmp), "-filter_complex",
+                    f"[0:a]aresample=48000,pan=stereo|{pan},apad,asplit=2[v][sc];"
                     f"[1:a][sc]sidechaincompress=threshold=0.03:ratio={spec.get('duck_ratio', 6)}:attack=20:release={spec.get('duck_release', 400)}[b];"
                     "[v][b]amix=inputs=2:duration=longest:weights='1 0.5':normalize=0,"
                     f"atrim=0:{total:.3f},loudnorm=I=-14:TP=-1.5:LRA=9[a]",
                     "-map", "[a]", "-ar", str(SR), str(out)], check=True)
     tmp.unlink()
+    if voice.endswith(".voice.wav"):
+        Path(voice).unlink()
 
 
 # ----------------------------------------------------------------------------- main

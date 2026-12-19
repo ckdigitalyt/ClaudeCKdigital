@@ -202,13 +202,17 @@ def plan(ep, phrases, scenes, total, out: Path):
         else:
             merged.append(dict(c))
     tail = float(ep.get("tail", 6.0))
-    merged[-1]["t1"] = total + tail
+    from bvg.score import signature_len
+    sig = signature_len()  # the channel's closing theme plays whole after the last line, under the end card
+    if sig:
+        tail = max(tail, 0.5 + sig + 0.8)
+    merged[-1]["t1"] = total + (1.5 if sig else tail)  # the story music gives way to the signature
     end = ep.get("endcard", ("পরের ভিডিওতে আবার নতুন ভূতের গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন" if ep.get("series") == "bhoot"
                              else "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন"))
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
     spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
-            "rotation": rotation(ep),
+            "rotation": rotation(ep), **({"sting": {"t0": round(total + 0.5, 2)}} if sig else {}),
             "audio": str((out / "narration.mp3").resolve()),
             "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
             "caption_style": "subtitle" if ep.get("burn_subs") else "none", "tail": tail, "grain": 0.0, "img_dir": ep["img_dir"],
