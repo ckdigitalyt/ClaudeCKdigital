@@ -121,3 +121,17 @@ Root causes and fixes (all future pictures):
 - Incident: the old Maya test workflow ran on a push to tools/voice_test/ and force-pushed voice-test-results,
   wiping the Cloudflare spend counter. Both force-pushing workflows now write only their own folder; Maya is
   dispatch-only; the counter keeps per-day floors (SEED). Never force-push that branch.
+
+## 2026-12-19 — সেকালনামা zamindar series, re-checked (52 videos, 3.61M views, 18.1k subs)
+- Hit, then decay: জমিদারের একদিন 1.25M (23 Nov). Zamindar/babu follow-ups: median 87k in the hit's week, about
+  6k in each week after (12-17 days old, so not just age). Their duration jump to 24-27 min (15 Dec) did not lift it.
+- Winners have a person, a conflict or a contrast: fall from grace (জমিদারি চলে গেল, রাজার ছেলে কেরানি 174k),
+  scandal and excess with a number (এক বরের ৮০ বউ 136k, লাখ টাকার বিয়ে 181k, কাচারি 229k, রক্ষিতা 110k),
+  food and the household (জামাইকে একান্ন পদ 185k, অতিথিশালায় দুশো পাত 68k, হেঁশেল 66k), and the panoramic
+  "one whole day" (1.25M). Losers describe a custom or object with nobody at stake (রথ 3.9k, দোল 1.7k,
+  নবান্ন 2.6k, হাতিশাল 2.3k, পোষা বাঘ 1.5k, পাঠশালা 2.0k).
+- Titles that won pair luxury with its cost or a fall ("...আর ঘরজামাইয়ের কপালে জুটত খোঁটা",
+  "...আর রাজার ছেলে হলেন অফিসের কেরানি").
+- For us: keep story-first episodes (a person and stakes); food and household topics travel well (paan);
+  a zamindar-house story about the end of zamindari (West Bengal Estates Acquisition Act, 1953) is a strong
+  candidate; follow a hit with 1-2 sequels, not a series.
