@@ -23,12 +23,24 @@
  "scenes": [
   {
    "id": 0,
-   "narration_bn": "ঠাকুমা চলে যাওয়ার পর পুরো একটা বছর দাদু পান ছোঁননি। আজ রবিবার দুপুরে দশ বছরের টুবলু কাঁপা হাতে দাদুর দিকে একটা খিলি বাড়িয়ে দিলো। দাদু খিলিটা মুখে দিলেন, আর হঠাৎ থমকে গেলেন। কারণ ওই পানের ভেতরে ছিল এমন একটা জিনিস, যার কথা ঠাকুমা ছাড়া কেউ জানতো না।",
+   "narration_bn": "দশ বছরের টুবলুর সাজা একটা পান মুখে দিয়েই দাদু থমকে গেলেন। চোখ দুটো জলে ভরে উঠলো। কারণ ওই পানের ভেতরে ছিল এমন একটা জিনিস, যার কথা ঠাকুমা ছাড়া পৃথিবীর কেউ জানতো না। অথচ ঠাকুমা চলে গেছেন পুরো এক বছর আগে।",
    "mood": "mystery",
    "gap": 1.3,
    "shots": [
     {
      "id": "s01",
+     "p": "close-up of Dadu chewing a paan, suddenly frozen, eyes going wide and wet behind his round spectacles; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; soft afternoon window light",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "DADU"
+     ]
+    },
+    {
+     "id": "s02",
      "p": "a winter afternoon in 1982 in an old north Kolkata house: after lunch on the floor of a dim old room, Tublu kneels and holds out one neatly folded triangular paan pinned with a clove towards Dadu, his hand trembling, Dadu looking at it without moving; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; a round engraved brass paan box with a domed lid and small compartments for lime, catechu, areca nut, cardamom and cloves open on the floor between them; soft window light",
      "move": "push",
      "focus": [
@@ -39,28 +51,16 @@
       "TUBLU",
       "DADU"
      ]
-    },
-    {
-     "id": "s02",
-     "p": "close-up of Dadu chewing a paan, suddenly frozen, eyes going wide and wet behind his round spectacles; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; soft afternoon window light",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.4
-     ],
-     "chars": [
-      "DADU"
-     ]
     }
    ],
    "chapter": "শুরু",
    "texts": [
     {
      "text": "কী ছিল ভেতরে?",
-     "say": "ঠাকুমা ছাড়া কেউ জানতো না",
+     "say": "ঠাকুমা ছাড়া পৃথিবীর কেউ জানতো না",
      "pos": "top_left",
      "dur": 2.8,
-     "at": 20.0
+     "at": 12.4
     }
    ]
   },
@@ -1074,7 +1074,7 @@
    "shots": [
     {
      "id": "s45",
-     "reuse": "s01",
+     "reuse": "s02",
      "focus": [
       0.55,
       0.42
@@ -1099,7 +1099,7 @@
    "shots": [
     {
      "id": "s46",
-     "reuse": "s02",
+     "reuse": "s01",
      "focus": [
       0.5,
       0.4
