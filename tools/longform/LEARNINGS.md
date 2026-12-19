@@ -88,3 +88,9 @@ Root causes and fixes (all future pictures):
 - build_episode adds distant owls, jackals and dog howls by itself in the pauses of night stretches: one every
   30-55 s, panned left/right, never within 20 s of a scripted sound, never the same kind twice in a row.
 - The end card now fits the series (ghost episodes no longer say "ফিরব সেকালে").
+
+## 2026-12-19 · Cloudflare spending rule (owner)
+- Workers Paid ($5/month) is only there to lift the hard daily stop. The owner allows NO usage charges beyond
+  $5: Cloudflare images stay inside the free 10,000 neurons per UTC day (guard in images_cf.py, counter
+  voice-test-results/cf_usage.json, stop at 9,000). Anything that would cost more needs the owner's OK first.
+- Budget per day ≈ 47 shots; spend it on the next episode first, fixes second. কানাভুলো was not remade.
