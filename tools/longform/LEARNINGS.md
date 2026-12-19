@@ -140,3 +140,12 @@ Root causes and fixes (all future pictures):
   and paan-history videos (max 3.4k: titles and thumbnails that only say "পান" / "পানের ইতিহাস"). Rules: name the
   food in the first words, ask a question about "বাঙালি"; thumbnail = one big emotional face or an abundant
   close-up of the food, 2-3 huge words in yellow and white. A topic label alone does not sell.
+
+## 2026-12-19 — What West Bengal history pulls now (views a day, ~1,500 videos since Dec 2025)
+- Fastest: everyday-life nostalgia. সেকালের বিয়ের ভোজ, হারিয়ে যাওয়া খাবার 1.07M in 7 days (152k a day);
+  সেকালের মধ্যবিত্ত সংসার (মাসপয়লার ইলিশ, রেশনের লাইন, বাবার মাইনের দিন) 82k on day 1; ১৯২০-র শীতে লেপ
+  ছাড়া ঘুম 702k (41k a day); চড়ুইভাতি 350k. Earlier lost-wedding-food videos 1.42M, 730k, 525k.
+- Next: Kolkata origin stories (টালা ট্যাঙ্ক 486k, Howrah station 920k, Salt Lake 342k), pirates (মগের মুল্লুক
+  1.98M), Plassey aftermath (মীর জাফরের শেষ পরিণতি 682k), Raghu Dakat (animated story 6.7M in 2025).
+- All-time WB history millions: Howrah Bridge (4-7M x6), Kolkata 200/300 years ago (9.9M, 5.8M), Plassey/Murshidabad
+  (1.8-5.6M). Bhawal Sannyasi tops out at 468k (mostly Bangladeshi viewers).
