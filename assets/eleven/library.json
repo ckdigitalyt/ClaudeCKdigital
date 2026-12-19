@@ -18,9 +18,7 @@
   "mystery_4": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Lonely night road between paddy fields in old Bengal: slow solo esraj over a very low tanpura drone, long silences between phrases, faint temple bell far away, unresolved and uneasy, evolving slowly over two minutes.",
   "mystery_5": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Dark pond at night under a full moon: soft low dotara plucks, breathy bansuri in the low register, gentle frame-drum heartbeat at times, suspense without melody hooks, changing colour slowly.",
   "hush_4": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. A grandmother telling a story by a hurricane lantern on a winter night: soft harmonium chords and a slow sarod melody, intimate, warm but a little sad, very sparse, gentle variation over two minutes.",
-  "reveal_3": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Something is not right: low drone that slowly thickens, tremolo strings rising very slowly, a single deep dhak stroke now and then, tension builds and then fades back down, no jump scare.",
-  "sigtest_1": "Instrumental only, no vocals, no lyrics. A short closing signature theme, an audio logo, for a Bengali storytelling channel. It must start cleanly, state one short memorable melody of five or six notes, repeat it once with a small rise, then resolve on the home note and end with a clear final note and a natural ring-out, a complete ending, not a loop and not a fade. Bansuri flute carries the melody over a soft tanpura drone and plucked dotara, one gentle tabla flourish before the final note. Warm, nostalgic, a hint of mystery, like an old Bengal evening.",
-  "sigtest_2": "Instrumental only, no vocals, no lyrics. A short closing signature theme, an audio logo, for a Bengali storytelling channel. It must start cleanly, state one short memorable melody of five or six notes, repeat it once with a small rise, then resolve on the home note and end with a clear final note and a natural ring-out, a complete ending, not a loop and not a fade. Esraj carries the melody over a soft tanpura drone and santoor shimmer, a low bansuri answers it, a soft frame-drum hit on the final note. Wistful, slightly eerie, like a story told by lamplight."
+  "reveal_3": "Instrumental background score for a Bengali village story narration, no vocals, no lyrics, soft and sparse so a narrator can speak over it, mixed low, steady level, no sudden hits. Something is not right: low drone that slowly thickens, tremolo strings rising very slowly, a single deep dhak stroke now and then, tension builds and then fades back down, no jump scare."
  },
  "music_seconds": 50,
  "sfx": {
@@ -114,8 +112,7 @@
   "mystery_4": 120,
   "mystery_5": 120,
   "hush_4": 120,
-  "reveal_3": 90,
-  "sigtest_1": 16,
-  "sigtest_2": 16
- }
+  "reveal_3": 90
+ },
+ "music_signature_note": "assets/eleven/music/signature.mp3 is the channel's closing theme (from the esraj candidate, 19 Dec 2026); keep it the same in every video."
 }
