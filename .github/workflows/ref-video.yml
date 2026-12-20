@@ -1,0 +1,62 @@
+name: Study a reference video (analysis only, nothing is committed)
+on:
+  workflow_dispatch:
+    inputs:
+      url: {description: "YouTube URL", required: true}
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: denoland/setup-deno@v2
+        with: {deno-version: v2.x}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q -U yt-dlp pillow -r requirements.txt
+      - name: Metadata from the YouTube Data API
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          mkdir -p /tmp/ref
+          python - "${{ inputs.url }}" <<'EOF' || true
+          import json, re, sys
+          sys.path.insert(0, ".")
+          from bvg.upload import _service
+          vid = re.search(r"(?:v=|youtu\.be/)([\w-]{11})", sys.argv[1]).group(1)
+          yt = _service()
+          v = yt.videos().list(part="snippet,contentDetails,statistics", id=vid).execute()["items"][0]
+          ch = yt.channels().list(part="snippet,statistics", id=v["snippet"]["channelId"]).execute()["items"][0]
+          ups = ch and yt.channels().list(part="contentDetails", id=v["snippet"]["channelId"]).execute()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+          items = yt.playlistItems().list(part="contentDetails", playlistId=ups, maxResults=50).execute()["items"]
+          ids = [i["contentDetails"]["videoId"] for i in items]
+          recent = yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(ids)).execute()["items"]
+          json.dump({"video": v, "channel": ch, "recent": [{"id": r["id"], "title": r["snippet"]["title"],
+                     "published": r["snippet"]["publishedAt"], "duration": r["contentDetails"]["duration"],
+                     "views": r["statistics"].get("viewCount")} for r in recent]},
+                    open("/tmp/ref/meta.json", "w"), ensure_ascii=False, indent=1)
+          EOF
+      - name: Captions, video (360p) and frames
+        run: |
+          cd /tmp/ref
+          yt-dlp --write-info-json --write-auto-subs --write-subs --sub-langs "bn.*,en.*" --sub-format vtt \
+            -f "bv*[height<=360]+ba/b[height<=360]/b" -o ref.%(ext)s "${{ inputs.url }}" || true
+          V=$(ls ref.mp4 ref.webm ref.mkv 2>/dev/null | head -1)
+          if [ -n "$V" ]; then
+            mkdir -p frames && ffmpeg -loglevel error -i "$V" -vf "fps=1/5,scale=320:-1" frames/f%04d.jpg
+            ffmpeg -loglevel error -i "$V" -vf "select='gt(scene,0.3)',showinfo" -f null - 2>&1 | grep -o "pts_time:[0-9.]*" > cuts.txt || true
+            ffmpeg -loglevel error -i "$V" -vn -ac 1 -ar 16000 audio.wav
+            rm -f "$V"
+          fi
+          ls -la
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ref
+          retention-days: 1
+          path: /tmp/ref
