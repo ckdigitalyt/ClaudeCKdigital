@@ -150,7 +150,7 @@
    "shots": [
     {
      "id": "s03",
-     "p": "close-up of a round engraved brass paan box with a domed lid and small compartments for lime, catechu, areca nut, cardamom and cloves, beside it an iron betel-nut cutter and a stack of fresh heart-shaped betel leaves on a wet red cloth, on a red cement floor, warm light, no text, no letters, no numbers, one single scene, no inset pictures, no signs or writing",
+     "p": "close-up of an antique Bengali paan bata from the early twentieth century: a heavy round hand-engraved brass box with a dull aged golden patina, floral engraving and a hinged domed lid standing open; inside, a ring of small round brass cups: one of thick white lime paste, one of dark reddish-brown catechu paste, one of thinly sliced brown areca nut, one of green cardamom pods and one of dark brown cloves; beside it an old black iron jaanti nut cutter and a stack of fresh bright-green heart-shaped betel leaves wrapped in a damp red cloth, on the red cement floor of an old north Kolkata house, dim indoor light from a wooden window, warm light, no text, no letters, no numbers, one single scene, no inset pictures, no signs or writing",
      "move": "push",
      "focus": [
       0.55,
@@ -179,6 +179,15 @@
       "TUBLU",
       "MAA"
      ]
+    },
+    {
+     "id": "s04b",
+     "p": "top-down close-up of a gleaming bell-metal kansa plate on a red cement floor after a Bengali lunch: a mound of white rice, a small bowl of yellow mung dal with pieces of cauliflower, a heap of aloo posto (potato cubes in a pale cream poppy-seed paste), and a piece of rohu fish in red-orange kalia curry gravy, a green chilli and a slice of lime on the rim, warm light, no text, no letters, no numbers, one single scene, no inset pictures, no signs or writing",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
     }
    ],
    "chapter": "রবিবারের দুপুর",
@@ -192,7 +201,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "a warm sepia memory of about 1980: Thakuma sits on the floor after lunch with an open brass paan box in front of her, holding an iron nut cutter in her right hand and an areca nut in her left, cutting it, smiling, betel leaves on a wet red cloth beside her; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; soft golden light; she has exactly two arms and two hands, no extra hands",
+     "p": "a warm sepia memory of about 1980: Thakuma sits on the floor after lunch with an open antique engraved brass paan box in front of her, its small round cups clearly visible, holding white lime paste, dark brown catechu, sliced areca nut, green cardamom and cloves; she holds an old black iron nut cutter in her right hand and an areca nut in her left, cutting it, smiling, fresh green betel leaves on a wet red cloth beside her; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; soft golden light; she has exactly two arms and two hands, no extra hands",
      "move": "push",
      "focus": [
       0.55,
@@ -1112,7 +1121,7 @@
    "shots": [
     {
      "id": "s43",
-     "p": "a winter afternoon in 1982 in an old north Kolkata house, indoors: Tublu, a ten-year-old boy with short black hair, sits cross-legged alone on the floor in front of an open engraved brass paan box, carefully laying out a fresh green betel leaf, very serious; behind him, softly blurred and out of focus, the legs and laps of grown-ups sitting on a bench watching; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; no snow",
+     "p": "a winter afternoon in 1982 in an old north Kolkata house, indoors: Tublu, a ten-year-old boy with short black hair, sits cross-legged alone on the floor in front of an open engraved brass paan box, carefully laying out a fresh green betel leaf, very serious; behind him, softly blurred and out of focus, the family of 1982 sitting on a wooden bench watching, the men in white dhotis and the women in printed cotton saris, everyone in traditional Bengali home clothes; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; no snow",
      "move": "push",
      "focus": [
       0.55,
