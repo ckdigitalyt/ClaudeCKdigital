@@ -23,6 +23,9 @@ sys.path.insert(0, str(ROOT))
 LF = ROOT / "tools/longform"
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("daily")
+# owner, 20 Dec 2026: nothing goes public until the owner confirms. Uploads stay private with no scheduled time and
+# no Facebook reels; release.yml (tools/longform/release.py) schedules an episode once the owner says so.
+AUTO_PUBLISH = __import__("os").environ.get("LONGFORM_AUTO_PUBLISH") == "1"
 
 
 def next_episode() -> str | None:
@@ -145,7 +148,8 @@ def upload_short(name: str, out: Path, vid: str, meta: dict, cfg) -> str | None:
             f"আরও গল্প শুনতে গল্পজানলা সাবস্ক্রাইব করুন 🔔\n#shorts #গল্পজানলা "
             + ("#ভূতের_গল্প #bhutergolpo" if ep.get("series") == "bhoot" else "#সেকালের_গল্প #banglagolpo"))
     c2 = json.loads(json.dumps(cfg))
-    c2["youtube"]["publish_hour_local"] = int(cfg["youtube"].get("publish_hour_local") or 19) + 2
+    if AUTO_PUBLISH:
+        c2["youtube"]["publish_hour_local"] = int(cfg["youtube"].get("publish_hour_local") or 19) + 2
     try:
         sid = upload(out / "short.mp4", out / "thumbnail.jpg", {"title": title[:100], "description": desc,
                                                                  "tags": tags}, c2)
@@ -194,15 +198,16 @@ def upload_extra_shorts(name: str, out: Path, vid: str, meta: dict, cfg) -> list
             subprocess.run([sys.executable, str(LF / "extra_short.py"), name, ",".join(map(str, x["scenes"])),
                             x["title"], str(o)], check=True)
             c2 = json.loads(json.dumps(cfg))
-            c2["youtube"]["publish_at"] = when.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
+            if AUTO_PUBLISH:
+                c2["youtube"]["publish_at"] = when.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
             desc = (f"পুরো গল্পটা দেখুন 👉 https://youtu.be/{vid}\n\n{meta['title']}\n\n"
                     f"আরও গল্প শুনতে গল্পজানলা সাবস্ক্রাইব করুন 🔔\n#shorts #গল্পজানলা {tag}")
             sid = upload(o / "short.mp4", out / "thumbnail.jpg", {"title": x["title"][:100], "description": desc,
                          "tags": [t for t in meta["tags"] if len(t) < 30][:12]}, c2)
-            log.info("extra short %s public at %s", sid, c2["youtube"]["publish_at"])
+            log.info("extra short %s public at %s", sid, c2["youtube"].get("publish_at", "owner's release"))
             comment(sid, f"পুরো গল্প এখানে 👉 https://youtu.be/{vid}")
             ids.append(sid)
-            rid = fb_reel(o / "short.mp4", x["title"], vid, ep.get("series"), when)
+            rid = AUTO_PUBLISH and fb_reel(o / "short.mp4", x["title"], vid, ep.get("series"), when)
             if rid:
                 FB_EXTRA.append(rid)  # recorded so a re-upload can relink their captions (relink.py)
         except Exception as e:  # noqa: BLE001 - extras are optional
@@ -245,6 +250,8 @@ def main():
     cfg = load_config(None)
     cfg["youtube"].update(ep.get("youtube_settings", {"publish_hour_local": 19, "timezone": "Asia/Kolkata",
                                                       "category_id": "24", "privacy": "public"}))
+    if not AUTO_PUBLISH:
+        cfg["youtube"].update(publish_hour_local=None, publish_at=None, privacy="private")
     meta = json.loads((out / "meta.json").read_text())
     vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
     chan = json.loads((LF / "channel.json").read_text()) if (LF / "channel.json").exists() else {}
@@ -273,7 +280,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             log.warning("could not add the Short link to the description: %s", e)
     fb_main = None
-    if short_id:  # Facebook Reel of the main Short at 19:30 IST, once the full video's link works
+    if short_id and AUTO_PUBLISH:  # Facebook Reel of the main Short at 19:30 IST, once the full video's link works
         from zoneinfo import ZoneInfo
         tz = ZoneInfo("Asia/Kolkata")
         fb_main = fb_reel(out / "short.mp4", ep["short"]["title"], vid, ep.get("series"),
@@ -285,9 +292,10 @@ def main():
                  **({"extra_shorts": extras} if extras else {}),
                  **({"fb_reel": fb_main} if fb_main else {}),
                  **({"fb_extra_reels": FB_EXTRA[:]} if FB_EXTRA else {}),
-                 **({"pending_comments": PENDING[:]} if PENDING else {})}
+                 **({"pending_comments": PENDING[:]} if PENDING else {}),
+                 **({} if AUTO_PUBLISH else {"held": True})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
-    log.info("published https://youtu.be/%s", vid)
+    log.info("uploaded https://youtu.be/%s (%s)", vid, "scheduled" if AUTO_PUBLISH else "private until the owner releases it")
     prepaint(name)
 
 
