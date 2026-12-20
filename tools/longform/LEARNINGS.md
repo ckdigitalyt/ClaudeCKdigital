@@ -176,3 +176,5 @@ needs "no people, no hands" or people get added.
   story-style picture string asked for "dramatic moonlight", which is why moons appeared in day scenes.
 - YouTube blocks yt-dlp from this container and from GitHub runners (bot check); ref-video.yml still gets the Data API
   metadata and the uploads list. Thumbnails load from i.ytimg.com.
+- Paan s43/s51 (20 Dec): with three reference faces the image model swapped ages twice (Tublu drawn as an old man, then
+  as a girl). A group picture keeps ONE named person as a reference; others are described without references or blurred.
