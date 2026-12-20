@@ -2,6 +2,7 @@
 
     python tools/longform/release.py hold NAME                       # private, no scheduled time
     python tools/longform/release.py release NAME [--at 2026-12-21T19:00]   # IST; default the next 19:00
+    python tools/longform/release.py delete NAME ID,ID,...          # delete replaced uploads (owner asked)
 
 Covers the episode's video, its Short and its extra Shorts as recorded in tools/longform/published.json.
 release schedules the video at the time, the Short two hours later and the extras on the next two days
@@ -80,6 +81,28 @@ def main(argv: list[str]) -> None:
             set_status(yt, vid, when if when > soon else None, public_now=when <= soon)
         v["held"] = False
         v["release_at"] = t.isoformat()
+    elif action == "delete":
+        # only private uploads that no episode still uses (owner, 20 Dec 2026: delete the incorrect paan versions)
+        live = {x for e in pub.values() if isinstance(e, dict)
+                for x in [e.get("video"), e.get("short"), *e.get("extra_shorts", [])] if x}
+        gone = []
+        for vid in argv[2].split(","):
+            vid = vid.strip()
+            if not vid or vid in live:
+                print(f"{vid}: kept (in use)", flush=True)
+                continue
+            items = yt.videos().list(part="status,snippet", id=vid).execute().get("items", [])
+            if not items:
+                print(f"{vid}: not found (already deleted?)", flush=True)
+                continue
+            st, title = items[0]["status"]["privacyStatus"], items[0]["snippet"]["title"]
+            if st != "private":
+                print(f"{vid}: kept, it is {st}: {title}", flush=True)
+                continue
+            yt.videos().delete(id=vid).execute()
+            gone.append(vid)
+            print(f"{vid}: deleted ({title})", flush=True)
+        v["deleted"] = sorted(set(v.get("deleted", [])) | set(gone))
     else:
         sys.exit(__doc__)
     f.write_text(json.dumps(pub, ensure_ascii=False, indent=1))
