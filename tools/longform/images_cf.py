@@ -284,6 +284,8 @@ CULTURE = ("Authentic West Bengal (India), not generic India: Bengali faces, clo
            "thatch, tin or old brick, never Western")
 HEADROOM = ("Frame everyone with their whole head and hair inside the picture and clear space above the heads; "
             "nobody cut off at the top edge")
+SINGLE = ("One single continuous scene filling the whole frame: no inset pictures, no panels, no collage, no "
+          "picture-in-picture, no framed photos of other scenes, no comic strip")
 PEOPLE = ("man", "men", "woman", "women", "boy", "girl", "people", "villager", "crowd", "person", "child",
           "children", "figure", "face", "widow", "priest", "family", "couple", "porter", "boatman")
 
@@ -297,10 +299,12 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     style, chars, props = spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
     pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
-    setting = spec.get("setting")
+    # an episode that jumps between eras lists them all in "setting"; sent with every picture, that list makes the
+    # model paint a collage of every era (paan_itihas, 20 Dec 2026), so such episodes give a one-place "paint_setting"
+    setting = spec.get("paint_setting", spec.get("setting"))
     where = f" Setting: {setting}." if setting else ""
     people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
-    extra = (f" {HEADROOM}. {CULTURE}." if people else f" {CULTURE}.")
+    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}." if people else f" {CULTURE}. {SINGLE}.")
     if names or pnames:
         who = " ".join(f"Image {i + 1} shows {core(chars[n])}." for i, n in enumerate(names))
         who += "".join(f" Image {len(names) + i + 1} shows {props[k]['desc']}." for i, k in enumerate(pnames))

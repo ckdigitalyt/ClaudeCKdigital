@@ -149,3 +149,9 @@ Root causes and fixes (all future pictures):
   1.98M), Plassey aftermath (মীর জাফরের শেষ পরিণতি 682k), Raghu Dakat (animated story 6.7M in 2025).
 - All-time WB history millions: Howrah Bridge (4-7M x6), Kolkata 200/300 years ago (9.9M, 5.8M), Plassey/Murshidabad
   (1.8-5.6M). Bhawal Sannyasi tops out at 468k (mostly Bangladeshi viewers).
+
+## 20 Dec 2026: collage pictures from a multi-era "setting"
+paan_itihas came back with inset panels and framed mini-pictures of other eras in 11 of 41 shots. Cause: the
+episode "setting" listed every flashback era, and images_cf.py sends "setting" with every picture. Fix: episodes
+that move between eras or places carry a one-place "paint_setting" (used for pictures instead of "setting"), and
+every prompt now ends with a no-collage rule. Only the bad shots were repainted.
