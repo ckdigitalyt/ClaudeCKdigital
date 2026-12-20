@@ -2,9 +2,10 @@ name: Hold or release an episode (owner confirms every release)
 on:
   workflow_dispatch:
     inputs:
-      action: {description: "hold | release | facebook | thumbnail | delete | status", required: true, default: hold}
+      action: {description: "hold | release | facebook | title | thumbnail | delete | status", required: true, default: hold}
       episode: {description: "episode name, as in tools/longform/published.json", required: true}
       at: {description: "release time in IST, e.g. 2026-12-21T19:00 (empty: the next 19:00)", default: ""}
+      title: {description: "title only: the new video title", default: ""}
       ids: {description: "delete: video ids, comma separated (private, not in use); thumbnail: a, b or c", default: ""}
 permissions:
   contents: write
@@ -36,8 +37,11 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          NEW_TITLE: ${{ inputs.title }}  # through the environment: a title may hold quotes
         run: |
-          if [ "${{ inputs.action }}" = thumbnail ]; then
+          if [ "${{ inputs.action }}" = title ]; then
+            python tools/longform/release.py title "${{ inputs.episode }}" "$NEW_TITLE"
+          elif [ "${{ inputs.action }}" = thumbnail ]; then
             python tools/longform/release.py thumbnail "${{ inputs.episode }}" "${{ inputs.ids }}"
           elif [ "${{ inputs.action }}" = delete ]; then
             python tools/longform/release.py delete "${{ inputs.episode }}" "${{ inputs.ids }}"
