@@ -1,0 +1,32 @@
+name: Pilot - FLUX.2 klein 9B beside 4B (comparison only)
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "episode name", default: "paan_itihas"}
+      shots: {description: "shot ids, comma separated (each ~1,600 neurons, ~$0.018)", default: "s02,s04,s07,s43,s44,s04b"}
+permissions:
+  contents: write
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      GITHUB_TOKEN: ${{ github.token }}  # spend counter
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests pillow
+      - id: pick
+        run: echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/${{ inputs.episode }}.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ${{ steps.pick.outputs.img_dir }}
+          key: lf-img-${{ inputs.episode }}-none
+          restore-keys: lf-img-${{ inputs.episode }}-
+      - run: bash tools/longform/fill_from_sheets.sh "${{ inputs.episode }}" "${{ steps.pick.outputs.img_dir }}"
+      - run: python tools/longform/pilot_9b.py "tools/longform/episodes/${{ inputs.episode }}.json" "${{ steps.pick.outputs.img_dir }}" /tmp/pilot "${{ inputs.shots }}"
+      - uses: actions/upload-artifact@v4
+        with: {name: pilot-9b, path: /tmp/pilot, retention-days: 3}

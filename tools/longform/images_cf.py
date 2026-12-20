@@ -163,7 +163,7 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
 # CF_PERIOD_OVERAGE (kept under $2 for estimation error), nor CF_DAY_OVERAGE in one day (so it lasts the month).
 FREE_PER_DAY = 10000
 CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
-CF_DAY_OVERAGE = 17000      # neurons ~ $0.18 a day at most (owner, 20 Dec 2026: pay for fixes inside the $7 month)
+CF_DAY_OVERAGE = 27000      # neurons ~ $0.30 a day at most (owner, 20 Dec 2026: fixes and the 9B pilot, inside the $7 month)
 BILLING_DAY = 19
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
@@ -172,7 +172,11 @@ _USAGE_URL = "https://api.github.com/repos/{repo}/contents/cf_usage.json?ref=voi
 
 
 def _neurons(w: int, h: int, refs: int) -> int:
-    """Conservative estimate: ~180 neurons for a 1536x1024 shot with references (measured 160-180)."""
+    """Conservative estimate: ~180 neurons for a 1536x1024 shot with references (measured 160-180).
+    klein 9B (pilot only) is billed per megapixel: 1363.64 for the first, 181.82 for each further output or input MP."""
+    if MODEL.endswith("-9b"):
+        mp = w * h / 1048576
+        return int(1400 + 190 * max(0.0, mp - 1) + 50 * refs)
     return int(max(60, 190 * (w * h) / (1536 * 1024)) + 10 * refs)
 
 
