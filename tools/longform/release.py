@@ -4,6 +4,7 @@
     python tools/longform/release.py release NAME [--at 2026-12-21T19:00]   # IST; default the next 19:00
     python tools/longform/release.py delete NAME ID,ID,...          # delete replaced uploads (owner asked)
     python tools/longform/release.py facebook NAME [--at ...]       # only the Facebook Reels (release does them too)
+    python tools/longform/release.py thumbnail NAME [a|b|c]         # set tools/longform/thumbs/NAME/thumb_X.jpg on the video
 
 Facebook (owner, 20 Dec 2026: whenever a video goes public, post it on Facebook too): release posts the Short as a
 Page Reel 30 minutes after the video, and each extra Short at its YouTube time, from the build's reel files in
@@ -121,6 +122,13 @@ def main(argv: list[str]) -> None:
         t = (dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST) if "--at" in argv
              else dt.datetime.fromisoformat(v["release_at"]))
         facebook_reels(name, v, t)
+    elif action == "thumbnail":
+        from googleapiclient.http import MediaFileUpload
+        pick = argv[2] if len(argv) > 2 and argv[2] in "abc" else "a"
+        img = LF / "thumbs" / name / f"thumb_{pick}.jpg"
+        yt.thumbnails().set(videoId=v["video"], media_body=MediaFileUpload(str(img), mimetype="image/jpeg")).execute()
+        print(f"{v['video']}: thumbnail set to {img.name}", flush=True)
+        v["thumbnail"] = pick
     elif action == "status":  # read back later: right after an update YouTube can still report the old status
         for vid in [v["video"], *shorts]:
             st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
