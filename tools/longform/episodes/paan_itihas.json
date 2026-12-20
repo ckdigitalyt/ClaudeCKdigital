@@ -1112,16 +1112,14 @@
    "shots": [
     {
      "id": "s43",
-     "p": "a winter afternoon in 1982 in an old north Kolkata house: after lunch Tublu sits cross-legged in Thakuma's old place indoors on the floor of the old room with the open brass paan box, the family watching him silently: Dadu on the left, Tublu's mother in the middle, Tublu's father on the right, a younger man of forty-two with jet-black hair and a black moustache, no grey hair, no glasses, in a grey shawl; Dadu is the only old man; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles; indoors, no snow anywhere: Kolkata never has snow",
+     "p": "a winter afternoon in 1982 in an old north Kolkata house, indoors: Tublu, a ten-year-old boy with short black hair, sits cross-legged alone on the floor in front of an open engraved brass paan box, carefully laying out a fresh green betel leaf, very serious; behind him, softly blurred and out of focus, the legs and laps of grown-ups sitting on a bench watching; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; no snow",
      "move": "push",
      "focus": [
       0.55,
       0.4
      ],
      "chars": [
-      "TUBLU",
-      "DADU",
-      "MAA"
+      "TUBLU"
      ]
     }
    ],
@@ -1283,16 +1281,14 @@
    "shots": [
     {
      "id": "s51",
-     "p": "a winter afternoon in 1982 in an old north Kolkata house, warm daylight from a window (not night): exactly three people: on the left Dadu, the only old man, laughing and chewing a paan, a green paan in each hand; in the middle Tublu, a small ten-year-old boy with short black hair and a child's round face (a child, not an old man, no glasses, no grey hair), grinning proudly and holding the brass paan box; on the right Tublu's mother laughing; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles; Dadu has a clean face with no red spots, no stains; no snow",
+     "p": "a winter afternoon in 1982 in an old north Kolkata house, warm daylight: close-up of Dadu alone, laughing with joy and chewing, holding up a fresh bright-green folded paan in each hand, his eyes wet with happy tears behind his round spectacles; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; clean face with no red spots, no stains; no snow",
      "move": "push",
      "focus": [
       0.55,
       0.4
      ],
      "chars": [
-      "DADU",
-      "TUBLU",
-      "MAA"
+      "DADU"
      ]
     }
    ]
