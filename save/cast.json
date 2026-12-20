@@ -1,0 +1,57 @@
+{
+ "NARRATOR": {
+  "voice_id": "j5PhP1QJv2DvlhRv3mEv",
+  "name": "Subhajit - Grounded",
+  "source": "library"
+ },
+ "MOTHER": {
+  "voice_id": "VixjjTLMa0rgjbAS8LTX",
+  "name": "Madhusmita",
+  "source": "library"
+ },
+ "TEEN_GIRL": {
+  "voice_id": "qnyWNS4pVQMSNsNO73mH",
+  "name": "Snigdha - Warm, Soft",
+  "source": "library"
+ },
+ "YOUNG_WOMAN": {
+  "voice_id": "3DF5lO2rtqNp6A9emuj0",
+  "name": "Girija",
+  "source": "library"
+ },
+ "YOUNG_MAN": {
+  "voice_id": "GuSivqtqi1qfWxEuGhqa",
+  "name": "Dipankar",
+  "source": "library"
+ },
+ "BOY": {
+  "voice_id": "N6PAsaEqAXM8EIxJn9g3",
+  "name": "Indrani K - Energetic & Animated (audition 09)",
+  "source": "library"
+ },
+ "GRANDMOTHER": {
+  "voice_id": "e24fEDlI4yhWYjObbZiw",
+  "name": "designed grandmother (aged, ~80)",
+  "source": "design"
+ },
+ "GRANDFATHER": {
+  "voice_id": "44gP0OtBQDHmyL97harI",
+  "name": "designed grandfather",
+  "source": "design"
+ },
+ "FATHER": {
+  "voice_id": "GviHRqNKnY6JDmDy0l0C",
+  "name": "designed father",
+  "source": "design"
+ },
+ "GHOST": {
+  "voice_id": "h6s4duPbpYMAFJVwmz6e",
+  "name": "designed ghost",
+  "source": "design"
+ },
+ "ELDER_WOMAN": {
+  "voice_id": "RH2RnaxikRVlvhyjFcCA",
+  "name": "designed elder_woman",
+  "source": "design"
+ }
+}
