@@ -63,21 +63,26 @@ def library(out: Path):
             say("sfx", name, "ok", len(r.content))
 
 
-DESIGN = {"ELDER_WOMAN": [
-    "A Bengali grandmother of about sixty from Kolkata, West Bengal: warm, affectionate and lively, a mature woman's "
-    "mid-low voice with a little natural huskiness but steady and clear, no tremble, not frail, not elderly-sounding, "
-    "relaxed conversational pace, Kolkata Bengali accent, not Bangladeshi. Clean studio recording.",
-    "A sixty-year-old housewife from north Kolkata, loving and playful, teasing her husband with a smile in her "
-    "voice, mature female voice, clear and firm, healthy and energetic, Kolkata Bengali accent. Clean recording, "
-    "no music."],
+DESIGN = {"ELDER_WOMAN": [  # second try, 20 Dec 2026: the owner rejected the first set as very bad
+    "A real Bengali thakuma of sixty from an old north Kolkata family, speaking natural everyday West Bengal Bengali "
+    "with a soft Kolkata lilt. Warm, round, motherly alto voice, gently aged with a light natural rasp, calm and "
+    "affectionate, smiling while she talks, unhurried. Natural and human, not robotic, not theatrical, not frail. "
+    "Close-mic studio recording, no music.",
+    "A sixty-year-old Bengali grandmother from Kolkata, India, a retired schoolteacher's wife: clear, sweet, mature "
+    "female voice with a little age in it, soft and kind, a hint of playful teasing, speaking colloquial Kolkata "
+    "Bengali like a grandmother talking to her grandson after lunch. Natural conversational delivery. Clean recording.",
+    "An older Bengali woman of about sixty from West Bengal, low and warm voice, slightly husky from years of talking, "
+    "relaxed and loving, gentle laugh in her voice, authentic Kolkata Bengali pronunciation, not Bangladeshi, not "
+    "Hindi-accented. Intimate storytelling tone, natural breathing, studio quality."],
     "GRANDMOTHER": [
     "A very old Bengali grandmother, about eighty years old, frail and thin voice with a gentle age tremble, slightly "
     "hoarse and crackly, slow and soft-spoken, warm but tired, speaking Kolkata (West Bengal, India) Bengali. "
     "Clearly elderly, not middle-aged. Clean studio recording.",
     "An elderly village widow from West Bengal in her late seventies, low, husky, breathy old-woman voice, a little "
     "shaky, unhurried, telling old stories at night, Kolkata Bengali accent, not Bangladeshi. Clean recording, no music."]}
-SAMPLE = {"ELDER_WOMAN": "যা তো, নজর লাগাস না। রোজ রোজ এক কথা, তোমার হাতের পান যেন মধু! বুড়ো হলে কী হবে, মুখে "
-                         "মধু ঝরে। নাও, আর একটা খাও, তারপর একটু ঘুমিয়ে নাও দেখি।",
+SAMPLE = {"ELDER_WOMAN": "ওমা, এইটুকু ছেলে, পান সাজবে? আয়, আমার কাছে বোস। আগে পাতাটা ভালো করে মুছে নে, "
+                         "তারপর একটুখানি চুন, বেশি দিলে কিন্তু জিভ পুড়ে যাবে। হ্যাঁ, এইবার খয়ের। বাঃ, বেশ হয়েছে তো! "
+                         "যা তো, নজর লাগাস না।",
           "GRANDMOTHER": "ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না। আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, "
                          "রাতে তার দিকে তাকাবি না। ওখানে কানাভুলো থাকে। শুনছিস তো, মিনু? আমার কথাটা মনে রাখিস।"}
 
@@ -86,7 +91,7 @@ def design(role: str, out: Path):
     out.mkdir(parents=True, exist_ok=True)
     ids = {}
     for k, desc in enumerate(DESIGN[role], 1):
-        body = {"voice_description": desc, "model_id": "eleven_ttv_v3", "text": SAMPLE[role], "guidance_scale": 5}
+        body = {"voice_description": desc, "model_id": "eleven_ttv_v3", "text": SAMPLE[role], "guidance_scale": 3 if role == "ELDER_WOMAN" else 5}
         r = requests.post(API + "text-to-voice/design", headers=H, json=body, timeout=300)
         if not r.ok:
             say("design", role, k, "FAILED", r.status_code, r.text[:300])
