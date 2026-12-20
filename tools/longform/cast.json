@@ -48,5 +48,10 @@
   "voice_id": "h6s4duPbpYMAFJVwmz6e",
   "name": "designed ghost",
   "source": "design"
+ },
+ "ELDER_WOMAN": {
+  "voice_id": "RH2RnaxikRVlvhyjFcCA",
+  "name": "designed elder_woman",
+  "source": "design"
  }
 }
