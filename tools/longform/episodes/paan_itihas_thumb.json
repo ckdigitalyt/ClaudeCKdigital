@@ -1,45 +1,25 @@
 {
- "badge": "১৯৮২ · কলকাতা",
+ "badge": "সেকালের গল্প",
  "variants": [
   {
-   "art": "tools/longform/paan_itihas/t1.jpg",
+   "art": "tools/longform/paan_itihas/t2.jpg",
    "focus": [
-    0.62,
-    0.35
+    0.65,
+    0.5
    ],
    "text_side": "left",
-   "text_w": 0.44,
+   "text_w": 0.46,
    "lines": [
     [
-     "ঠাকুমার পানে",
+     "পানের",
      "yellow"
     ],
     [
-     "কী ছিল?",
+     "ইতিহাস",
      "white"
     ]
    ],
    "title": "ভাত খাওয়ার পর বাঙালি কেন পান খায়?… চার হাজার বছরের এক পাতার গল্প 😲 | সেকালের গল্প"
-  },
-  {
-   "art": "tools/longform/paan_itihas/t1.jpg",
-   "focus": [
-    0.62,
-    0.35
-   ],
-   "text_side": "left",
-   "text_w": 0.44,
-   "lines": [
-    [
-     "৪৪ বছরের",
-     "yellow"
-    ],
-    [
-     "গোপন কথা",
-     "white"
-    ]
-   ],
-   "title": "নাতির সাজা পান মুখে দিয়েই কেঁদে ফেললেন দাদু… ঠাকুমার পানে কী লুকোনো ছিল? 😢 | সেকালের গল্প"
   },
   {
    "art": "tools/longform/paan_itihas/t2.jpg",
@@ -48,14 +28,34 @@
     0.5
    ],
    "text_side": "left",
-   "text_w": 0.44,
+   "text_w": 0.5,
    "lines": [
     [
-     "ঠাকুমার পানে",
+     "পানের ইতিহাসের",
      "yellow"
     ],
     [
-     "কী ছিল?",
+     "গল্প",
+     "white"
+    ]
+   ],
+   "title": "নাতির সাজা পান মুখে দিয়েই কেঁদে ফেললেন দাদু… ঠাকুমার পানে কী লুকোনো ছিল? 😢 | সেকালের গল্প"
+  },
+  {
+   "art": "tools/longform/paan_itihas/t1.jpg",
+   "focus": [
+    0.62,
+    0.35
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "lines": [
+    [
+     "পানের",
+     "yellow"
+    ],
+    [
+     "ইতিহাস",
      "white"
     ]
    ],
