@@ -163,7 +163,7 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
 # CF_PERIOD_OVERAGE (kept under $2 for estimation error), nor CF_DAY_OVERAGE in one day (so it lasts the month).
 FREE_PER_DAY = 10000
 CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
-CF_DAY_OVERAGE = 16000      # neurons ~ $0.18 a day at most (owner, 20 Dec 2026: pay for fixes inside the $7 month)
+CF_DAY_OVERAGE = 17000      # neurons ~ $0.18 a day at most (owner, 20 Dec 2026: pay for fixes inside the $7 month)
 BILLING_DAY = 19
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
