@@ -88,6 +88,12 @@ jobs:
           key: lf-img-${{ steps.pick.outputs.next }}-${{ github.run_id }}
           restore-keys: lf-img-${{ steps.pick.outputs.next }}-
 
+      - name: Fill in the reviewed pictures a partial cache may lack
+        if: steps.pick.outputs.episode != ''
+        run: |
+          bash tools/longform/fill_from_sheets.sh "${{ steps.pick.outputs.episode }}" "${{ steps.pick.outputs.img_dir }}"
+          bash tools/longform/fill_from_sheets.sh "${{ steps.pick.outputs.next }}" "${{ steps.pick.outputs.next_img_dir }}"
+
       - name: Make and upload the episode
         if: steps.pick.outputs.episode != ''
         env:
