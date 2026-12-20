@@ -46,7 +46,7 @@ jobs:
         run: |
           cd /tmp/ref
           yt-dlp --write-info-json --write-auto-subs --write-subs --sub-langs "bn.*,en.*" --sub-format vtt \
-            -f "bv*[height<=360]+ba/b[height<=360]/b" -o ref.%(ext)s "${{ inputs.url }}" || true
+            -f "bv*[height<=360]+ba/b[height<=360]/b" -o "ref.%(ext)s" "${{ inputs.url }}" || true
           V=$(ls ref.mp4 ref.webm ref.mkv 2>/dev/null | head -1)
           if [ -n "$V" ]; then
             mkdir -p frames && ffmpeg -loglevel error -i "$V" -vf "fps=1/5,scale=320:-1" frames/f%04d.jpg
