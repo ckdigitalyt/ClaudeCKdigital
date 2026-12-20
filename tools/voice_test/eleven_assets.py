@@ -63,13 +63,22 @@ def library(out: Path):
             say("sfx", name, "ok", len(r.content))
 
 
-DESIGN = {"GRANDMOTHER": [
+DESIGN = {"ELDER_WOMAN": [
+    "A Bengali grandmother of about sixty from Kolkata, West Bengal: warm, affectionate and lively, a mature woman's "
+    "mid-low voice with a little natural huskiness but steady and clear, no tremble, not frail, not elderly-sounding, "
+    "relaxed conversational pace, Kolkata Bengali accent, not Bangladeshi. Clean studio recording.",
+    "A sixty-year-old housewife from north Kolkata, loving and playful, teasing her husband with a smile in her "
+    "voice, mature female voice, clear and firm, healthy and energetic, Kolkata Bengali accent. Clean recording, "
+    "no music."],
+    "GRANDMOTHER": [
     "A very old Bengali grandmother, about eighty years old, frail and thin voice with a gentle age tremble, slightly "
     "hoarse and crackly, slow and soft-spoken, warm but tired, speaking Kolkata (West Bengal, India) Bengali. "
     "Clearly elderly, not middle-aged. Clean studio recording.",
     "An elderly village widow from West Bengal in her late seventies, low, husky, breathy old-woman voice, a little "
     "shaky, unhurried, telling old stories at night, Kolkata Bengali accent, not Bangladeshi. Clean recording, no music."]}
-SAMPLE = {"GRANDMOTHER": "ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না। আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, "
+SAMPLE = {"ELDER_WOMAN": "যা তো, নজর লাগাস না। রোজ রোজ এক কথা, তোমার হাতের পান যেন মধু! বুড়ো হলে কী হবে, মুখে "
+                         "মধু ঝরে। নাও, আর একটা খাও, তারপর একটু ঘুমিয়ে নাও দেখি।",
+          "GRANDMOTHER": "ফিরবি পাড়ার লোকের সঙ্গে, দল বেঁধে। একা একা ফিরবি না। আর মাঠের মাঝখানে যে বুড়ো বটগাছটা, "
                          "রাতে তার দিকে তাকাবি না। ওখানে কানাভুলো থাকে। শুনছিস তো, মিনু? আমার কথাটা মনে রাখিস।"}
 
 

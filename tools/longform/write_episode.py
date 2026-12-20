@@ -22,7 +22,7 @@ MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
 SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll", "owl", "jackal", "footsteps", "heartbeat", "knock",
        "thunder", "dog_howl"}
 AMB = {"crickets", "wind", "rain", "water", "frogs"}
-VOICES = {"NARRATOR", "MOTHER", "FATHER", "GRANDMOTHER", "GRANDFATHER", "TEEN_GIRL", "YOUNG_WOMAN", "YOUNG_MAN",
+VOICES = {"NARRATOR", "MOTHER", "FATHER", "GRANDMOTHER", "ELDER_WOMAN", "GRANDFATHER", "TEEN_GIRL", "YOUNG_WOMAN", "YOUNG_MAN",
           "BOY", "GHOST"}
 POP_POS = {"top_left", "top_right", "left", "right", "center"}
 MOVES = {"push", "pull", "pan_left", "pan_right", "punch"}
@@ -100,10 +100,10 @@ RULES = """Rules for the JSON:
   "পা ছ'জোড়া!"), the old rule ("পেছন ফিরে তাকাস না!"), a key name or object ("লাল ফিতে"). Never in the cold
   open's first 3 seconds, never on the card scene, never in the last scene.
 - Voices: every character who speaks has their own voice. Top-level "voice_cast" maps each speaking character
-  key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
+  key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, ELDER_WOMAN, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
   (the cast is fixed, so the same kind of character always sounds the same across episodes: TEEN_GIRL for any girl
-  of about 8-17, like মিনু or পুতুল; BOY for any boy under 13, like বুলু or তাপু; GRANDMOTHER for any old woman
-  (দিদা, ঠাকুমা, গিন্নিমা); a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
+  of about 8-17, like মিনু or পুতুল; BOY for any boy under 13, like বুলু or তাপু; GRANDMOTHER for a woman of about 70
+  or older (দিদা, ঠাকুমা, গিন্নিমা), ELDER_WOMAN for one of about 55-69 (a ঠাকুমা of sixty); a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
   someone speaks, "lines": [{"who": character key, "say": the exact words they speak, copied character for
   character from "narration_bn"}, optional "tone": one of scared, crying, whispers, sad, angry, shouting,
   laughing, excited, nervous, tired, softly — how the line is acted], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.

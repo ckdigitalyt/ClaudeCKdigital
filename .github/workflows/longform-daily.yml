@@ -80,6 +80,14 @@ jobs:
           key: lf-img-${{ steps.pick.outputs.episode }}-${{ github.run_id }}
           restore-keys: lf-img-${{ steps.pick.outputs.episode }}-
 
+      - name: Keep the voice takes (a fix re-voices only the scenes that changed)
+        if: steps.pick.outputs.episode != ''
+        uses: actions/cache@v4
+        with:
+          path: output/longform/${{ steps.pick.outputs.episode }}/clips
+          key: lf-voice-${{ steps.pick.outputs.episode }}-${{ github.run_id }}
+          restore-keys: lf-voice-${{ steps.pick.outputs.episode }}-
+
       - name: Restore pictures already painted for the next episode
         if: steps.pick.outputs.next != ''
         uses: actions/cache/restore@v4

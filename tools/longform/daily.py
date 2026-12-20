@@ -287,7 +287,12 @@ def main():
                           dt.datetime.combine(dt.datetime.now(tz).date(), dt.time(19, 30), tz))
     extras = upload_extra_shorts(name, out, vid, meta, cfg)
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
-    pub[name] = {"video": vid, "date": dt.date.today().isoformat(), "title": meta["title"],
+    # a fixed re-upload keeps the episode's first date, so it doesn't take the next episode's day (next_episode)
+    old = pub.get(name, {})
+    if old.get("video"):
+        log.info("replacing the earlier upload %s of %s (left private)", old["video"], name)
+    pub[name] = {"video": vid, "date": old.get("date", dt.date.today().isoformat()),
+                 **({"replaced": old.get("replaced", []) + [old["video"]]} if old.get("video") else {}), "title": meta["title"],
                  **({"short": short_id} if short_id else {}),
                  **({"extra_shorts": extras} if extras else {}),
                  **({"fb_reel": fb_main} if fb_main else {}),
