@@ -2,12 +2,13 @@ name: Hold or release an episode (owner confirms every release)
 on:
   workflow_dispatch:
     inputs:
-      action: {description: "hold | release | delete | status", required: true, default: hold}
+      action: {description: "hold | release | facebook | delete | status", required: true, default: hold}
       episode: {description: "episode name, as in tools/longform/published.json", required: true}
       at: {description: "release time in IST, e.g. 2026-12-21T19:00 (empty: the next 19:00)", default: ""}
       ids: {description: "delete only: video ids, comma separated (private, not in use)", default: ""}
 permissions:
   contents: write
+  actions: read  # the build artifact with the reel files
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -17,11 +18,24 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
+      - name: Fetch the reel files of the latest build (for Facebook)
+        if: inputs.action == 'release' || inputs.action == 'facebook'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          E="${{ inputs.episode }}"
+          id=$(gh api "repos/${{ github.repository }}/actions/artifacts?name_prefix=longform-$E-&per_page=100" \
+               -q "[.artifacts[] | select(.expired|not) | select(.name|startswith(\"longform-$E-\"))] | sort_by(.created_at) | last | .id // empty" || true)
+          if [ -n "$id" ]; then
+            gh api "repos/${{ github.repository }}/actions/artifacts/$id/zip" > /tmp/a.zip && mkdir -p "output/longform/$E" \
+              && unzip -q -o /tmp/a.zip -d "output/longform/$E" -x video.mp4 && ls -R "output/longform/$E"
+          else echo "no build artifact found: Facebook reels will be skipped"; fi
       - name: Change the videos' status
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: |
           if [ "${{ inputs.action }}" = delete ]; then
             python tools/longform/release.py delete "${{ inputs.episode }}" "${{ inputs.ids }}"

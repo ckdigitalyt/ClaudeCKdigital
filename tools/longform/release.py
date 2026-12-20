@@ -3,6 +3,11 @@
     python tools/longform/release.py hold NAME                       # private, no scheduled time
     python tools/longform/release.py release NAME [--at 2026-12-21T19:00]   # IST; default the next 19:00
     python tools/longform/release.py delete NAME ID,ID,...          # delete replaced uploads (owner asked)
+    python tools/longform/release.py facebook NAME [--at ...]       # only the Facebook Reels (release does them too)
+
+Facebook (owner, 20 Dec 2026: whenever a video goes public, post it on Facebook too): release posts the Short as a
+Page Reel 30 minutes after the video, and each extra Short at its YouTube time, from the build's reel files in
+output/longform/NAME (release.yml downloads the latest build artifact). A reel already recorded is not posted again.
 
 Covers the episode's video, its Short and its extra Shorts as recorded in tools/longform/published.json.
 release schedules the video at the time, the Short two hours later and the extras on the next two days
@@ -48,6 +53,36 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
     return line
 
 
+def facebook_reels(name: str, v: dict, t: dt.datetime) -> None:
+    """Page Reels for the released episode: the Short at t+30 min, the extras at their YouTube slots."""
+    import facebook
+    from daily import EXTRA_SLOTS
+    if not facebook.available():
+        print("facebook: no Page secrets, skipped", flush=True)
+        return
+    ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
+    out = LF.parents[1] / "output/longform" / name
+    series = ep.get("series")
+    jobs = [("fb_reel", out / "short.mp4", ep.get("short", {}).get("title") or v.get("title", ""), t + dt.timedelta(minutes=30))]
+    for i, x in enumerate(ep.get("extra_shorts", [])[:len(EXTRA_SLOTS)]):
+        days, hh, mm = EXTRA_SLOTS[i]
+        jobs.append((f"fb_extra_{i + 1}", out / f"extra{i + 1}" / "short.mp4", x["title"],
+                     dt.datetime.combine(t.date() + dt.timedelta(days=days), dt.time(hh, mm), IST)))
+    for key, f, title, when in jobs:
+        if v.get(key):
+            print(f"facebook {key}: already posted ({v[key]})", flush=True)
+            continue
+        if not f.exists():
+            print(f"facebook {key}: no reel file {f.relative_to(out.parent)} in the build, skipped", flush=True)
+            continue
+        try:
+            rid = facebook.reel(f, facebook.caption(title, v["video"], series), int(when.timestamp()))
+            v[key] = rid
+            print(f"facebook {key}: reel {rid} for {when:%d %b %H:%M} IST", flush=True)
+        except Exception as e:  # noqa: BLE001 - one failed reel must not stop the others
+            print(f"facebook {key}: failed: {e}", flush=True)
+
+
 def main(argv: list[str]) -> None:
     action, name = argv[0], argv[1]
     f = LF / "published.json"
@@ -81,6 +116,11 @@ def main(argv: list[str]) -> None:
             set_status(yt, vid, when if when > soon else None, public_now=when <= soon)
         v["held"] = False
         v["release_at"] = t.isoformat()
+        facebook_reels(name, v, t)
+    elif action == "facebook":
+        t = (dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST) if "--at" in argv
+             else dt.datetime.fromisoformat(v["release_at"]))
+        facebook_reels(name, v, t)
     elif action == "status":  # read back later: right after an update YouTube can still report the old status
         for vid in [v["video"], *shorts]:
             st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
