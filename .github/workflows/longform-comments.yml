@@ -3,6 +3,8 @@ name: Post comments once episodes are public
 on:
   schedule:
     - cron: "37 15 * * *"   # 15:37 UTC = 21:07 IST: after the video (19:00) and its Short (21:00) go public
+    - cron: "47 4 * * *"    # 10:17 IST: after the first extra Short (10:00)
+    - cron: "17 10 * * *"   # 15:47 IST: after the second extra Short (15:30)
   workflow_dispatch:
 
 permissions:
