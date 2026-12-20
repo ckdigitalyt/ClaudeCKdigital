@@ -154,6 +154,7 @@ jobs:
             output/longform/${{ steps.pick.outputs.episode }}/meta.json
             output/longform/${{ steps.pick.outputs.episode }}/captions.srt
             output/longform/${{ steps.pick.outputs.episode }}/short.mp4
+            output/longform/${{ steps.pick.outputs.episode }}/extra*/short.mp4
             output/longform/${{ steps.pick.outputs.episode }}/packaging.md
 
       - name: Record what was published
