@@ -67,6 +67,9 @@ RULES = """Rules for the JSON:
   married woman: sindoor, white shankha and red pola bangles; a child is drawn small, as a child.
 - "setting": one line naming the place, district, state and year for every picture, e.g. "a village in Howrah
   district, West Bengal, India, winter 1965"; the prompts must also only show things of that year and place
+  (this line goes into every picture prompt; an episode that moves between eras or places also gives
+  "paint_setting": one place only, e.g. "Bengal, India; each picture shows only the period its scene describes",
+  or the model paints a collage of every era)
   (mud-and-thatch or old brick houses, hurricane lanterns, dhoti and chador; no wristwatches, electric poles,
   plastic or modern clothes unless the story has them). If the protagonist changes clothes, add a
   second entry such as "RANU_DAY" and map it in "char_base" to the first.
