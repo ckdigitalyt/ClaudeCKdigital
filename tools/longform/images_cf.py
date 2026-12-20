@@ -281,7 +281,7 @@ CULTURE = ("Authentic West Bengal (India), not generic India: Bengali faces, clo
            "with a fatua, panjabi or bare chest and a chador or gamchha; nothing newer than the stated year (in old "
            "stories no wristwatches, plastic, zips, printed T-shirts or electric lights) unless the scene names them; "
            "the Bengal plains are flat: no hills or mountains unless the setting names them; village houses are mud, "
-           "thatch, tin or old brick, never Western")
+           "thatch, tin or old brick, never Western; Bengal never has snow, even in winter")
 HEADROOM = ("Frame everyone with their whole head and hair inside the picture and clear space above the heads; "
             "nobody cut off at the top edge")
 SINGLE = ("One single continuous scene filling the whole frame: no inset pictures, no panels, no collage, no "
@@ -360,7 +360,11 @@ def main():
         if name not in wanted:
             continue
         f = out / "chars" / f"{name}.png"
-        if f.exists() and not (force and only and name in only):
+        # "char_version": {"HARU": 2} repaints a portrait whose description was fixed (paan, 20 Dec 2026)
+        ver = str(spec.get("char_version", {}).get(name, ""))
+        vf = f.with_suffix(".v")
+        stale = bool(ver) and (not vf.exists() or vf.read_text().strip() != ver)
+        if f.exists() and not stale and not (force and only and name in only):
             continue
         print("character", name, flush=True)
         base = spec.get("char_base", {}).get(name)  # same person in another outfit: build from that portrait
@@ -375,6 +379,8 @@ def main():
         img = run(f"{lead}Character reference portrait, upper body, facing the viewer, plain warm ochre background. "
                   f"{desc}. Style: {style}", refs, 768, 768)
         img.save(f)
+        if ver:
+            vf.write_text(ver)
         made += 1
     for sh in spec["shots"]:
         f = out / f"{sh['id']}.jpg"

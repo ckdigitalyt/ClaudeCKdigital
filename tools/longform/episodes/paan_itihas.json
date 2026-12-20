@@ -7,7 +7,7 @@
  "characters": {
   "TUBLU": "Tublu, a ten-year-old Bengali boy, small and thin like a real ten-year-old, with a round face, big curious eyes and short black hair with a side parting, wearing a red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals",
   "DADU": "Dadu, a Bengali grandfather of seventy with a kind lined face, thick white hair combed back, a white moustache and round black-rimmed spectacles, wearing a white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders",
-  "HARU": "Haru, a Bengali paan-seller of fifty with a broad cheerful face, a thick black moustache and red-stained lips, wearing a white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
+  "HARU": "Haru, a Bengali paan-seller of fifty with a broad cheerful face, a thick black moustache and a clean face, wearing a white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
   "MAA": "Tublu's mother, a Bengali woman of thirty-eight with a warm round face, a red bindi and sindoor in her hair parting, her hair in a loose bun, wearing a blue cotton tangail sari with the end tucked at the waist, white shell and red bangles",
   "THAKUMA": "Thakuma, a Bengali grandmother of sixty with a gentle round face, grey hair in a bun, sindoor in her parting and thin gold spectacles, wearing a white cotton sari with a broad red border, white shell and red bangles"
  },
@@ -16,7 +16,7 @@
   "DADU": "GRANDFATHER",
   "HARU": "FATHER",
   "MAA": "MOTHER",
-  "THAKUMA": "GRANDMOTHER"
+  "THAKUMA": "ELDER_WOMAN"
  },
  "img_dir": "tools/longform/paan_itihas",
  "seed": 880,
@@ -192,7 +192,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "a warm sepia memory of about 1980: Thakuma sits on the floor after lunch with an open brass paan box in front of her, cutting an areca nut with an iron nut cutter, smiling, betel leaves on a wet red cloth beside her; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; soft golden light",
+     "p": "a warm sepia memory of about 1980: Thakuma sits on the floor after lunch with an open brass paan box in front of her, holding an iron nut cutter in her right hand and an areca nut in her left, cutting it, smiling, betel leaves on a wet red cloth beside her; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; soft golden light; she has exactly two arms and two hands, no extra hands",
      "move": "push",
      "focus": [
       0.55,
@@ -222,7 +222,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "a warm sepia memory of about 1980: Thakuma hands a folded triangular paan pinned with a clove to Dadu sitting on a wooden bed, Dadu laughing with delight; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; soft golden light",
+     "p": "a warm sepia memory of about 1980: Thakuma hands a folded triangular paan pinned with a clove to Dadu sitting on a wooden bed, Dadu laughing with delight; Thakuma in her white cotton sari with a broad red border, white shell and red bangles; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; soft golden light; the paan is a fresh bright-green betel leaf, clearly green, not yellow or gold",
      "move": "push",
      "focus": [
       0.55,
@@ -375,7 +375,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "inside his little wooden paan shop on a winter afternoon in 1982, Haru sits cross-legged behind a brass plate piled with betel leaves and bowls of lime, catechu and spices, folding a paan and grinning, a small mirror behind him; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
+     "p": "inside his little wooden paan shop on a winter afternoon in 1982, Haru sits cross-legged behind a brass plate piled with betel leaves and bowls of lime, catechu and spices, folding a paan and grinning, a small mirror behind him; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Haru has a clean face with no red spots, no stains, no blood-like marks",
      "move": "push",
      "focus": [
       0.55,
@@ -448,7 +448,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "Tublu sits on a small stool inside the paan shop next to Haru, carefully holding a betel leaf like a student while Haru shows him how to spread lime with a little brass spoon; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; afternoon light",
+     "p": "Tublu sits on a small stool inside the paan shop next to Haru, carefully holding a betel leaf like a student while Haru shows him how to spread lime with a little brass spoon; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; afternoon light; Haru has a clean face with no red spots, no stains, no blood-like marks",
      "move": "push",
      "focus": [
       0.55,
@@ -559,7 +559,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "comic moment at the paan shop: Tublu leaps up with his tongue out and eyes squeezed shut after tasting lime from his finger, Haru and two customers, an old man in a monkey cap and a young clerk in a sweater vest, roaring with laughter; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
+     "p": "comic moment at the paan shop: Tublu leaps up with his tongue out and eyes squeezed shut after licking a dab of white slaked-lime paste (chun) from his fingertip, a small bowl of thick white lime paste on the counter, Haru and two customers, an old man in a monkey cap and a young clerk in a sweater vest, roaring with laughter; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Haru has a clean face with no red spots, no stains, no blood-like marks; no lemon, no lime fruit, no citrus; everyone has a clean face with no red spots, no stains, no blood-like marks",
      "move": "push",
      "focus": [
       0.55,
@@ -679,7 +679,7 @@
    "shots": [
     {
      "id": "s25",
-     "p": "at the paan shop Haru shakes his head and pushes back a small plain unmarked round tin of chewing tobacco, winking at Tublu; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals, one single scene, no inset pictures, no signs or writing",
+     "p": "at the paan shop Haru shakes his head and pushes back a small plain unmarked round tin of chewing tobacco, winking at Tublu; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals, one single scene, no inset pictures, no signs or writing; Haru has a clean face with no red spots, no stains, no blood-like marks",
      "move": "push",
      "focus": [
       0.55,
@@ -900,7 +900,7 @@
    "shots": [
     {
      "id": "s34",
-     "p": "close-up of Dadu in the evening holding an uneaten paan, smiling sadly with faraway eyes; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; dim yellow light",
+     "p": "close-up of Dadu in the evening holding an uneaten paan, smiling sadly with faraway eyes; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; dim yellow light; the paan is a fresh bright-green betel leaf, clearly green, not yellow or gold",
      "move": "push",
      "focus": [
       0.55,
@@ -948,7 +948,7 @@
    "shots": [
     {
      "id": "s36",
-     "p": "several afternoons later in the paan shop: Tublu proudly folds a perfect triangular paan while Haru watches with an approving nod, a row of neat paans on the brass plate; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
+     "p": "several afternoons later in the paan shop: Tublu proudly folds a perfect triangular paan while Haru watches with an approving nod, a row of neat paans on the brass plate; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Haru has a clean face with no red spots, no stains, no blood-like marks; the paans are bright green betel leaves",
      "move": "push",
      "focus": [
       0.55,
@@ -977,7 +977,7 @@
    "shots": [
     {
      "id": "s37",
-     "p": "a winter afternoon in 1982 at the paan shop: a rickshaw puller in a vest and checked lungi with a towel on his head and an elderly priest with a shaved head, a tuft of hair and a white shawl both chew paan and give a thumbs-up to a proud Tublu, Haru grinning behind; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder",
+     "p": "a winter afternoon in 1982 at the paan shop: a rickshaw puller in a vest and checked lungi with a towel on his head and an elderly priest with a shaved head, a tuft of hair and a white shawl both chew paan and give a thumbs-up to a proud Tublu, Haru grinning behind; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Haru in his white half-sleeved cotton fatua, a white dhoti and a grey woollen chador over one shoulder; Haru has a clean face with no red spots, no stains, no blood-like marks",
      "move": "push",
      "focus": [
       0.55,
@@ -1112,7 +1112,7 @@
    "shots": [
     {
      "id": "s43",
-     "p": "a winter afternoon in 1982 in an old north Kolkata house: after lunch Tublu sits cross-legged in Thakuma's old place on the floor with the open brass paan box, the family watching him silently: Dadu on the left, Tublu's mother in the middle, Tublu's father on the right, a quiet man of forty-two with a moustache in a grey shawl; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles",
+     "p": "a winter afternoon in 1982 in an old north Kolkata house: after lunch Tublu sits cross-legged in Thakuma's old place indoors on the floor of the old room with the open brass paan box, the family watching him silently: Dadu on the left, Tublu's mother in the middle, Tublu's father on the right, a quiet man of forty-two with a moustache in a grey shawl; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles; indoors, no snow anywhere: Kolkata never has snow",
      "move": "push",
      "focus": [
       0.55,
@@ -1135,7 +1135,7 @@
    "shots": [
     {
      "id": "s44",
-     "p": "close-up of a child's hands folding a fresh betel leaf around lime, catechu, cardamom and a tiny crystal of rock sugar, pinning the triangle with a clove, warm light, no text, no letters, no numbers, one single scene, no inset pictures, no signs or writing",
+     "p": "close-up of a child's hands making a paan on a fresh bright-green Bangla betel leaf laid open: a thin smear of white lime paste, a little dark reddish-brown catechu paste, two small pieces of brown areca nut, half a green cardamom pod and one tiny clear crystal of rock sugar; a whole clove lies ready beside it to pin the fold; no green paste, no coconut, no fennel, no gulkand, warm light, no text, no letters, no numbers, one single scene, no inset pictures, no signs or writing",
      "move": "push",
      "focus": [
       0.55,
@@ -1283,7 +1283,7 @@
    "shots": [
     {
      "id": "s51",
-     "p": "a winter afternoon in 1982 in an old north Kolkata house: Dadu laughing with red paan-stained lips, a paan in each hand, the whole family laughing around him, Tublu grinning proudly with the brass paan box; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles",
+     "p": "a winter afternoon in 1982 in an old north Kolkata house: Dadu laughing, chewing a paan, a paan in each hand, the whole family laughing around him, Tublu grinning proudly with the brass paan box; Dadu in his white cotton kurta, a white dhoti and a brown Kashmiri wool shawl over his shoulders; Tublu in his red hand-knitted woollen sweater over a white shirt, grey half-trousers and black sandals; Tublu's mother in her blue cotton tangail sari with the end tucked at the waist, white shell and red bangles; Dadu has a clean face with no red spots, no stains, no blood-like marks; no snow; the paans are a fresh bright-green betel leaf, clearly green, not yellow or gold",
      "move": "push",
      "focus": [
       0.55,
@@ -1379,5 +1379,8 @@
     }
    ]
   }
- ]
+ ],
+ "char_version": {
+  "HARU": 2
+ }
 }
