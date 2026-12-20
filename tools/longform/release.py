@@ -4,6 +4,7 @@
     python tools/longform/release.py release NAME [--at 2026-12-21T19:00]   # IST; default the next 19:00
     python tools/longform/release.py delete NAME ID,ID,...          # delete replaced uploads (owner asked)
     python tools/longform/release.py facebook NAME [--at ...]       # only the Facebook Reels (release does them too)
+    python tools/longform/release.py title NAME "new title"          # retitle the video (owner's choice)
     python tools/longform/release.py thumbnail NAME [a|b|c]         # set tools/longform/thumbs/NAME/thumb_X.jpg on the video
 
 Facebook (owner, 20 Dec 2026: whenever a video goes public, post it on Facebook too): release posts the Short as a
@@ -122,6 +123,17 @@ def main(argv: list[str]) -> None:
         t = (dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST) if "--at" in argv
              else dt.datetime.fromisoformat(v["release_at"]))
         facebook_reels(name, v, t)
+    elif action == "title":
+        new = argv[2].strip()
+        if not 10 <= len(new) <= 100:
+            sys.exit(f"title must be 10-100 characters, got {len(new)}")
+        sn = yt.videos().list(part="snippet", id=v["video"]).execute()["items"][0]["snippet"]
+        old = sn["title"]
+        sn["title"] = new
+        keep = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
+        yt.videos().update(part="snippet", body={"id": v["video"], "snippet": {k: sn[k] for k in keep if k in sn}}).execute()
+        print(f"{v['video']}: title changed\n  from: {old}\n  to:   {new}", flush=True)
+        v["title"] = new
     elif action == "thumbnail":
         from googleapiclient.http import MediaFileUpload
         pick = argv[2] if len(argv) > 2 and argv[2] in "abc" else "a"
