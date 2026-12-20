@@ -2,150 +2,101 @@
  "title": "সেকালের বিয়ের ভোজ",
  "title_sub": "বাংলা · আটশো বছর",
  "series": "sekal",
- "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
- "setting": "Bengal, India, a journey through wedding feasts across eight centuries: a twelfth-century royal court, a rich merchant's house in about 1500, a village in about 1820, a north Kolkata mansion in the 1870s, a north Kolkata neighbourhood wedding in about 1955, and a Kolkata banquet hall today in 2026; each picture shows only the food, clothes and objects of its own period",
+ "format": "documentary",
+ "style": "realistic classical oil painting in the manner of a historical documentary illustration, rich warm reds, deep browns and glowing gold, soft oil-lamp and daylight as the scene says, fine visible brushwork, detailed textures of food, cloth and brass, true-to-life Bengali faces and proportions, cinematic composition, no text",
+ "setting": "Bengal, India, a documentary through wedding feasts across eight centuries: a twelfth-century royal court, a rich merchant's house in about 1500, a village in about 1820, a north Kolkata mansion in the 1870s, an old Dhaka mansion, a north Kolkata neighbourhood wedding in about 1955, and a Kolkata banquet hall today in 2026; each picture shows only the food, clothes and objects of its own period",
+ "paint_setting": "Bengal, India; each picture shows only the one moment, period and place its scene describes",
  "characters": {
-  "SANAKA": "Sanaka, a rich Bengali merchant's wife of forty from about 1500, with a round proud face, kohl-lined eyes, sindoor in her hair parting and her hair in a low bun, wearing a white cotton sari with a broad red border draped over both shoulders in the old style without a blouse, gold armlets, white conch-shell and red bangles",
-  "PURUT": "an old village Brahmin priest of sixty-five from about 1820, lean, with a shaved head, a small tuft of hair at the back, sandal-paste marks on his forehead and a white sacred thread across his bare chest, wearing a plain white knee-length dhoti and a thin white cotton chador over one shoulder",
-  "BABLU": "Bablu, a twelve-year-old Bengali boy of about 1955, thin, with short black hair and a cheeky grin, wearing a white cotton vest, khaki half-trousers and a red-checked gamchha over one shoulder",
-  "JETHU": "a big-bellied jolly Bengali man of sixty from about 1955, with a round bald head and a thick grey moustache, wearing a white dhoti and a cream cotton panjabi",
-  "KONER_BABA": "the bride's father, a thin Bengali man of fifty-five from about 1955, with grey hair, round spectacles and a tired kind face, wearing a white dhoti, a white cotton panjabi and a brown shawl",
-  "DIDA": "a Bengali grandmother of seventy-five today, with silver hair in a bun and thin gold spectacles, wearing a cream Benarasi silk sari with a red border and a gold necklace",
-  "NATNI": "a sixteen-year-old Bengali girl of today, with long black hair and a bright smile, wearing a pink and gold silk lehenga with a dupatta"
+  "MOYRA": "a Bengali sweet-maker of fifty from about 1955, lean and dark, with a grey stubble, close-cropped grey hair and a towel over one shoulder, wearing a white cotton vest and a knee-length white dhoti",
+  "KONER_BABA": "the bride's father, a thin Bengali man of fifty-five from about 1955, with grey hair, round spectacles and a tired kind face, wearing a white dhoti, a white cotton panjabi and a brown shawl"
  },
- "voice_cast": {
-  "SANAKA": "MOTHER",
-  "PURUT": "GRANDFATHER",
-  "BABLU": "BOY",
-  "JETHU": "GRANDFATHER",
-  "KONER_BABA": "FATHER",
-  "DIDA": "GRANDMOTHER",
-  "NATNI": "TEEN_GIRL"
- },
+ "voice_cast": {},
  "img_dir": "tools/longform/biyer_bhoj",
  "seed": 51,
- "short": {
-  "scenes": [
-   0,
-   1
-  ],
-  "title": "আটশো বছর আগের বিয়ের পাত… রসগোল্লা নেই, আলু নেই, লঙ্কাও নেই! 😲"
- },
- "extra_shorts": [
-  {
-   "scenes": [
-    7,
-    8
-   ],
-   "title": "বরযাত্রীর পানে কাঁকড়াবিছে!… আটশো বছর আগে কনের ভাইয়ের দুষ্টুমি 😂"
-  },
-  {
-   "scenes": [
-    39,
-    40,
-    41
-   ],
-   "title": "বিয়েবাড়িতে একাই বাইশটা রসগোল্লা! সেকালের খাইয়ে জ্যাঠামশাই 😂"
-  }
- ],
- "youtube": {
-  "title": "রসগোল্লা ছিল না, আলুও না!… আটশো বছর আগে বাঙালির বিয়ের পাতে কী থাকতো? 😲 | সেকালের গল্প",
-  "description": "আটশো বছর আগের এক বিয়েবাড়ি। পাতে রসগোল্লা নেই, গোল আলু নেই, একটা কাঁচালঙ্কাও নেই। তবু সেই ভোজের ফর্দ শুনলে আজকের বিয়েবাড়িও লজ্জা পাবে। চলুন, সময়ের ওপারের ছ'টা ভোজে পাত পেড়ে বসি, আর দেখি বাঙালির বিয়ের পাতে কোন পদ কবে এলো, কোনটা হারিয়ে গেলো। আর শেষে জানবো, কয়েকশো বছর টিকে থেকেও যে জিনিসটা হারালো মাত্র কয়েক দশক আগে।\n\nএই ভিডিওতে:\n• নৈষধচরিতে রাজার বিয়ের ভোজ: হরিণের মাংস, সরষে-দইয়ের ঝাঁঝ, পানের ভেতর মশলার কাঁকড়াবিছে\n• প্রাকৃত ছড়ার 'ওগ্গর ভত্তা রম্ভঅ পত্তা'\n• মনসামঙ্গলে সনকার হেঁশেল: মুড়ো দিয়ে মাষকলাইয়ের ডাল\n• লঙ্কা আর গোল আলু এলো কবে\n• উনিশ শতকের দই-চিঁড়ের ফলার, লুচি আর সিধা\n• বাবুর কলকাতা, ছানা, আর আঠারোশো আটষট্টির রসগোল্লা\n• ভিয়েন, পংক্তিভোজন আর কলাপাতার শেষ যুগ\n\nCHAPTERS\n\nRELATED\n\nআপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? আর শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nWhat did Bengalis eat at weddings centuries ago? A journey through old Bengali wedding feasts (biyer bhoj): the twelfth-century feast in Sriharsha's Naishadhacharita, the Prakrit verse of rice on a banana leaf, Sanaka's kitchen in Bijay Gupta's Manasamangal, the arrival of chilli and potato, nineteenth-century phalar, luchi and sidha, babu Kolkata and the rasgulla, and the banana-leaf pangti bhoj with its bhiyen sweets. Sekaler golpo, Bengali food history.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি।\n\nদ্রষ্টব্য: পুরুতমশাই, বাবলু, জ্যাঠামশাই, কনের বাবা, দিদিমা আর তাঁর নাতনি কাল্পনিক চরিত্র। পদের তালিকা শ্রীহর্ষের নৈষধচরিত, প্রাকৃতপৈঙ্গলের ছড়া, বিজয় গুপ্তের মনসামঙ্গল আর প্রজ্ঞাসুন্দরী দেবীর 'আমিষ ও নিরামিষ আহার'-এর পরিচিত বিবরণ থেকে। পুরোনো কাব্যের পাঠ সংস্করণভেদে আলাদা হতে পারে। রসগোল্লার জন্ম নিয়ে বাংলা আর ওড়িশার দাবি দুটোই আছে। সেকালের ভোজ অঞ্চল, সমাজ আর সামর্থ্য অনুযায়ী আলাদা হতো। ছবিগুলো শিল্পীর কল্পনায় আঁকা।\n#সেকালেরবিয়েরভোজ #বাঙালিরবিয়ে #বিয়েরমেনু #বাঙালিখাবারেরইতিহাস #সেকালেরগল্প #গল্পজানলা",
-  "tags": [
-   "সেকালের বিয়ের ভোজ",
-   "বাঙালির বিয়ের মেনু",
-   "বিয়েবাড়ির খাবার",
-   "প্রাচীন বাংলার খাবার",
-   "বাঙালির খাবারের ইতিহাস",
-   "মনসামঙ্গল",
-   "নৈষধচরিত",
-   "রসগোল্লার ইতিহাস",
-   "কলাপাতায় খাওয়া",
-   "ভিয়েন",
-   "পংক্তিভোজন",
-   "হারিয়ে যাওয়া খাবার",
-   "সেকালের গল্প",
-   "বাংলা গল্প",
-   "সেকালের বাংলা",
-   "bengali wedding food history",
-   "old bengali wedding menu",
-   "biyer bhoj",
-   "bengali food history",
-   "sekaler golpo",
-   "bangla golpo",
-   "golpo janla",
-   "গল্পজানলা"
-  ],
-  "comment": "আপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখুন 🍃"
- },
- "thumb_art": [
-  {
-   "id": "t1",
-   "p": "an abundant close-up of an ancient Bengali royal wedding feast on a huge fresh banana leaf seen from slightly above: a tall mound of steaming white rice glistening with poured ghee, a whole fried fish, a rohu fish head in golden dal, a large clay bowl of dark venison curry lit in the foreground, fish curries in small clay bowls, fried greens, a clay pot of thick set sweet curd, a brass oil lamp, rich warm golden lamplight, no red chillies, no potatoes, no round white sweets, no rasgulla; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown background; bright, clear and readable at a glance; realistic painted food and faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
-   "chars": []
-  },
-  {
-   "id": "t2",
-   "p": "close-up of the big-bellied bald man at a 1955 wedding feast laughing with delight, holding up a dripping white rasgulla right in front of his face, a fresh banana leaf with luchi and fish kalia before him, warm lamplight under a shamiana; the big-bellied bald man in his white dhoti and a cream cotton panjabi; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown background; bright, clear and readable at a glance; realistic painted food and faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
-   "chars": [
-    "JETHU"
-   ]
-  },
-  {
-   "id": "t3",
-   "p": "close-up of the grandmother with tears in her eyes and a gentle smile, holding a fresh green banana leaf to her chest at a modern wedding, soft bokeh lights behind; the grandmother in her cream Benarasi silk sari with a red border and a gold necklace; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown background; bright, clear and readable at a glance; realistic painted food and faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
-   "chars": [
-    "DIDA"
-   ]
-  }
- ],
- "paint_setting": "Bengal, India; each picture shows only the one moment, period and place its scene describes",
  "scenes": [
   {
    "id": 0,
-   "narration_bn": "আটশো বছর আগের এক বিয়েবাড়ি। অতিথিরা সারি দিয়ে বসেছেন। কিন্তু পাতে একটাও রসগোল্লা নেই। গোল আলু নেই। এক টুকরো কাঁচালঙ্কাও নেই। তবু সেই ভোজের ফর্দ শুনলে আজকের বিয়েবাড়িও লজ্জা পাবে।",
-   "mood": "mystery",
-   "gap": 1.2,
+   "narration_bn": "ভোর চারটে। উত্তর কলকাতার এক পুরোনো বাড়ির উঠোনে মাটির উনুন জ্বলছে। বিরাট লোহার কড়াইয়ে টগবগ করে ফুটছে রস। ময়রা একটা একটা করে ছাড়ছেন ছানার গোল্লা। ছানায় মিশিয়েছেন এক চিমটে সুজি, যাতে রসে পড়ে গোল্লা না ভাঙে। আজ রাতে এ বাড়িতে বিয়ে।",
+   "mood": "dawn",
+   "gap": 0.9,
    "shots": [
     {
      "id": "s01",
+     "p": "about 1955, four in the morning in the courtyard of an old north Kolkata house: the sweet-maker crouches by a temporary mud oven glowing with coals, stirring a huge black iron wok of bubbling sugar syrup with a long ladle, steam rising into the dark, a kerosene lantern hanging from a bamboo pole; the sweet-maker in his white cotton vest and knee-length white dhoti, a towel over one shoulder, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "chars": [
+      "MOYRA"
+     ]
+    },
+    {
+     "id": "s02",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ],
+   "chapter": "শুরু",
+   "place": "উত্তর কলকাতা · উনিশশো পঞ্চান্ন",
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.4,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "উনিশশো পঞ্চান্ন সাল। রসগোল্লার বয়স তখন সবে সাতাশি। আর আটশো বছর আগের বিয়ের ভোজের বর্ণনায়? পাতে রসগোল্লা নেই, গোল আলু নেই, একটা কাঁচালঙ্কাও নেই। তবু সেই ভোজের ফর্দ শুনলে আজকের বিয়েবাড়িও লজ্জা পাবে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "top-down close-up of a banana leaf in twelfth-century Bengal: a mound of steaming white rice glistening with ghee, several fish curries in small clay bowls, a dark meat curry, cooked greens, a small brass bowl of thick milk, no red chillies, no potatoes, no tomatoes, warm oil-lamp light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    },
+    {
+     "id": "s04",
      "p": "twelfth-century Bengal: a royal wedding feast in a palace courtyard of carved stone and wooden pillars lit by oil lamps, long rows of guests sitting cross-legged on the floor eating with their hands from banana leaves, servants carrying brass pots, men in white unstitched dhotis and shoulder cloths, women in saris draped without blouses, gold ornaments, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
       0.5
      ]
-    },
-    {
-     "id": "s02",
-     "p": "top-down close-up of a banana leaf in twelfth-century Bengal: a mound of steaming white rice glistening with ghee, several fish curries in small clay bowls, a dark meat curry, cooked greens, a small brass bowl of thick milk, no red chillies, no potatoes, no tomatoes, warm lamplight, no text, no letters, no numbers",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ]
     }
    ],
-   "chapter": "শুরু",
    "texts": [
     {
      "text": "রসগোল্লা নেই!",
-     "say": "একটাও রসগোল্লা নেই",
+     "say": "পাতে রসগোল্লা নেই",
      "pos": "top_left",
      "dur": 2.8,
-     "at": 5.2
+     "at": 7.1
     }
    ]
   },
   {
-   "id": 1,
-   "narration_bn": "আর এই কয়েকশো বছরে একটা জিনিস প্রায় বদলায়নি। বিয়েবাড়ি থেকে সেটা হারালো মাত্র কয়েক দশক আগে। কী সেটা? শেষে বলবো।",
+   "id": 2,
+   "narration_bn": "কয়েকশো বছরে বাঙালির বিয়ের পাত বদলেছে বারবার। কিন্তু একটা জিনিস প্রায় একই থেকে গেছে। আর সেটা হারিয়ে গেলো মাত্র কয়েক দশকে। কী সেটা? শেষে বলবো।",
    "mood": "mystery",
-   "gap": 3.6,
+   "gap": 3.4,
    "shots": [
     {
-     "id": "s03",
-     "p": "close-up of an old hand-made paper invitation rolled and tied with red thread, marked with a dot of vermilion, lying on a fresh green banana leaf beside a brass oil lamp, warm golden light, the paper blank, no text, no letters, no numbers",
+     "id": "s05",
+     "p": "a tall stack of fresh green banana leaves cut for a feast, lying on a woven bamboo mat in early morning light, dew drops, a brass water pot beside them, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -156,14 +107,14 @@
    "card": true
   },
   {
-   "id": 2,
-   "narration_bn": "ধরুন, আপনার নামে একটা নিমন্ত্রণ এসেছে, সময়ের ওপার থেকে। একেকটা যুগের ভোজে আপনি পাত পেড়ে বসবেন, আর দেখবেন কোন পদ কবে এলো, কোনটা চিরকালের মতো হারিয়ে গেলো।",
+   "id": 3,
+   "narration_bn": "চলুন, পাত পেড়ে বসা যাক। আটশো বছরের বিয়ের ভোজে, একেক যুগের একেকটা পাতে।",
    "mood": "hush",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s04",
-     "reuse": "s03",
+     "id": "s06",
+     "reuse": "s05",
      "focus": [
       0.5,
       0.45
@@ -174,14 +125,14 @@
    ]
   },
   {
-   "id": 3,
-   "narration_bn": "প্রথম নিমন্ত্রণ, আটশো বছরেরও বেশি আগে, এক রাজার বিয়ে। ভোজের বর্ণনা লিখে গেছেন সংস্কৃতের কবি শ্রীহর্ষ, তাঁর নৈষধচরিত কাব্যে। বাংলায় বহুদিনের বিশ্বাস, তিনি ছিলেন বাংলারই মানুষ।",
+   "id": 4,
+   "narration_bn": "বারো শতক। সংস্কৃতের কবি শ্রীহর্ষ লিখলেন নৈষধচরিত। বাংলায় বহুদিনের বিশ্বাস, তিনি ছিলেন বাংলারই মানুষ। কাব্যে আছে রাজা নল আর দময়ন্তীর বিয়ের ভোজ।",
    "mood": "dawn",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s05",
-     "p": "twelfth-century Bengal: a Sanskrit court poet of fifty with a shaved head, a tuft of hair and a white shoulder cloth, writing with a reed pen and ink on a long palm-leaf manuscript by an oil lamp, the leaves showing only faint scratches, no text, no letters, no numbers",
+     "id": "s07",
+     "p": "twelfth-century Bengal: a Sanskrit court poet of fifty with a shaved head, a tuft of hair and a white shoulder cloth, writing with a reed pen on a long palm-leaf manuscript by an oil lamp, the leaves showing only faint scratches, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -193,23 +144,23 @@
    "place": "নৈষধচরিত · বারো শতক"
   },
   {
-   "id": 4,
-   "narration_bn": "গল্পটা রাজা নল আর দময়ন্তীর বিয়ের। কিন্তু কবি পাতে সাজিয়েছেন নিজের চেনা ভোজ। প্রথমে সুগন্ধি, ঝরঝরে গরম ভাত।",
+   "id": 5,
+   "narration_bn": "গল্প পুরাণের। কিন্তু পাতে কবি সাজিয়েছেন নিজের চেনা ভোজ। প্রথমে সুগন্ধি, ঝরঝরে গরম ভাত, ওপরে ঘি।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
-     "id": "s06",
-     "reuse": "s01",
+     "id": "s08",
+     "reuse": "s04",
      "focus": [
       0.4,
       0.5
      ],
      "zoom": 1.3,
-     "move": "pan_right"
+     "move": "push"
     },
     {
-     "id": "s07",
+     "id": "s09",
      "p": "close-up in twelfth-century Bengal: a servant's hand pours golden ghee from a small brass vessel onto a steaming mound of white rice on a banana leaf, steam rising, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -227,14 +178,14 @@
    ]
   },
   {
-   "id": 5,
-   "narration_bn": "তারপর এত রকম ঝোল, যে অতিথিরা গুনেই শেষ করতে পারছেন না। মাছের ঝোল, হরিণের মাংস, ছাগলের মাংস, পাখির মাংস।",
+   "id": 6,
+   "narration_bn": "তারপর এত রকম ঝোল, অতিথিরা গুনে শেষ করতে পারছেন না। মাছ, ছাগলের মাংস, পাখির মাংস। আর হরিণের মাংস।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s08",
-     "p": "twelfth-century Bengal: a row of clay and brass bowls with different river fish curries, fried fish and fish in mustard on a stone floor, a cook in a white dhoti ladling one onto a banana leaf, no text, no letters, no numbers",
+     "id": "s10",
+     "p": "twelfth-century Bengal: a row of clay and brass bowls of river fish curries, fried fish and fish in mustard on a stone floor, a cook in a white dhoti ladling one onto a banana leaf, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -242,7 +193,7 @@
      ]
     },
     {
-     "id": "s09",
+     "id": "s11",
      "p": "twelfth-century Bengal: a royal kitchen under a thatched roof, cooks in white dhotis stirring huge round copper cauldrons over wood fires, meat and fish being cut on wooden boards, smoke and firelight, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -254,39 +205,38 @@
    "texts": [
     {
      "text": "হরিণের মাংস!",
-     "say": "হরিণের মাংস",
+     "say": "আর হরিণের মাংস",
      "pos": "top_right",
      "dur": 2.8,
-     "at": 6.2
-    }
-   ]
-  },
-  {
-   "id": 6,
-   "narration_bn": "হরিণের মাংসের ঝোল মুখে দিয়ে অতিথিরা ভাবছেন, এ কি চাঁদের বুকের সেই হরিণের মাংস? এমনই তার স্বাদ!",
-   "mood": "festive",
-   "gap": 0.8,
-   "shots": [
-    {
-     "id": "s10",
-     "reuse": "s09",
-     "focus": [
-      0.6,
-      0.5
-     ],
-     "zoom": 1.35,
-     "move": "push"
+     "at": 7.1
     }
    ]
   },
   {
    "id": 7,
-   "narration_bn": "আর ঝাল? একটা পদ এসেছে সরষে আর দই দিয়ে। এমন ঝাঁঝ, অতিথিরা হিসহিস করছেন, মাথা ঝাঁকাচ্ছেন! কারণ লঙ্কা তখনও এদেশে আসেইনি। সে আসবে কয়েকশো বছর পরে, বিদেশি জাহাজে চেপে।",
+   "narration_bn": "হরিণের ঝোল মুখে দিয়ে অতিথিরা ভাবছেন, এ কি চাঁদের বুকের সেই হরিণ? এমনই তার স্বাদ।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "close-up of a dark, glossy venison curry in a large clay bowl on a banana leaf in twelfth-century Bengal, steam rising, a brass oil lamp glowing behind, no red chillies, no potatoes, no tomatoes, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "আর ঝাল? সরষে আর দই দিয়ে রাঁধা একটা পদ। এমন ঝাঁঝ, অতিথিরা হিসহিস করছেন, মাথা ঝাঁকাচ্ছেন। লঙ্কা তখনও এদেশে আসেনি। সে আসবে কয়েকশো বছর পরে, বিদেশি জাহাজে চেপে।",
    "mood": "mystery",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s11",
+     "id": "s13",
      "p": "close-up of old Indian spices on a black grinding stone: black peppercorns, long pepper, fresh ginger root, turmeric, cumin and mustard seeds, a small clay bowl of pale yellow mustard-and-curd sauce, no red chillies, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -295,7 +245,7 @@
      ]
     },
     {
-     "id": "s12",
+     "id": "s14",
      "p": "around 1500: a Portuguese caravel with white sails marked only with plain red crosses sailing across a vast blue ocean towards a distant green tropical coast, dramatic clouds, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
@@ -306,14 +256,14 @@
    ]
   },
   {
-   "id": 8,
-   "narration_bn": "আর কনের বাড়ির দুষ্টুমি? দময়ন্তীর ভাই দম বরযাত্রীদের পানের খিলির ভেতরে রেখে দিলেন মশলা দিয়ে গড়া একটা কাঁকড়াবিছে! পান মুখে তুলেই বরযাত্রীরা আঁতকে উঠে ছুড়ে ফেললেন। হাসির রোল পড়ে গেলো।",
+   "id": 9,
+   "narration_bn": "আর কনের বাড়ির দুষ্টুমি। বরযাত্রীদের পানের খিলিতে কেউ রেখে দিয়েছে মশলায় গড়া এক কাঁকড়াবিছে! পান মুখে তুলেই আঁতকে উঠলেন বরযাত্রীরা। আর তারপর হাসির রোল।",
    "mood": "festive",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s13",
-     "p": "twelfth-century Bengal, a palace courtyard at a royal wedding feast lit by oil lamps: a startled guest flings away an opened betel-leaf roll from which a small scorpion figure made of spices falls; around him, left to right, an old fat man with a white beard, a thin young man with a shaved head and a tuft, a middle-aged man with a black moustache, all roaring with laughter; a smiling young prince in gold ornaments watches from the side; banana leaves with food before them, men in white unstitched dhotis and shoulder cloths, women in saris draped without blouses, gold ornaments, no text, no letters, no numbers",
+     "id": "s15",
+     "p": "twelfth-century Bengal, a palace courtyard at a royal wedding feast lit by oil lamps: a startled guest flings away an opened betel-leaf roll from which a small scorpion figure made of spices falls, the scorpion large and clearly visible in the middle of the picture; around him, left to right, an old fat man with a white beard, a thin young man with a shaved head and a tuft, a middle-aged man with a black moustache, all roaring with laughter; banana leaves with food before them, men in white unstitched dhotis and shoulder cloths, women in saris draped without blouses, gold ornaments, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -334,18 +284,18 @@
      "say": "কাঁকড়াবিছে",
      "pos": "top_right",
      "dur": 2.8,
-     "at": 8.1
+     "at": 6.2
     }
    ]
   },
   {
-   "id": 9,
-   "narration_bn": "রাজার কথা থাক। সাধারণ বাঙালি কী খেতে ভালোবাসতো? প্রাকৃত ভাষার খুব পুরোনো একটা ছড়া শুনুন।",
+   "id": 10,
+   "narration_bn": "রাজার কথা থাক। সাধারণ বাঙালির স্বপ্নের খাবার কেমন ছিল? প্রাকৃত ভাষার খুব পুরোনো একটা ছড়ায় তার ছবি আছে।",
    "mood": "hush",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s14",
+     "id": "s16",
      "p": "close-up of an old palm-leaf manuscript with faint brown scratches too worn to read, beside an oil lamp and a sprig of jute leaves, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -356,14 +306,14 @@
    ]
   },
   {
-   "id": 10,
+   "id": 11,
    "narration_bn": "ওগ্গর ভত্তা, রম্ভঅ পত্তা। গাইক ঘিত্তা, দুদ্ধ সজুত্তা।",
    "mood": "hush",
    "gap": 1.2,
    "shots": [
     {
-     "id": "s15",
-     "reuse": "s14",
+     "id": "s17",
+     "reuse": "s16",
      "focus": [
       0.5,
       0.5
@@ -383,13 +333,13 @@
    ]
   },
   {
-   "id": 11,
-   "narration_bn": "মানে, কলাপাতায় গরম ভাত, গাওয়া ঘি আর দুধ। সঙ্গে মৌরলা মাছ আর নালতে শাক। যার পাতে বউ এমন খাবার তুলে দেয়, সে নাকি সত্যিই ভাগ্যবান।",
+   "id": 12,
+   "narration_bn": "মানে, কলাপাতায় গরম ভাত, গাওয়া ঘি আর দুধ। সঙ্গে মৌরলা মাছ আর নালতে শাক। যার পাতে বউ এমন খাবার তুলে দেয়, সে-ই পুণ্যবান। ছড়াটা মনে রাখবেন। এর একটা শব্দ শেষে ফিরে আসবে।",
    "mood": "festive",
-   "gap": 1.0,
+   "gap": 1.1,
    "shots": [
     {
-     "id": "s16",
+     "id": "s18",
      "p": "top-down close-up of a simple Bengali meal on a fresh banana leaf: a heap of steaming white rice with a spoon of golden cow's ghee, a small clay bowl of milk, a few tiny fried silver mourala fish and a mound of dark green cooked jute leaves, soft morning light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -398,65 +348,44 @@
      ]
     },
     {
-     "id": "s17",
-     "p": "medieval rural Bengal about seven hundred years ago: inside a mud hut with a thatched roof, a young village wife in a plain sari draped without a blouse serving hot rice onto a banana leaf for her husband, a thin man in a white dhoti sitting cross-legged on a mat, a clay pot of milk, soft morning light, no text, no letters, no numbers",
+     "id": "s19",
+     "p": "medieval rural Bengal about seven hundred years ago: inside a mud hut with a thatched roof, a young village wife in a plain sari wrapped over both shoulders like a shawl, no stitched blouse, serving hot rice onto a banana leaf for her husband, a thin man in a white dhoti sitting cross-legged on a mat, a clay pot of milk, soft morning light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
      ]
-    }
-   ]
-  },
-  {
-   "id": 12,
-   "narration_bn": "ছড়াটা মনে রাখবেন। এর একটা শব্দ শেষে আবার ফিরবে।",
-   "mood": "mystery",
-   "gap": 1.2,
-   "shots": [
-    {
-     "id": "s18",
-     "reuse": "s16",
-     "focus": [
-      0.5,
-      0.55
-     ],
-     "zoom": 1.35,
-     "move": "push"
     }
    ]
   },
   {
    "id": 13,
-   "narration_bn": "দ্বিতীয় নিমন্ত্রণ, পাঁচশো বছরেরও বেশি আগে। মনসামঙ্গলের কবি বিজয় গুপ্ত লিখে গেছেন লখিন্দরের মা সনকার হেঁশেলের লম্বা ফর্দ। এ রান্না বিয়ের নয়, ছেলেদের পাতে মায়ের রান্না। কিন্তু সেকালের সদাগরের বাড়ির ভোজের এমন জ্যান্ত ছবি খুব কমই আছে।",
+   "narration_bn": "পনেরো শতকের শেষ। মনসামঙ্গলের কবি বিজয় গুপ্ত লিখে গেছেন সদাগরের বউ সনকার হেঁশেলের লম্বা ফর্দ। এ রান্না বিয়ের নয়, সদাগরের ঘরের রান্না। তবু সেকালের বড় বাড়ির ভোজের এমন জ্যান্ত ছবি খুব কমই আছে।",
    "mood": "dawn",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s19",
-     "p": "Bengal about 1500: Sanaka stands in a large kitchen of a rich merchant's house giving orders, many clay pots on wood-fired clay ovens, only women cooks, no men, in plain saris wrapped over their shoulders, cutting fish and greens behind her; Sanaka in her white cotton sari with a broad red border wrapped over both shoulders like a shawl in the old style, her arms bare from the shoulder, no stitched blouse, no sleeves, gold armlets, white conch-shell and red bangles",
+     "id": "s20",
+     "p": "Bengal about 1500: the large kitchen of a rich merchant's house, only women cooks, no men, in plain saris wrapped over both shoulders like a shawl, arms bare, no stitched blouses, cutting fish and greens and stirring clay pots on wood-fired clay ovens, morning light through a doorway, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ],
-     "chars": [
-      "SANAKA"
      ]
     }
    ],
-   "chapter": "সনকার হেঁশেল",
+   "chapter": "মঙ্গলকাব্যের হেঁশেল",
    "place": "মনসামঙ্গল · পনেরো শতক"
   },
   {
    "id": 14,
-   "narration_bn": "শুরু ভাজা দিয়ে। ঘিয়ে ভাজা হেলেঞ্চা শাক, তেলে ভাজা পাট শাক, বেগুন ভাজা, আর ঘিয়ে ভাজা মুগের বড়ি।",
+   "narration_bn": "শুরু ভাজায়। শাক ভাজা, বেগুন ভাজা, বড়ি ভাজা।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
-     "id": "s20",
-     "p": "close-up of fried dishes on a banana leaf: crisp fried green helencha and jute greens, round slices of fried brinjal, small fried lentil dumplings, a bowl of yellow mung dal, warm light, no potatoes, no red chillies, no text, no letters, no numbers",
+     "id": "s21",
+     "p": "close-up of fried dishes on a banana leaf: crisp fried leafy greens, round slices of fried brinjal, small fried lentil dumplings (bori), warm light, no potatoes, no red chillies, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -467,12 +396,12 @@
   },
   {
    "id": 15,
-   "narration_bn": "তারপর মাছ। আর এখানেই চমক। কবির ফর্দে আছে রুই মাছের মুড়ো দিয়ে মাষকলাইয়ের ডাল। পাঁচশো বছর আগেও বাঙালি মুড়ো দিয়ে ডাল খেতো!",
+   "narration_bn": "তারপর চমক। কবির ফর্দে আছে রুই মাছের মুড়ো দিয়ে মাষকলাইয়ের ডাল। পাঁচশো বছর আগেও বাঙালি মুড়ো দিয়ে ডাল খেতো!",
    "mood": "reveal",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s21",
+     "id": "s22",
      "p": "close-up of a big rohu fish head sitting in a bowl of thick golden lentil dal in a bell-metal bowl, steam rising, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -487,19 +416,19 @@
      "say": "মুড়ো দিয়ে মাষকলাইয়ের ডাল",
      "pos": "top_left",
      "dur": 2.8,
-     "at": 4.8
+     "at": 3.3
     }
    ]
   },
   {
    "id": 16,
-   "narration_bn": "তারপর আম দিয়ে কাতলা মাছ, চিতলের কোল, কই মাছ ভাজা, ইলিশ ভাজা, মাগুর মাছের ঝোল। আজকের যে কোনও বিয়ের মেনুকার্ডকে হার মানাবে!",
+   "narration_bn": "তারপর মাছের পালা। চিতলের কোল, কই মাছ ভাজা, ইলিশ ভাজা।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
-     "id": "s22",
-     "p": "a still life of only the food, no people, no hands: a feast spread of Bengali fish dishes from about 1500 on banana leaves and clay bowls: katla fish cooked with green mango, a fat slice of chital fish belly, fried koi fish, fried hilsa, catfish in a dark black-pepper gravy, no red chillies, warm light, no text, no letters, no numbers",
+     "id": "s23",
+     "p": "a still life of only the food, no people, no hands: Bengali fish dishes from about 1500 on banana leaves and clay bowls, a fat slice of chital fish belly in curry, fried koi fish, fried hilsa, no red chillies, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -515,8 +444,8 @@
    "gap": 1.0,
    "shots": [
     {
-     "id": "s23",
-     "reuse": "s11",
+     "id": "s24",
+     "reuse": "s13",
      "focus": [
       0.4,
       0.5
@@ -525,8 +454,8 @@
      "move": "push"
     },
     {
-     "id": "s24",
-     "reuse": "s12",
+     "id": "s25",
+     "reuse": "s14",
      "focus": [
       0.6,
       0.5
@@ -547,13 +476,13 @@
   },
   {
    "id": 18,
-   "narration_bn": "তারপর মাংস। ঘিয়ে মাখা খাসি, হরিণের অম্বল, পায়রা, এমনকি কচ্ছপ! আর শেষ পাতে চন্দ্রপুলি, দুধের ক্ষীরসা, আর মুখশুদ্ধি পান-সুপুরি।",
+   "narration_bn": "মাংসও কম নয়। ঘিয়ে মাখা খাসি, হরিণ, পায়রা, এমনকি কচ্ছপ। আর শেষ পাতে চন্দ্রপুলি, ক্ষীর, আর মুখশুদ্ধি পান-সুপুরি।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s25",
-     "p": "clay and brass bowls of medieval Bengali meat dishes: goat meat glistening with ghee, a sour venison curry, small roasted pigeons, a turtle meat curry, on a stone floor beside banana leaves, firelight, no text, no letters, no numbers",
+     "id": "s26",
+     "p": "clay and brass bowls of medieval Bengali meat dishes: goat meat glistening with ghee, a venison curry, small roasted pigeons, on a stone floor beside banana leaves, firelight, no red chillies, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -561,8 +490,8 @@
      ]
     },
     {
-     "id": "s26",
-     "p": "close-up of old Bengali sweets on a banana leaf: half-moon chandrapuli made of coconut, a bowl of thick reduced milk kheer, rice-flour pithe, and beside them folded paans and sliced areca nut on a brass plate, warm light, no text, no letters, no numbers",
+     "id": "s27",
+     "p": "close-up of old Bengali sweets on a banana leaf: half-moon chandrapuli made of coconut, a bowl of thick reduced milk kheer, and beside them folded green paans and sliced areca nut on a brass plate, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -573,12 +502,12 @@
   },
   {
    "id": 19,
-   "narration_bn": "আর খেয়াল করুন, এত পদ, অথচ একটাও গোল আলু নেই। কাব্যের আলু মানে মেটে আলু, চুপড়ি আলু। গোল আলু তখন সাত সমুদ্র দূরে, দক্ষিণ আমেরিকার পাহাড়ে।",
+   "narration_bn": "আর খেয়াল করুন, এত পদের মধ্যে একটাও গোল আলু নেই। সেকালে আলু বলতে বোঝাতো মেটে আলু, চুপড়ি আলু। গোল আলু তখন সাত সমুদ্র দূরে, দক্ষিণ আমেরিকার পাহাড়ে।",
    "mood": "mystery",
    "gap": 1.1,
    "shots": [
     {
-     "id": "s27",
+     "id": "s28",
      "p": "close-up of old Bengali tubers in a woven basket: brown purple yams, hairy taro roots and green taro leaves, on mud ground, warm light, no potatoes, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -587,8 +516,8 @@
      ]
     },
     {
-     "id": "s28",
-     "p": "high green mountains of South America five hundred years ago: Andean farmers in woven ponchos and wool caps digging small potatoes from terraced fields, llamas nearby, no text, no letters, no numbers",
+     "id": "s29",
+     "p": "high green mountains of South America five hundred years ago, daytime: Andean farmers in woven ponchos and wool caps digging small potatoes from terraced fields, llamas nearby, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -599,13 +528,13 @@
   },
   {
    "id": 20,
-   "narration_bn": "তৃতীয় নিমন্ত্রণ, প্রায় দুশো বছর আগে, এক গ্রামের বিয়েবাড়ি। আপনার পাশে বসেছেন এক বুড়ো পুরুতমশাই। পাত পড়তেই তিনি গম্ভীর গলায় জিজ্ঞেস করলেন, ভাত রেঁধেছে কে?",
+   "narration_bn": "উনিশ শতকের গ্রামবাংলা। বিয়েবাড়ির উঠোনে পাত পড়ছে। কিন্তু অনেক অতিথির প্রথম প্রশ্ন, ভাত রেঁধেছে কে?",
    "mood": "hush",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s29",
-     "p": "a Bengal village wedding about two hundred years ago, around 1820: a mud courtyard under a banyan tree, guests in white dhotis and chadors sitting in rows on mats with banana leaves, thatched huts, women in saris without blouses watching from a veranda, oil lamps, evening, no text, no letters, no numbers",
+     "id": "s30",
+     "p": "a Bengal village wedding around 1820, evening: a mud courtyard under a banyan tree, guests in white dhotis and chadors sitting in rows on mats with banana leaves, thatched huts, oil lamps, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -613,38 +542,29 @@
      ]
     },
     {
-     "id": "s30",
-     "p": "at a village wedding feast around 1820 the old priest sits before a banana leaf with his hand raised, frowning, asking a question, other guests turning to look; the old priest in his plain white knee-length dhoti and a thin white cotton chador over one shoulder",
+     "id": "s31",
+     "p": "a village wedding feast around 1820: an old Brahmin guest with a shaved head, a small tuft, sandal-paste marks on his forehead and a white sacred thread across his bare chest sits before an empty banana leaf with his hand raised, frowning, asking a question, other guests in white dhotis turning to look, oil lamps, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ],
-     "chars": [
-      "PURUT"
      ]
     }
    ],
-   "chapter": "ফলারের নিমন্ত্রণ",
+   "chapter": "ফলার আর সিধা",
    "place": "গ্রামবাংলা · উনিশ শতক",
    "amb": "crickets",
-   "amb_gain": 0.12,
-   "lines": [
-    {
-     "who": "PURUT",
-     "say": "ভাত রেঁধেছে কে?"
-    }
-   ]
+   "amb_gain": 0.12
   },
   {
    "id": 21,
-   "narration_bn": "প্রশ্নটা কিন্তু হেলাফেলার নয়। সেকালে জাতপাতের কড়া নিয়ম। অন্য জাতের হাতে রাঁধা ভাত-ডাল অনেকেই ছুঁতেন না।",
+   "narration_bn": "প্রশ্নটা হেলাফেলার নয়। সেকালে জাতপাতের কড়া নিয়ম। অন্য জাতের হাতে রাঁধা ভাত-ডাল অনেকেই ছুঁতেন না। তাই বহু বিয়েতে অতিথিদের দেওয়া হতো ফলার।",
    "mood": "mystery",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s31",
-     "reuse": "s30",
+     "id": "s32",
+     "reuse": "s31",
      "focus": [
       0.5,
       0.4
@@ -654,48 +574,41 @@
     }
    ],
    "amb": "crickets",
-   "amb_gain": 0.12
-  },
-  {
-   "id": 22,
-   "narration_bn": "তাই বহু বিয়েবাড়িতে অতিথিদের দেওয়া হতো ফলার। চিঁড়ে, দই, খই, মুড়কি, পাকা কলা, গুড় আর সন্দেশ।",
-   "mood": "festive",
-   "gap": 0.8,
-   "shots": [
-    {
-     "id": "s32",
-     "p": "top-down close-up of a village wedding phalar on a banana leaf about two hundred years ago: a heap of flattened rice, a big scoop of thick white curd, puffed rice, sugared puffed paddy, ripe bananas, a lump of brown date-palm jaggery and two round white sandesh sweets, warm light, no text, no letters, no numbers",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ]
-    }
-   ],
+   "amb_gain": 0.12,
    "texts": [
     {
      "text": "ফলার",
      "say": "দেওয়া হতো ফলার",
      "pos": "top_right",
      "dur": 2.8,
-     "at": 1.9
+     "at": 9.0
     }
    ]
   },
   {
-   "id": 23,
-   "narration_bn": "মাটির হাঁড়ি ভর্তি দই। অতিথিরা পাতে চিঁড়ে, দই, কলা আর গুড় মেখে নিতেন দু'হাতে।",
+   "id": 22,
+   "narration_bn": "চিঁড়ে, খই, মুড়কি, মাটির হাঁড়ি ভর্তি দই, পাকা কলা, গুড় আর সন্দেশ। অতিথিরা পাতে মেখে নিতেন দুহাতে।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
      "id": "s33",
-     "p": "close-up of guests' hands mixing flattened rice, white curd, mashed banana and brown jaggery on banana leaves, a big clay pot of curd beside them, warm lamplight, no text, no letters, no numbers",
+     "p": "top-down close-up of a village wedding phalar on a banana leaf about two hundred years ago: a heap of flattened rice, a big scoop of thick white curd, puffed rice, sugared puffed paddy, ripe bananas, a lump of brown date-palm jaggery and two round white sandesh, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
      ]
+    },
+    {
+     "id": "s34",
+     "reuse": "s33",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
     }
    ],
    "sfx": [
@@ -707,13 +620,13 @@
    ]
   },
   {
-   "id": 24,
-   "narration_bn": "আর যাঁদের সামর্থ্য বেশি, তাঁদের পাতে পড়তো ঘিয়ে ভাজা গরম লুচি। কারণ ঘিয়ে ভাজা খাবারে ছোঁয়াছুঁয়ির নিয়ম ছিল অনেক নরম।",
+   "id": 23,
+   "narration_bn": "যে বাড়ির সামর্থ্য বেশি, সেখানে পাতে পড়তো ঘিয়ে ভাজা গরম লুচি। কারণ ঘিয়ে ভাজা পাকা খাবারে ছোঁয়াছুঁয়ির নিয়ম ছিল অনেক নরম।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s34",
+     "id": "s35",
      "p": "a cook in a white dhoti frying puffed golden luchis in a huge iron wok of bubbling ghee over a mud oven, a basket piled with luchis beside him, night, firelight, about 1820, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -731,13 +644,13 @@
    ]
   },
   {
-   "id": 25,
-   "narration_bn": "আর আমাদের পুরুতমশাই? উত্তর শুনে তিনি পাত ছুঁলেন না। পরদিন ভোরে তাঁর বাড়িতে গেলো সিধা। চাল, ডাল, ঘি আর আনাজ। নিজের হাতে রেঁধে খাবেন।",
+   "id": 24,
+   "narration_bn": "আর যিনি তাতেও রাজি নন? পরদিন ভোরে তাঁর বাড়িতে যেতো সিধা। চাল, ডাল, ঘি আর আনাজ। নিজের হাতে রেঁধে খাবেন।",
    "mood": "hush",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s35",
+     "id": "s36",
      "p": "around 1820: a servant in a white dhoti carries on his head a big bamboo basket of uncooked rice, lentils, a clay pot of ghee and fresh vegetables along a village lane to a thatched house, morning light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -748,14 +661,14 @@
    ]
   },
   {
-   "id": 26,
-   "narration_bn": "চতুর্থ নিমন্ত্রণ, উনিশ শতকের কলকাতা। বাবুদের বিয়ে মানে ঝাড়লণ্ঠন, বাজনা, আর অসংখ্য অতিথি।",
+   "id": 25,
+   "narration_bn": "এবার উনিশ শতকের কলকাতা। বাবুদের বিয়ে মানে ঝাড়লণ্ঠন, বাজনা, আর অগুনতি অতিথি।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s36",
-     "p": "a wealthy Kolkata wedding in the 1870s: the courtyard of a grand north Kolkata mansion with Corinthian pillars lit by glass chandeliers and oil lamps, guests in dhotis and long coats, a band of musicians, servants with brass trays, night, no text, no letters, no numbers",
+     "id": "s37",
+     "p": "a wealthy Kolkata wedding in the 1870s: the courtyard of a grand north Kolkata mansion with Corinthian pillars lit by glass chandeliers and oil lamps, guests in dhotis and long coats, musicians, servants with brass trays, night, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -774,14 +687,14 @@
    ]
   },
   {
-   "id": 27,
-   "narration_bn": "বাজারে তখন নতুন অতিথি। গোল আলু, ফুলকপি, বাঁধাকপি, আর বিলিতি বেগুন, মানে টমেটো। সাহেবদের হাত ধরে এরা ঢুকে পড়ছে বাঙালির হেঁশেলে।",
+   "id": 26,
+   "narration_bn": "বাজারে তখন নতুন সবজি। গোল আলু, ফুলকপি, বাঁধাকপি, আর বিলিতি বেগুন, মানে টমেটো। সাহেবদের হাত ধরে এরা ঢুকে পড়ছে বাঙালির হেঁশেলে।",
    "mood": "dawn",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s37",
-     "p": "a Kolkata market in the 1870s: heaps of new vegetables, round potatoes, white cauliflowers, green cabbages, and one small basket of red tomatoes at a corner stall, sellers in dhotis, customers with baskets, an old brick arcade, morning light, no text, no letters, no numbers",
+     "id": "s38",
+     "p": "a Kolkata market in the 1870s: heaps of new vegetables, round potatoes, white cauliflowers, green cabbages and one small basket of red tomatoes at a corner stall, sellers in dhotis, customers with baskets, an old brick arcade, morning light, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -800,14 +713,14 @@
    ]
   },
   {
-   "id": 28,
-   "narration_bn": "আর এলো ছানার যুগ। ময়রার হাতে দুধ কেটে তৈরি ছানা হয়ে উঠলো সন্দেশ।",
+   "id": 27,
+   "narration_bn": "তারপর এলো ছানার যুগ। ময়রার হাতে ছানা হয়ে উঠলো নানা রকম সন্দেশ।",
    "mood": "hush",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s38",
-     "p": "close-up of a sweet-maker's hands squeezing fresh white chhana in a muslin cloth over a brass bowl, milk whey dripping, warm light, about 1870, no text, no letters, no numbers",
+     "id": "s39",
+     "p": "close-up of a sweet-maker's hands squeezing fresh white chhana in a muslin cloth over a brass bowl, whey dripping, warm light, about 1870, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -817,14 +730,14 @@
    ]
   },
   {
-   "id": 29,
-   "narration_bn": "শোনা যায়, আঠারোশো আটষট্টি সালে বাগবাজারের এক তরুণ ময়রা, নবীনচন্দ্র দাস, বারবার ছানার গোল্লা ফুটন্ত রসে ছাড়ছিলেন। আর বারবার ভেঙে যাচ্ছিলো। শেষে একদিন গোল্লা ভাঙলো না। রস টেনে ফুলে উঠলো। জন্ম হলো রসগোল্লার।",
+   "id": 28,
+   "narration_bn": "শোনা যায়, আঠারোশো আটষট্টি সালে বাগবাজারে। তরুণ ময়রা নবীনচন্দ্র দাস ছানার গোল্লা ফুটন্ত রসে ছাড়ছিলেন, আর বারবার ভেঙে যাচ্ছিলো। শেষে একদিন গোল্লা ভাঙলো না। জন্ম হলো রসগোল্লার।",
    "mood": "reveal",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s39",
-     "p": "a small Kolkata sweet shop in 1868: a sweet-maker of thirty in a white dhoti and vest gently drops soft white chhana balls into a wide iron wok of boiling clear sugar syrup over a clay oven, steam, night, lamplight, no text, no letters, no numbers",
+     "id": "s40",
+     "p": "a small Kolkata sweet shop in 1868, night: a young sweet-maker of twenty-three in a white dhoti and vest gently drops soft white chhana balls into a wide iron wok of boiling clear syrup over a clay oven, steam, oil-lamp light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -850,13 +763,13 @@
    ]
   },
   {
-   "id": 30,
+   "id": 29,
    "narration_bn": "ওড়িশার মানুষ অবশ্য বলেন, রসগোল্লা তাঁদের আরও পুরোনো। সে তর্ক আজও চলছে। কিন্তু বিয়ের শেষ পাতে রসগোল্লা পাকা জায়গা করে নিলো।",
    "mood": "festive",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s40",
+     "id": "s41",
      "p": "close-up of soft spongy white rasgullas glistening in clear syrup in a clay bowl, steam, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -867,14 +780,14 @@
    ]
   },
   {
-   "id": 31,
-   "narration_bn": "বাবুদের রান্নাঘরে তখন পোলাও, কালিয়া, কোর্মা, এমনকি কাটলেট আর কাবাব। আর হরিণ? সে ততদিনে পাত থেকে বিদায় নিয়েছে। রাজত্ব এখন কচি পাঁঠার।",
+   "id": 30,
+   "narration_bn": "বাবুদের রান্নাঘরে তখন পোলাও, কালিয়া, কোর্মা, এমনকি কাটলেট। আর হরিণ? সে ততদিনে পাত থেকে বিদায় নিয়েছে।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s41",
-     "p": "a rich Kolkata dining room in the 1880s: silver and bell-metal dishes of pulao, fish kalia, mutton korma, cutlets and kebabs on a white cloth on the floor, a babu in a white dhoti and a fine shawl eating with his hand, oil lamp and chandelier, no text, no letters, no numbers",
+     "id": "s42",
+     "p": "a rich Kolkata dining room in the 1880s: silver and bell-metal dishes of pulao, fish kalia, mutton korma and cutlets on a white cloth spread on the floor, a babu in a white dhoti and a fine shawl eating with his hand, oil lamp and chandelier, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -884,13 +797,13 @@
    ]
   },
   {
-   "id": 32,
-   "narration_bn": "আর ঠাকুরবাড়ির মেয়ে প্রজ্ঞাসুন্দরী দেবী, বিশ শতকের গোড়ায় লিখলেন রান্নার বই, আমিষ ও নিরামিষ আহার। সেখানে একটা পদের নাম রামমোহনের নামে, আরেকটা তাঁর প্রপিতামহ দ্বারকানাথের নামে!",
+   "id": 31,
+   "narration_bn": "বনেদি বাড়ির ভোজের পদ ধরা আছে ঠাকুরবাড়ির মেয়ে প্রজ্ঞাসুন্দরী দেবীর রান্নার বইয়ে, আমিষ ও নিরামিষ আহার। সেখানে একটা পদের নাম রামমোহনের নামে, আরেকটা প্রজ্ঞাসুন্দরীর নিজের প্রপিতামহ দ্বারকানাথের নামে!",
    "mood": "festive",
    "gap": 0.9,
    "shots": [
     {
-     "id": "s42",
+     "id": "s43",
      "p": "close-up of a lady's hands in gold bangles writing in a large handwritten recipe book with a dip pen in about 1900, the pages showing only faint blurred lines, a brass lamp and spice bowls on a wooden desk, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -901,14 +814,66 @@
    ]
   },
   {
+   "id": 32,
+   "narration_bn": "পদ্মার ওপারে, বিশ শতকের পুরোনো ঢাকার বনেদি বিয়েতে আবার মোগলাই ছোঁয়া। বিরাট হাঁড়ির মুখ খুললেই কাচ্চি বিরিয়ানির গন্ধ।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "an old Dhaka wedding in the courtyard of an old mansion with arched verandas, evening: cooks in white lungis and caps lifting the sealed lids of huge copper pots of kachchi biryani, saffron rice and meat, steam rising, lanterns and strings of marigolds, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "ওপার বাংলার ভোজ",
+   "place": "পুরোনো ঢাকা",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.3,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
    "id": 33,
-   "narration_bn": "পঞ্চম নিমন্ত্রণ, প্রায় সত্তর বছর আগে, উত্তর কলকাতার এক পাড়ার বিয়ে। বিয়ের দু'দিন আগে থেকেই উঠোনে বসে গেছে ভিয়েন।",
+   "narration_bn": "সঙ্গে মিষ্টি জর্দা, আর হজমের জন্য টক-ঝাল বোরহানি। এপার আর ওপার, দুই বাংলার পাতে তফাত অনেক। কিন্তু দুই পারেই অতিথিরা খেতেন মাটিতে বসে, পাশাপাশি। এপারে কলাপাতায়, ওপারে দস্তরখানে।",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "close-up of an old Dhaka wedding spread on a white cloth: a brass platter of kachchi biryani with tender mutton and saffron rice, a bowl of golden sweet zarda rice, and tall glasses of pale green spiced yoghurt borhani, warm lantern light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "বোরহানি",
+     "say": "টক-ঝাল বোরহানি",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ফিরে আসি সেই ভোরের উঠোনে। উনিশশো পঞ্চান্ন, উত্তর কলকাতা। বিয়ের দুদিন আগে থেকেই বসে গেছে ভিয়েন, মানে বাড়িতেই মিষ্টি তৈরির আসর।",
    "mood": "dawn",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s43",
-     "p": "a north Kolkata lane in about 1955 on a wedding evening: old houses with balconies, strings of small light bulbs and marigold garlands, a red-and-white striped shamiana over a courtyard, a hand-pulled rickshaw, guests in dhotis and saris arriving, no text, no letters, no numbers",
+     "id": "s46",
+     "p": "a north Kolkata lane about 1955 on a wedding evening: old houses with balconies, strings of small light bulbs and marigold garlands, a red-and-white striped shamiana over a courtyard, a hand-pulled rickshaw, guests in dhotis and saris arriving, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -916,20 +881,17 @@
      ]
     },
     {
-     "id": "s44",
-     "p": "about 1955, night in a north Kolkata courtyard: a sweet-maker of fifty in a white vest and dhoti stirring boiling syrup in a huge iron wok on a temporary mud oven, glowing coals, a row of children watching wide-eyed, among them Bablu; Bablu in his white cotton vest, khaki half-trousers and a red-checked gamchha over one shoulder",
-     "move": "push",
+     "id": "s47",
+     "reuse": "s01",
      "focus": [
-      0.55,
+      0.45,
       0.45
      ],
-     "chars": [
-      "BABLU"
-     ]
+     "zoom": 1.3,
+     "move": "push"
     }
    ],
    "chapter": "কলাপাতার যুগ",
-   "place": "উত্তর কলকাতা · উনিশশো পঞ্চান্ন",
    "sfx": [
     {
      "kind": "fire",
@@ -939,39 +901,40 @@
    ]
   },
   {
-   "id": 34,
-   "narration_bn": "ভিয়েন মানে বাড়িতেই মিষ্টি তৈরির আসর। ময়রা মাটির উনুন বানিয়েছে, বিরাট কড়াইয়ে ফুটছে রস। গোটা পাড়া মিষ্টির গন্ধে ম ম করছে।",
+   "id": 35,
+   "narration_bn": "বরের বাড়ি থেকে গায়ে হলুদের তত্ত্ব এসেছে। তাতে সাজানো জোড়া রুই মাছ, একটা যেন বর, একটা কনে।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s45",
-     "reuse": "s44",
+     "id": "s48",
+     "p": "close-up of a Bengali wedding gift tray about 1955: two big rohu fish dressed up as a bride and groom, one wrapped in a small red sari with a tiny veil, the other with a tiny white topor crown, on a large brass platter with turmeric, sweets and betel leaves, warm light, no text, no letters, no numbers",
+     "move": "push",
      "focus": [
-      0.4,
+      0.55,
       0.45
-     ],
-     "zoom": 1.35,
-     "move": "push"
+     ]
     }
    ],
-   "sfx": [
+   "texts": [
     {
-     "kind": "fire",
-     "at": 1.0,
-     "gain": 0.12
+     "text": "জোড়া মাছ",
+     "say": "জোড়া রুই মাছ",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 4.3
     }
    ]
   },
   {
-   "id": 35,
-   "narration_bn": "উঠোনে শামিয়ানা। নিচে লম্বা লম্বা সারি। একেক দফায় পঞ্চাশজন পাশাপাশি বসে খাবেন। একে বলে পংক্তিভোজন।",
+   "id": 36,
+   "narration_bn": "উঠোনে শামিয়ানা। নিচে লম্বা সারি। একেক দফায় পঞ্চাশজন পাশাপাশি বসে খাবেন। একে বলে পঙক্তিভোজন।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s46",
-     "p": "about 1955 under a striped shamiana in a north Kolkata courtyard: two long rows of wedding guests in dhotis, panjabis and saris sitting on mats on the floor, each with a fresh banana leaf and a small clay cup of water, lamps and bulbs overhead, no text, no letters, no numbers",
+     "id": "s49",
+     "p": "about 1955 under a striped shamiana in a north Kolkata courtyard: two long rows of wedding guests in dhotis, panjabis and saris sitting side by side on mats on the floor, each with a fresh banana leaf and a small clay cup of water, lamps and bulbs overhead, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -993,13 +956,13 @@
    ]
   },
   {
-   "id": 36,
+   "id": 37,
    "narration_bn": "পাত পড়লো। কলাপাতা। কোণে এক চিমটে নুন, এক টুকরো লেবু, আর একটা কাঁচালঙ্কা। আটশো বছর আগে যে লঙ্কা ছিল না! পাশে মাটির খুরিতে জল।",
    "mood": "hush",
    "gap": 1.0,
    "shots": [
     {
-     "id": "s47",
+     "id": "s50",
      "p": "top-down close-up of the corner of a fresh banana leaf: a pinch of white salt, a wedge of lime, one green chilli, and a small red clay cup of water beside it, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
@@ -1019,31 +982,14 @@
    ]
   },
   {
-   "id": 37,
+   "id": 38,
    "narration_bn": "প্রথমে ঝুড়ি থেকে ফুলকো গরম লুচি। তারপর একে একে শাক ভাজা, বেগুন ভাজা, মাছের মাথা দিয়ে মুগের ডাল, ছ্যাঁচড়া, আর রুই মাছের কালিয়া।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
-     "id": "s48",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a stack of puffed golden luchis, fried greens, fried brinjal, mung dal with a fish head, a mixed vegetable chhyachra, a rich rohu fish kalia, warm light, no text, no letters, no numbers",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ]
-    }
-   ]
-  },
-  {
-   "id": 38,
-   "narration_bn": "তারপর পাঁঠার মাংস, চাটনি, পাঁপড়, মাটির ভাঁড়ে মিষ্টি দই। কিন্তু বাবলুর চোখ শুধু শেষ পাতের দিকে। ভিয়েনের রসগোল্লা আর পান্তুয়া। আর সবার শেষে? আটশো বছরের সেই পুরোনো পান।",
-   "mood": "festive",
-   "gap": 0.8,
-   "shots": [
-    {
-     "id": "s49",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a red goat meat curry, a glossy sweet-sour chutney, a crisp papad, a red clay pot of sweet set curd two rasgullas, a dark pantua and a folded paan, warm light, no text, no letters, no numbers",
+     "id": "s51",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a stack of puffed golden luchis, fried greens, fried brinjal, mung dal with a fish head, a mixed vegetable chhyachra and a rich rohu fish kalia, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -1054,20 +1000,34 @@
   },
   {
    "id": 39,
-   "narration_bn": "পরিবেশন করছে পাড়ার ছেলেরাই, হাতে বালতি। আর বারো বছরের বাবলু ঘুরছে রসগোল্লার বালতি নিয়ে।",
+   "narration_bn": "তারপর পাঁঠার মাংস, চাটনি, পাঁপড়, মাটির ভাঁড়ে মিষ্টি দই। শেষে ভিয়েনের রসগোল্লা আর পান্তুয়া। আর সবার শেষে, আটশো বছরের সেই পুরোনো পান।",
    "mood": "festive",
-   "gap": 0.7,
+   "gap": 0.8,
    "shots": [
     {
-     "id": "s50",
-     "p": "about 1955 under a shamiana: teenage neighbourhood boys in vests and half-trousers serve rows of guests from brass buckets, and Bablu walks along a row carrying a big bucket of rasgullas with a ladle; Bablu in his white cotton vest, khaki half-trousers and a red-checked gamchha over one shoulder",
+     "id": "s52",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a red goat meat curry, a glossy chutney, a crisp papad, a red clay pot of sweet set curd, two white rasgullas, a dark pantua and a folded green paan, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ],
-     "chars": [
-      "BABLU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "পরিবেশন করছে পাড়ার ছেলেরাই, হাতে বালতি। আর প্রায় প্রতিটা বিয়েবাড়িতেই থাকতেন এক খাইয়ে জ্যাঠামশাই।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "about 1955 under a shamiana: teenage neighbourhood boys in vests and half-trousers serve long rows of seated guests from brass buckets with ladles, laughing, guests eating from banana leaves, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
      ]
     }
    ],
@@ -1080,61 +1040,24 @@
    ]
   },
   {
-   "id": 40,
-   "narration_bn": "এক মোটাসোটা জ্যাঠামশাই ডাকলেন, আরও দুটো দে তো। বাবলু দিলো। আবার ডাক, আরও দুটো! তারপর আবার।",
-   "mood": "festive",
-   "gap": 0.7,
-   "shots": [
-    {
-     "id": "s51",
-     "p": "at a 1955 wedding feast the big-bellied bald man laughs and holds up two fingers asking for more, while Bablu ladles rasgullas onto his banana leaf; the big-bellied bald man in his white dhoti and a cream cotton panjabi; Bablu in his white cotton vest, khaki half-trousers and a red-checked gamchha over one shoulder",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ],
-     "chars": [
-      "JETHU",
-      "BABLU"
-     ]
-    }
-   ],
-   "lines": [
-    {
-     "who": "JETHU",
-     "say": "আরও দুটো দে তো।",
-     "tone": "laughing"
-    },
-    {
-     "who": "JETHU",
-     "say": "আরও দুটো!",
-     "tone": "laughing"
-    }
-   ]
-  },
-  {
    "id": 41,
-   "narration_bn": "খাওয়া শেষে বাবলু গুনে দেখলো, জ্যাঠামশাই একাই খেয়েছেন বাইশটা রসগোল্লা!",
+   "narration_bn": "আরও দুটো দে তো! আবার, আরও দুটো! একাই বাইশটা রসগোল্লা খেয়ে ফেলার এমন গল্প প্রায় সব বাঙালি পরিবারেই আছে।",
    "mood": "festive",
-   "gap": 1.0,
+   "gap": 0.9,
    "shots": [
     {
-     "id": "s52",
-     "p": "comic moment at a 1955 wedding feast: the big-bellied bald man pats his belly happily before an empty banana leaf, the guests around him staring in amazement, Bablu holding an empty bucket with his mouth open; the big-bellied bald man in his white dhoti and a cream cotton panjabi; Bablu in his white cotton vest, khaki half-trousers and a red-checked gamchha over one shoulder",
+     "id": "s54",
+     "p": "comic moment at a 1955 Bengali wedding feast: a big-bellied jolly man of sixty with a round bald head and a thick grey moustache, in a cream panjabi and white dhoti, laughs and holds up two fingers asking for more, while a teenage boy ladles white rasgullas from a bucket onto his banana leaf, the guests beside him staring in amazement, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ],
-     "chars": [
-      "JETHU",
-      "BABLU"
      ]
     }
    ],
    "texts": [
     {
-     "text": "বাইশটা!",
+     "text": "বাইশটা রসগোল্লা!",
      "say": "বাইশটা রসগোল্লা",
      "pos": "top_left",
      "dur": 2.8,
@@ -1144,13 +1067,13 @@
   },
   {
    "id": 42,
-   "narration_bn": "আর সারির সামনে হাতজোড় করে কনের বাবা। সারাজীবনের সঞ্চয় ঢেলে দিয়েছেন এই এক রাতে। বলছেন, কোনও ত্রুটি হলে নিজগুণে ক্ষমা করবেন।",
+   "narration_bn": "আর সারির সামনে হাতজোড় করে কনের বাবা। সারাজীবনের সঞ্চয় ঢেলে দিয়েছেন এই এক রাতে। মুখে একটাই কথা, কোনও ত্রুটি হলে নিজগুণে ক্ষমা করবেন।",
    "mood": "farewell",
    "gap": 1.3,
    "shots": [
     {
-     "id": "s53",
-     "p": "about 1955 under a shamiana: the bride's father stands with folded hands before a long row of seated guests eating on banana leaves, bowing humbly; the bride's father in his white dhoti, a white cotton panjabi and a brown shawl",
+     "id": "s55",
+     "p": "about 1955 under a shamiana: the bride's father stands with folded hands before a long row of seated guests eating on banana leaves, bowing humbly; the bride's father in his white dhoti, white cotton panjabi and brown shawl",
      "move": "push",
      "focus": [
       0.55,
@@ -1160,24 +1083,17 @@
       "KONER_BABA"
      ]
     }
-   ],
-   "lines": [
-    {
-     "who": "KONER_BABA",
-     "say": "কোনও ত্রুটি হলে নিজগুণে ক্ষমা করবেন।",
-     "tone": "softly"
-    }
    ]
   },
   {
    "id": 43,
-   "narration_bn": "আর শেষ নিমন্ত্রণ, আজ। ঝলমলে আলো, লম্বা টেবিল, প্লেট হাতে লাইন। বিরিয়ানি, ফিশ ফ্রাই, পনির, আইসক্রিম।",
+   "narration_bn": "আর আজ। ঝলমলে আলো, লম্বা কাউন্টার, প্লেট হাতে লাইন। বিরিয়ানি, ফিশ ফ্রাই, পনির, আইসক্রিম।",
    "mood": "festive",
    "gap": 0.8,
    "shots": [
     {
-     "id": "s54",
-     "p": "a modern Kolkata wedding today: a glittering banquet hall with LED lights and flowers, long buffet counters with steel chafing dishes of biryani, fish fry and paneer, guests standing in a line holding plates, an ice-cream counter, no text, no letters, no numbers",
+     "id": "s56",
+     "p": "a modern Kolkata wedding today: a glittering banquet hall with LED lights and flowers, long buffet counters with steel chafing dishes of biryani, fish fry and paneer, guests standing in a line holding plates, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -1185,18 +1101,18 @@
      ]
     }
    ],
-   "chapter": "আজকের পাত",
+   "chapter": "কলাপাতা থেকে বুফে",
    "place": "আজ"
   },
   {
    "id": 44,
-   "narration_bn": "বসে খাওয়া নেই। পাশাপাশি সারি নেই। আর কলাপাতাও নেই।",
+   "narration_bn": "দাঁড়িয়ে খাওয়া, যে যার প্লেট হাতে। আর কলাপাতাও নেই।",
    "mood": "hush",
    "gap": 1.3,
    "shots": [
     {
-     "id": "s55",
-     "reuse": "s54",
+     "id": "s57",
+     "reuse": "s56",
      "focus": [
       0.6,
       0.5
@@ -1209,13 +1125,13 @@
   },
   {
    "id": 45,
-   "narration_bn": "মনে আছে, শুরুতে বলেছিলাম, একটা জিনিস কয়েকশো বছর প্রায় বদলায়নি? ভাবছেন, কলাপাতা? সেই পুরোনো ছড়ার রম্ভঅ পত্তা? উত্তরটা অর্ধেক ঠিক।",
+   "narration_bn": "মনে আছে, শুরুতে বলেছিলাম, একটা জিনিস কয়েকশো বছর প্রায় বদলায়নি? ভাবছেন, কলাপাতা? সেই প্রাকৃত ছড়ার রম্ভঅ পত্তা? উত্তরটা অর্ধেক ঠিক।",
    "mood": "reveal",
    "gap": 1.2,
    "shots": [
     {
-     "id": "s56",
-     "reuse": "s16",
+     "id": "s58",
+     "reuse": "s18",
      "focus": [
       0.5,
       0.5
@@ -1224,8 +1140,8 @@
      "move": "pull"
     },
     {
-     "id": "s57",
-     "reuse": "s46",
+     "id": "s59",
+     "reuse": "s49",
      "focus": [
       0.5,
       0.5
@@ -1246,73 +1162,31 @@
   },
   {
    "id": 46,
-   "narration_bn": "সেদিন এক বুফের লাইনে এক দিদিমা নাতনিকে বললেন, আমাদের সময় কলাপাতায় বসে খেতাম রে। নাতনি হেসে বললো, তাতে কী এমন আলাদা ছিল, দিদা?",
-   "mood": "hush",
-   "gap": 0.9,
-   "shots": [
-    {
-     "id": "s58",
-     "p": "at a modern wedding buffet the grandmother stands holding a plate, talking warmly to her granddaughter, who laughs, bright banquet lights behind; the grandmother in her cream Benarasi silk sari with a red border and a gold necklace; the girl in her pink and gold silk lehenga with a dupatta",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ],
-     "chars": [
-      "DIDA",
-      "NATNI"
-     ]
-    }
-   ],
-   "lines": [
-    {
-     "who": "DIDA",
-     "say": "আমাদের সময় কলাপাতায় বসে খেতাম রে।"
-    },
-    {
-     "who": "NATNI",
-     "say": "তাতে কী এমন আলাদা ছিল, দিদা?",
-     "tone": "laughing"
-    }
-   ]
-  },
-  {
-   "id": 47,
-   "narration_bn": "দিদিমা একটু চুপ করে রইলেন। তারপর বললেন, তখন পাশের লোকটাকে চিনতাম।",
-   "mood": "farewell",
-   "gap": 1.8,
-   "shots": [
-    {
-     "id": "s59",
-     "p": "close-up of the grandmother at a modern wedding with a gentle faraway smile, her eyes shining, soft bokeh lights behind; the grandmother in her cream Benarasi silk sari with a red border and a gold necklace",
-     "move": "push",
-     "focus": [
-      0.55,
-      0.45
-     ],
-     "chars": [
-      "DIDA"
-     ]
-    }
-   ],
-   "mood_gain": 0.5,
-   "lines": [
-    {
-     "who": "DIDA",
-     "say": "তখন পাশের লোকটাকে চিনতাম।",
-     "tone": "softly"
-    }
-   ]
-  },
-  {
-   "id": 48,
-   "narration_bn": "বাকি অর্ধেকটা দিদিমাই বলে দিলেন। কুঁড়েঘর থেকে পাড়ার বিয়ে, কয়েকশো বছর বাঙালি খেয়েছে মাটিতে পাশাপাশি বসে। পদ বদলেছে। হরিণ গেছে, লঙ্কা এসেছে, রসগোল্লা এসেছে। কিন্তু ভোজের আসল স্বাদটা বোধহয় পদে ছিল না। ছিল পাশাপাশি বসায়।",
+   "narration_bn": "বাকি অর্ধেকটা কলাপাতার পাশের মানুষটা। মাটিতে পাশাপাশি বসে খাওয়া। দিদিমা-ঠাকুমারা হেসে বলেন, তখন পাশের লোকটাকেও চিনতাম।",
    "mood": "farewell",
    "gap": 1.6,
    "shots": [
     {
      "id": "s60",
-     "reuse": "s47",
+     "p": "close-up of an elderly Bengali woman of seventy-five at a modern wedding buffet today, silver hair in a bun, thin gold spectacles, a cream silk sari with a red border, holding a plate, looking at the standing crowd with a gentle faraway smile, soft bokeh lights behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ]
+    }
+   ],
+   "mood_gain": 0.5
+  },
+  {
+   "id": 47,
+   "narration_bn": "কুঁড়েঘর থেকে রাজবাড়ি। গ্রামের উঠোন থেকে পাড়ার শামিয়ানা। কয়েকশো বছর বাঙালি ভোজ খেয়েছে মাটিতে পাশাপাশি বসে। পদ বদলেছে। হরিণ গেছে, লঙ্কা এসেছে, রসগোল্লা এসেছে। কিন্তু ভোজের আসল স্বাদটা বোধহয় পদে ছিল না। ছিল পাশাপাশি বসায়।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s50",
      "focus": [
       0.5,
       0.5
@@ -1321,8 +1195,8 @@
      "move": "pull"
     },
     {
-     "id": "s61",
-     "reuse": "s46",
+     "id": "s62",
+     "reuse": "s49",
      "focus": [
       0.3,
       0.5
@@ -1333,14 +1207,14 @@
    ]
   },
   {
-   "id": 49,
+   "id": 48,
    "narration_bn": "আপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
    "mood": "outro",
    "gap": 0.7,
    "shots": [
     {
-     "id": "s62",
-     "reuse": "s46",
+     "id": "s63",
+     "reuse": "s05",
      "focus": [
       0.5,
       0.5
@@ -1349,6 +1223,80 @@
      "move": "pull"
     }
    ]
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   1
+  ],
+  "title": "আটশো বছর আগের বিয়ের পাত… রসগোল্লা নেই, আলু নেই, লঙ্কাও নেই! 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    8,
+    9
+   ],
+   "title": "বরযাত্রীর পানে কাঁকড়াবিছে!… আটশো বছর আগে কনের ভাইয়ের দুষ্টুমি 😂"
+  },
+  {
+   "scenes": [
+    40,
+    41,
+    42
+   ],
+   "title": "বিয়েবাড়িতে একাই বাইশটা রসগোল্লা! সেকালের খাইয়ে জ্যাঠামশাই 😂"
+  }
+ ],
+ "youtube": {
+  "title": "হরিণের মাংস থেকে রসগোল্লা: আটশো বছরে কীভাবে বদলালো বাঙালির বিয়ের ভোজ | Bengali Wedding Food History",
+  "description": "আটশো বছর আগের বাঙালি বিয়েতে পাতে রসগোল্লা ছিল না, গোল আলু ছিল না, একটা কাঁচালঙ্কাও না। তবু সেই ভোজের ফর্দ শুনলে আজকের বিয়েবাড়িও লজ্জা পাবে। নৈষধচরিতের রাজকীয় ভোজ থেকে মঙ্গলকাব্যের হেঁশেল, উনিশ শতকের দই-চিঁড়ের ফলার, বাবুর কলকাতার রসগোল্লা, পুরোনো ঢাকার কাচ্চি আর পঞ্চাশের দশকের কলাপাতার পংক্তিভোজন, চলুন দেখি বাঙালির বিয়ের পাতে কোন পদ কবে এলো, আর কোনটা হারিয়ে গেলো। আর শেষে জানবো, কয়েকশো বছর টিকে থেকেও যে জিনিসটা হারালো মাত্র কয়েক দশকে।\n\nCHAPTERS\n\n📚 তথ্যসূত্র ও সহায়ক গ্রন্থ:\n• নৈষধচরিত — শ্রীহর্ষ (বারো শতক)\n• প্রাকৃতপৈঙ্গল (প্রাকৃত ছড়া 'ওগ্গর ভত্তা রম্ভঅ পত্তা')\n• বাঙালীর ইতিহাস: আদিপর্ব — নীহাররঞ্জন রায়\n• মনসামঙ্গল — বিজয় গুপ্ত (পনেরো শতক)\n• আমিষ ও নিরামিষ আহার — প্রজ্ঞাসুন্দরী দেবী\n\nRELATED\n\nআপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? আর শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nWhat did Bengalis eat at weddings centuries ago? A documentary on the history of the Bengali wedding feast (biyer bhoj): the twelfth-century royal feast in Sriharsha's Naishadhacharita, the Prakrit verse of rice on a banana leaf, Sanaka's kitchen in Bijay Gupta's Manasamangal, the arrival of chilli and potato, nineteenth-century phalar, luchi and sidha, babu Kolkata and the rasgulla, Old Dhaka's kachchi and borhani, and the banana-leaf pangti bhoj with its bhiyen sweets. Lost foods and traditions of Bengali weddings in old Kolkata, Dhaka and rural Bengal.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। পুরোনো কাব্যের পাঠ ও পদের তালিকা সংস্করণভেদে আলাদা হতে পারে। রসগোল্লার জন্ম নিয়ে বাংলা আর ওড়িশার দাবি দুটোই আছে। সেকালের ভোজ অঞ্চল, সমাজ আর সামর্থ্য অনুযায়ী আলাদা হতো। খাইয়ে জ্যাঠামশাইয়ের গল্পটি লোকমুখে প্রচলিত গল্পের আদলে। ছবিগুলো শিল্পীর কল্পনায় আঁকা।\n#সেকালেরবিয়েরভোজ #বাঙালিরবিয়ে #বিয়েরমেনু #খাবারেরইতিহাস #বাংলারইতিহাস #পুরোনোকলকাতা #গল্পজানলা",
+  "tags": [
+   "সেকালের বিয়ের ভোজ",
+   "বিয়ের ভোজ",
+   "বাঙালি বিয়ের ভোজ",
+   "বাঙালির বিয়ের মেনু",
+   "বিয়েবাড়ির খাবার",
+   "খাবারের ইতিহাস",
+   "বাঙালির খাবারের ইতিহাস",
+   "প্রাচীন বাংলা",
+   "পুরোনো কলকাতা",
+   "নৈষধচরিত",
+   "মনসামঙ্গল",
+   "রসগোল্লার ইতিহাস",
+   "কলাপাতার ভোজ",
+   "পংক্তিভোজন",
+   "ভিয়েন",
+   "হারিয়ে যাওয়া খাবার",
+   "বাংলার ইতিহাস",
+   "bengali wedding food history",
+   "lost foods of bengali weddings",
+   "bengali wedding menu",
+   "biyer bhoj",
+   "bengali food history",
+   "bengali history documentary",
+   "old bengali wedding",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখুন 🍃"
+ },
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "an abundant close-up of an old Bengali wedding feast on a huge fresh banana leaf on a woven bamboo mat, seen from slightly above: a tall mound of steaming white rice glistening with golden ghee, a whole fried hilsa fish, a rohu fish head in golden dal, a large clay bowl of dark venison curry in the foreground, fish curries in small clay bowls, fried greens, a clay pot of thick set curd, a glowing clay oil lamp, behind it a dim palace courtyard with carved arches and oil lamps, rich warm golden lamplight, no red chillies, no potatoes, no lemon; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
+  },
+  {
+   "id": "t2",
+   "p": "an elderly Bengali woman of seventy-five with silver hair in a bun and thin gold spectacles, in a cream silk sari with a red border, gently holding a fresh green banana leaf to her chest with a faraway smile and shining eyes, a long row of 1950s wedding guests eating on banana leaves under a striped shamiana glowing faintly behind her like a memory; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
+  },
+  {
+   "id": "t3",
+   "p": "close-up of an open green betel-leaf roll on a brass plate at an ancient royal Indian wedding feast, a small scorpion figure moulded from brown spices sitting inside it, large and clearly lit, a startled guest's hand recoiling, oil lamps and banana leaves of food blurred behind; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
   }
  ]
 }

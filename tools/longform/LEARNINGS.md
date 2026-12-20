@@ -165,3 +165,14 @@ the newest match, so the next build would have repainted ~45 reviewed pictures. 
 today's daily run will paint ahead. Also: the image model ignores "without a blouse"; "sari wrapped over both shoulders
 like a shawl, arms bare from the shoulder, no stitched blouse, no sleeves" is the stronger wording, and a food-only shot
 needs "no people, no hands" or people get added.
+
+## 20 Dec 2026: documentary format (owner: replicate the reference documentary)
+- Reference: "সেকালের বিয়ের ভোজ: বাঙালির পাত থেকে হারিয়ে গেল যেসব খাবার | Lost Foods of Bengali Weddings" (Banglar Purba Katha,
+  channel 2 weeks old, 1,600 subs): 1.09M views in 8 days, 9:43, 213 comments. Its other 3 videos got 375-12.6k, so it is an
+  outlier: topic + wedding season + nostalgia did most of the work. What it does: one narrator; realistic oil-painting
+  pictures; a cold open at the bhiyen at dawn with a trick paid off late; era chapters; Kolkata vs old Dhaka; a sources list
+  in the description; bilingual title "বাংলা: … | English"; thumbnail = big gold 3-line text + a banana-leaf feast.
+- biyer_bhoj rewritten as a documentary (no characters' voices, "format": "documentary", realistic oil style). The old
+  story-style picture string asked for "dramatic moonlight", which is why moons appeared in day scenes.
+- YouTube blocks yt-dlp from this container and from GitHub runners (bot check); ref-video.yml still gets the Data API
+  metadata and the uploads list. Thumbnails load from i.ytimg.com.
