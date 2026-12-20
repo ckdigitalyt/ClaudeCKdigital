@@ -155,3 +155,13 @@ paan_itihas came back with inset panels and framed mini-pictures of other eras i
 episode "setting" listed every flashback era, and images_cf.py sends "setting" with every picture. Fix: episodes
 that move between eras or places carry a one-place "paint_setting" (used for pictures instead of "setting"), and
 every prompt now ends with a no-collage rule. Only the bad shots were repainted.
+
+## 20 Dec 2026: a partial picture cache shadowed the reviewed one
+The daily run's "paint ahead" for biyer_bhoj ran alongside paint-episode, found no cache yet, painted 5 shots before the
+daily Cloudflare cap stopped it, and saved that partial folder as the newest `lf-img-biyer_bhoj-*` cache. restore-keys take
+the newest match, so the next build would have repainted ~45 reviewed pictures. Fix: both workflows run
+`fill_from_sheets.sh` after restoring, copying any missing picture (and its prompt .txt) from voice-test-results
+`sheets/<episode>/`; paint-episode now publishes the .txt prompts too. Don't start paint-episode for the episode that
+today's daily run will paint ahead. Also: the image model ignores "without a blouse"; "sari wrapped over both shoulders
+like a shawl, arms bare from the shoulder, no stitched blouse, no sleeves" is the stronger wording, and a food-only shot
+needs "no people, no hands" or people get added.

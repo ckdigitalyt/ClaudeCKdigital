@@ -35,12 +35,14 @@ jobs:
           path: ${{ steps.pick.outputs.img_dir }}
           key: lf-img-${{ steps.pick.outputs.episode }}-${{ github.run_id }}
           restore-keys: lf-img-${{ steps.pick.outputs.episode }}-
+      - name: Fill in the reviewed pictures a partial cache may lack
+        run: bash tools/longform/fill_from_sheets.sh "${{ steps.pick.outputs.episode }}" "${{ steps.pick.outputs.img_dir }}"
       - name: Paint
         run: python tools/longform/images_cf.py "tools/longform/episodes/${{ steps.pick.outputs.episode }}.json" "${{ steps.pick.outputs.img_dir }}" || true
       - name: Publish the contact sheet and pictures (branch voice-test-results, sheets/)
         run: |
           D="${{ steps.pick.outputs.img_dir }}"; E="${{ steps.pick.outputs.episode }}"
-          mkdir -p /tmp/pub/$E && cp "$D"/_sheet.jpg /tmp/pub/$E/ 2>/dev/null; cp "$D"/*.jpg /tmp/pub/$E/ 2>/dev/null || true
+          mkdir -p /tmp/pub/$E && cp "$D"/_sheet.jpg /tmp/pub/$E/ 2>/dev/null; cp "$D"/*.jpg "$D"/*.txt /tmp/pub/$E/ 2>/dev/null || true
           git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
           for k in 1 2 3; do git fetch -q origin voice-test-results && break; sleep 5; done; git checkout -q -f -B voice-test-results FETCH_HEAD
           mkdir -p sheets && rm -rf "sheets/$E" && cp -r "/tmp/pub/$E" "sheets/$E" && git add sheets

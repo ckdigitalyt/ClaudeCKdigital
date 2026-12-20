@@ -81,7 +81,7 @@
  "thumb_art": [
   {
    "id": "t1",
-   "p": "an abundant close-up of an ancient Bengali royal wedding feast on a huge fresh banana leaf seen from slightly above: a tall mound of steaming white rice glistening with poured ghee, a whole fried fish, a rohu fish head in golden dal, a large clay bowl of dark venison curry lit in the foreground, fish curries in small clay bowls, fried greens, a brass bowl of thick milk and chandrapuli sweets, a brass oil lamp, rich warm golden lamplight, no red chillies, no potatoes; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown background; bright, clear and readable at a glance; realistic painted food and faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "p": "an abundant close-up of an ancient Bengali royal wedding feast on a huge fresh banana leaf seen from slightly above: a tall mound of steaming white rice glistening with poured ghee, a whole fried fish, a rohu fish head in golden dal, a large clay bowl of dark venison curry lit in the foreground, fish curries in small clay bowls, fried greens, a clay pot of thick set sweet curd, a brass oil lamp, rich warm golden lamplight, no red chillies, no potatoes, no round white sweets, no rasgulla; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown background; bright, clear and readable at a glance; realistic painted food and faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
    "chars": []
   },
   {
@@ -434,7 +434,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "Bengal about 1500: Sanaka stands in a large kitchen of a rich merchant's house giving orders, many clay pots on wood-fired clay ovens, women cooks in plain saris without blouses cutting fish and greens behind her; Sanaka in her white cotton sari with a broad red border draped over both shoulders in the old style without a blouse, gold armlets, white conch-shell and red bangles",
+     "p": "Bengal about 1500: Sanaka stands in a large kitchen of a rich merchant's house giving orders, many clay pots on wood-fired clay ovens, only women cooks, no men, in plain saris wrapped over their shoulders, cutting fish and greens behind her; Sanaka in her white cotton sari with a broad red border wrapped over both shoulders like a shawl in the old style, her arms bare from the shoulder, no stitched blouse, no sleeves, gold armlets, white conch-shell and red bangles",
      "move": "push",
      "focus": [
       0.55,
@@ -499,7 +499,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "a feast spread of Bengali fish dishes from about 1500 on banana leaves and clay bowls: katla fish cooked with green mango, a fat slice of chital fish belly, fried koi fish, fried hilsa, catfish in a dark black-pepper gravy, no red chillies, warm light, no text, no letters, no numbers",
+     "p": "a still life of only the food, no people, no hands: a feast spread of Bengali fish dishes from about 1500 on banana leaves and clay bowls: katla fish cooked with green mango, a fat slice of chital fish belly, fried koi fish, fried hilsa, catfish in a dark black-pepper gravy, no red chillies, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
