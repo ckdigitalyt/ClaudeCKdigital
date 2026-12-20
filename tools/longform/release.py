@@ -81,6 +81,11 @@ def main(argv: list[str]) -> None:
             set_status(yt, vid, when if when > soon else None, public_now=when <= soon)
         v["held"] = False
         v["release_at"] = t.isoformat()
+    elif action == "status":  # read back later: right after an update YouTube can still report the old status
+        for vid in [v["video"], *shorts]:
+            st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+            print(f"{vid}: {st['privacyStatus']}, publishAt={st.get('publishAt')}", flush=True)
+        return
     elif action == "delete":
         # only private uploads that no episode still uses (owner, 20 Dec 2026: delete the incorrect paan versions)
         live = {x for e in pub.values() if isinstance(e, dict)

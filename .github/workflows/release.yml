@@ -2,7 +2,7 @@ name: Hold or release an episode (owner confirms every release)
 on:
   workflow_dispatch:
     inputs:
-      action: {description: "hold | release | delete", required: true, default: hold}
+      action: {description: "hold | release | delete | status", required: true, default: hold}
       episode: {description: "episode name, as in tools/longform/published.json", required: true}
       at: {description: "release time in IST, e.g. 2026-12-21T19:00 (empty: the next 19:00)", default: ""}
       ids: {description: "delete only: video ids, comma separated (private, not in use)", default: ""}
