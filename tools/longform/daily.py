@@ -115,6 +115,29 @@ def comment(vid: str, text: str) -> bool:
         return False
 
 
+def delete_replaced(old: dict, keep: set) -> list:
+    """Owner, 21 Dec 2026: a rebuilt episode's earlier upload and its Shorts are deleted, but only while private
+    (a video anyone could already see is never deleted) and never one the new upload uses."""
+    from bvg.upload import _service
+    yt, gone = _service(), []
+    for vid in [old.get("video"), old.get("short"), *old.get("extra_shorts", [])]:
+        if not vid or vid in keep:
+            continue
+        try:
+            items = yt.videos().list(part="status", id=vid).execute().get("items", [])
+            if not items:
+                continue
+            if items[0]["status"]["privacyStatus"] != "private":
+                log.warning("kept the replaced upload %s: it is %s", vid, items[0]["status"]["privacyStatus"])
+                continue
+            yt.videos().delete(id=vid).execute()
+            gone.append(vid)
+            log.info("deleted the replaced private upload %s", vid)
+        except Exception as e:  # noqa: BLE001 - a leftover private copy is harmless
+            log.warning("could not delete the replaced upload %s: %s", vid, e)
+    return gone
+
+
 def post_pending_comments() -> None:
     """Evening run: post the comments that waited for their videos to go public."""
     from bvg.upload import _service
@@ -289,8 +312,10 @@ def main():
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     # a fixed re-upload keeps the episode's first date, so it doesn't take the next episode's day (next_episode)
     old = pub.get(name, {})
+    deleted = []
     if old.get("video"):
-        log.info("replacing the earlier upload %s of %s (left private)", old["video"], name)
+        log.info("replacing the earlier upload %s of %s", old["video"], name)
+        deleted = delete_replaced(old, keep={vid, short_id, *extras})
     pub[name] = {"video": vid, "date": old.get("date", dt.date.today().isoformat()),
                  **({"replaced": old.get("replaced", []) + [old["video"]]} if old.get("video") else {}), "title": meta["title"],
                  **({"short": short_id} if short_id else {}),
@@ -298,6 +323,7 @@ def main():
                  **({"fb_reel": fb_main} if fb_main else {}),
                  **({"fb_extra_reels": FB_EXTRA[:]} if FB_EXTRA else {}),
                  **({"pending_comments": PENDING[:]} if PENDING else {}),
+                 **({"deleted": sorted(set(old.get("deleted", [])) | set(deleted))} if deleted or old.get("deleted") else {}),
                  **({} if AUTO_PUBLISH else {"held": True})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("uploaded https://youtu.be/%s (%s)", vid, "scheduled" if AUTO_PUBLISH else "private until the owner releases it")
