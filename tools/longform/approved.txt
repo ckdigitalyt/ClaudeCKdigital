@@ -1,3 +1,4 @@
 # Episodes whose pictures passed the full-size review against their narration (owner, 21 Dec 2026).
 # The scheduled daily build skips any episode not listed here. One name per line; add a name only after
 # every picture of the latest paint-episode run was checked with the checklist in PLAYBOOK.md.
+biyer_bhoj
