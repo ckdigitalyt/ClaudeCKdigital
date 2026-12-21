@@ -1453,14 +1453,14 @@
    "shots": [
     {
      "id": "s60",
-     "p": "looking straight down into the dark still pond water at golden dusk: in the water the gently rippling reflection of two faces side by side looking up, Putul, the ten-year-old girl with two short plaits tied with white ribbons in her faded pink frock, and beside her a young bride with red sindoor, a red bindi and a red-bordered white sari over her head, both smiling the same smile; a few floating leaves and reflected tree branches; seen as a reflection in water, no text, no letters, no numbers",
+     "p": "at golden dusk on the brick steps of a village pond, seen from behind and above: Notun Bou, the sixteen-year-old new bride, and a small thin ten-year-old girl in a faded pink frock with two short plaits kneel side by side at the water's edge and lean over the still dark water; below them, upside down in the water, their two reflected faces look back up, both smiling the very same smile, the bride's reflection with red sindoor and a red bindi; Notun Bou in her white cotton sari with a broad red border over her head; a few floating leaves; flat Bengal village, no hills, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
       0.5
      ],
      "chars": [
-      "PUTUL"
+      "BOU"
      ]
     }
    ],
