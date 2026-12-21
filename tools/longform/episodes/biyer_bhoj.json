@@ -61,7 +61,7 @@
    "shots": [
     {
      "id": "s03",
-     "p": "top-down close-up of a banana leaf in twelfth-century Bengal: a mound of steaming white rice glistening with ghee, several fish curries in small clay bowls, a dark meat curry, cooked greens, a small brass bowl of thick milk, no red chillies, no potatoes, no tomatoes, warm oil-lamp light, no text, no letters, no numbers",
+     "p": "top-down close-up of a banana leaf in twelfth-century Bengal: a mound of steaming white rice glistening with ghee, several fish curries in small clay bowls, a dark meat curry, cooked greens, a small brass bowl of thick milk, no red chillies, no potatoes, no tomatoes, warm oil-lamp light, on a mud floor indoors with no window and no view outside, no hills, no mountains, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -70,7 +70,7 @@
     },
     {
      "id": "s04",
-     "p": "twelfth-century Bengal: a royal wedding feast in a palace courtyard of carved stone and wooden pillars lit by oil lamps, long rows of guests sitting cross-legged on the floor eating with their hands from banana leaves, servants carrying brass pots, men in white unstitched dhotis and shoulder cloths, women in saris draped without blouses, gold ornaments, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal: a royal wedding feast in an enclosed palace hall of carved stone and wooden pillars, indoors with no window and no view outside, no hills, no mountains, lit by oil lamps, long rows of guests sitting cross-legged on the floor eating with their hands from banana leaves, servants carrying brass pots, men in white unstitched dhotis and shoulder cloths, women in plain draped saris with the end over the shoulder, gold ornaments, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -96,7 +96,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "a tall stack of fresh green banana leaves cut for a feast, lying on a woven bamboo mat in early morning light, dew drops, a brass water pot beside them, no text, no letters, no numbers",
+     "p": "a tall stack of fresh green banana leaves cut for a feast, lying on a woven bamboo mat in the mud courtyard of a village house with a thatched straw roof (no tin roof, no metal sheets), flat land, no hills in early morning light, dew drops, a brass water pot beside them, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -132,7 +132,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "twelfth-century Bengal: a Sanskrit court poet of fifty with a shaved head, a tuft of hair and a white shoulder cloth, writing with a reed pen on a long palm-leaf manuscript by an oil lamp, the leaves showing only faint scratches, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal: a Sanskrit court poet of fifty with a shaved head, a tuft of hair and a white shoulder cloth, bare-chested, sitting cross-legged on a mat, writing with a reed pen on a long narrow strip of dried palm leaf held in his left hand (a palm-leaf manuscript of loose narrow strips tied with string, not a book, no paper), indoors with no window and no view outside, no hills, no mountains, by an oil lamp, the leaves showing only faint scratches, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -185,7 +185,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "twelfth-century Bengal: a row of clay and brass bowls of river fish curries, fried fish and fish in mustard on a stone floor, a cook in a white dhoti ladling one onto a banana leaf, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal: a row of clay and brass bowls of river fish curries, fried fish and fish in mustard on a stone floor indoors with no window and no view outside, no hills, no mountains, a bare-chested cook wearing only a white dhoti (no shirt, no kurta) ladling one onto a banana leaf, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -194,7 +194,7 @@
     },
     {
      "id": "s11",
-     "p": "twelfth-century Bengal: a royal kitchen under a thatched roof, cooks in white dhotis stirring huge round copper cauldrons over wood fires, meat and fish being cut on wooden boards, smoke and firelight, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal: a royal kitchen under a thatched roof, bare-chested cooks wearing only white dhotis (no shirts, no kurtas) stirring huge round copper cauldrons over wood fires, meat and fish being cut on wooden boards, smoke and firelight, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -237,7 +237,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "close-up of old Indian spices on a black grinding stone: black peppercorns, long pepper, fresh ginger root, turmeric, cumin and mustard seeds, a small clay bowl of pale yellow mustard-and-curd sauce, no red chillies, warm light, no text, no letters, no numbers",
+     "p": "close-up of old Indian spices on a black grinding stone: black peppercorns, long pepper (thin dark-grey catkins), a knob of fresh ginger root, a few pieces of dried turmeric, cumin and yellow mustard seeds, a small clay bowl of pale yellow mustard-and-curd sauce; absolutely no chillies of any kind, no red or green chilli pods, nothing red, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -402,7 +402,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "close-up of a big rohu fish head sitting in a bowl of thick golden lentil dal in a bell-metal bowl, steam rising, warm light, no text, no letters, no numbers",
+     "p": "close-up of a big rohu fish head sitting in a bowl of thick smooth pale-yellow split black-gram dal (no tomato, no chilli, no red pieces) in a bell-metal bowl, steam rising, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -428,7 +428,7 @@
    "shots": [
     {
      "id": "s23",
-     "p": "a still life of only the food, no people, no hands: Bengali fish dishes from about 1500 on banana leaves and clay bowls, a fat slice of chital fish belly in curry, fried koi fish, fried hilsa, no red chillies, warm light, no text, no letters, no numbers",
+     "p": "a still life of only the food, no people, no hands: Bengali fish dishes from about 1500 on banana leaves and clay bowls, a fat slice of chital fish belly in curry, fried koi fish, fried hilsa, no red chillies, clay oil lamp, warm light, indoors with no window and no view outside, no hills, no mountains, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -482,7 +482,7 @@
    "shots": [
     {
      "id": "s26",
-     "p": "clay and brass bowls of medieval Bengali meat dishes: goat meat glistening with ghee, a venison curry, small roasted pigeons, on a stone floor beside banana leaves, firelight, no red chillies, no text, no letters, no numbers",
+     "p": "clay and brass bowls of medieval Bengali meat dishes: goat meat glistening with ghee, a venison curry, two small whole roasted pigeons, cooked and browned (not live birds), on a stone floor beside banana leaves, firelight, no red chillies, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -491,7 +491,7 @@
     },
     {
      "id": "s27",
-     "p": "close-up of old Bengali sweets on a banana leaf: half-moon chandrapuli made of coconut, a bowl of thick reduced milk kheer, and beside them folded green paans and sliced areca nut on a brass plate, warm light, no text, no letters, no numbers",
+     "p": "close-up of old Bengali sweets on a banana leaf: half-moon chandrapuli made of coconut, a bowl of thick reduced milk kheer, and beside them two folded green betel-leaf paans and small brown pieces of dried areca nut (supari, hard brown nut pieces, not garlic, nothing white) on a brass plate, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -627,7 +627,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "a cook in a white dhoti frying puffed golden luchis in a huge iron wok of bubbling ghee over a mud oven, a basket piled with luchis beside him, night, firelight, about 1820, no text, no letters, no numbers",
+     "p": "a cook in a white dhoti frying luchis: thin flat round puffed golden breads like balloons of dough the size of a palm (flat discs, not balls, not fritters) in a huge iron wok of bubbling ghee over a mud oven, a basket piled with the same flat round puffed luchis beside him, night, firelight, about 1820, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -651,7 +651,7 @@
    "shots": [
     {
      "id": "s36",
-     "p": "around 1820: a servant in a white dhoti carries on his head a big bamboo basket of uncooked rice, lentils, a clay pot of ghee and fresh vegetables along a village lane to a thatched house, morning light, no text, no letters, no numbers",
+     "p": "around 1820: a servant in a white dhoti carries on his head a big bamboo basket of uncooked rice, lentils, a clay pot of ghee and fresh vegetables along a village lane to a mud house with a thatched straw roof (no tin, no metal sheets, no panels on the roof), morning light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -720,7 +720,7 @@
    "shots": [
     {
      "id": "s39",
-     "p": "close-up of a sweet-maker's hands squeezing fresh white chhana in a muslin cloth over a brass bowl, whey dripping, warm light, about 1870, no text, no letters, no numbers",
+     "p": "close-up of a sweet-maker's two clean hands, smooth even brown skin with no marks or spots, squeezing a bundle of fresh white chhana in a white muslin cloth over a brass bowl, whey dripping, warm light, about 1870, indoors with no window and no view outside, no hills, no mountains, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -787,7 +787,7 @@
    "shots": [
     {
      "id": "s42",
-     "p": "a rich Kolkata dining room in the 1880s: silver and bell-metal dishes of pulao, fish kalia, mutton korma and cutlets on a white cloth spread on the floor, a babu in a white dhoti and a fine shawl eating with his hand, oil lamp and chandelier, no text, no letters, no numbers",
+     "p": "a rich Kolkata dining room in the 1880s: silver and bell-metal dishes of pulao, fish kalia, mutton korma and cutlets on a white cloth spread on the floor, a babu in a white dhoti and a fine shawl eating with his hand, oil lamp and chandelier, plain wood-panelled walls with no paintings and no pictures, he wears no watch, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -989,7 +989,7 @@
    "shots": [
     {
      "id": "s51",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a stack of puffed golden luchis, fried greens, fried brinjal, mung dal with a fish head, a mixed vegetable chhyachra and a rich rohu fish kalia, warm light, no text, no letters, no numbers",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a stack of puffed golden luchis, fried greens, fried brinjal, mung dal with a fish head, a mixed vegetable chhyachra and a rich rohu fish kalia, on a mud floor indoors with no window and no view outside, no hills, no mountains, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -1006,7 +1006,7 @@
    "shots": [
     {
      "id": "s52",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a red goat meat curry, a glossy chutney, a crisp papad, a red clay pot of sweet set curd, two white rasgullas, a dark pantua and a folded green paan, warm light, no text, no letters, no numbers",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a fresh banana leaf on a mud floor, exactly these items and nothing else: a small clay bowl of red goat meat curry with bone-in pieces, a spoon of glossy dark-red tomato chutney, one thin crisp round papad (a pale yellow paper-thin disc, not bread), a small red clay pot of brown-topped sweet set curd (mishti doi), two white rasgullas, one dark brown pantua, and one folded green paan; no rice, no bread, no roti, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -1023,7 +1023,7 @@
    "shots": [
     {
      "id": "s53",
-     "p": "about 1955 under a shamiana: teenage neighbourhood boys in vests and half-trousers serve long rows of seated guests from brass buckets with ladles, laughing, guests eating from banana leaves, no text, no letters, no numbers",
+     "p": "about 1955, inside the brick-paved courtyard of an old north Kolkata house under a striped cloth shamiana: two long rows of seated guests in dhotis and panjabis eating from banana leaves on the floor, while two teenage neighbourhood boys in white vests and half-trousers walk down the row, each holding a brass bucket and serving with a ladle onto the leaves, cheerful; no village, no huts, no fields, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -1047,7 +1047,7 @@
    "shots": [
     {
      "id": "s54",
-     "p": "comic moment at a 1955 Bengali wedding feast: a big-bellied jolly man of sixty with a round bald head and a thick grey moustache, in a cream panjabi and white dhoti, laughs and holds up two fingers asking for more, while a teenage boy ladles white rasgullas from a bucket onto his banana leaf, the guests beside him staring in amazement, no text, no letters, no numbers",
+     "p": "comic moment at a 1955 Bengali wedding feast inside the brick-paved courtyard of an old north Kolkata house under a striped cloth shamiana (no village, no huts, no crosses, no religious symbols): a big-bellied jolly man of sixty with a round bald head and a thick grey moustache, in a cream panjabi and white dhoti, laughs and holds up two fingers asking for more, while a teenage boy ladles white rasgullas from a bucket onto his banana leaf, the guests beside him staring in amazement, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -1073,7 +1073,7 @@
    "shots": [
     {
      "id": "s55",
-     "p": "about 1955 under a shamiana: the bride's father stands with folded hands before a long row of seated guests eating on banana leaves, bowing humbly; the bride's father in his white dhoti, white cotton panjabi and brown shawl",
+     "p": "about 1955, inside the brick-paved courtyard of an old north Kolkata house under a striped cloth shamiana (no fields, no village): the bride's father stands with folded hands before a long row of seated guests eating on banana leaves, bowing humbly; the bride's father in his white dhoti, white cotton panjabi and brown shawl",
      "move": "push",
      "focus": [
       0.55,
@@ -1295,7 +1295,7 @@
   },
   {
    "id": "t3",
-   "p": "close-up of an open green betel-leaf roll on a brass plate at an ancient royal Indian wedding feast, a small scorpion figure moulded from brown spices sitting inside it, large and clearly lit, a startled guest's hand recoiling, oil lamps and banana leaves of food blurred behind; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "p": "one single continuous full-bleed painting, no split, no panels, no inset: close-up of an open green betel-leaf roll on a brass plate at an ancient royal Indian wedding feast, a small scorpion figure moulded from brown spices sitting inside it, large and clearly lit, a startled guest's hand recoiling, oil lamps and banana leaves of food blurred behind; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
    "chars": []
   }
  ]
