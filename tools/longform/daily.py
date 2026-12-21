@@ -28,7 +28,15 @@ log = logging.getLogger("daily")
 AUTO_PUBLISH = __import__("os").environ.get("LONGFORM_AUTO_PUBLISH") == "1"
 
 
-def next_episode() -> str | None:
+def approved() -> set[str]:
+    """Episodes whose pictures passed the full-size review (tools/longform/approved.txt, one name a line)."""
+    f = LF / "approved.txt"
+    return {w for line in f.read_text().splitlines() if not line.startswith("#") for w in line.split()} if f.exists() else set()
+
+
+def next_episode(approved_only: bool = False) -> str | None:
+    """The next queued, unpublished episode. With approved_only (the scheduled build), only one whose pictures
+    passed review: an unreviewed episode is never built and uploaded on its own (owner, 21 Dec 2026)."""
     done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     from zoneinfo import ZoneInfo
     today = dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
@@ -36,7 +44,7 @@ def next_episode() -> str | None:
         return None
     for name in (LF / "queue.txt").read_text().split():
         if name not in done and (LF / "episodes" / f"{name}.json").exists():
-            return name
+            return name if not approved_only or name in approved() else None
     return None
 
 

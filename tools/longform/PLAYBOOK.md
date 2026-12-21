@@ -6,7 +6,8 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 ## What runs by itself
 | When (IST) | What | Where |
 |---|---|---|
-| 13:11 daily | paint, voice, render, upload the next queued episode (public 19:00), its Short (21:00), 2 extra Shorts (next 2 days 10:00 / 15:30), Facebook Reels of all three | `.github/workflows/longform-daily.yml` → `tools/longform/daily.py` |
+| 09:47 daily | picture review: paint the next episode, check every picture at full size (checklist below), fix and repaint, list it in `approved.txt`, build, check frames, then hand the owner the private link | scheduled task "Golpo Janla picture review" |
+| 13:11 daily | fallback build: only an episode listed in `tools/longform/approved.txt`; uploads PRIVATE (hold mode) with its Shorts; nothing goes public until the owner confirms (`release.yml`) | `.github/workflows/longform-daily.yml` → `tools/longform/daily.py` |
 | 20:40 daily | apply `tools/longform/ops.json`, write `reports/latest.md` + `reports/DATE.json` | `.github/workflows/channel-report.yml` → `tools/longform/report.py` |
 | 21:07 daily | post comments that waited for videos to go public | `longform-comments.yml` |
 | Saturday 14:17 | write episodes so 7 are queued | scheduled task "write next week's scripts" |
@@ -117,6 +118,23 @@ Stop or reverse any change that lowers 7-day views per video over two comparable
 6b. **Experiments.** Advance the experiments roadmap one step when its precondition is met; record results.
 7. **Commit** on a `claude/...` branch, open a PR into main, merge it. Keep changes small and explained.
 8. **Tell the owner** in 3–5 short lines: subscribers / views now vs last review, what changed and why.
+
+## Picture review gate (before every upload; owner, 21 Dec 2026)
+No episode is built until every picture passed this check. Paint with `paint-episode.yml`, then open each
+`sheets/<ep>/sXX.jpg` on branch voice-test-results at full size next to its narration line, and fail it for:
+- extra, missing, merged or jumbled hands, arms or legs (count them for every person);
+- marks, spots or blotches on skin; faces swapped or ages mixed (one named reference per picture);
+- wrong objects: conch must be a white spiral seashell (not a horn or metal), kalsi round brass carried on the
+  hip (not dangling), paan leaf green, chun white paste (not lemon), palanquin on two poles (no wheels);
+- anything out of period: jeans, modern sinks or taps, plastic, electric lights, hill or mountain views;
+- extra people where the narration has a character alone; people in a shot meant to be empty;
+- the picture not showing what the line says (named dishes, the right person, the right action);
+- text or letters painted in the picture.
+Also read the narration for sensitive wording (no bride's age, nothing that reads as child marriage).
+Fix the prompt (`"p"`), repaint, and look again; after two failed repaints change the composition (a wider or
+emptier shot, fewer hands) or reuse an approved picture. Then add the name to `tools/longform/approved.txt`,
+build with `longform-daily.yml` (episode=NAME), and check one frame every ~5 s of the private video before
+telling the owner it is ready.
 
 ## Never
 - Buy views/subscribers, sub-for-sub, view bots, multiple accounts to farm quotas, or any platform-rule evasion.
