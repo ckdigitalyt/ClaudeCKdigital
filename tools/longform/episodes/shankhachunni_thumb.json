@@ -1,61 +1,62 @@
 {
- "badge": "১৯৫৬ · নদিয়া",
+ "badge": "ভূতের গল্প",
  "variants": [
   {
    "art": "tools/longform/shankhachunni_c/t1.jpg",
    "focus": [
     0.6,
-    0.4
+    0.35
    ],
    "text_side": "left",
-   "text_w": 0.44,
-   "badge": null,
+   "text_w": 0.42,
    "lines": [
     [
-     "দেখে",
-     "yellow"
-    ],
-    [
-     "ফেললি?",
+     "নতুন বউ",
      "white"
-    ]
-   ],
-   "title": "নতুন বউদির ছায়া পড়ে না পুকুরের জলে… তাহলে এ বাড়িতে কে ঘুরছে? 😨 | শাঁকচুন্নি | Bhuter Golpo"
-  },
-  {
-   "art": "tools/longform/shankhachunni_c/t2.jpg",
-   "focus": [
-    0.6,
-    0.4
-   ],
-   "text_side": "left",
-   "text_w": 0.44,
-   "badge": null,
-   "lines": [
+    ],
     [
      "শাঁকচুন্নি!",
      "yellow"
     ]
    ],
-   "title": "নতুন বউয়ের হাত লম্বা হতে লাগলো… জানলায় তখন পুতুল 😨 | শাঁকচুন্নি | Bhuter Golpo"
+   "title": "সন্ধেবেলা খোলা চুলে পুকুরঘাটে গিয়েছিল নতুন বউ… ফিরে এলো অন্য কেউ 😱 | শাঁকচুন্নি | Bhuter Golpo"
   },
   {
-   "art": "tools/longform/shankhachunni_c/t3.jpg",
+   "art": "tools/longform/shankhachunni_c/t1.jpg",
    "focus": [
     0.6,
-    0.4
+    0.35
    ],
    "text_side": "left",
-   "text_w": 0.44,
-   "badge": null,
+   "text_w": 0.42,
    "lines": [
     [
-     "সন্ধেবেলা",
+     "এ বউ",
      "yellow"
     ],
     [
-     "ঘাটে যেও না",
+     "মানুষ নয়!",
      "white"
+    ]
+   ],
+   "title": "নতুন বউয়ের হাত লম্বা হতে লাগলো… জানলায় তখন পুতুল 😨 | শাঁকচুন্নি | Bhuter Golpo"
+  },
+  {
+   "art": "tools/longform/shankhachunni_c/t1.jpg",
+   "focus": [
+    0.6,
+    0.35
+   ],
+   "text_side": "left",
+   "text_w": 0.42,
+   "lines": [
+    [
+     "জলে",
+     "white"
+    ],
+    [
+     "ছায়া নেই!",
+     "yellow"
     ]
    ],
    "title": "নতুন বউয়ের রূপ ধরলো শাঁকচুন্নি… আসল বউ তবে কোথায়? 😨 | শাঁকচুন্নি | Bhuter Golpo"
