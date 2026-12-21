@@ -146,13 +146,13 @@
   },
   {
    "id": 4,
-   "narration_bn": "বউ এলো পালকি চড়ে। ষোলো বছরের মেয়ে, নাম লক্ষ্মী। পরদিন থেকে পরনে লালপাড় সাদা শাড়ি, দু হাতে ধবধবে শাঁখা আর লাল পলা।",
+   "narration_bn": "বউ এলো পালকি চড়ে। ছিপছিপে, শান্ত মেয়ে, নাম লক্ষ্মী। পরদিন থেকে পরনে লালপাড় সাদা শাড়ি, দু হাতে ধবধবে শাঁখা আর লাল পলা।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
      "id": "s07",
-     "p": "a decorated wooden palanquin with red curtains and marigold garlands set down at the gate of a mud-walled, tin-roofed village house in the evening; four bearers in white dhotis, each different (a wiry old man with a grey beard, a stocky young man with a moustache, a tall thin man with a shaved head, a dark heavyset man with a red gamchha); on the veranda two village women in red-bordered white saris blow conch shells and a plump older woman ululates, all with pleasant ordinary faces, an oil lamp at the door, no text, no letters, no numbers",
+     "p": "evening at the gate of a mud-walled, thatched village house: a decorated wooden palanquin with red curtains and marigold garlands has just been set down, two bearers in white dhotis resting beside it; on the veranda one village woman in a red-bordered white sari blows a real white conch seashell (shankha): a creamy-white spiral seashell about the size of two fists, with a pointed spiral tip at one end and a wide pink-lipped opening along its side; not a horn, not a trumpet, not metal, holding it in both hands with the pointed tip at her lips, and a plump older woman beside her ululates with her hand at her mouth; only these four people, each clearly drawn with two arms, calm ordinary faces; an oil lamp at the door, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -279,7 +279,7 @@
     },
     {
      "id": "s13",
-     "p": "an old gnarled tree with dark twisted branches and dense small leaves leaning over the brick steps of a village pond at dusk, its roots gripping the bank, a hollow in its thick trunk, no text, no letters, no numbers",
+     "p": "an old gnarled tree with dark twisted branches and dense small leaves leaning over the empty brick steps of a village pond at dusk, its roots gripping the bank, a hollow in its thick trunk; no people, no figures, nobody at all, completely deserted, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -315,7 +315,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "dusk, Notun Bou walking alone towards the pond with a brass water pot on her hip, her long wet black hair loose down her back, the dark gnarled tree ahead; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "p": "dusk, Notun Bou walking alone towards the pond, carrying a large round-bellied brass kalsi (a narrow-necked village water pot with no spout and no handle) on her left hip with her arm wrapped around its neck, her long wet black hair loose down her back, the dark gnarled tree ahead; nobody else; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
      "move": "push",
      "focus": [
       0.5,
@@ -341,13 +341,15 @@
    "shots": [
     {
      "id": "s15",
-     "reuse": "s13",
+     "chars": [
+      "BOU"
+     ],
+     "move": "push",
      "focus": [
       0.5,
-      0.35
+      0.45
      ],
-     "zoom": 1.35,
-     "move": "push"
+     "p": "dusk, seen from a distance: Notun Bou alone walks down the brick steps of the village pond towards the still dark water, a large brass kalsi on her hip, her wet loose hair down her back; above her the old gnarled tree's leaves suddenly toss and shiver though nothing else moves; not another person anywhere; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists, no text, no letters, no numbers"
     }
    ],
    "amb": [
@@ -450,15 +452,14 @@
    "shots": [
     {
      "id": "s19",
-     "p": "dusk in the courtyard, Thakuma blowing a conch shell beside a tulsi altar with a lit clay lamp, women ululating, while in the background Notun Bou presses both hands over her ears and turns away; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists",
+     "p": "dusk in a village courtyard: Thakuma stands beside a tulsi altar with a lit clay lamp and blows a real white conch seashell (shankha): a creamy-white spiral seashell about the size of two fists, with a pointed spiral tip at one end and a wide pink-lipped opening along its side; not a horn, not a trumpet, not metal, holding it in both hands with the pointed tip at her lips; in the background, small and turned half away, a young bride in a red-bordered white sari presses both hands over her ears and walks off; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "THAKUMA",
-      "BOU"
+      "THAKUMA"
      ]
     }
    ],
@@ -1110,7 +1111,7 @@
    "shots": [
     {
      "id": "s47",
-     "p": "Thakuma standing in the kitchen doorway at night blowing a big white conch shell with all her strength, cheeks puffed, eyes fierce, lantern light; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads",
+     "p": "Thakuma standing in the kitchen doorway at night blowing a real white conch seashell (shankha): a creamy-white spiral seashell about the size of two fists, with a pointed spiral tip at one end and a wide pink-lipped opening along its side; not a horn, not a trumpet, not metal with all her strength, holding it in both hands with the pointed tip at her lips, cheeks puffed, eyes fierce, lantern light; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1249,7 +1250,7 @@
    "shots": [
     {
      "id": "s52",
-     "p": "close-up at night of a hollow in the thick trunk of the gnarled tree beside the pond, lit warm by a hurricane lantern held up by a man's hand; inside the hollow, rough bark and the red-bordered end of a white sari hanging out over the edge; behind, the dark pond and thatched huts, no text, no letters, no numbers",
+     "p": "close-up at night of a dark hollow in the thick trunk of the gnarled tree beside the pond, lit warm from one side by lantern light coming from outside the picture; out of the hollow hangs the wet red-bordered end of a white sari, draped over the rough bark edge; no hands, no people, no lantern in the picture; behind, the dark pond, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
