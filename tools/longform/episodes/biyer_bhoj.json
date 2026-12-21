@@ -102,6 +102,16 @@
       0.55,
       0.45
      ]
+    },
+    {
+     "id": "s05r",
+     "reuse": "s49",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "zoom": 1.3,
+     "move": "pan_right"
     }
    ],
    "card": true
@@ -114,13 +124,23 @@
    "shots": [
     {
      "id": "s06",
-     "reuse": "s05",
+     "reuse": "s03",
      "focus": [
       0.5,
-      0.45
+      0.5
      ],
-     "zoom": 1.35,
+     "zoom": 1.3,
      "move": "push"
+    },
+    {
+     "id": "s06r",
+     "reuse": "s51",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
     }
    ]
   },
