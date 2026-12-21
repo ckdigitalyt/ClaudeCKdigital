@@ -1,0 +1,27 @@
+name: Research - top recent videos for searches (public data, one-day artifact)
+on:
+  workflow_dispatch:
+    inputs:
+      days: {description: "published in the last N days", default: "45"}
+      queries: {description: "searches separated by ;", required: true}
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          QUERIES: ${{ inputs.queries }}
+        run: |
+          IFS=';' read -ra Q <<< "$QUERIES"
+          python tools/research/yt_search.py /tmp/research.json "${{ inputs.days }}" "${Q[@]}"
+      - uses: actions/upload-artifact@v4
+        with: {name: research, path: /tmp/research.json, retention-days: 1}
