@@ -178,3 +178,11 @@ needs "no people, no hands" or people get added.
   metadata and the uploads list. Thumbnails load from i.ytimg.com.
 - Paan s43/s51 (20 Dec): with three reference faces the image model swapped ages twice (Tublu drawn as an old man, then
   as a girl). A group picture keeps ONE named person as a reference; others are described without references or blurred.
+
+## 21 Dec 2026: ghost-story packaging research (research.yml, 262 long videos from the last 60 days, 8 searches)
+- "The new bride is not human" is proven (মনের ভূত শাঁখার শব্দ 780k, এক ঘোমটার নিচে নিঃশ্বাস দু'জনের 389k, Golper Bookshelf নতুন বউ 2.8M).
+- Strongest hook is still one countable impossibility (MONER BHOY "আমাকে ডাকল ১৩ বার" 1.3M in 8 days, House of Mystery "পঞ্চম থালা" 662k).
+- "Bhuter Cartoon" is on nearly every Bengali horror hit; "শাঁকচুন্নি" alone pulls kids' comedy cartoons, so lead with the story
+  moment and keep the ghost's name as a tag. Thumbnails: the ghost big (or half-human, half-ghost), 2-4 words.
+- Shankhachunni went out as "বিয়ের চার দিন পর পুকুরঘাটে দু'জন… জলে ছায়া পড়ল একজনের 😨 | শাঁকচুন্নি | Bhuter Cartoon" with
+  thumbnail "জলে / ছায়া নেই!" over the bride's grey face (owner's pick).
