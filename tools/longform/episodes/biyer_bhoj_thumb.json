@@ -4,62 +4,68 @@
   {
    "art": "tools/longform/biyer_bhoj/t1.jpg",
    "focus": [
-    0.6,
-    0.4
+    0.62,
+    0.45
    ],
    "text_side": "left",
-   "text_w": 0.44,
+   "text_w": 0.56,
+   "badge": "",
+   "lines": [
+    [
+     "৮০০ বছর আগে",
+     "yellow"
+    ],
+    [
+     "বিয়ের পাতে কী?",
+     "white"
+    ]
+   ],
+   "strip": "লঙ্কা নেই, আলু নেই!",
+   "title": "রসগোল্লা তখনও জন্মায়নি! আটশো বছর আগের বিয়ের ভোজে পাতে পড়তো হরিণের মাংস 😮 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/biyer_bhoj/s04.jpg",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "text_side": "left",
+   "text_w": 0.62,
+   "badge": "",
    "lines": [
     [
      "৮০০ বছর আগের",
      "yellow"
     ],
     [
-     "বিয়ের পাত",
+     "বিয়েবাড়ি",
      "white"
     ]
    ],
-   "title": "হরিণের মাংস থেকে রসগোল্লা: আটশো বছরে কীভাবে বদলালো বাঙালির বিয়ের ভোজ | Bengali Wedding Food History"
-  },
-  {
-   "art": "tools/longform/biyer_bhoj/t2.jpg",
-   "focus": [
-    0.6,
-    0.4
-   ],
-   "text_side": "left",
-   "text_w": 0.44,
-   "lines": [
-    [
-     "পাশের লোকটাকে",
-     "yellow"
-    ],
-    [
-     "চিনতাম…",
-     "white"
-    ]
-   ],
-   "title": "কলাপাতা থেকে বুফে: বাঙালির বিয়েবাড়ি থেকে কী হারালো, যা আর ফিরবে না? | Old Bengali Weddings"
+   "strip": "পাতে হরিণের মাংস!",
+   "title": "৮০০ বছর আগের বিয়েবাড়ি: হরিণের মাংস থেকে রসগোল্লা, আর যা হারিয়ে গেলো | Bengali Food History"
   },
   {
    "art": "tools/longform/biyer_bhoj/t3.jpg",
    "focus": [
-    0.6,
-    0.4
+    0.62,
+    0.5
    ],
    "text_side": "left",
-   "text_w": 0.44,
+   "text_w": 0.48,
+   "badge": "",
    "lines": [
     [
-     "পানের ভেতর",
-     "yellow"
+     "বরযাত্রীর পানে",
+     "white"
     ],
     [
      "কাঁকড়াবিছে!",
-     "white"
+     "yellow"
     ]
    ],
-   "title": "বরযাত্রীর পানে মশলার কাঁকড়াবিছে!… বারো শতকের কাব্যে রাজার বিয়েতে কী খাওয়ানো হতো? | Food History"
+   "strip": "৮০০ বছর আগের বিয়ের রসিকতা",
+   "title": "বরযাত্রীর পানে মশলার কাঁকড়াবিছে! ৮০০ বছর আগে বাঙালির বিয়ের ভোজ কেমন ছিল? | Bengali Food History"
   }
  ]
 }

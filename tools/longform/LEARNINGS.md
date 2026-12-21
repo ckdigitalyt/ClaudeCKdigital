@@ -195,3 +195,16 @@ needs "no people, no hands" or people get added.
 - Luchis came out as balls or pastries until described as "Bengali puris: thin flat circular puffed breads"; chandrapuli needed "half-moon pressed sweet with a straight and a curved edge".
 - Supari painted as garlic cloves until "hard brown nut pieces, not garlic, nothing white".
 - Hands in close-ups got red blotches; "smooth even skin with no marks or spots" fixed it.
+
+## 2026-12-22 — packaging research for food-history documentaries (YouTube Data API, last 365 days)
+Top Bengali food/wedding-history long videos: "বাঙালির পাত থেকে হারিয়ে গেল যেসব খাবার | The Lost Foods of Bengali Weddings"
+(1.43M), "সেকালের বিয়ের ভোজ: … হারিয়ে গেল যেসব খাবার" (1.22M, 122k/day), "বাঙালির খাবারের ইতিহাস | প্রাচীন বাংলার খাবার" (685k),
+"১০০০ বছর আগে বাঙালিরা কী খেত? আলু-লঙ্কা আসার আগের…" (554k), "আজকের বিরিয়ানি নয়! ১০০ বছর আগে বাঙালি বিয়েতে কী খাওয়ানো হতো?" (526k),
+"দাদু-ঠাকুমার আমলে বিয়ে ঠিক এভাবেই হতো!" (392k), "১৮২৬ সালের হোটেল: না ছিল প্লেট…" (297k).
+- Titles: a number of years ("৮০০ বছর আগে", "১০০ বছর আগে") in nearly every hit; then either a question ("কী খেত বাঙালি?"),
+  a loss ("হারিয়ে গেল"), or a contrast/negation ("আজকের বিরিয়ানি নয়!", "না ছিল প্লেট"); an English tail after "|".
+- Thumbnails: huge 2-3 line Bengali headline filling 40-50% of the frame (yellow/white, heavy outline), a warm saturated
+  feast (banana-leaf plate close-up, or long rows of guests eating), often a red bottom banner with one fact, no series badge.
+  "৮০০ বছর আগের বিয়ের ভোজ/পাত" is already taken by two 1M+ videos: don't copy their exact words.
+- The thumbnail and title must add to each other, not repeat: thumbnail asks, title answers with a surprise (or the reverse).
+- thumbnail.py now takes "strip" (a bottom-left red banner) for this style.
