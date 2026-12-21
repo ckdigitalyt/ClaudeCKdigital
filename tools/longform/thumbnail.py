@@ -90,11 +90,13 @@ def render(v, badge, out):
     box_w = int(W * v.get("text_w", 0.46))
     x0 = 44 if side == "left" else W - box_w - 44
     top = 150 if badge else 70
-    max_h = (H - top - 60) // max(1, len(lines)) - 20
+    strip = v.get("strip")  # a red banner along the bottom-left with one short fact, as Bengali history hits use
+    bottom = H - 60 - (150 if strip else 0)
+    max_h = (bottom - top) // max(1, len(lines)) - 20
     size = min(fit(t, box_w, max_h)[0].size for t, _ in lines)  # one size for every line
     fonts = [fit(t, box_w, max_h, size) for t, _ in lines]
     total = sum(b[3] - b[1] for _, b in fonts) + 24 * (len(lines) - 1)
-    y = top + max(0, (H - 90 - top - total) // 3)  # upper part of the free area, clear of the duration stamp
+    y = top + max(0, (bottom - 30 - top - total) // 3)  # upper part of the free area, clear of the duration stamp
     smallest = 10**9
     for (text, col), (f, b) in zip(lines, fonts):
         x = x0 - b[0] if side == "left" else x0 + box_w - (b[2] - b[0]) - b[0]
@@ -110,6 +112,15 @@ def render(v, badge, out):
         ImageDraw.Draw(glow).text(pos, v["mark"], font=f, fill=(255, 170, 0, 255), language="bn")
         canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(22)))
         shadowed_text(canvas, pos, v["mark"], f, COL["yellow"], 12)
+    if strip:
+        sw = int(W * 0.80)  # stops short of the bottom-right corner where YouTube prints the duration
+        f, b = fit(strip, sw - 70, 92, 96)
+        sx, sy, sh_ = 30, H - 40 - 118, 118
+        d = ImageDraw.Draw(canvas)
+        tw = b[2] - b[0]
+        d.rounded_rectangle((sx, sy, sx + tw + 64, sy + sh_), radius=18, fill=(200, 18, 28))
+        d.text((sx + 32 - b[0], sy + (sh_ - (b[3] - b[1])) // 2 - b[1]), strip, font=f, fill=(255, 255, 255),
+               stroke_width=0, language="bn")
     if badge:
         f = font(54)
         d = ImageDraw.Draw(canvas)
