@@ -185,7 +185,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "twelfth-century Bengal: a row of clay and brass bowls of river fish curries, fried fish and fish in mustard on a stone floor indoors with no window and no view outside, no hills, no mountains, a bare-chested cook wearing only a white dhoti (no shirt, no kurta) ladling one onto a banana leaf, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal, inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields, oil lamps: a bare-chested cook wearing only a white dhoti, with smooth clean even brown skin with no spots or marks, kneels and ladles a golden fish curry onto a banana leaf; in front of him a row of clay and bell-metal bowls of yellow mustard fish curry, fried fish and pale fish stew, all yellow and brown, nothing red, no tomatoes, no chillies, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -194,7 +194,7 @@
     },
     {
      "id": "s11",
-     "p": "twelfth-century Bengal: a royal kitchen under a thatched roof, bare-chested cooks wearing only white dhotis (no shirts, no kurtas) stirring huge round copper cauldrons over wood fires, meat and fish being cut on wooden boards, smoke and firelight, no text, no letters, no numbers",
+     "p": "twelfth-century Bengal, a big royal kitchen inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields and a thatched roof above: bare-chested cooks wearing only white dhotis, smooth clean skin, stir huge round copper cauldrons over wood fires, another cuts fish on a wooden board, smoke and firelight, no chilli powder, nothing red, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -237,7 +237,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "close-up of old Indian spices on a black grinding stone: black peppercorns, long pepper (thin dark-grey catkins), a knob of fresh ginger root, a few pieces of dried turmeric, cumin and yellow mustard seeds, a small clay bowl of pale yellow mustard-and-curd sauce; absolutely no chillies of any kind, no red or green chilli pods, nothing red, warm light, no text, no letters, no numbers",
+     "p": "close-up on a black grinding stone on a mud floor inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields, lit by one clay oil lamp: black peppercorns, thin dark-grey long-pepper catkins, a knob of fresh ginger root, pieces of dried turmeric, cumin and yellow mustard seeds, and a small clay bowl of pale yellow mustard-and-curd sauce; absolutely no chillies, nothing red, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -402,7 +402,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "close-up of a big rohu fish head sitting in a bowl of thick smooth pale-yellow split black-gram dal (no tomato, no chilli, no red pieces) in a bell-metal bowl, steam rising, warm light, no text, no letters, no numbers",
+     "p": "close-up of a big rohu fish head resting in thick smooth pale-yellow split black-gram dal (no tomato, no chilli, no red pieces) in a golden bell-metal (kansa) bowl, steam rising, standing on the mud floor of a kitchen inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields, lit by a clay oil lamp, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -482,7 +482,7 @@
    "shots": [
     {
      "id": "s26",
-     "p": "clay and brass bowls of medieval Bengali meat dishes: goat meat glistening with ghee, a venison curry, two small whole roasted pigeons, cooked and browned (not live birds), on a stone floor beside banana leaves, firelight, no red chillies, no text, no letters, no numbers",
+     "p": "still life on a stone kitchen floor inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields, firelight: a bell-metal bowl of goat meat curry glistening with ghee, a clay bowl of dark venison curry, and a third clay bowl of small browned cooked meat pieces in thick gravy, beside green banana leaves; only cooked food, no animals, no birds, no live creatures, no red chillies, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -491,7 +491,7 @@
     },
     {
      "id": "s27",
-     "p": "close-up of old Bengali sweets on a banana leaf: half-moon chandrapuli made of coconut, a bowl of thick reduced milk kheer, and beside them two folded green betel-leaf paans and small brown pieces of dried areca nut (supari, hard brown nut pieces, not garlic, nothing white) on a brass plate, warm light, no text, no letters, no numbers",
+     "p": "close-up on a green banana leaf on a brass plate, warm lamp light, plain dark background: two pale cream-white half-moon shaped coconut sweets (chandrapuli: smooth moulded crescents with a fine pressed pattern on top, soft and pale, not fried, not pastry, not golden), a small clay bowl of thick cream-coloured reduced-milk kheer, and two neatly folded triangular green betel-leaf paans with a few small hard brown pieces of areca nut beside them, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -627,7 +627,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "a cook in a white dhoti frying luchis: thin flat round puffed golden breads like balloons of dough the size of a palm (flat discs, not balls, not fritters) in a huge iron wok of bubbling ghee over a mud oven, a basket piled with the same flat round puffed luchis beside him, night, firelight, about 1820, no text, no letters, no numbers",
+     "p": "about 1820, night, in a village courtyard by firelight: a cook in a white dhoti and white vest fries luchis (Bengali puris: thin flat circular puffed breads, each like a golden balloon of dough the size of a palm, smooth and round when seen from above, not balls, not dumplings, not pastries, not fritters) in a huge black iron wok of bubbling ghee over a mud oven, one luchi puffing up round and golden in the ghee; beside him a big flat bamboo basket piled high with the same flat round puffed luchis, seen from above, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -989,7 +989,7 @@
    "shots": [
     {
      "id": "s51",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a banana leaf: a stack of puffed golden luchis, fried greens, fried brinjal, mung dal with a fish head, a mixed vegetable chhyachra and a rich rohu fish kalia, on a mud floor indoors with no window and no view outside, no hills, no mountains, warm light, no text, no letters, no numbers",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a fresh banana leaf on a mud floor inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields: a neat stack of four luchis (Bengali puris: thin flat circular puffed breads, each like a golden balloon of dough the size of a palm, smooth and round when seen from above, not balls, not dumplings, not pastries, not fritters), a small heap of fried green spinach, two round slices of fried brinjal, a bell-metal bowl of yellow mung dal with a fish head in it, a small heap of mixed vegetable chhyachra, and a bowl of rohu fish kalia in rich orange gravy, warm lamp light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -1006,7 +1006,7 @@
    "shots": [
     {
      "id": "s52",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a fresh banana leaf on a mud floor, exactly these items and nothing else: a small clay bowl of red goat meat curry with bone-in pieces, a spoon of glossy dark-red tomato chutney, one thin crisp round papad (a pale yellow paper-thin disc, not bread), a small red clay pot of brown-topped sweet set curd (mishti doi), two white rasgullas, one dark brown pantua, and one folded green paan; no rice, no bread, no roti, warm light, no text, no letters, no numbers",
+     "p": "top-down close-up of a 1950s Bengali wedding meal, the second half, on a fresh banana leaf on a plain dark mud floor, lit by a lamp out of frame, exactly these items and nothing else: a clay bowl of red goat meat curry with bone-in pieces, a spoon of glossy dark-red tomato chutney on the leaf, one thin crisp round papad (a pale yellow paper-thin disc with tiny bubbles, lying flat on the leaf), a small red clay pot of sweet set curd with a brown caramel top (mishti doi), two small white spongy rasgullas, one dark brown pantua, and one folded triangular green paan; nothing else, no rice, no bread, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
