@@ -160,31 +160,40 @@
   "release_at": "2026-12-22T18:00:00+05:30"
  },
  "biyer_bhoj": {
-  "video": "jnmc0zDW0mo",
+  "video": "HG7cgRgI0dc",
   "date": "2026-12-22",
+  "replaced": [
+   "jnmc0zDW0mo"
+  ],
   "title": "হরিণের মাংস থেকে রসগোল্লা: আটশো বছরে কীভাবে বদলালো বাঙালির বিয়ের ভোজ | Bengali Wedding Food History",
-  "short": "U2LsTEiAmek",
+  "short": "k5WRnfINX-c",
   "extra_shorts": [
-   "r7OBOTRS534",
-   "PoI2th7O2qw"
+   "F5GzFoA0Yj4",
+   "lHlLc-mbikY"
   ],
   "pending_comments": [
    [
-    "jnmc0zDW0mo",
+    "HG7cgRgI0dc",
     "আপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখুন 🍃"
    ],
    [
-    "U2LsTEiAmek",
-    "পুরো গল্প এখানে 👉 https://youtu.be/jnmc0zDW0mo"
+    "k5WRnfINX-c",
+    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
    ],
    [
-    "r7OBOTRS534",
-    "পুরো গল্প এখানে 👉 https://youtu.be/jnmc0zDW0mo"
+    "F5GzFoA0Yj4",
+    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
    ],
    [
-    "PoI2th7O2qw",
-    "পুরো গল্প এখানে 👉 https://youtu.be/jnmc0zDW0mo"
+    "lHlLc-mbikY",
+    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
    ]
+  ],
+  "deleted": [
+   "PoI2th7O2qw",
+   "U2LsTEiAmek",
+   "jnmc0zDW0mo",
+   "r7OBOTRS534"
   ],
   "held": true
  }
