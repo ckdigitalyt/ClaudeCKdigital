@@ -28,6 +28,12 @@ log = logging.getLogger("daily")
 AUTO_PUBLISH = __import__("os").environ.get("LONGFORM_AUTO_PUBLISH") == "1"
 
 
+def ist_today() -> str:
+    """Today's date in India: the runner's clock is UTC, and next_episode counts days in IST."""
+    from zoneinfo import ZoneInfo
+    return dt.datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat()
+
+
 def approved() -> set[str]:
     """Episodes whose pictures passed the full-size review (tools/longform/approved.txt, one name a line)."""
     f = LF / "approved.txt"
@@ -324,7 +330,7 @@ def main():
     if old.get("video"):
         log.info("replacing the earlier upload %s of %s", old["video"], name)
         deleted = delete_replaced(old, keep={vid, short_id, *extras})
-    pub[name] = {"video": vid, "date": old.get("date", dt.date.today().isoformat()),
+    pub[name] = {"video": vid, "date": old.get("date", ist_today()),
                  **({"replaced": old.get("replaced", []) + [old["video"]]} if old.get("video") else {}), "title": meta["title"],
                  **({"short": short_id} if short_id else {}),
                  **({"extra_shorts": extras} if extras else {}),

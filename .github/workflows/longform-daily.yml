@@ -165,4 +165,14 @@ jobs:
           git add tools/longform/published.json tools/longform/queue.txt tools/longform/episodes tools/longform/thumbs 2>/dev/null || git add tools/longform/queue.txt tools/longform/episodes
           git diff --cached --quiet && exit 0
           git commit -m "chore: published ${{ steps.pick.outputs.episode }} $(date -u +%F)"
-          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*5)); done
+          # another workflow (comments, release) may have written published.json meanwhile: on a conflict keep
+          # theirs and put back only this episode's entry, so the upload is never left unrecorded
+          EP="${{ steps.pick.outputs.episode }}"
+          cp tools/longform/published.json /tmp/pub_mine.json
+          for i in 1 2 3 4; do
+            if git pull --rebase -q; then git push && break; else
+              git checkout --theirs tools/longform/published.json 2>/dev/null || true
+              git show FETCH_HEAD:tools/longform/published.json > /tmp/pub_theirs.json
+              python -c "import json,sys; t=json.load(open('/tmp/pub_theirs.json')); m=json.load(open('/tmp/pub_mine.json')); t[sys.argv[1]]=m[sys.argv[1]]; open('tools/longform/published.json','w').write(json.dumps(t,ensure_ascii=False,indent=1))" "$EP"
+              git add tools/longform/published.json && GIT_EDITOR=true git rebase --continue && git push && break
+            fi; sleep $((i*5)); done
