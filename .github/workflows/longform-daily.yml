@@ -2,7 +2,7 @@ name: Daily long-form episode (2 min)
 
 on:
   schedule:
-    - cron: "41 7 * * *"   # 07:41 UTC = 13:11 IST; the video is scheduled to go public at 19:00 IST
+    - cron: "41 7 * * *"   # 07:41 UTC = 13:11 IST; builds only an episode listed in tools/longform/approved.txt
   workflow_dispatch:
     inputs:
       episode:
@@ -64,8 +64,8 @@ jobs:
         id: pick
         run: |
           EP="${{ github.event.inputs.episode }}"
-          if [ -z "$EP" ]; then EP=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_episode() or '')" | tail -1); fi
-          if [ -z "$EP" ]; then echo "::notice::no reviewed episode in tools/longform/queue.txt: nothing to publish today"; echo "episode=" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ -z "$EP" ]; then EP=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_episode(approved_only=True) or '')" | tail -1); fi
+          if [ -z "$EP" ]; then echo "::notice::no episode with reviewed pictures (tools/longform/approved.txt) is due: nothing to build today"; echo "episode=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
           echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$EP.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
           NX=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_after('$EP') or '')" | tail -1)
