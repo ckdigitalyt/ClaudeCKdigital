@@ -6,7 +6,7 @@ Goal: as many views and subscribers as possible over the coming weeks, by honest
 ## What runs by itself
 | When (IST) | What | Where |
 |---|---|---|
-| 09:47 daily | picture review: paint the next episode, check every picture at full size (checklist below), fix and repaint, list it in `approved.txt`, build, check frames, then hand the owner the private link | scheduled task "Golpo Janla picture review" |
+| 09:37 daily | picture review gate: paint the next episode, check every picture at full size (checklist below), fix and repaint, list it in `approved.txt`, build, check frames, then hand the owner the private link | scheduled task "Golpo Janla picture review gate" (Sonnet) |
 | 13:11 daily | fallback build: only an episode listed in `tools/longform/approved.txt`; uploads PRIVATE (hold mode) with its Shorts; nothing goes public until the owner confirms (`release.yml`) | `.github/workflows/longform-daily.yml` → `tools/longform/daily.py` |
 | 20:40 daily | apply `tools/longform/ops.json`, write `reports/latest.md` + `reports/DATE.json` | `.github/workflows/channel-report.yml` → `tools/longform/report.py` |
 | 21:07 daily | post comments that waited for videos to go public | `longform-comments.yml` |
