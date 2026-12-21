@@ -54,7 +54,7 @@
     },
     {
      "id": "s03",
-     "p": "close-up of Putul's face at dusk, eyes wide with terror, slowly turning her head sideways, pink light from the sky; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "p": "close-up of Putul's face at dusk, eyes wide with terror, slowly turning her head sideways, pink light from the sky; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot; her face clean with smooth even skin, no marks, no patches, no blemishes",
      "move": "push",
      "focus": [
       0.5,
@@ -1276,16 +1276,14 @@
    "shots": [
     {
      "id": "s53",
-     "p": "Notun Bou lying unconscious and soaking wet on the pond bank at night in lantern light, her wrists bare with no bangles, Thakuma kneeling beside her, Putul staring; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi, white conch-shell bangles and red bangles on both wrists; Thakuma in her plain borderless white widow's sari with the end over her head and tulsi beads; Putul in her faded pink cotton frock with puff sleeves and two green glass bangles, two short plaits with white ribbons, barefoot",
+     "p": "Notun Bou, the new bride, lies unconscious and soaking wet on the muddy pond bank at night in warm lantern light, eyes closed, wet hair spread on the grass, her wrists completely bare with no bangles at all; she is the only young woman in the picture; beside her an old widow in a plain white sari with the end over her head kneels with her back half turned to us, one hand on the bride's forehead; behind them a thin ten-year-old girl in a faded pink frock with two short plaits stands staring, small in the frame; Notun Bou in her white cotton sari with a broad red border, red sindoor and red bindi; flat Bengal village at night",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "chars": [
-      "BOU",
-      "THAKUMA",
-      "PUTUL"
+      "BOU"
      ]
     }
    ],
@@ -1455,11 +1453,14 @@
    "shots": [
     {
      "id": "s60",
-     "p": "the still pond water at golden dusk reflecting two smiling faces side by side, a young girl with plaits and a young bride with red sindoor, the tree branches above, no text, no letters, no numbers",
+     "p": "looking straight down into the dark still pond water at golden dusk: in the water the gently rippling reflection of two faces side by side looking up, Putul, the ten-year-old girl with two short plaits tied with white ribbons in her faded pink frock, and beside her a young bride with red sindoor, a red bindi and a red-bordered white sari over her head, both smiling the same smile; a few floating leaves and reflected tree branches; seen as a reflection in water, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
       0.5
+     ],
+     "chars": [
+      "PUTUL"
      ]
     }
    ],
