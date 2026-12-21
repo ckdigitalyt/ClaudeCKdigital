@@ -186,3 +186,12 @@ needs "no people, no hands" or people get added.
   moment and keep the ghost's name as a tag. Thumbnails: the ghost big (or half-human, half-ghost), 2-4 words.
 - Shankhachunni went out as "বিয়ের চার দিন পর পুকুরঘাটে দু'জন… জলে ছায়া পড়ল একজনের 😨 | শাঁকচুন্নি | Bhuter Cartoon" with
   thumbnail "জলে / ছায়া নেই!" over the bride's grey face (owner's pick).
+
+## 2026-12-22 — picture review of biyer_bhoj (wedding-feast documentary), 4 passes, 21 shots fixed
+- "no window" is not enough: the model keeps adding a window with a hill view. Say "at night inside a closed room with solid walls all round, no opening, nothing outside visible".
+- Naming a period ("twelfth-century") does not stop shirts, glass lanterns or tin roofs: state the clothes ("bare-chested, only a white dhoti, no shirt") and the lamp ("open earthen saucer oil lamp, no glass").
+- The word "pigeon" paints live birds even with "roasted"; describe cooked meat without naming the bird.
+- "no red chillies" still painted dried chillies on a spice stone; "absolutely no chillies of any kind, nothing red" worked.
+- Luchis came out as balls or pastries until described as "Bengali puris: thin flat circular puffed breads"; chandrapuli needed "half-moon pressed sweet with a straight and a curved edge".
+- Supari painted as garlic cloves until "hard brown nut pieces, not garlic, nothing white".
+- Hands in close-ups got red blotches; "smooth even skin with no marks or spots" fixed it.
