@@ -48,6 +48,13 @@ What makes episodes work (learned from the channels that grow fastest in this ni
   Scene 2 starts inside the world with an image, a sound or a person, never with the date: the year and place
   are already on screen in the "place" lower-third, so do not open with "উনিশশো …, … মাস।". Weave the season in
   through details (খেজুর রসের হাঁড়ি, কুয়াশা, কালবৈশাখী) rather than naming the month in every story.
+- The first minute decides everything (22 Dec 2026: on our videos 35% of viewers from Suggested left by 0:25 and
+  55-65% by 0:50, during calm setup after the cold open). After the cold open, never step back into neutral
+  description of the household, the wedding or the village. Every scene before 1:00 carries tension: a warning,
+  a rule, a strange sign, a sound, someone who behaves oddly. The first eerie or surprising event of the main story
+  (not only the cold open) happens before 0:50; who-is-who and backstory come later, through the events. Spend
+  the scenes before 1:00 on short lines (6-12 words), and give 2-3 of them on-screen "texts" (2-4 words in
+  Bengali naming the impossible detail or the danger, e.g. "ছায়া নেই!", "তিনটে টোকা"), as the viewer hears them.
 - A concrete, countable hook works best: "গেলাম চারজন, ফিরলাম পাঁচজন", "মানুষ ডাকে তিনবার, নিশি দু'বার",
   "বাইশ জনকে খাইয়ে নিজে খেত পোড়া ভাত". Give the story one such image and return to it.
 - One named protagonist with a clear want or fear; show everything through their eyes.
@@ -294,7 +301,9 @@ REVIEW = """You are the story editor of a Bengali YouTube story channel. Review 
 editor, then return the improved episode. Work through this checklist and fix every problem you find:
 1. Hook: does scene 0 make a viewer need to keep watching? Is its question clearly paid off near the end?
 2. Retention: something new happens or is revealed at least every 40-60 seconds; cut filler, repetition and any
-   sentence that only restates the previous one; no slow stretch before the first turn.
+   sentence that only restates the previous one; no slow stretch before the first turn. Check the first minute
+   scene by scene: if any scene before 1:00 is calm setup with no tension, rewrite it or move it later; the
+   first eerie or surprising event of the main story must come before 0:50.
 3. Character: one protagonist with a clear want or fear; other characters distinct; emotions shown through
    actions and sensory detail, not named.
 4. Language for the voice: natural spoken Kolkata চলিত Bengali; short sentences; no সাধু forms. The narration is

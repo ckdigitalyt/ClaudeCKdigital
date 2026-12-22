@@ -232,3 +232,15 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
 - Hills again appeared in Kolkata and village scenes; "inside a closed courtyard surrounded on all sides by tall old
   houses, nothing beyond visible" / "a narrow lane between mud walls, no distant view" removed them.
 - Never hold one picture for more than ~10 s: a scene with one shot reused (s01/s02, s16/s17) reads as a freeze.
+
+## 2026-12-22 — Why views stay low: the first minute (retention curves added to the report)
+- Retention, Suggested traffic (75 of the channel's first 219 views): qKFgwR-_O2c kept 65% at 0:26, 45% at 0:51,
+  30% at the end; F6qhfBvROzM kept 64% at 0:26, 36% at 0:51, 13% at the end. Subscribers watched 50-100%.
+- The drop is during the calm setup right after the cold open (title card, "X বছর আগে…", the household) with one
+  picture held 9-12 s. Rules now: writer keeps tension in every scene before 1:00 and puts the first eerie event of
+  the main story before 0:50, with 2-3 on-screen word callouts; the build cuts the first 75 s to <= 4.5 s per picture.
+- The fastest-growing channel in the niche (মনের ভূত) uses a recurring child cast in a consistent look, an on-screen
+  callout of the impossible detail, and one dark room. Take the principles (recurring family, callouts), not the look.
+- YouTube's 2026 "inauthentic content" guidance names narrated stories and slideshows with only superficial
+  differences as demonetisable: each episode needs a genuinely different story and hook, never a template refill.
+- Strategy: ghost stories only until one passes 1,000 views; sekal episodes wait in the queue.
