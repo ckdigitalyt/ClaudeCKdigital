@@ -208,3 +208,7 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
   "৮০০ বছর আগের বিয়ের ভোজ/পাত" is already taken by two 1M+ videos: don't copy their exact words.
 - The thumbnail and title must add to each other, not repeat: thumbnail asks, title answers with a surprise (or the reverse).
 - thumbnail.py now takes "strip" (a bottom-left red banner) for this style.
+- Faces (22 Dec): of the 9 top food-history thumbnails, the two biggest (1.43M, 1.22M) show no single big face (rows of
+  small diners, or food only); a big expressive face appears in 2 (685k, 160k). Broad studies: faces ~neutral overall and
+  niche-dependent (SEJ, 300k videos); education uses faces less (57%) than vlogs (~90%). So food/crowd stays the default
+  here; a warm, story-true face (Thakuma) is the test variant C, swapped in only if A's CTR is weak.

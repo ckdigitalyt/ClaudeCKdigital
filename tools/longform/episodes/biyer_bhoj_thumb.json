@@ -46,26 +46,26 @@
    "title": "৮০০ বছর আগের বিয়েবাড়ি: হরিণের মাংস থেকে রসগোল্লা, আর যা হারিয়ে গেলো | Bengali Food History"
   },
   {
-   "art": "tools/longform/biyer_bhoj/t3.jpg",
-   "focus": [
-    0.62,
-    0.5
-   ],
    "text_side": "left",
-   "text_w": 0.48,
    "badge": "",
+   "art": "tools/longform/biyer_bhoj/t2.jpg",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "text_w": 0.5,
    "lines": [
     [
-     "বরযাত্রীর পানে",
-     "white"
+     "ঠাকুমার আমলের",
+     "yellow"
     ],
     [
-     "কাঁকড়াবিছে!",
-     "yellow"
+     "বিয়েবাড়ি",
+     "white"
     ]
    ],
-   "strip": "৮০০ বছর আগের বিয়ের রসিকতা",
-   "title": "বরযাত্রীর পানে মশলার কাঁকড়াবিছে! ৮০০ বছর আগে বাঙালির বিয়ের ভোজ কেমন ছিল? | Bengali Food History"
+   "strip": "কলাপাতায়, পাশাপাশি",
+   "title": "দাদু-ঠাকুমার আমলের সেই বিয়েবাড়ি আর ফিরবে না… আটশো বছরের বাঙালি ভোজের গল্প | Bengali Food History"
   }
  ]
 }
