@@ -86,6 +86,24 @@ def collect(H: dict) -> dict:
         print("analytics unavailable:", e)
     for v in vids:
         v.update(an.get(v["id"], {}))
+    for v in vids:  # where viewers leave: share of viewers still watching at each point (the key growth signal)
+        if v["privacy"] != "public" or not v.get("a_views"):
+            continue
+        try:
+            rows = requests.get(YTA, headers=H, timeout=60, params={
+                "ids": "channel==MINE", "startDate": "2026-01-01", "endDate": today.isoformat(),
+                "metrics": "audienceWatchRatio", "dimensions": "elapsedVideoTimeRatio",
+                "filters": f"video=={v['id']}"}).json().get("rows", [])
+            curve = {round(r[0], 2): r[1] for r in rows}
+            v["kept"] = {f"{int(x * 100)}%": round(curve[x], 2) for x in (0.01, 0.05, 0.1, 0.2, 0.3, 0.5, 0.75, 0.9)
+                         if x in curve}
+            src = requests.get(YTA, headers=H, timeout=60, params={
+                "ids": "channel==MINE", "startDate": "2026-01-01", "endDate": today.isoformat(),
+                "metrics": "views,averageViewPercentage", "dimensions": "insightTrafficSourceType",
+                "filters": f"video=={v['id']}", "sort": "-views"}).json().get("rows", [])
+            v["sources"] = {r[0]: [r[1], round(r[2])] for r in src}
+        except Exception as e:  # noqa: BLE001
+            print("retention unavailable for", v["id"], e)
     me = ch["id"]
     comments = []
     try:  # recent viewer comments, so the review can answer them (replies raise engagement and loyalty)
@@ -125,6 +143,16 @@ def markdown(rep: dict) -> str:
             out.append(f"| {v['published'][:10]} | {v['views']} | {v.get('avg_pct', '')} | {v.get('avg_dur', '')} | "
                        f"{v.get('subs', '')} | {v['likes']} | {v['comments']} | {v['privacy']} | "
                        f"[{v['title'][:60]}](https://youtu.be/{v['id']}) |")
+        out.append("")
+    kept = [v for v in rep["videos"] if v.get("kept")]
+    if kept:
+        out += ["## Retention: share of starting viewers still watching (1.0 = all)", "",
+                "| video | secs | " + " | ".join(("1%", "5%", "10%", "20%", "30%", "50%", "75%", "90%")) + " | sources (views, avg %) |",
+                "|---|---|" + "---|" * 9]
+        for v in sorted(kept, key=lambda v: v["published"], reverse=True):
+            out.append(f"| [{v['title'][:30]}](https://youtu.be/{v['id']}) | {v['secs']} | "
+                       + " | ".join(str(v["kept"].get(k, "")) for k in ("1%", "5%", "10%", "20%", "30%", "50%", "75%", "90%"))
+                       + " | " + ", ".join(f"{k} {a[0]} ({a[1]}%)" for k, a in v.get("sources", {}).items()) + " |")
         out.append("")
     todo = [c for c in rep.get("comments", []) if not c["replied"]]
     out += ["## Viewer comments without a reply from the channel", ""]
