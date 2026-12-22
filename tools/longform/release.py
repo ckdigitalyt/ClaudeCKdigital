@@ -1,7 +1,8 @@
 """Hold or release an episode's YouTube videos (owner, 20 Dec 2026: nothing goes public until the owner confirms).
 
     python tools/longform/release.py hold NAME                       # private, no scheduled time
-    python tools/longform/release.py release NAME [--at 2026-12-21T19:00]   # IST; default the next 19:00
+    python tools/longform/release.py release NAME [--at 2026-12-21T19:00] [--shorts-at 2026-12-22T10:00]
+                                         # IST; default the next 19:00; Shorts default 2 h after, extras next days
     python tools/longform/release.py delete NAME ID,ID,...          # delete replaced uploads (owner asked)
     python tools/longform/release.py facebook NAME [--at ...]       # only the Facebook Reels (release does them too)
     python tools/longform/release.py title NAME "new title"          # retitle the video (owner's choice)
@@ -55,8 +56,21 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
     return line
 
 
-def facebook_reels(name: str, v: dict, t: dt.datetime) -> None:
-    """Page Reels for the released episode: the Short at t+30 min, the extras at their YouTube slots."""
+def short_times(t: dt.datetime, n: int, shorts_at: dt.datetime | None = None) -> list[dt.datetime]:
+    """When the Short and the extra Shorts go public. Default: the Short two hours after the video, the extras at
+    daily.EXTRA_SLOTS. With shorts_at (owner, 22 Dec 2026: two long videos on one day, Shorts moved off it so
+    subscribers still get both notifications): the Short at shorts_at and each extra one day later at the same time."""
+    from daily import EXTRA_SLOTS
+    if shorts_at:
+        return [shorts_at + dt.timedelta(days=i) for i in range(n)]
+    out = [t + dt.timedelta(hours=2)]
+    for days, hh, mm in EXTRA_SLOTS[:max(0, n - 1)]:
+        out.append(dt.datetime.combine(t.date() + dt.timedelta(days=days), dt.time(hh, mm), IST))
+    return out[:n]
+
+
+def facebook_reels(name: str, v: dict, t: dt.datetime, shorts_at: dt.datetime | None = None) -> None:
+    """Page Reels for the released episode: the Short at t+30 min (or at shorts_at), the extras at their YouTube slots."""
     import facebook
     from daily import EXTRA_SLOTS
     if not facebook.available():
@@ -65,11 +79,12 @@ def facebook_reels(name: str, v: dict, t: dt.datetime) -> None:
     ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
     out = LF.parents[1] / "output/longform" / name
     series = ep.get("series")
-    jobs = [("fb_reel", out / "short.mp4", ep.get("short", {}).get("title") or v.get("title", ""), t + dt.timedelta(minutes=30))]
-    for i, x in enumerate(ep.get("extra_shorts", [])[:len(EXTRA_SLOTS)]):
-        days, hh, mm = EXTRA_SLOTS[i]
-        jobs.append((f"fb_extra_{i + 1}", out / f"extra{i + 1}" / "short.mp4", x["title"],
-                     dt.datetime.combine(t.date() + dt.timedelta(days=days), dt.time(hh, mm), IST)))
+    extras = ep.get("extra_shorts", [])[:len(EXTRA_SLOTS)]
+    times = short_times(t, 1 + len(extras), shorts_at)
+    jobs = [("fb_reel", out / "short.mp4", ep.get("short", {}).get("title") or v.get("title", ""),
+             times[0] if shorts_at else t + dt.timedelta(minutes=30))]
+    for i, x in enumerate(extras):
+        jobs.append((f"fb_extra_{i + 1}", out / f"extra{i + 1}" / "short.mp4", x["title"], times[i + 1]))
     for key, f, title, when in jobs:
         if v.get(key):
             print(f"facebook {key}: already posted ({v[key]})", flush=True)
@@ -108,21 +123,23 @@ def main(argv: list[str]) -> None:
                 t += dt.timedelta(days=1)
         soon = now + dt.timedelta(minutes=20)
         from daily import EXTRA_SLOTS
-        plan = [(v["video"], t)]
-        if v.get("short"):
-            plan.append((v["short"], t + dt.timedelta(hours=2)))
-        for i, sid in enumerate(v.get("extra_shorts", [])[:len(EXTRA_SLOTS)]):
-            days, hh, mm = EXTRA_SLOTS[i]
-            plan.append((sid, dt.datetime.combine(t.date() + dt.timedelta(days=days), dt.time(hh, mm), IST)))
+        sa = (dt.datetime.fromisoformat(argv[argv.index("--shorts-at") + 1]).replace(tzinfo=IST)
+              if "--shorts-at" in argv else None)
+        sids = [x for x in [v.get("short"), *v.get("extra_shorts", [])[:len(EXTRA_SLOTS)]] if x]
+        plan = [(v["video"], t), *zip(sids, short_times(t, len(sids), sa))]
         for vid, when in plan:
             set_status(yt, vid, when if when > soon else None, public_now=when <= soon)
         v["held"] = False
         v["release_at"] = t.isoformat()
-        facebook_reels(name, v, t)
+        if sa:
+            v["shorts_at"] = sa.isoformat()
+        else:
+            v.pop("shorts_at", None)
+        facebook_reels(name, v, t, sa)
     elif action == "facebook":
         t = (dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST) if "--at" in argv
              else dt.datetime.fromisoformat(v["release_at"]))
-        facebook_reels(name, v, t)
+        facebook_reels(name, v, t, dt.datetime.fromisoformat(v["shorts_at"]) if v.get("shorts_at") else None)
     elif action == "title":
         new = argv[2].strip()
         if not 10 <= len(new) <= 100:
