@@ -5,6 +5,7 @@ on:
       action: {description: "hold | release | facebook | title | thumbnail | delete | status", required: true, default: hold}
       episode: {description: "episode name, as in tools/longform/published.json", required: true}
       at: {description: "release time in IST, e.g. 2026-12-21T19:00 (empty: the next 19:00)", default: ""}
+      shorts_at: {description: "release only: first Short at this IST time, each extra Short a day later (empty: 2 h after the video)", default: ""}
       title: {description: "title only: the new video title", default: ""}
       ids: {description: "delete: video ids, comma separated (private, not in use); thumbnail: a, b or c", default: ""}
 permissions:
@@ -47,6 +48,7 @@ jobs:
             python tools/longform/release.py delete "${{ inputs.episode }}" "${{ inputs.ids }}"
           else
             AT=""; [ -n "${{ inputs.at }}" ] && AT="--at ${{ inputs.at }}"
+            [ -n "${{ inputs.shorts_at }}" ] && AT="$AT --shorts-at ${{ inputs.shorts_at }}"
             python tools/longform/release.py "${{ inputs.action }}" "${{ inputs.episode }}" $AT
           fi
       - name: Record it
