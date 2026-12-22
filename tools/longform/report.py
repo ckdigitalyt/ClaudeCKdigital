@@ -86,6 +86,13 @@ def collect(H: dict) -> dict:
         print("analytics unavailable:", e)
     for v in vids:
         v.update(an.get(v["id"], {}))
+    try:
+        for vid, x in reach(H).items():
+            for v in vids:
+                if v["id"] == vid:
+                    v.update(x)
+    except Exception as e:  # noqa: BLE001
+        print("reach unavailable:", e)
     for v in vids:  # where viewers leave: share of viewers still watching at each point (the key growth signal)
         if v["privacy"] != "public" or not v.get("a_views"):
             continue
@@ -125,6 +132,42 @@ def collect(H: dict) -> dict:
             "videos": vids, "daily": daily, "traffic_sources_28d": src, "comments": comments}
 
 
+REACH = "https://youtubereporting.googleapis.com/v1/"
+
+
+def reach(H: dict) -> dict:
+    """Thumbnail impressions and click-through per video from the YouTube Reporting API (channel_reach_basic_a1).
+    The job is created on the first run; YouTube then writes one daily file, the first within about two days."""
+    import csv
+    import io
+    jobs = requests.get(REACH + "jobs", headers=H, timeout=30).json()
+    if "error" in jobs:
+        print("reach unavailable:", jobs["error"].get("message"))
+        return {}
+    job = next((j for j in jobs.get("jobs", []) if j["reportTypeId"] == "channel_reach_basic_a1"), None)
+    if not job:
+        job = requests.post(REACH + "jobs", headers=H, timeout=30,
+                            json={"reportTypeId": "channel_reach_basic_a1", "name": "golpojanla reach"}).json()
+        print("reach job created:", job.get("id") or job)
+        return {}
+    out, page = {}, None
+    while True:
+        r = requests.get(REACH + f"jobs/{job['id']}/reports", headers=H, timeout=30,
+                         params={"pageToken": page} if page else {}).json()
+        for rep in r.get("reports", []):
+            txt = requests.get(rep["downloadUrl"], headers=H, timeout=60).text
+            for row in csv.DictReader(io.StringIO(txt)):
+                v = out.setdefault(row["video_id"], {"impr": 0, "clicks": 0.0})
+                n = int(float(row.get("video_thumbnail_impressions") or 0))
+                v["impr"] += n
+                v["clicks"] += n * float(row.get("video_thumbnail_impressions_ctr") or 0)
+        page = r.get("nextPageToken")
+        if not page:
+            break
+    return {k: {"impr": v["impr"], "ctr": round(100 * v["clicks"] / v["impr"], 1) if v["impr"] else None}
+            for k, v in out.items()}
+
+
 def markdown(rep: dict) -> str:
     c = rep["channel"]
     out = [f"# গল্পজানলা report {rep['date']}", "",
@@ -137,10 +180,11 @@ def markdown(rep: dict) -> str:
         out += ["## Traffic sources, 28 days", "", ", ".join(f"{s[0]} {s[1]}" for s in rep["traffic_sources_28d"]), ""]
     for kind, test in (("Long videos", lambda v: v["secs"] > 180), ("Shorts", lambda v: v["secs"] <= 180)):
         rows = sorted([v for v in rep["videos"] if test(v)], key=lambda v: v["published"], reverse=True)
-        out += [f"## {kind}", "", "| published | views | avg % | avg s | subs | likes | cmts | status | title |",
-                "|---|---|---|---|---|---|---|---|---|"]
+        out += [f"## {kind}", "", "| published | views | impr | CTR % | avg % | avg s | subs | likes | cmts | status | title |",
+                "|---|---|---|---|---|---|---|---|---|---|---|"]
         for v in rows:
-            out.append(f"| {v['published'][:10]} | {v['views']} | {v.get('avg_pct', '')} | {v.get('avg_dur', '')} | "
+            out.append(f"| {v['published'][:10]} | {v['views']} | {v.get('impr', '')} | {v.get('ctr') or ''} | "
+                       f"{v.get('avg_pct', '')} | {v.get('avg_dur', '')} | "
                        f"{v.get('subs', '')} | {v['likes']} | {v['comments']} | {v['privacy']} | "
                        f"[{v['title'][:60]}](https://youtu.be/{v['id']}) |")
         out.append("")

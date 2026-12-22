@@ -133,6 +133,34 @@ def rotation(ep) -> int:
     return int(ep.get("seed", 3))
 
 
+RECUTS = ([1.32, 1.4], [1.08, 1.16], [1.5, 1.42], [1.18, 1.1])  # closer / wider framings of the same picture
+
+
+def quicken(shots: list, total: float, until: float = 75.0, max_len: float = 4.5) -> list:
+    """Opening pace (22 Dec 2026, from the retention curves: 35% of Suggested viewers left by 25 s and 55-65% by
+    50 s while one picture stayed up 9-12 s). In the first `until` seconds a shot longer than max_len becomes
+    several cuts of ~3.5 s on the same picture, each a different framing, so the eye gets something new."""
+    out = []
+    for i, d in enumerate(shots):
+        t1 = shots[i + 1]["t0"] if i + 1 < len(shots) else total
+        L = t1 - d["t0"]
+        if d["t0"] >= until or L <= max_len:
+            out.append(d)
+            continue
+        n = max(2, round(L / 3.5))
+        fx, fy = d.get("focus", [0.5, 0.4])
+        for k in range(n):
+            x = dict(d)
+            x["t0"] = round(d["t0"] + L * k / n, 2)
+            if k:
+                x.pop("fade", None)
+                x["zoom"] = list(RECUTS[(k - 1) % len(RECUTS)])
+                x["move"] = "punch" if k % 2 else "push"
+                x["focus"] = [min(0.8, max(0.2, fx + (0.08 if k % 2 else -0.08))), fy]
+            out.append(x)
+    return out
+
+
 def plan(ep, phrases, scenes, total, out: Path):
     shots, cues, sfx, overlays, chapters, pauses = [], [], [], [], [], []
     brng = random.Random(int(ep.get("seed", 3)) * 7919 + 1)
@@ -182,6 +210,8 @@ def plan(ep, phrases, scenes, total, out: Path):
             card_t = [st["speech_end"] + 0.15, st["t1"] - 0.05]
         if s.get("chapter"):
             chapters.append((st["t0"] if chapters else 0.0, s["chapter"]))
+    if not ep.get("slow_open"):
+        shots = quicken(shots, total)
     beds, rest = {}, []
     for f in sfx:  # one continuous bed across neighbouring scenes with the same sound (no fade dip at each cut)
         if f.get("bed"):

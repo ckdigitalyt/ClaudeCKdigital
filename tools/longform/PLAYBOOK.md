@@ -70,7 +70,24 @@ Do not copy their signature phrases ("৯০-এর দশকে"), characters o
 and invites reports. Take the principles, keep our own painted look.
 
 ## Strategy that follows from it
-- **Lead with ghost stories (2:1 bhoot:sekal)** — the biggest Bengali story-audio demand. Re-balance only with data.
+**Diagnosis 22 Dec 2026 (first week, 219 views, 5 subscribers).** YouTube did test us: 75 of the views came from
+Suggested, next to the big ghost channels. Those viewers left fast: on both measured ghost videos 35% were gone by
+0:25 and 55-64% by 0:50 (Suggested viewers kept 17-30% average; subscribers 50-100%). A video that loses most of its
+Suggested viewers in the first minute is not shown again. Click-through is not measured yet (Reporting API job
+added 22 Dec; numbers in the report after ~2 days). The cause is the first minute, not the topic: the cold open
+works, then the story steps back into calm setup (a title card, "seventy years ago…", the household) while one
+picture stays up 9-12 s. Fixes made: the writer's first-minute rules (write_episode.py: tension in every scene
+before 1:00, first eerie event before 0:50, 2-3 on-screen word callouts) and the build's opening pace
+(build_episode.quicken: no picture longer than ~4.5 s in the first 75 s). Check the retention table in
+reports/latest.md after every release: the target is 60%+ still watching at 10% of the video.
+- **Ghost stories only, until one ghost video passes 1,000 views** (from 22 Dec 2026). The one channel in our space
+  that grew fast is pure ghost stories (10-50x the history channels' views per video); our own sekal videos did
+  worse than our ghost videos; and a mixed channel confuses whom YouTube should show it to. The written sekal
+  episodes stay in the queue behind the ghost ones (not deleted); the wedding-feast video (22 Dec) is the last sekal
+  test: if its 7-day views beat the ghost median, revisit.
+- **A recurring family for the ghost stories** (experiment 5 promoted): the same two or three children and their
+  grandmother, with the same faces and clothes, in most ghost stories, so returning viewers recognise the show and
+  binge it. Our own look and names; never a copy of another channel's characters or flat cartoon style.
 - **Packaging is the main lever**: swap weak videos to variant B/C (rules below); learn which hook patterns win
   (a spoken line from the ghost? a child in danger? a number/countdown?) and write them into LEARNINGS.md.
 - **Binge structure**: every description links the series playlist and 2 related stories; keep it.
