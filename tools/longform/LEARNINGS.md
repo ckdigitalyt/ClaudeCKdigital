@@ -212,3 +212,23 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
   small diners, or food only); a big expressive face appears in 2 (685k, 160k). Broad studies: faces ~neutral overall and
   niche-dependent (SEJ, 300k videos); education uses faces less (57%) than vlogs (~90%). So food/crowd stays the default
   here; a warm, story-true face (Thakuma) is the test variant C, swapped in only if A's CTR is weak.
+
+## 2026-12-22 — owner's 15 picture notes on the wedding feast (what fixed them)
+- When narration names foods, the picture must show exactly those foods, nothing else. Split a long list over two
+  shots (s51/s51b, s52/s52b) rather than crowd one leaf; say "exactly these items and nothing else", "separate heaps
+  with leaf showing between them", and "no people, no hands" (otherwise hands and guests creep in).
+- A curry the owner wants as "dal" must be dal only: no fish head in the bowl, even if the narration mentions one.
+- Luchi: every "puffed ball/balloon/puri" wording gave buns or dumplings. What worked: "thin round fried flatbreads,
+  each the size of a saucer and only as thick as a pancake, smooth pale cream-gold surface with soft wrinkles where
+  the puff has settled, lying flat" + "not buns, not balls, not loaves".
+- Rasgulla: "perfectly smooth round white spongy balls, each a plain sphere with no pleats, no folds, not dumplings,
+  not momos" (plain "rasgulla" gave pleated momos). Pantua: "gulab jamuns, smooth round soft deep-brown sweets".
+- Paan: "betel nut" painted walnuts; "a green betel leaf folded into a neat triangle" works.
+- Fish kalia: "whole fish" keeps appearing; "thick square boneless chunks of fish each with a strip of silver skin".
+- Papad: "a very thin brittle crisp disc covered all over with tiny raised bubbles, not a roti, not a tortilla".
+- Bucket: "carrying by its curved wire handle one round brass bucket ... the only bucket in the picture".
+- Hands: "exactly two arms and two hands" fixed the 3-handed sweet-maker; for hand close-ups ask for "exactly one hand
+  and one forearm in the whole picture" (asking for two hands gave three).
+- Hills again appeared in Kolkata and village scenes; "inside a closed courtyard surrounded on all sides by tall old
+  houses, nothing beyond visible" / "a narrow lane between mud walls, no distant view" removed them.
+- Never hold one picture for more than ~10 s: a scene with one shot reused (s01/s02, s16/s17) reads as a freeze.
