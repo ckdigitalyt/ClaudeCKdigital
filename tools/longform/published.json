@@ -160,43 +160,46 @@
   "release_at": "2026-12-22T18:00:00+05:30"
  },
  "biyer_bhoj": {
-  "video": "HG7cgRgI0dc",
+  "video": "KN5NUhHoEAQ",
   "date": "2026-12-22",
   "replaced": [
-   "jnmc0zDW0mo"
+   "jnmc0zDW0mo",
+   "HG7cgRgI0dc"
   ],
   "title": "রসগোল্লা তখনও জন্মায়নি! আটশো বছর আগের বিয়ের ভোজে পাতে পড়তো হরিণের মাংস 😮 | Bengali Food History",
-  "short": "k5WRnfINX-c",
+  "short": "KIphHuFfwhM",
   "extra_shorts": [
-   "F5GzFoA0Yj4",
-   "lHlLc-mbikY"
+   "UENKPzsNqJk",
+   "f1Ya1KaYbK0"
   ],
   "pending_comments": [
    [
-    "HG7cgRgI0dc",
+    "KN5NUhHoEAQ",
     "আপনার বাড়ির বিয়েতে কোন পদটা আজ আর হয় না? শেষ কবে কলাপাতায় বসে বিয়েবাড়িতে খেয়েছেন? কমেন্টে লিখুন 🍃"
    ],
    [
-    "k5WRnfINX-c",
-    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
+    "KIphHuFfwhM",
+    "পুরো গল্প এখানে 👉 https://youtu.be/KN5NUhHoEAQ"
    ],
    [
-    "F5GzFoA0Yj4",
-    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
+    "UENKPzsNqJk",
+    "পুরো গল্প এখানে 👉 https://youtu.be/KN5NUhHoEAQ"
    ],
    [
-    "lHlLc-mbikY",
-    "পুরো গল্প এখানে 👉 https://youtu.be/HG7cgRgI0dc"
+    "f1Ya1KaYbK0",
+    "পুরো গল্প এখানে 👉 https://youtu.be/KN5NUhHoEAQ"
    ]
   ],
   "deleted": [
+   "F5GzFoA0Yj4",
+   "HG7cgRgI0dc",
    "PoI2th7O2qw",
    "U2LsTEiAmek",
    "jnmc0zDW0mo",
+   "k5WRnfINX-c",
+   "lHlLc-mbikY",
    "r7OBOTRS534"
   ],
-  "held": false,
-  "thumbnail": "a",
-  "release_at": "2026-12-23T18:00:00+05:30"
+  "held": true
  }
 }
