@@ -1,6 +1,6 @@
 # গল্পজানলা report 2026-12-22
 
-Subscribers **5**, total views **251**, videos 20
+Subscribers **5**, total views **242**, videos 20
 
 ## Last 28 days by day (views, minutes, subs gained)
 
