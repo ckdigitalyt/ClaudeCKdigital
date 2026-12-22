@@ -22,7 +22,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "about 1955, four in the morning in the courtyard of an old north Kolkata house: the sweet-maker crouches by a temporary mud oven glowing with coals, stirring a huge black iron wok of bubbling sugar syrup with a long ladle, steam rising into the dark, a kerosene lantern hanging from a bamboo pole; the sweet-maker in his white cotton vest and knee-length white dhoti, a towel over one shoulder, no text, no letters, no numbers",
+     "p": "about 1955, four in the morning in the courtyard of an old north Kolkata house: a sweet-maker of fifty, seen from the side, crouches by a temporary mud oven glowing with coals and stirs a huge black iron wok of bubbling sugar syrup with one long ladle held in both hands; he has exactly two arms and two hands, both hands on the ladle, nothing else in his hands, no extra hand; steam rising into the dark, a kerosene lantern hanging from a bamboo pole; he wears a white cotton vest and a knee-length white dhoti, a towel over one shoulder, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -34,13 +34,13 @@
     },
     {
      "id": "s02",
-     "reuse": "s01",
      "focus": [
       0.5,
       0.6
      ],
-     "zoom": 1.45,
-     "move": "push"
+     "move": "push",
+     "p": "close-up about 1955 before dawn: only the two hands and forearms of a sweet-maker, smooth even brown skin with no marks, gently dropping smooth perfectly round white balls of fresh chhana one by one into a huge black iron wok of bubbling clear sugar syrup, a brass plate of more round white chhana balls beside the wok, steam rising, the red glow of coals below, no text, no letters, no numbers",
+     "chars": []
     }
    ],
    "chapter": "শুরু",
@@ -283,12 +283,13 @@
    "shots": [
     {
      "id": "s15",
-     "p": "twelfth-century Bengal, a palace courtyard at a royal wedding feast lit by oil lamps: a startled guest flings away an opened betel-leaf roll from which a small scorpion figure made of spices falls, the scorpion large and clearly visible in the middle of the picture; around him, left to right, an old fat man with a white beard, a thin young man with a shaved head and a tuft, a middle-aged man with a black moustache, all roaring with laughter; banana leaves with food before them, men in white unstitched dhotis and shoulder cloths, women in saris draped without blouses, gold ornaments, no text, no letters, no numbers",
+     "p": "close-up in twelfth-century Bengal at a royal wedding feast: an opened betel-leaf paan lying on a small brass plate on a banana leaf, the glossy green betel leaf unfolded to show hard brown areca nut pieces (not garlic), a smear of white lime paste, a few cloves and green cardamoms, a brass oil lamp glowing behind, warm light, no scorpion, no insects, no animals, no people, no hands, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ],
    "sfx": [
@@ -316,7 +317,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "close-up of an old palm-leaf manuscript with faint brown scratches too worn to read, beside an oil lamp and a sprig of jute leaves, warm light, no text, no letters, no numbers",
+     "p": "medieval rural Bengal about seven hundred years ago, late afternoon: a small village of mud huts with thatched straw roofs among banana plants beside a pond, smoke rising from a cooking fire, a village woman in a plain sari wrapped over both shoulders carrying a clay pot, a cow tied under a tree, flat green land, no hills, no mountains, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -333,13 +334,13 @@
    "shots": [
     {
      "id": "s17",
-     "reuse": "s16",
      "focus": [
       0.5,
       0.5
      ],
-     "zoom": 1.35,
-     "move": "push"
+     "move": "push",
+     "p": "close-up of an old palm-leaf manuscript with faint brown scratches too worn to read, beside an oil lamp and a sprig of jute leaves, warm light, no text, no letters, no numbers",
+     "chars": []
     }
    ],
    "texts": [
@@ -405,12 +406,13 @@
    "shots": [
     {
      "id": "s21",
-     "p": "close-up of fried dishes on a banana leaf: crisp fried leafy greens, round slices of fried brinjal, small fried lentil dumplings (bori), warm light, no potatoes, no red chillies, no text, no letters, no numbers",
+     "p": "top-down close-up of exactly three fried dishes on a fresh green banana leaf and nothing else: on the left a small heap of fried leafy spinach greens, dark green and glossy; in the middle three round slices of fried brinjal (aubergine), each a flat disc of golden-brown fried flesh with a thin dark purple skin rim; on the right a small heap of fried bori, small cone-shaped sun-dried lentil drops the size of a fingertip, golden brown and crisp; warm light, no potatoes, no red chillies, no gourds, no bitter gourd, no fish, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ]
   },
@@ -422,12 +424,13 @@
    "shots": [
     {
      "id": "s22",
-     "p": "close-up of a big rohu fish head resting in thick smooth pale-yellow split black-gram dal (no tomato, no chilli, no red pieces) in a golden bell-metal (kansa) bowl, steam rising, on the mud floor of a kitchen at night inside a closed mud-walled room with solid walls all round, no window, no opening, nothing outside visible, no hills, no mountains, no fields, lit by a small open clay oil lamp with a cotton wick (an earthen saucer lamp, no glass, no lantern, no metal lamp), no text, no letters, no numbers",
+     "p": "close-up of a golden bell-metal (kansa) bowl filled to the brim with only dal: thick creamy pale off-white split black-gram dal (mashkalai dal), smooth and soupy, a little melted ghee shining on top and a few cumin seeds, steam rising; no fish, no fish head, no meat, nothing floating in the dal, no tomato, no chilli; the bowl on a dark mud floor inside a closed mud-walled room with solid walls all round, no window, no opening, nothing outside visible, no hills, no mountains, no fields, lit by a small open clay oil lamp with a cotton wick (an earthen saucer lamp, no glass, no lantern, no metal lamp), no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ],
    "texts": [
@@ -613,12 +616,13 @@
    "shots": [
     {
      "id": "s33",
-     "p": "top-down close-up of a village wedding phalar on a banana leaf about two hundred years ago: a heap of flattened rice, a big scoop of thick white curd, puffed rice, sugared puffed paddy, ripe bananas, a lump of brown date-palm jaggery and two round white sandesh, warm light, no text, no letters, no numbers",
+     "p": "top-down close-up of a village wedding phalar on a large fresh banana leaf about two hundred years ago, exactly these items and nothing else: a heap of chire (flattened rice: thin pale flat flakes), a heap of khoi (popped paddy: small fluffy white puffs like popcorn), a heap of murki (puffed rice coated in light brown jaggery, small sticky clusters), a round unglazed red clay pot full of thick white set curd, two ripe yellow bananas, a lump of dark brown date-palm jaggery and two round white sandesh sweets; no dates, no biscuits, no cakes, no crackers, no sugar crystals, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     },
     {
      "id": "s34",
@@ -647,12 +651,13 @@
    "shots": [
     {
      "id": "s35",
-     "p": "about 1820, night, a village courtyard lit by a wood fire: a bare-chested cook wearing only a white dhoti (no shirt, no watch, no jewellery) sits by a mud oven and fries luchis (Bengali puris: thin flat circular puffed breads, each like a golden balloon of dough the size of a palm, not balls, not dumplings, not pastries) in a huge black iron wok of bubbling ghee, the luchis floating flat and puffed in the ghee; beside him a big flat bamboo basket piled with the same flat round puffed luchis; nothing in the air, nothing floating outside the wok, no text, no letters, no numbers",
+     "p": "close-up about 1820 at night by a wood fire: a huge black iron wok of bubbling golden ghee in which five luchis float (each luchi a thin flat round bread puffed up into a smooth pale cream-gold balloon the size of a palm, round when seen from above, not buns, not balls, not dumplings, not dark brown); a cook's hand holds a long flat perforated iron spatula lifting one puffed luchi out of the ghee; beside the wok a flat bamboo basket piled high with the same pale puffed round luchis; only the hand and forearm of the cook visible, no face, nothing in the air, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ],
    "sfx": [
@@ -671,12 +676,13 @@
    "shots": [
     {
      "id": "s36",
-     "p": "around 1820: a servant in a white dhoti carries on his head a big bamboo basket of uncooked rice, lentils, a clay pot of ghee and fresh vegetables along a village lane to a mud house with a thatched straw roof (no tin, no metal sheets, no panels on the roof), morning light, no text, no letters, no numbers",
+     "p": "around 1820, morning, at the doorway of a village mud house with a thatched straw roof (no tin, no metal sheets): on a big flat round bamboo tray on the ground, the uncooked gift of provisions: a heap of raw dry uncooked white rice grains (separate dry grains, not cooked, not boiled), a heap of raw dry split yellow lentils, a small clay pot of ghee, and fresh vegetables (green plantains, a pumpkin, purple brinjals and a bunch of leafy greens); a servant in a white dhoti bends to set the tray down, both hands on its rim, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ]
   },
@@ -757,7 +763,7 @@
    "shots": [
     {
      "id": "s40",
-     "p": "a small Kolkata sweet shop in 1868, night: a young sweet-maker of twenty-three in a white dhoti and vest gently drops soft white chhana balls into a wide iron wok of boiling clear syrup over a clay oven, steam, oil-lamp light, no text, no letters, no numbers",
+     "p": "a small Kolkata sweet shop in 1868, night: a slim young sweet-maker of twenty-three in a white vest and white dhoti stands behind a clay oven, seen from the front, from the waist up, holding a long-handled perforated ladle with both hands over a wide iron wok of boiling clear syrup in which round white chhana balls float; he has exactly two arms and two hands, natural shoulders and a normal human body, a calm focused face; steam, oil-lamp light, plain dark wooden shelves with brass pots behind, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
@@ -790,12 +796,13 @@
    "shots": [
     {
      "id": "s41",
-     "p": "close-up of soft spongy white rasgullas glistening in clear syrup in a clay bowl, steam, warm light, no text, no letters, no numbers",
+     "p": "close-up of a clay bowl of eight Bengali rasgullas: perfectly smooth round white spongy balls of chhana, each a plain sphere with no pleats, no folds, no seams, not dumplings, not momos, floating in thin clear sugar syrup and glistening, a little steam, warm light, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ]
   },
@@ -807,12 +814,13 @@
    "shots": [
     {
      "id": "s42",
-     "p": "a rich Kolkata dining room in the 1880s: silver and bell-metal dishes of pulao, fish kalia, mutton korma and cutlets on a white cloth spread on the floor, a babu in a white dhoti and a fine shawl eating with his hand, oil lamp and chandelier, plain wood-panelled walls with no paintings and no pictures, he wears no watch, no text, no letters, no numbers",
+     "p": "a still life of only the food, no people, no hands, in a rich Kolkata house in the 1880s, on a white cloth spread on the floor: a silver plate heaped with fragrant yellow pulao with raisins and cashews; a bell-metal bowl of fish kalia with thick cut steaks of rohu fish (pieces, not whole fish) in a rich dark orange-brown gravy; a bell-metal bowl of mutton korma, pieces of mutton in a creamy pale golden gravy; a silver plate of three oval breaded cutlets with a crisp golden-brown crumb coating; an oil lamp glowing, dark wood-panelled background, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ]
   },
@@ -1009,11 +1017,22 @@
    "shots": [
     {
      "id": "s51",
-     "p": "top-down close-up of a 1950s Bengali wedding meal on a fresh banana leaf on a mud floor inside a closed mud-walled room with no window and no opening, nothing outside visible, no hills, no mountains, no fields: a neat stack of four luchis (Bengali puris: thin flat circular puffed breads, each like a golden balloon of dough the size of a palm, smooth and round when seen from above, not balls, not dumplings, not pastries, not fritters), a small heap of fried green spinach, two round slices of fried brinjal, a bell-metal bowl of yellow mung dal with a fish head in it, a small heap of mixed vegetable chhyachra, and a bell-metal bowl of rohu fish kalia: two big thick steaks of rohu fish with silver skin in rich orange gravy, warm lamp light, no text, no letters, no numbers",
+     "p": "top-down close-up of the first part of a 1950s Bengali wedding meal on a fresh green banana leaf on a dark mud floor, exactly these items and nothing else: a neat pile of four luchis (each luchi a thin flat round bread puffed up into a smooth pale cream-gold balloon the size of a palm, round when seen from above, not buns, not balls, not dumplings, not dark brown), a small heap of fried dark green spinach greens, and two round slices of fried brinjal with golden-brown flesh and dark purple skin rims; at the top edge a bamboo basket of more puffed luchis; warm lamp light, no fish, no curry, no bowls, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
+     ],
+     "chars": []
+    },
+    {
+     "id": "s51b",
+     "p": "top-down close-up of a 1950s Bengali wedding meal on a fresh green banana leaf on a dark mud floor, exactly these items and nothing else: a bell-metal bowl of thick yellow mung dal with a few small broken pieces of fried fish head mixed in (no whole fish); a small heap of chhyachra, a dry mixed vegetable dish of chopped pumpkin, greens and vegetable pieces; and a bell-metal bowl of rohu fish kalia with two big round cross-section steaks of rohu fish (cut pieces with silver skin edges, not whole fish, no heads, no tails) in a rich dark orange gravy; warm lamp light, no text, no letters, no numbers",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
      ]
     }
    ]
@@ -1026,11 +1045,22 @@
    "shots": [
     {
      "id": "s52",
-     "p": "top-down close-up of a 1950s Bengali wedding meal, the second half, on a fresh banana leaf on a plain dark mud floor, lit by a lamp out of frame, exactly these items and nothing else: a clay bowl of red goat meat curry with bone-in pieces, a spoon of glossy dark-red tomato chutney on the leaf, one thin crisp round papad (a pale yellow paper-thin disc with tiny bubbles, lying flat on the leaf), a small red clay pot of sweet set curd with a brown caramel top (mishti doi), two small white spongy rasgullas, one dark brown pantua, and one folded triangular green paan; nothing else, no rice, no bread, no text, no letters, no numbers",
+     "p": "top-down close-up on a fresh green banana leaf on a plain dark mud floor, lit by a lamp out of frame, exactly these items and nothing else: a clay bowl of goat meat curry, dark red-brown gravy with bone-in pieces of meat; a spoon of glossy dark-red tomato chutney on the leaf; one large thin crisp round papad, a pale yellow paper-thin disc with tiny blisters, lying flat on the leaf; no rice, no bread, no sweets, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.55,
       0.45
+     ],
+     "chars": []
+    },
+    {
+     "id": "s52b",
+     "p": "top-down close-up on a fresh green banana leaf on a plain dark mud floor, lit by a lamp out of frame, exactly these items and nothing else: a small round unglazed red clay cup filled with set sweet yoghurt with a smooth caramel-brown top (mishti doi); two smooth round white spongy rasgullas glistening with syrup; two round dark brown pantuas (fried syrupy sweet balls, dark brown like gulab jamun); and one neatly folded triangular green betel-leaf paan pinned with a clove; no meat, no rice, no bread, no text, no letters, no numbers",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
      ]
     }
    ]
@@ -1043,7 +1073,7 @@
    "shots": [
     {
      "id": "s53",
-     "p": "about 1955, inside the brick-paved courtyard of an old north Kolkata house under a striped cloth shamiana: two long rows of seated guests in dhotis and panjabis eating from banana leaves on the floor, while two teenage neighbourhood boys in white vests and half-trousers walk down the row, each holding a brass bucket and serving with a ladle onto the leaves, cheerful; no village, no huts, no fields, no text, no letters, no numbers",
+     "p": "about 1955, inside the brick-paved courtyard of an old north Kolkata house under a striped cloth shamiana: a long row of seated guests in dhotis and panjabis eating from banana leaves on the floor; in front, a cheerful teenage neighbourhood boy in a white vest and half-trousers walks down the row carrying in one hand a big round metal bucket (a brass pail with a curved wire handle over the top, full of yellow dal) and in the other hand a long ladle, serving onto a leaf; the bucket large and clearly visible in the middle of the picture; no village, no huts, no fields, no text, no letters, no numbers",
      "move": "pan_right",
      "focus": [
       0.5,
