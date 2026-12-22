@@ -1,7 +1,7 @@
 {
  "date": "2026-12-22",
  "channel": {
-  "viewCount": 242,
+  "viewCount": 251,
   "subscriberCount": 5,
   "videoCount": 20
  },
@@ -13,7 +13,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 538,
-   "views": 4,
+   "views": 6,
    "likes": 2,
    "comments": 1
   },
@@ -24,7 +24,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 584,
-   "views": 5,
+   "views": 7,
    "likes": 4,
    "comments": 1
   },
@@ -180,7 +180,23 @@
    "secs": 48,
    "views": 32,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "a_views": 16,
+   "minutes": 2,
+   "avg_dur": 18,
+   "avg_pct": 38.02,
+   "subs": 0,
+   "kept": {},
+   "sources": {
+    "SHORTS": [
+     16,
+     38
+    ],
+    "NO_LINK_OTHER": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "pu1NgTWUGvw",
@@ -191,7 +207,31 @@
    "secs": 31,
    "views": 9,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "a_views": 7,
+   "minutes": 1,
+   "avg_dur": 12,
+   "avg_pct": 41.86,
+   "subs": 0,
+   "kept": {},
+   "sources": {
+    "YT_CHANNEL": [
+     4,
+     55
+    ],
+    "NO_LINK_OTHER": [
+     1,
+     39
+    ],
+    "YT_SEARCH": [
+     1,
+     18
+    ],
+    "SHORTS": [
+     1,
+     0
+    ]
+   }
   },
   {
    "id": "IwXs8xKe7oU",
@@ -202,7 +242,27 @@
    "secs": 587,
    "views": 10,
    "likes": 4,
-   "comments": 1
+   "comments": 1,
+   "a_views": 8,
+   "minutes": 23,
+   "avg_dur": 161,
+   "avg_pct": 27.51,
+   "subs": 0,
+   "kept": {},
+   "sources": {
+    "SUBSCRIBER": [
+     6,
+     33
+    ],
+    "NO_LINK_OTHER": [
+     1,
+     3
+    ],
+    "RELATED_VIDEO": [
+     1,
+     26
+    ]
+   }
   },
   {
    "id": "SzkwqximTUU",
@@ -213,7 +273,27 @@
    "secs": 52,
    "views": 10,
    "likes": 0,
-   "comments": 1
+   "comments": 1,
+   "a_views": 9,
+   "minutes": 1,
+   "avg_dur": 26,
+   "avg_pct": 51.67,
+   "subs": 0,
+   "kept": {},
+   "sources": {
+    "SHORTS": [
+     7,
+     65
+    ],
+    "YT_CHANNEL": [
+     2,
+     11
+    ],
+    "NO_LINK_OTHER": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "swmQM1Qi5nA",
@@ -225,15 +305,19 @@
    "views": 7,
    "likes": 0,
    "comments": 1,
-   "a_views": 2,
+   "a_views": 5,
    "minutes": 0,
-   "avg_dur": 0,
-   "avg_pct": 0,
+   "avg_dur": 13,
+   "avg_pct": 32.4,
    "subs": 0,
    "kept": {},
    "sources": {
     "SHORTS": [
-     2,
+     5,
+     32
+    ],
+    "NO_LINK_OTHER": [
+     0,
      0
     ]
    }
@@ -248,20 +332,20 @@
    "views": 17,
    "likes": 0,
    "comments": 1,
-   "a_views": 9,
+   "a_views": 12,
    "minutes": 2,
-   "avg_dur": 32,
-   "avg_pct": 63.1,
+   "avg_dur": 27,
+   "avg_pct": 52.47999999999999,
    "subs": 0,
    "kept": {},
    "sources": {
+    "YT_SEARCH": [
+     6,
+     54
+    ],
     "SHORTS": [
      5,
      78
-    ],
-    "YT_SEARCH": [
-     3,
-     97
     ],
     "SUBSCRIBER": [
      1,
@@ -283,10 +367,10 @@
    "views": 9,
    "likes": 3,
    "comments": 1,
-   "a_views": 12,
-   "minutes": 39,
-   "avg_dur": 195,
-   "avg_pct": 35.79,
+   "a_views": 14,
+   "minutes": 41,
+   "avg_dur": 171,
+   "avg_pct": 31.41,
    "subs": 0,
    "kept": {},
    "sources": {
@@ -299,8 +383,8 @@
      56
     ],
     "RELATED_VIDEO": [
-     1,
-     2
+     3,
+     8
     ],
     "NO_LINK_OTHER": [
      0,
@@ -368,29 +452,33 @@
    "views": 28,
    "likes": 2,
    "comments": 1,
-   "a_views": 30,
-   "minutes": 97,
-   "avg_dur": 166,
-   "avg_pct": 32.38,
+   "a_views": 34,
+   "minutes": 109,
+   "avg_dur": 168,
+   "avg_pct": 32.78,
    "subs": 0,
    "kept": {
-    "1%": 1.05,
-    "5%": 0.65,
-    "10%": 0.45,
-    "20%": 0.4,
-    "30%": 0.35,
-    "50%": 0.3,
-    "75%": 0.3,
-    "90%": 0.3
+    "1%": 1,
+    "5%": 0.67,
+    "10%": 0.46,
+    "20%": 0.46,
+    "30%": 0.38,
+    "50%": 0.29,
+    "75%": 0.29,
+    "90%": 0.29
    },
    "sources": {
     "RELATED_VIDEO": [
-     22,
-     30
+     25,
+     31
     ],
     "SUBSCRIBER": [
      2,
      100
+    ],
+    "YT_CHANNEL": [
+     1,
+     21
     ],
     "NO_LINK_OTHER": [
      0,
@@ -466,41 +554,45 @@
    "views": 73,
    "likes": 3,
    "comments": 1,
-   "a_views": 65,
-   "minutes": 134,
-   "avg_dur": 104,
-   "avg_pct": 20.33,
+   "a_views": 74,
+   "minutes": 155,
+   "avg_dur": 111,
+   "avg_pct": 21.82,
    "subs": 1,
    "kept": {
-    "1%": 1.05,
-    "5%": 0.64,
-    "10%": 0.36,
-    "20%": 0.22,
-    "30%": 0.16,
-    "50%": 0.13,
-    "75%": 0.13,
-    "90%": 0.13
+    "1%": 1.03,
+    "5%": 0.65,
+    "10%": 0.39,
+    "20%": 0.24,
+    "30%": 0.18,
+    "50%": 0.15,
+    "75%": 0.15,
+    "90%": 0.15
    },
    "sources": {
     "RELATED_VIDEO": [
-     51,
-     17
+     56,
+     20
     ],
     "SUBSCRIBER": [
      4,
      50
     ],
     "YT_OTHER_PAGE": [
-     3,
-     57
+     4,
+     40
     ],
     "NO_LINK_OTHER": [
      2,
      11
     ],
     "YT_CHANNEL": [
-     1,
-     9
+     2,
+     17
+    ],
+    "YT_SEARCH": [
+     2,
+     0
     ],
     "PLAYLIST": [
      1,
@@ -518,10 +610,10 @@
    "views": 14,
    "likes": 4,
    "comments": 1,
-   "a_views": 13,
-   "minutes": 19,
-   "avg_dur": 85,
-   "avg_pct": 67.61,
+   "a_views": 14,
+   "minutes": 21,
+   "avg_dur": 90,
+   "avg_pct": 71.59,
    "subs": 0,
    "kept": {},
    "sources": {
@@ -537,13 +629,13 @@
      4,
      81
     ],
+    "NO_LINK_OTHER": [
+     1,
+     99
+    ],
     "RELATED_VIDEO": [
      1,
      36
-    ],
-    "NO_LINK_OTHER": [
-     0,
-     0
     ]
    }
   }
@@ -704,6 +796,12 @@
    87,
    143,
    3
+  ],
+  [
+   "2026-12-20",
+   64,
+   77,
+   1
   ]
  ],
  "traffic_sources_28d": [
@@ -723,14 +821,14 @@
    81.32
   ],
   [
+   "NO_LINK_OTHER",
+   1,
+   99.41
+  ],
+  [
    "RELATED_VIDEO",
    1,
    36.29
-  ],
-  [
-   "NO_LINK_OTHER",
-   0,
-   0
   ]
  ],
  "comments": []
