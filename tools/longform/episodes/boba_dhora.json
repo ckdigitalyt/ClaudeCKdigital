@@ -824,12 +824,13 @@
    "shots": [
     {
      "id": "s39",
-     "p": "a faded sepia memory of the 1930s, close view inside a dim room with plain brick walls and no window: a kind old mother-in-law in a white sari kneeling at the head of a floor bed, lifting one corner of the pillow with one hand and sliding a small closed iron knife under it with the other, while a young married woman of about twenty in a red-bordered sari sleeps peacefully, a clay lamp beside them, no text, no letters, no numbers",
+     "p": "a faded sepia memory of the 1930s, close-up still life: the corner of a white cotton pillow on a woven floor mat, lifted slightly, with a small old closed iron knife with a wooden handle lying half hidden under it, a clay oil lamp glowing beside it, plain brick wall behind, no person, no hands, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
       0.45
-     ]
+     ],
+     "chars": []
     }
    ],
    "texts": [
