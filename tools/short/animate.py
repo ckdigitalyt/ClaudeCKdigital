@@ -8,7 +8,8 @@ Mouths never move (owner, 23 Dec 2026: animated talking mouths do not look good)
 2.5D depth parallax (owner, 23 Dec 2026: "deep research how best to animate the images"): a depth map from
 Depth Anything V2 Small (ONNX, CPU, about a second a picture) lets a slow camera drift move near things more than
 far things, so every painting gains real depth: the standard free technique for illustrated story videos (as in
-DepthFlow). The drift is small (about 1% of the width) so painted edges never tear.
+DepthFlow). Looping motion where life would move (water, treetops, stars, low fog, fireflies) and a floating
+ghost follow the same rule: small, slow, and only where the picture's own words say it belongs. The drift is small (about 1% of the width) so painted edges never tear.
 
 Everything is optional: when a library or model is missing, or a picture has no person or face, the picture
 just gets what it can (at worst it stays still). Used by make_short.py when the spec has "animate": true.
@@ -140,7 +141,8 @@ class Living:
     """One painting brought to life. frame(t) -> RGB uint8 array of the same size, t in seconds."""
 
     def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7, lights: bool = True,
-                 birds: bool = False, parallax: float = 1.0):
+                 birds: bool = False, parallax: float = 1.0, water: bool = False, wind: bool = False,
+                 stars: bool = False, fog: bool = False, fireflies: bool = False, ghost: bool = False):
         cv2 = _cv2()
         self.img = np.asarray(img.convert("RGB")).copy()
         self.rng = np.random.default_rng(seed)
@@ -200,6 +202,55 @@ class Living:
                 for b in range(int(self.rng.integers(2, 5))):
                     self.birds.append((t0 + b * 0.35, y + float(self.rng.normal(0, h * 0.02)), d,
                                        float(self.rng.uniform(0.8, 1.2)) * h * 0.009, float(self.rng.uniform(0, 6))))
+        # a ghost floats: a slow bob, a little drift, its glow breathing (owner, 23 Dec 2026). Only in a shot whose
+        # only figure is the ghost (the caller decides), and only when the cut-out stands free of the picture's
+        # edges: a cut-out joined to a tree or the ground would carry the scenery with it.
+        self.ghost = -1
+        if ghost and self.layers:
+            (x0, y0, x1, y1) = self.layers[0][0]
+            mx, my = w * 0.015, h * 0.015
+            if x0 > mx and x1 < w - mx and y1 < h - my:
+                self.ghost = 0
+        # looping motion only where it would move in life: water ripples, wind in the treetops, twinkling stars,
+        # drifting low fog, fireflies. Each is drawn on the background, under the people.
+        self.water = self.wind = None
+        if water:
+            hsv = cv2.cvtColor(self.img, cv2.COLOR_RGB2HSV)
+            m = ((hsv[..., 0] > 85) & (hsv[..., 0] < 130) & (hsv[..., 1] > 40)).astype(np.uint8)
+            m[: int(h * 0.42)] = 0  # water lies in the lower part of a picture
+            m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((9, 9), np.uint8))
+            n, lab, st, _ = cv2.connectedComponentsWithStats(m)
+            keep = np.zeros((h, w), np.float32)
+            for i in range(1, n):
+                if st[i, cv2.CC_STAT_AREA] > h * w * 0.02:
+                    keep[lab == i] = 1
+            if keep.any():
+                self.water = cv2.GaussianBlur(keep, (0, 0), 6)
+        if wind:
+            ramp = np.clip(1 - np.arange(h, dtype=np.float32) / (h * 0.45), 0, 1) ** 1.5
+            self.wind = ramp[:, None] * np.ones((1, w), np.float32)
+        if water or wind:
+            yy0, xx0 = np.mgrid[0:h, 0:w].astype(np.float32)
+            self.grid0 = (xx0, yy0)
+        self.stars = []
+        if stars:
+            hsv = cv2.cvtColor(self.img, cv2.COLOR_RGB2HSV)
+            m = ((hsv[..., 2] > 200) & (hsv[..., 1] < 90)).astype(np.uint8)
+            m[int(h * 0.45):] = 0
+            n, _, st, cen = cv2.connectedComponentsWithStats(m)
+            self.stars = [(cen[i][0], cen[i][1], max(st[i, 2], st[i, 3]), float(self.rng.uniform(0, 6.28)),
+                           float(self.rng.uniform(1.2, 3.0))) for i in range(1, n) if 2 <= st[i, cv2.CC_STAT_AREA] < 90][:60]
+        self.fog = None
+        if fog:
+            noise = self.rng.random((h // 16 + 2, w // 8 + 2)).astype(np.float32)
+            noise = cv2.resize(cv2.GaussianBlur(noise, (0, 0), 2.5), (w * 2, h), interpolation=cv2.INTER_CUBIC)
+            band = np.clip((np.arange(h, dtype=np.float32) / h - 0.55) / 0.3, 0, 1)[:, None]
+            self.fog = np.clip((noise - 0.45) * 2.2, 0, 1) * band * 0.28
+        self.flies = []
+        if fireflies:
+            for _ in range(14):
+                self.flies.append((float(self.rng.uniform(0.05, 0.95)) * w, float(self.rng.uniform(0.45, 0.92)) * h,
+                                   float(self.rng.uniform(0, 6.28)), float(self.rng.uniform(0.5, 1.1))))
         self.depth = None
         if parallax > 0:
             try:
@@ -215,12 +266,37 @@ class Living:
         self.dust = self.rng.uniform([0, 0], [w, h], (46, 2))
         self.dvel = self.rng.normal(0, 7, (46, 2)) + [4, -5]
         self.still = not (self.layers or self.lms or self.flames or self.tremble or self.birds
-                          or self.depth is not None)
+                          or self.depth is not None or self.water is not None or self.wind is not None
+                          or self.stars or self.fog is not None or self.flies)
 
     def frame(self, t: float) -> np.ndarray:
         cv2 = _cv2()
         h, w = self.img.shape[:2]
         fr = self.bg.copy() if self.layers else self.img.copy()
+        if self.water is not None or self.wind is not None:
+            xx, yy = self.grid0
+            dx = np.zeros_like(xx)
+            dy = np.zeros_like(xx)
+            if self.water is not None:  # ripples: a slow horizontal shimmer that changes with the line
+                dx += self.water * (1.6 * np.sin(yy * 0.11 + t * 2.4) + 0.8 * np.sin(yy * 0.29 - t * 3.7))
+                dy += self.water * 0.6 * np.sin(xx * 0.05 + t * 1.9)
+            if self.wind is not None:  # treetops sway, the higher the more; the ground stays put
+                dx += self.wind * (h * 0.0035) * np.sin(t * 2 * math.pi / 4.2 + yy * 0.004 + xx * 0.0015)
+            fr = cv2.remap(fr, xx + dx, yy + dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        for x, y, sz, ph, sp in self.stars:  # each star breathes in its own time; a soft round falloff, no box
+            k = math.sin(t * sp + ph)
+            r = int(sz * 2 + 3)
+            y0, y1, x0, x1 = max(0, int(y) - r), min(h, int(y) + r + 1), max(0, int(x) - r), min(w, int(x) + r + 1)
+            yy_, xx_ = np.mgrid[y0:y1, x0:x1]
+            fall = np.exp(-((yy_ - y) ** 2 + (xx_ - x) ** 2) / (2 * (sz * 0.8 + 1) ** 2))[..., None]
+            sub = fr[y0:y1, x0:x1].astype(np.float32)
+            sky = np.median(sub.reshape(-1, 3), 0)  # never darker than the sky around it
+            fr[y0:y1, x0:x1] = np.clip(sky + np.clip(sub - sky, 0, None) * (1 + 0.6 * k * fall) +
+                                       np.clip(sub - sky, None, 0), 0, 255).astype(np.uint8)
+        if self.fog is not None:  # low mist drifting slowly sideways
+            off = int((t * w * 0.012) % w)
+            f = self.fog[:, off:off + w][..., None]
+            fr = (fr.astype(np.float32) * (1 - f) + 205 * f).astype(np.uint8)
         for t0, y, d, sz, ph in self.birds:  # drawn first, so a person in front hides them
             span = 11.0  # seconds to cross the frame, then the flock comes round again
             u = ((t - t0) % (span * 2.2)) / span
@@ -236,14 +312,19 @@ class Living:
                 col = (232, 230, 222) if lum < 115 else (28, 26, 32)  # white egrets under storm cloud, crows in light
                 cv2.polylines(fr, [pts], False, col, max(2, int(sz * 0.45)), cv2.LINE_AA)
         offsets = []
-        for (x0, y0, x1, y1), fg, cm, pv, ph in self.layers:
+        for li, ((x0, y0, x1, y1), fg, cm, pv, ph) in enumerate(self.layers):
             s = 1 + 0.006 * math.sin(2 * math.pi * t / 3.6 + ph)  # breathing: a slight stretch from the base
             ang = 0.3 * math.sin(2 * math.pi * t / 5.3 + ph)  # and a fraction of a degree of sway
             M = cv2.getRotationMatrix2D(pv, ang, 1.0)
             M[1, 1] *= s
             M[1, 2] += pv[1] * (1 - s)
+            glow = 1.0
+            if li == self.ghost:  # floating: a slow bob, a little drift, the glow breathing
+                M[1, 2] += -h * 0.008 * (0.5 + 0.5 * math.sin(2 * math.pi * t / 3.4))
+                M[0, 2] += h * 0.003 * math.sin(2 * math.pi * t / 6.1)
+                glow = 0.9 + 0.1 * math.sin(2 * math.pi * t / 2.3)
             g = cv2.warpAffine(fg, M, (x1 - x0, y1 - y0), borderMode=cv2.BORDER_REFLECT)
-            m = cv2.warpAffine(cm, M, (x1 - x0, y1 - y0))[..., None]
+            m = cv2.warpAffine(cm, M, (x1 - x0, y1 - y0))[..., None] * glow
             roi = fr[y0:y1, x0:x1].astype(np.float32)
             fr[y0:y1, x0:x1] = (roi * (1 - m) + g * m).astype(np.uint8)
             offsets.append(((x0, y0, x1, y1), M))
@@ -275,6 +356,19 @@ class Living:
         if self.tremble:
             dx, dy = (self.rng.normal(0, self.tremble, 2)).tolist()
             fr = cv2.warpAffine(fr, np.float32([[1, 0, dx], [0, 1, dy]]), (w, h), borderMode=cv2.BORDER_REFLECT)
+        if self.flies:  # fireflies: small green-gold lights wandering and pulsing
+            ov = fr.copy()
+            for k, (x, y, ph, sp) in enumerate(self.flies):
+                on = max(0.0, math.sin(t * sp * 2.2 + ph)) ** 2
+                if on < 0.05:
+                    continue
+                px = int(x + w * 0.02 * math.sin(t * 0.5 * sp + ph))
+                py = int(y + h * 0.015 * math.sin(t * 0.7 * sp + ph * 1.3))
+                r = max(3, int(h * 0.004))
+                cv2.circle(ov, (px, py), r * 3, (150, 190, 60), -1, cv2.LINE_AA)
+                cv2.circle(ov, (px, py), r, (235, 255, 150), -1, cv2.LINE_AA)
+                fr = cv2.addWeighted(ov, 0.55 * on, fr, 1 - 0.55 * on, 0)
+                ov = fr.copy()
         p = (self.dust + self.dvel * t) % [w, h]  # dust motes drifting in the air
         ov = fr.copy()
         for j, (x, y) in enumerate(p):
