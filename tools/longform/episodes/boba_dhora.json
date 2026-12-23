@@ -621,11 +621,11 @@
    "shots": [
     {
      "id": "s30",
-     "p": "a dark bedroom at night, the bed seen from its side with the pillow end on the right of the picture: Bappa lies paralysed on his back on the bed, his head on the pillow at the right, eyes wide open in terror, his two arms straight at his sides; on the floor at the far right, right beside the pillow and his head, a completely black faceless silhouette with no eyes and no features sits on the floor with both its arms wrapped around its own knees, its head level with the edge of the mattress, turned towards his face; the shadow stays on the floor, off the bed, a clear gap between it and him, it touches nothing; the mosquito net pushed aside, faint moonlight; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
+     "p": "a dark bedroom at night seen from directly above, looking straight down: a narrow bed with Bappa lying stiff on his back, his head on the pillow at the top of the picture, his eyes wide open in terror staring straight up, his two arms straight at his sides on the sheet, his whole body on the mattress; on the bare floor just beside the bed at the top, next to the pillow and level with his head, a completely black faceless silhouette with no eyes sits curled with its arms around its own knees, its head turned towards his face; a clear strip of floor between the shadow and the bed, it touches nothing; faint moonlight in stripes across the floor; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
-      0.42
+      0.35
      ],
      "chars": [
       "BAPPA"
