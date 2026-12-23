@@ -301,3 +301,12 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - History/food: zamindar life (a zamindar's day 1.26M; the zamindar kitchen; a zamindar's wedding), pirates of
   Bengal 2M, the Bargis, Thugs, Raghu Dakat, lost wedding foods 1.4M, food before potato and chilli 0.55M,
   history of Bengali food 0.7M. Shortlist added at the top of topics.txt.
+
+## 2026-12-23 — Scripts written from the proven topics (weekly writer)
+- Six episodes queued ahead of the rest: zamindar_heshel (food), patri_dekha (ghost), alu_lonka_age (food),
+  mamar_bari_sheet (ghost), ekanore_1 / ekanore_2 (two-part ghost, the one-legged palm spirit একানড়ে at noon).
+- The ghost stories use the recurring family (tools/longform/CAST.md: Minu 15, Bulu 10, Dida about 65).
+- Picture-review watch points: the seven shadows count (patri_dekha s13), the ghost widow vs Dida (both in white),
+  একানড়ে painted with two legs, noon pictures with a moon (the shared style string says "dramatic moonlight"),
+  the few shots where one hand rests on another person.
+- The two-part story is the binge test (PLAYBOOK lesson 6): compare part 2 views with part 1 after 7 days.
