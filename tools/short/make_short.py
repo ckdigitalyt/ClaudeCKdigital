@@ -462,6 +462,30 @@ def main(spec_path, out_path):
         a.setdefault("t1", b["t0"])
     shots[-1]["t1"] = total
     bases = [load_shot(s) for s in shots]
+    lives = [None] * len(shots)
+    if spec.get("animate"):  # living pictures: blinks, breathing, flame flicker, dust (tools/short/animate.py)
+        try:
+            sys.path.insert(0, str(Path(__file__).parent))
+            import animate
+            made = {}
+            for k, s in enumerate(shots):
+                lv = s.get("live", {})
+                key = (s["img"], s.get("grade"), s.get("crop_fx"), s.get("crop_fy"), float(lv.get("tremble", 0)))
+                if key not in made:
+                    made[key] = animate.Living(bases[k], people=bool(lv.get("people", True)) and
+                                               s.get("grade", "none") not in ("bw_photo",),
+                                               tremble=float(lv.get("tremble", 0)), seed=k + 7)
+                    print("animated", s["img"], "layers", len(made[key].layers), "faces", len(made[key].lms),
+                          "flames", len(made[key].flames), flush=True)
+                lives[k] = None if made[key].still else made[key]
+        except Exception as e:  # noqa: BLE001  (a missing library must not stop the video: it stays still)
+            print("animation off:", e, flush=True)
+            lives = [None] * len(shots)
+
+    def live_base(k, t):
+        if lives[k] is None:
+            return bases[k]
+        return Image.fromarray(lives[k].frame(max(0.0, t - shots[k]["t0"])))
     caps = chunks_of(phrases)
     vig = vignette()
     rng = np.random.default_rng(1)
@@ -482,10 +506,10 @@ def main(spec_path, out_path):
         t = fi / FPS
         i = max(k for k, s in enumerate(shots) if s["t0"] <= t) if t >= shots[0]["t0"] else 0
         s = shots[i]
-        frame = render_shot(s, bases[i], (t - s["t0"]) / (s["t1"] - s["t0"]))
+        frame = render_shot(s, live_base(i, t), (t - s["t0"]) / (s["t1"] - s["t0"]))
         if i > 0 and t - s["t0"] < XFADE and not s.get("cut"):  # short dissolve from the previous shot
             pv = shots[i - 1]
-            prev = render_shot(pv, bases[i - 1], (t - pv["t0"]) / (pv["t1"] - pv["t0"]))
+            prev = render_shot(pv, live_base(i - 1, t), (t - pv["t0"]) / (pv["t1"] - pv["t0"]))
             frame = Image.blend(prev, frame, (t - s["t0"]) / XFADE)
         a = np.asarray(frame, np.float32) * vig
         for k, sx in enumerate(shots):  # dip to black into shots marked "fade" (a change of time / place)

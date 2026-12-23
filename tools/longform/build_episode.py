@@ -161,10 +161,15 @@ def quicken(shots: list, total: float, until: float = 75.0, max_len: float = 4.5
     return out
 
 
+LIVE_WORDS = ("man", "men", "woman", "women", "boy", "girl", "people", "child", "children", "widow", "bride",
+              "groom", "villager", "villagers", "person", "family")
+
+
 def plan(ep, phrases, scenes, total, out: Path):
     shots, cues, sfx, overlays, chapters, pauses = [], [], [], [], [], []
     brng = random.Random(int(ep.get("seed", 3)) * 7919 + 1)
     card_t = None
+    src = {x["id"]: x for s in ep["scenes"] for x in s["shots"] if not x.get("reuse")}
     for s, st in zip(ep["scenes"], scenes):
         span = st["t1"] - st["t0"]
         sh = s["shots"]
@@ -176,6 +181,10 @@ def plan(ep, phrases, scenes, total, out: Path):
                 d["img"] = f'{ep["img_dir"]}/{x["reuse"]}.jpg'
             if isinstance(d.get("zoom"), (int, float)):  # a single zoom: hold it with a slow creep
                 d["zoom"] = [float(d["zoom"]), float(d["zoom"]) + 0.08]
+            o = src.get(x.get("reuse"), x)  # what the picture shows decides how it comes alive
+            pp = (o.get("p") or "").lower()
+            d["live"] = {"people": bool(o.get("chars")) or any(f" {w}" in f" {pp}" for w in LIVE_WORDS),
+                         "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0}
             d["t0"] = round(t, 2)
             shots.append(d)
             t += span * x.get("w", 1.0) / tot_w
@@ -241,7 +250,7 @@ def plan(ep, phrases, scenes, total, out: Path):
                              else "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন"))
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
-    spec = {"format": "landscape", "score": "cues", "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
+    spec = {"format": "landscape", "score": "cues", "animate": ep.get("animate", True), "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
             "rotation": rotation(ep), **({"sting": {"t0": round(total + 0.5, 2)}} if sig else {}),
             "audio": str((out / "narration.mp3").resolve()),
             "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
