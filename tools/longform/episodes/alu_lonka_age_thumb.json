@@ -1,0 +1,71 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/alu_lonka_age/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "৫০০ বছর আগের",
+     "yellow"
+    ],
+    [
+     "থালা!",
+     "white"
+    ]
+   ],
+   "strip": "পিপুল-গোলমরিচের ঝাল",
+   "title": "লঙ্কা এসেছে আমেরিকা থেকে!… তাহলে সেকালে বাঙালির রান্নায় ঝাল দিতো কে? 😮 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/alu_lonka_age/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "পিপুল আর",
+     "yellow"
+    ],
+    [
+     "গোলমরিচ!",
+     "white"
+    ]
+   ],
+   "strip": "সেকালের ঝাল",
+   "title": "লঙ্কা ছাড়াই ঝালে চোখে জল!… আলু-পাগল নাতি শেষে বললো 'আরেকটু দেবে?' 😲 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/alu_lonka_age/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "সব",
+     "yellow"
+    ],
+    [
+     "বিদেশি!",
+     "white"
+    ]
+   ],
+   "strip": "এসেছে আমেরিকা থেকে",
+   "title": "আলু, টমেটো, পেঁপে, চিনাবাদাম এসেছে সাগর পেরিয়ে… দিদিমার হেঁশেলে ঢুকতো না | Bengali Food History"
+  }
+ ]
+}
