@@ -36,6 +36,8 @@ Every episode belongs to one of two series (field "series"):
   boba-dhora, petni...). Ordinary, nostalgic life first (winter holidays at the mama-bari, a picnic, exam night,
   a wedding party), then one uncanny detail that grows. Scary through suggestion, never gore. Often a child or
   teenager is the protagonist and an elder (thakuma, dida) knows the old rule that saves them.
+  A ghost never touches a child, never sits on or presses a child's body; it sits or stands nearby, and comes
+  closer night by night (owner, 23 Dec 2026). When a scene's line is spoken by someone, that person is in its picture.
 - "sekal": a human, emotional story of old Bengal: a person's one day, journey or turning point (a new bride, a
   postman, a widow's pilgrimage, a clerk's first salary, a family's journey home for the pujas), full of real
   customs and objects, with a twist of feeling at the end (a secret revealed, a kindness returned, a reunion).
@@ -109,8 +111,9 @@ RULES = """Rules for the JSON:
 - Voices: every character who speaks has their own voice. Top-level "voice_cast" maps each speaking character
   key to one of NARRATOR, MOTHER, FATHER, GRANDMOTHER, ELDER_WOMAN, GRANDFATHER, TEEN_GIRL, YOUNG_WOMAN, YOUNG_MAN, BOY, GHOST
   (the cast is fixed, so the same kind of character always sounds the same across episodes: TEEN_GIRL for any girl
-  of about 8-17, like মিনু or পুতুল; BOY for any boy under 13, like বুলু or তাপু; GRANDMOTHER for a woman of about 70
-  or older (দিদা, ঠাকুমা, গিন্নিমা), ELDER_WOMAN for one of about 55-69 (a ঠাকুমা of sixty); a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
+  of about 8-17, like মিনু or পুতুল; BOY for any boy under 13, like বুলু or তাপু; ELDER_WOMAN for a woman of about 55-69
+  and for every ঠাকুমা or দিদা (owner, 23 Dec 2026: a grandmother is about sixty-five, describe her so in prompts, never older),
+  GRANDMOTHER only for a very old woman of 80 or more (an ancient গিন্নিমা); a spirit or ghost that speaks: GHOST, its voice is made eerie). In each scene where
   someone speaks, "lines": [{"who": character key, "say": the exact words they speak, copied character for
   character from "narration_bn"}, optional "tone": one of scared, crying, whispers, sad, angry, shouting,
   laughing, excited, nervous, tired, softly — how the line is acted], in order. Only direct speech: the narrator keeps "বললেন," and reported speech.

@@ -5,13 +5,14 @@
  "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
  "setting": "a small town in Bardhaman district, West Bengal, India, summer 1991",
  "characters": {
-  "TUMPA": "Tumpa, a slim fifteen-year-old Bengali girl with a round face, big tired dark eyes and thick black hair in a single long plait, wearing a pale blue cotton salwar kameez printed with small white flowers and a thin white cotton dupatta, a black thread on her wrist",
-  "THAMMA": "Thamma, her grandmother, a small calm Bengali widow of seventy-five with a soft wrinkled face, knowing eyes and thin white hair in a bun, wearing a plain white widow's sari with a thin grey border, the end over her shoulder, a string of tulsi beads",
-  "BABA": "Baba, Tumpa's father, a stern Bengali man of forty-five with a square face, thick black-rimmed glasses, a moustache and receding hair, wearing a white cotton vest and a blue checked lungi at home"
+  "BAPPA": "Bappa, a slim fifteen-year-old Bengali boy with a round face, big tired dark eyes and short thick black hair parted on the side, the faint shadow of a first moustache, realistic teenage proportions, not cartoon, not chibi, wearing a pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, a black thread on his wrist",
+  "THAMMA": "Thamma, his grandmother, a small calm Bengali widow of sixty-five with a soft, lightly lined face, knowing eyes and grey-streaked white hair in a bun, wearing a plain white borderless widow's sari with the end over her shoulder and a string of tulsi beads",
+  "BABA": "Baba, Bappa's father, a stern Bengali man of forty-five with a square face, thick black-rimmed glasses, a moustache and receding hair, wearing a white cotton vest and a blue checked lungi at home",
+  "MA": "Ma, Bappa's mother, a Bengali woman of forty with a gentle round face and black hair in a loose bun, sindoor in her hair parting, wearing a maroon printed cotton sari, thin white and red bangles on her wrists"
  },
  "voice_cast": {
-  "TUMPA": "TEEN_GIRL",
-  "THAMMA": "GRANDMOTHER",
+  "BAPPA": "YOUNG_MAN",
+  "THAMMA": "ELDER_WOMAN",
   "BABA": "FATHER",
   "MA": "MOTHER"
  },
@@ -22,13 +23,13 @@
  "scenes": [
   {
    "id": 0,
-   "narration_bn": "প্রথম রাতে ছায়াটা বসে ছিলো খাটের পায়ের কাছে। দ্বিতীয় রাতে, হাঁটুর কাছে। তৃতীয় রাতে, বুকের ওপর। প্রতিবার ঠিক রাত দুটোয়। টুম্পা চিৎকার করতে চেয়েছে, পারেনি। একটা আঙুল নাড়াতে চেয়েছে, পারেনি। আর চতুর্থ রাতে?",
+   "narration_bn": "প্রথম রাতে ছায়াটা বসে ছিলো খাটের পায়ের কাছে। দ্বিতীয় রাতে, হাঁটুর কাছে। তৃতীয় রাতে, বালিশের পাশে। প্রতিবার ঠিক রাত দুটোয়। বাপ্পা চিৎকার করতে চেয়েছে, পারেনি। একটা আঙুল নাড়াতে চেয়েছে, পারেনি। আর চতুর্থ রাতে?",
    "mood": "mystery",
    "gap": 1.3,
    "shots": [
     {
      "id": "s01",
-     "p": "a dark small bedroom at night during a power cut, a girl lying stiff on a bed under a white mosquito net, and at the foot of the bed a crouching shape blacker than the darkness, faint moonlight through window bars, no text, no letters, no numbers",
+     "p": "a dark small bedroom at night during a power cut, a teenage boy lying stiff on his back on a bed under a white mosquito net, and on the floor at the foot of the bed, apart from the bed and not touching it, a crouching shape blacker than the darkness, faint moonlight through window bars, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -37,14 +38,14 @@
     },
     {
      "id": "s02",
-     "p": "extreme close-up of Tumpa lying on her back in bed at night, eyes wide open with terror, mouth slightly open but unable to scream, sweat on her forehead, faint blue moonlight on her face; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "extreme close-up of Bappa lying on his back in bed at night, eyes wide open with terror, mouth slightly open but unable to scream, sweat on his forehead, faint blue moonlight on his face; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.4
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -72,7 +73,7 @@
     }
    ],
    "amb": "crickets",
-   "narration_bn": "ঘুম ভেঙে দেখেছেন, শরীরটা আর নড়ছে না? পনেরো বছরের টুম্পার সঙ্গে ঠিক তাই হয়েছিলো।",
+   "narration_bn": "ঘুম ভেঙে দেখেছেন, শরীরটা আর নড়ছে না? পনেরো বছরের বাপ্পার সঙ্গে ঠিক তাই হয়েছিলো।",
    "shots": [
     {
      "id": "s03",
@@ -109,7 +110,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "Baba standing in the doorway of a small study room, pointing sternly at a pile of school books on a table, Tumpa sitting at the table with her head down; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Baba standing in the doorway of a small study room, pointing sternly at a pile of school books on a table, Bappa sitting at the table with his head down; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -117,7 +118,7 @@
      ],
      "chars": [
       "BABA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
@@ -140,26 +141,26 @@
     },
     {
      "id": "s09",
-     "p": "Tumpa lighting a hurricane lantern on her study table in the dark, a round palm-leaf hand fan in her other hand, sweat on her face, warm orange light; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa lighting a hurricane lantern on his study table in the dark, a round palm-leaf hand fan in his other hand, sweat on his face, warm orange light; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     },
     {
      "id": "s11",
-     "p": "Tumpa asleep on her bed under the mosquito net at night, the round palm-leaf fan resting on her chest, the hurricane lantern turned low on the table; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa asleep on his back on his bed under the mosquito net at night, a round palm-leaf hand fan resting on his chest under his own hand, the hurricane lantern turned low on the table; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
@@ -193,7 +194,7 @@
   },
   {
    "id": 5,
-   "narration_bn": "টুম্পা পাশ ফিরতে গেলো। পারলো না। হাত, পা, আঙুল, কিছুই নড়ছে না। যেন গোটা শরীরটা পাথর।",
+   "narration_bn": "বাপ্পা পাশ ফিরতে গেলো। পারলো না। হাত, পা, আঙুল, কিছুই নড়ছে না। যেন গোটা শরীরটা পাথর।",
    "mood": "mystery",
    "gap": 0.7,
    "shots": [
@@ -239,7 +240,7 @@
   },
   {
    "id": 7,
-   "narration_bn": "টুম্পা চিৎকার করতে চাইলো। গলা দিয়ে একটা শব্দও বেরোলো না।",
+   "narration_bn": "বাপ্পা চিৎকার করতে চাইলো। গলা দিয়ে একটা শব্দও বেরোলো না।",
    "mood": "hush",
    "gap": 1.4,
    "shots": [
@@ -300,13 +301,26 @@
   },
   {
    "id": 10,
-   "narration_bn": "সকালে টুম্পা মাকে বললো। মা হাসলেন, রাত জেগে পড়লে অমন স্বপ্ন হয়। বাবা খবরের কাগজ থেকে মুখ না তুলেই বললেন, ভূতের চিন্তা ছেড়ে অঙ্কটা করো।",
+   "narration_bn": "সকালে বাপ্পা মাকে বললো। মা হাসলেন, রাত জেগে পড়লে অমন স্বপ্ন হয়। বাবা খবরের কাগজ থেকে মুখ না তুলেই বললেন, ভূতের চিন্তা ছেড়ে অঙ্কটা করো।",
    "mood": "dawn",
    "gap": 0.7,
    "shots": [
     {
+     "id": "s62",
+     "chars": [
+      "MA",
+      "BAPPA"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push",
+     "p": "morning in the small kitchen of a 1991 Bengal town house, Ma at a clay oven turning with a gentle amused smile to Bappa, who stands beside her pale and anxious, only these two people; Ma in her maroon printed cotton sari, sindoor in her hair parting, thin white and red bangles on her wrists; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side"
+    },
+    {
      "id": "s18",
-     "p": "morning at a small dining table in a 1991 Bengal town house, exactly three people: Baba seated holding a steel tea cup and looking down at a folded newspaper lying flat on the table (seen edge-on, no readable letters), Tumpa standing beside him pale and anxious, and her mother, a single woman in a printed cotton sari, smiling at the stove behind them; no other people; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "morning at a small dining table in a 1991 Bengal town house, exactly two people: Baba seated holding a steel tea cup, his eyes down on a folded newspaper lying flat on the table (seen edge-on, no readable letters), not looking up, and Bappa standing beside him pale and anxious; no other people; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -314,7 +328,7 @@
      ],
      "chars": [
       "BABA",
-      "TUMPA"
+      "BAPPA"
      ],
      "fade": true
     }
@@ -335,38 +349,38 @@
    "id": 11,
    "mood": "hush",
    "gap": 0.7,
-   "narration_bn": "পাশের বাড়ির মিঠুদি গতবার স্টার পেয়েছে, পাড়ার সবাই সেই গল্প করে। আর টুম্পার বুকের ভেতর কী যেন একটা ভারী হয়ে থাকে।",
+   "narration_bn": "পাশের বাড়ির রাজুদা গতবার স্টার পেয়েছে, পাড়ার সবাই সেই গল্প করে। আর বাপ্পার বুকের ভেতর কী যেন একটা ভারী হয়ে থাকে।",
    "shots": [
     {
      "id": "s06",
-     "p": "Tumpa behind the iron window grille of her upstairs room looking down sadly into a small West Bengal town lane in the afternoon, below a smiling sixteen-year-old girl in a yellow salwar kameez holds an open box of white sweets while two neighbour women congratulate her; flat-roofed two-storey concrete and brick houses with iron grilles and electric wires, no church, no tower, no spire, no European buildings; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa behind the iron window grille of his upstairs room looking down sadly into a small West Bengal town lane in the afternoon, below a smiling sixteen-year-old boy in a white shirt and grey trousers holds an open box of white sweets while two neighbour women in cotton saris congratulate him; flat-roofed two-storey concrete and brick houses with iron grilles and electric wires, no church, no tower, no spire, no European buildings; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
   },
   {
    "id": 12,
-   "narration_bn": "সারাদিন টুম্পা নিজেকে বোঝালো। স্বপ্ন। শুধুই স্বপ্ন।",
+   "narration_bn": "সারাদিন বাপ্পা নিজেকে বোঝালো। স্বপ্ন। শুধুই স্বপ্ন।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
     {
      "id": "s19",
-     "p": "Tumpa sitting alone on the flat rooftop of her house in the late afternoon, hugging her knees, looking at the storm clouds, laundry lines and TV antennas around her; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa sitting alone on the flat rooftop of his house in the late afternoon, hugging his knees, looking at the storm clouds, laundry lines and TV antennas around him; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -376,7 +390,7 @@
    "mood": "hush",
    "gap": 0.7,
    "amb": "rain",
-   "narration_bn": "দুপুরে রাস্তা খাঁ খাঁ। কালবৈশাখীর অপেক্ষায় আকাশ থমথমে। টুম্পা বই খুলে বসে থাকে, কিন্তু একটা অক্ষরও মাথায় ঢোকে না।",
+   "narration_bn": "দুপুরে রাস্তা খাঁ খাঁ। কালবৈশাখীর অপেক্ষায় আকাশ থমথমে। বাপ্পা বই খুলে বসে থাকে, কিন্তু একটা অক্ষরও মাথায় ঢোকে না।",
    "shots": [
     {
      "id": "s04",
@@ -392,13 +406,13 @@
   },
   {
    "id": 14,
-   "narration_bn": "বিকেলে ঠাকুমা ছাদে আমের আচার রোদে দিচ্ছিলেন। টুম্পার মুখের দিকে একবার তাকিয়ে কী যেন বলতে গিয়েও থেমে গেলেন।",
+   "narration_bn": "বিকেলে ঠাকুমা ছাদে আমের আচার রোদে দিচ্ছিলেন। বাপ্পার মুখের দিকে একবার তাকিয়ে কী যেন বলতে গিয়েও থেমে গেলেন।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
     {
      "id": "s20",
-     "p": "afternoon on the flat concrete rooftop of a 1991 Bengal town house, Thamma kneeling beside glass jars of mango pickle set out in the sun, pausing to look thoughtfully at Tumpa standing next to her; only neighbouring flat rooftops, water tanks and coconut palms behind, flat land outside, no hills, no mountains anywhere; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "afternoon on the flat concrete rooftop of a 1991 Bengal town house, Thamma kneeling beside glass jars of mango pickle set out in the sun, pausing to look thoughtfully at Bappa standing next to her; only neighbouring flat rooftops, water tanks and coconut palms behind, flat land outside, no hills, no mountains anywhere; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -406,7 +420,7 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
@@ -422,7 +436,7 @@
      "gain": 0.1
     }
    ],
-   "narration_bn": "সে রাতে শোয়ার আগে টুম্পা দরজার ছিটকিনিটা দুবার দেখলো। গোটা পাড়া নিঝুম। দূরে কুকুরের ডাক, আর দেওয়াল ঘড়ির টিকটিক।",
+   "narration_bn": "সে রাতে শোয়ার আগে বাপ্পা দরজার ছিটকিনিটা দুবার দেখলো। গোটা পাড়া নিঝুম। দূরে কুকুরের ডাক, আর দেওয়াল ঘড়ির টিকটিক।",
    "shots": [
     {
      "id": "s10",
@@ -466,17 +480,20 @@
   },
   {
    "id": 17,
-   "narration_bn": "শরীর আবার পাথর। আর ছায়াটা এবার বসে আছে হাঁটুর কাছে। আরও কাছে। টুম্পা টের পাচ্ছে তার ভার। ভেজা কাঁথার মতো ভারী, অথচ বরফের মতো ঠান্ডা।",
+   "narration_bn": "শরীর আবার পাথর। আর ছায়াটা এবার বসে আছে খাটের পাশে, মেঝেতে, হাঁটুর কাছে। আরও কাছে। বাপ্পা টের পাচ্ছে তার ঠান্ডা। যেন খাটের পাশে কেউ বরফের চাঁই রেখে গেছে।",
    "mood": "mystery",
    "gap": 1.0,
    "shots": [
     {
      "id": "s23",
-     "p": "a dark small bedroom at night seen from the side of the bed, a black faceless crouching shadow sitting on the bed beside the knees of Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait, who lies stiff on her back under a white mosquito net with wide frightened eyes, cold moonlight falling on the bed in the stripes of iron window bars, the window itself out of the picture, plain dark wall behind, no landscape, no hills, no text, no letters, no numbers",
+     "p": "a dark small bedroom at night seen from the side of the bed: Bappa lies stiff on his back under a white mosquito net with wide frightened eyes, and on the floor beside the bed, level with his knees, a black faceless crouching shadow sits, outside the net and not touching him or the bed; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; cold moonlight falling in the stripes of iron window bars, the window itself out of the picture, plain dark wall behind, no landscape, no hills, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
       0.45
+     ],
+     "chars": [
+      "BAPPA"
      ]
     }
    ],
@@ -528,20 +545,20 @@
   },
   {
    "id": 20,
-   "narration_bn": "তৃতীয় দিন টুম্পা ঘুমোতে ভয় পেলো। চোখের নিচে কালি। বইয়ের পাতায় অক্ষরগুলো যেন নাচছে।",
+   "narration_bn": "তৃতীয় দিন বাপ্পা ঘুমোতে ভয় পেলো। চোখের নিচে কালি। বইয়ের পাতায় অক্ষরগুলো যেন নাচছে।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
     {
      "id": "s26",
-     "p": "Tumpa at her study table in the afternoon with dark circles under her eyes, staring blankly at an open textbook, head propped on her hand, exhausted; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa at his study table in the afternoon with dark circles under his eyes, staring blankly at an open textbook, head propped on his hand, exhausted; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -555,14 +572,14 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Tumpa splashing water on her face from a steel mug by the window at night, the hurricane lantern behind her, then fanning herself and reading aloud; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa splashing water on his face from a steel mug by the window at night, the hurricane lantern on the table behind him; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -598,27 +615,27 @@
   },
   {
    "id": 23,
-   "narration_bn": "এবার ঘুম ভাঙলো দম আটকে। বুকের ওপর একটা ভার। ভীষণ ভার। কেউ বসে আছে। ঠিক বুকের ওপর।",
+   "narration_bn": "এবার ঘুম ভাঙলো দম আটকে। কানের কাছে একটা ঠান্ডা শ্বাস। কেউ বসে আছে। ঠিক বালিশের পাশে।",
    "mood": "reveal",
    "gap": 1.0,
    "shots": [
     {
      "id": "s30",
-     "p": "a dark bedroom at night, a black faceless shadow-figure crouching heavily on the chest of Tumpa who lies paralysed in bed, her eyes wide open, mosquito net pushed aside, faint moonlight; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "a dark bedroom at night, Bappa lying paralysed on his back in bed with his eyes wide open in terror, and a black faceless shadow-figure crouching on the floor right beside his pillow, its head bent down near his face but not touching him, the mosquito net pushed aside, faint moonlight; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
    "texts": [
     {
-     "text": "বুকের ওপর!",
-     "say": "ঠিক বুকের ওপর",
+     "text": "বালিশের পাশে!",
+     "say": "ঠিক বালিশের পাশে",
      "at": 6.9,
      "pos": "top_right",
      "dur": 2.8
@@ -627,13 +644,13 @@
   },
   {
    "id": 24,
-   "narration_bn": "অন্ধকারে খুব কাছে একটা মুখের আদল। চোখ নেই, মুখ নেই। শুধু একটা কালো, ঝুঁকে পড়া মাথা। নেমে আসছে টুম্পার মুখের দিকে।",
+   "narration_bn": "অন্ধকারে খুব কাছে একটা মুখের আদল। চোখ নেই, মুখ নেই। শুধু একটা কালো, ঝুঁকে পড়া মাথা। নেমে আসছে বাপ্পার মুখের দিকে।",
    "mood": "reveal",
    "gap": 1.4,
    "shots": [
     {
      "id": "s31",
-     "p": "extreme close-up indoors in darkness, a black featureless head bending down slowly over the terrified face of a girl lying on a pillow, only its outline visible against faint moonlight on the bedroom wall, no window, no landscape, no text, no letters, no numbers",
+     "p": "extreme close-up indoors in darkness, a black featureless head bending slowly towards the terrified face of a teenage boy lying on a pillow, a hand's width away, not touching him, only its outline visible against faint moonlight on the bedroom wall, no window, no landscape, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -645,7 +662,7 @@
   },
   {
    "id": 25,
-   "narration_bn": "টুম্পা মনে মনে ডাকলো, ঠাকুমা।",
+   "narration_bn": "বাপ্পা মনে মনে ডাকলো, ঠাকুমা।",
    "mood": "hush",
    "gap": 2.4,
    "shots": [
@@ -669,7 +686,7 @@
    "shots": [
     {
      "id": "s33",
-     "p": "Thamma sitting up suddenly in her own bed in a dark room at night, eyes open and alert, as if she heard something, moonlight on her face; Thamma in her plain white widow's sari with a thin grey border and tulsi beads",
+     "p": "Thamma sitting up suddenly in her own bed in a dark room at night, eyes open and alert, as if she heard something, moonlight on her face; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -683,13 +700,13 @@
   },
   {
    "id": 27,
-   "narration_bn": "দরজা খুলে ঠাকুমা ঢুকলেন হ্যারিকেন হাতে। আলো পড়তেই বুকের ভার উধাও। টুম্পা উঠে বসে হাঁপাতে হাঁপাতে কেঁদে ফেললো।",
+   "narration_bn": "দরজা খুলে ঠাকুমা ঢুকলেন হ্যারিকেন হাতে। আলো পড়তেই ছায়াটা উধাও। বাপ্পা উঠে বসে হাঁপাতে হাঁপাতে কেঁদে ফেললো।",
    "mood": "farewell",
    "gap": 0.7,
    "shots": [
     {
      "id": "s34",
-     "p": "Thamma entering the dark bedroom through the door with a raised hurricane lantern, warm light flooding in, Tumpa sitting up in bed gasping and crying; the window shows only darkness and a neighbouring house wall, no hills, no fields; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Thamma entering the dark bedroom through the door with a raised hurricane lantern, warm light flooding in, Bappa sitting up in bed gasping, tears on his face; the window shows only darkness and a neighbouring house wall, no hills, no fields; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -697,7 +714,7 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
@@ -710,7 +727,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "inside Tumpa's small bedroom at night, Thamma sitting on the edge of the bed holding Tumpa's hand in hurricane lantern light, her calm face knowing, Tumpa sitting up staring at her in surprise; plain walls, mosquito net pushed aside; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "inside Bappa's small bedroom at night, Thamma sitting on the edge of the bed holding Bappa's hand in hurricane lantern light, her calm face knowing, Bappa sitting up staring at her in surprise; plain walls, mosquito net pushed aside; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -718,7 +735,7 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -742,7 +759,7 @@
   },
   {
    "id": 29,
-   "narration_bn": "টুম্পা অবাক। তুমি জানলে কী করে? ঠাকুমা হাসলেন। আমাকেও ধরতো। বিয়ে হয়ে যখন প্রথম এ বাড়িতে এলাম।",
+   "narration_bn": "বাপ্পা অবাক। তুমি জানলে কী করে? ঠাকুমা হাসলেন। আমাকেও ধরতো। বিয়ে হয়ে যখন প্রথম এ বাড়িতে এলাম।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
@@ -760,7 +777,7 @@
    "amb": "crickets",
    "lines": [
     {
-     "who": "TUMPA",
+     "who": "BAPPA",
      "say": "তুমি জানলে কী করে?"
     },
     {
@@ -771,13 +788,13 @@
   },
   {
    "id": 30,
-   "narration_bn": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে বুকের ওপর এসে বসতো।",
+   "narration_bn": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে পায়ের কাছে এসে বসতো।",
    "mood": "mystery",
    "gap": 0.7,
    "shots": [
     {
      "id": "s37",
-     "p": "a faded sepia memory of the 1930s: a frightened young married woman of about twenty in a red-bordered white sari lying awake on a mat on the floor of an old brick-walled room at night, a black shadow crouching at her feet, a small clay lamp, only a dark courtyard wall through the window, no hills, no text, no letters, no numbers",
+     "p": "a faded sepia memory of the 1930s: a frightened young married woman of about twenty in a red-bordered white sari lying awake on a mat on the floor of an old brick-walled room at night, a black shadow crouching on the floor a little way beyond her feet, a small clay lamp, only a dark courtyard wall through the window, no hills, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -788,7 +805,7 @@
    "lines": [
     {
      "who": "THAMMA",
-     "say": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে বুকের ওপর এসে বসতো।"
+     "say": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে পায়ের কাছে এসে বসতো।"
     }
    ]
   },
@@ -818,7 +835,7 @@
   },
   {
    "id": 32,
-   "narration_bn": "শাশুড়ি একদিন টের পেয়ে বালিশের নিচে রেখে দিলেন একটা লোহার ছুরি। আর বললেন, বোবা চাপে তার বুকে, যার মনে কথা জমে থাকে। কথা বলে ফেল, বউমা। ভার নেমে যাবে।",
+   "narration_bn": "আমার শাশুড়ি টের পেয়ে বালিশের নিচে রেখে দিলেন একটা লোহার ছুরি। আর বলতেন, যার মনে কথা জমে থাকে, বোবা আসে তার কাছেই। কথা বলে ফেললে ভার নেমে যায়।",
    "mood": "mystery",
    "gap": 0.7,
    "shots": [
@@ -835,8 +852,8 @@
    ],
    "texts": [
     {
-     "text": "কথা বলে ফেল!",
-     "say": "কথা বলে ফেল",
+     "text": "কথা বলে ফেললে…",
+     "say": "কথা বলে ফেললে",
      "at": 10.7,
      "pos": "top_right",
      "dur": 2.8
@@ -845,19 +862,19 @@
    "lines": [
     {
      "who": "THAMMA",
-     "say": "বোবা চাপে তার বুকে, যার মনে কথা জমে থাকে। কথা বলে ফেল, বউমা। ভার নেমে যাবে।"
+     "say": "আমার শাশুড়ি টের পেয়ে বালিশের নিচে রেখে দিলেন একটা লোহার ছুরি। আর বলতেন, যার মনে কথা জমে থাকে, বোবা আসে তার কাছেই। কথা বলে ফেললে ভার নেমে যায়।"
     }
    ]
   },
   {
    "id": 33,
-   "narration_bn": "ঠাকুমা টুম্পার মাথায় হাত রাখলেন। বললেন, তোর বুকে কী জমে আছে রে?",
+   "narration_bn": "ঠাকুমা বাপ্পার মাথায় হাত রাখলেন। বললেন, তোর মনে কী জমে আছে রে?",
    "mood": "farewell",
    "gap": 1.4,
    "shots": [
     {
      "id": "s40",
-     "p": "close-up at night in warm lantern light: Thamma sitting beside Tumpa, Thamma's own right hand (exactly one hand, connected to her own arm and shoulder) resting gently on top of Tumpa's head, Tumpa's tearful face looking up at her, only these two people; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "close-up at night in warm lantern light: Thamma sitting beside Bappa, Thamma's own right hand (exactly one hand, connected to her own arm and shoulder) resting gently on top of Bappa's head, Bappa's tearful face looking up at her, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -865,7 +882,7 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -873,26 +890,26 @@
    "lines": [
     {
      "who": "THAMMA",
-     "say": "তোর বুকে কী জমে আছে রে?"
+     "say": "তোর মনে কী জমে আছে রে?"
     }
    ]
   },
   {
    "id": 34,
-   "narration_bn": "আর যে কথা টুম্পা কাউকে বলেনি, সেটা বলে ফেললো। মাধ্যমিকের ভয়। বাবার মুখ। স্টার না পেলে কী হবে, সেই ভয়।",
+   "narration_bn": "আর যে কথা বাপ্পা কাউকে বলেনি, সেটা বলে ফেললো। মাধ্যমিকের ভয়। বাবার মুখ। স্টার না পেলে কী হবে, সেই ভয়।",
    "mood": "farewell",
    "gap": 1.2,
    "shots": [
     {
      "id": "s41",
-     "p": "Tumpa lying with her head in Thamma's lap on the bed, crying and talking, Thamma sitting and stroking her hair with one hand, listening patiently, warm hurricane lantern light at night, only these two people in the room; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait; Thamma in her plain white widow's sari with a thin grey border and tulsi beads",
+     "p": "Bappa sitting on the bed with his head bowed, talking with tears on his face, Thamma sitting close beside him with one hand on his back, listening patiently, warm hurricane lantern light at night, only these two people in the room; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "chars": [
-      "TUMPA",
+      "BAPPA",
       "THAMMA"
      ]
     }
@@ -920,13 +937,13 @@
   },
   {
    "id": 36,
-   "narration_bn": "চতুর্থ রাতে ঠাকুমা নিজের বিছানা পাতলেন টুম্পার ঘরে, মেঝেতে। টুম্পার বালিশের নিচে রাখলেন একটা পুরনো লোহার ছুরি। শাশুড়ির দেওয়া।",
+   "narration_bn": "চতুর্থ রাতে ঠাকুমা নিজের বিছানা পাতলেন বাপ্পার ঘরে, মেঝেতে। বাপ্পার বালিশের নিচে রাখলেন একটা পুরনো লোহার ছুরি। শাশুড়ির দেওয়া।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
     {
      "id": "s43",
-     "p": "night in Tumpa's small bedroom: a thin mattress with a pillow spread on the floor beside the bed, Thamma kneeling at the bed and slipping a small old iron knife under Tumpa's pillow, Tumpa sitting on the bed watching her, a low hurricane lantern on the floor, only these two people; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "night in Bappa's small bedroom: a thin mattress with a pillow spread on the floor beside the bed, Thamma kneeling at the bed and slipping a small old iron knife under Bappa's pillow, Bappa sitting on the bed watching her, a low hurricane lantern on the floor, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -934,7 +951,7 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ],
      "fade": true
     }
@@ -986,13 +1003,13 @@
   },
   {
    "id": 38,
-   "narration_bn": "এগারোটায় লোডশেডিং। গুমোট গরম। ঠাকুমা পাখা নাড়তে লাগলেন। টুম্পা কখন যেন ঘুমিয়ে পড়লো।",
+   "narration_bn": "এগারোটায় লোডশেডিং। গুমোট গরম। ঠাকুমা পাখা নাড়তে লাগলেন। বাপ্পা কখন যেন ঘুমিয়ে পড়লো।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
     {
      "id": "s46",
-     "p": "dark power-cut bedroom at night, Thamma sitting on her thin floor mattress waving a round flat palm-leaf hand fan towards the bed, where Tumpa lies asleep, a low lantern glow, only these two people in the room, no bunk bed, no one else; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "dark power-cut bedroom at night, Thamma sitting on her thin floor mattress waving a round flat palm-leaf hand fan towards the bed, where Bappa lies asleep, a low lantern glow, only these two people in the room, no bunk bed, no one else; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -1000,20 +1017,20 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
   },
   {
    "id": 39,
-   "narration_bn": "ঘুমের মধ্যে টুম্পা শুনলো, ঠাকুমা গুনগুন করে গাইছেন। খুব পুরনো একটা ঘুমপাড়ানি গান।",
+   "narration_bn": "ঘুমের মধ্যে বাপ্পা শুনলো, ঠাকুমা গুনগুন করে গাইছেন। খুব পুরনো একটা ঘুমপাড়ানি গান।",
    "mood": "farewell",
    "gap": 0.7,
    "shots": [
     {
      "id": "s47",
-     "p": "close-up of Thamma's calm face humming softly in the dim glow of a low lantern at night, eyes half closed, a palm-leaf fan in her hand; Thamma in her plain white widow's sari with a thin grey border and tulsi beads",
+     "p": "close-up of Thamma's calm face humming softly in the dim glow of a low lantern at night, eyes half closed, a palm-leaf fan in her hand; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -1028,7 +1045,7 @@
   },
   {
    "id": 40,
-   "narration_bn": "রাত দুটোয় আবার ঘুম ভাঙলো। কিন্তু এবার টুম্পা আঙুল নাড়াতে পারছে। হাত, পা, সব।",
+   "narration_bn": "রাত দুটোয় আবার ঘুম ভাঙলো। কিন্তু এবার বাপ্পা আঙুল নাড়াতে পারছে। হাত, পা, সব।",
    "mood": "mystery",
    "gap": 0.7,
    "shots": [
@@ -1044,7 +1061,7 @@
     },
     {
      "id": "s49",
-     "p": "close-up of one girl's hand (exactly one hand and one forearm) on a white bedsheet at night slowly moving its fingers, a black thread on the wrist, faint moonlight on the sheet, dark wall behind, no window, no text, no letters, no numbers",
+     "p": "close-up of one teenage boy's hand (exactly one hand and one forearm) on a white bedsheet at night slowly moving its fingers, a black thread on the wrist, faint moonlight on the sheet, dark wall behind, no window, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1061,27 +1078,27 @@
    "shots": [
     {
      "id": "s50",
-     "p": "Tumpa slowly raising her head from her pillow in the dark room at night, eyes wide, looking down towards the floor; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "Bappa slowly raising his head from his pillow in the dark room at night, eyes wide, looking down towards the floor; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.4
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ]
   },
   {
    "id": 42,
-   "narration_bn": "ছায়াটা আছে। কিন্তু টুম্পার খাটে নয়। মেঝেতে, ঠাকুমার পায়ের কাছে বসে আছে। আর ঠাকুমা জেগে। সোজা হয়ে বসে, ছায়াটার দিকে তাকিয়ে আছেন।",
+   "narration_bn": "ছায়াটা আছে। কিন্তু বাপ্পার খাটে নয়। মেঝেতে, ঠাকুমার পায়ের কাছে বসে আছে। আর ঠাকুমা জেগে। সোজা হয়ে বসে, ছায়াটার দিকে তাকিয়ে আছেন।",
    "mood": "reveal",
    "gap": 1.6,
    "shots": [
     {
      "id": "s51",
-     "p": "night in the dark bedroom, Thamma sitting upright and calm on her floor bed, looking steadily at a black faceless crouching shadow sitting at her feet, faint moonlight through window bars; Thamma in her plain white widow's sari with a thin grey border and tulsi beads",
+     "p": "night in the dark bedroom, Thamma sitting upright and calm on her floor bed, looking steadily at a black faceless crouching shadow sitting on the floor at her feet, faint moonlight through window bars; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -1147,7 +1164,7 @@
   },
   {
    "id": 45,
-   "narration_bn": "টুম্পা কিছু জিজ্ঞেস করতে পারলো না। কখন ঘুমিয়ে পড়েছে, মনে নেই।",
+   "narration_bn": "বাপ্পা কিছু জিজ্ঞেস করতে পারলো না। কখন ঘুমিয়ে পড়েছে, মনে নেই।",
    "mood": "hush",
    "gap": 0.7,
    "shots": [
@@ -1165,20 +1182,20 @@
   },
   {
    "id": 46,
-   "narration_bn": "সকালে ঘুম ভাঙলো রোদ্দুরে। অনেক দিন পরে এমন ঘুম। মা অবাক হয়ে বললেন, তিন দিন পরে মেয়েটা হাসছে। আর তালপাতার পাখাটা আজ বালিশের পাশে। যেখানে রেখে শুয়েছিলো, ঠিক সেখানে।",
+   "narration_bn": "সকালে ঘুম ভাঙলো রোদ্দুরে। অনেক দিন পরে এমন ঘুম। মা অবাক হয়ে বললেন, তিন দিন পরে ছেলেটা হাসছে। আর তালপাতার পাখাটা আজ বালিশের পাশে। যেখানে রেখে শুয়েছিলো, ঠিক সেখানে।",
    "mood": "dawn",
    "gap": 0.7,
    "shots": [
     {
      "id": "s55",
-     "p": "bright morning sunlight streaming into the small bedroom through window bars, Tumpa waking up rested, a round palm-leaf fan lying beside her pillow; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "bright morning sunlight streaming into the small bedroom through window bars, Bappa waking up rested and smiling, a round palm-leaf fan lying beside his pillow; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA"
+      "BAPPA"
      ],
      "fade": true
     }
@@ -1187,19 +1204,19 @@
    "lines": [
     {
      "who": "MA",
-     "say": "তিন দিন পরে মেয়েটা হাসছে।"
+     "say": "তিন দিন পরে ছেলেটা হাসছে।"
     }
    ]
   },
   {
    "id": 47,
-   "narration_bn": "ঠাকুমা ততক্ষণে স্নান সেরে তুলসীতলায় জল দিচ্ছেন। টুম্পা জিজ্ঞেস করলো, কাল রাতে কার সঙ্গে কথা বলছিলে? ঠাকুমা শুধু হাসলেন। বললেন, স্বপ্ন দেখেছিস।",
+   "narration_bn": "ঠাকুমা ততক্ষণে স্নান সেরে তুলসীতলায় জল দিচ্ছেন। বাপ্পা জিজ্ঞেস করলো, কাল রাতে কার সঙ্গে কথা বলছিলে? ঠাকুমা শুধু হাসলেন। বললেন, স্বপ্ন দেখেছিস।",
    "mood": "dawn",
    "gap": 0.7,
    "shots": [
     {
      "id": "s56",
-     "p": "morning on a small courtyard, Thamma pouring water from a brass pot onto a tulsi plant on its altar, smiling over her shoulder at Tumpa who stands questioning her; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "morning on a small courtyard, Thamma pouring water from a brass pot onto a tulsi plant on its altar, smiling over her shoulder at Bappa who stands questioning her; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -1207,13 +1224,13 @@
      ],
      "chars": [
       "THAMMA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
    "lines": [
     {
-     "who": "TUMPA",
+     "who": "BAPPA",
      "say": "কাল রাতে কার সঙ্গে কথা বলছিলে?"
     },
     {
@@ -1224,7 +1241,7 @@
   },
   {
    "id": 48,
-   "narration_bn": "কিন্তু ঘরে ফিরে টুম্পা দেখলো, ঠাকুমার মেঝের বিছানার পায়ের কাছে, ধুলোর ওপর একটা গোল দাগ। যেন কেউ সারারাত ঠিক ওখানে বসে ছিলো।",
+   "narration_bn": "কিন্তু ঘরে ফিরে বাপ্পা দেখলো, ঠাকুমার মেঝের বিছানার পায়ের কাছে, ধুলোর ওপর একটা গোল দাগ। যেন কেউ সারারাত ঠিক ওখানে বসে ছিলো।",
    "mood": "reveal",
    "gap": 1.8,
    "shots": [
@@ -1251,13 +1268,13 @@
   },
   {
    "id": 49,
-   "narration_bn": "তারপর থেকে বোবা আর কোনওদিন আসেনি। আর সেই সপ্তাহেই টুম্পা প্রথমবার বাবাকে মুখ ফুটে বললো তার ভয়ের কথা। বাবা অনেকক্ষণ চুপ করে রইলেন। তারপর বললেন, নম্বর নয়, তুই ভালো থাক। সেটাই আসল।",
+   "narration_bn": "তারপর থেকে বোবা আর কোনওদিন আসেনি। আর সেই সপ্তাহেই বাপ্পা প্রথমবার বাবাকে মুখ ফুটে বললো তার ভয়ের কথা। বাবা অনেকক্ষণ চুপ করে রইলেন। তারপর বললেন, নম্বর নয়, তুই ভালো থাক। সেটাই আসল।",
    "mood": "farewell",
    "gap": 1.2,
    "shots": [
     {
      "id": "s58",
-     "p": "evening on the veranda, Baba putting his hand gently on Tumpa's head, his stern face softened, Tumpa looking up at him with relief; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "p": "evening on the veranda, Baba putting his hand gently on Bappa's shoulder, his stern face softened, Bappa looking up at him with relief; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
      "move": "push",
      "focus": [
       0.5,
@@ -1265,7 +1282,7 @@
      ],
      "chars": [
       "BABA",
-      "TUMPA"
+      "BAPPA"
      ]
     }
    ],
@@ -1279,20 +1296,20 @@
   },
   {
    "id": 50,
-   "narration_bn": "পরের বছর মাধ্যমিকে টুম্পা খুব ভালো নম্বর পেয়েছিলো। আর ফল বেরোনোর দিন প্রথম প্রণামটা করেছিলো ঠাকুমাকে।",
+   "narration_bn": "পরের বছর মাধ্যমিকে বাপ্পা খুব ভালো নম্বর পেয়েছিলো। আর ফল বেরোনোর দিন প্রথম প্রণামটা করেছিলো ঠাকুমাকে।",
    "mood": "festive",
    "gap": 0.7,
    "shots": [
     {
      "id": "s59",
-     "p": "Tumpa bending to touch Thamma's feet in respect on the veranda in bright daylight, Thamma blessing her with a hand on her head, smiling; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait; Thamma in her plain white widow's sari with a thin grey border and tulsi beads",
+     "p": "Bappa bending to touch Thamma's feet in respect on the veranda in bright daylight, Thamma blessing him with a hand on his head, smiling; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
       0.42
      ],
      "chars": [
-      "TUMPA",
+      "BAPPA",
       "THAMMA"
      ]
     }
@@ -1341,23 +1358,23 @@
   {
    "id": "t1",
    "chars": [
-    "TUMPA"
+    "BAPPA"
    ],
-   "p": "a black faceless shadow demon with a hunched body and long thin arms crouching heavily on the chest of Tumpa who lies paralysed on her bed at night, her terrified wide-open eyes, faint blue moonlight through window bars, a mosquito net pushed aside, frightening but not gory; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "a black faceless shadow demon with a hunched body and long thin arms crouching on the floor right beside the bed of Bappa, who lies paralysed on his back at night with terrified wide-open eyes, its head bent towards his face but not touching him, faint blue moonlight through window bars, a mosquito net pushed aside, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   },
   {
    "id": "t2",
    "chars": [
-    "TUMPA"
+    "BAPPA"
    ],
-   "p": "extreme close-up of Tumpa's terrified face lying on a pillow at night, tears running, mouth unable to scream, and a black featureless head bending down over her face from above, faint moonlight, frightening but not gory; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "extreme close-up of Bappa's terrified face lying on a pillow at night, a tear running, mouth unable to scream, and a black featureless head bending towards his face from beside the bed, a hand's width away, not touching him, faint moonlight, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   },
   {
    "id": "t3",
    "chars": [
     "THAMMA"
    ],
-   "p": "Thamma sitting upright on a floor bed in a dark room at night, her calm fearless old face lit by a low hurricane lantern, staring straight at a black faceless shadow crouching at her feet; Thamma in her plain white widow's sari with a thin grey border and tulsi beads; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "Thamma sitting upright on a floor bed in a dark room at night, her calm fearless face lit by a low hurricane lantern, staring straight at a black faceless shadow crouching on the floor at her feet; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   }
  ],
  "short": {
@@ -1370,12 +1387,12 @@
   "title": "রাত দুটোয় ঘুম ভাঙলো, শরীর পাথর… খাটের পায়ের কাছে কে বসে? 😨"
  },
  "youtube": {
-  "title": "মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বুকের ওপর বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo",
-  "description": "জ্যৈষ্ঠ, ১৯৯১। বর্ধমানের এক ছোট শহর। গরমের ছুটি, রাত এগারোটায় রোজ লোডশেডিং, আর সামনের বছর মাধ্যমিক। পনেরো বছরের টুম্পা রাত দুটোয় ঘুম ভেঙে দেখে, শরীর নড়ছে না। প্রথম রাতে খাটের পায়ের কাছে বসে থাকে একটা কালো ছায়া। দ্বিতীয় রাতে হাঁটুর কাছে। তৃতীয় রাতে বুকের ওপর। আর চতুর্থ রাতে?\n\nঠাকুমা বলতেন: বোবা চাপে তার বুকে, যার মনে কথা জমে থাকে।\n\nএই ভিডিওতে:\n• বোবায় ধরা: বুকের ওপর চেপে বসা ছায়ার লোকবিশ্বাস\n• নব্বইয়ের দশকের গরমের রাত: লোডশেডিং, হ্যারিকেন, তালপাতার পাখা, টিউবলাইট\n• মাধ্যমিকের পড়া, মশারি আর রেডিয়ামের কাঁটার দেওয়াল ঘড়ি\n• বালিশের নিচে লোহার ছুরি: ঠাকুমার শাশুড়ির শেখানো নিয়ম\n• ঠাকুমা আর নাতনির এক রাতের গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনাকে বা আপনার বাড়ির কাউকে কি কখনও বোবায় ধরেছে? বড়রা তখন কী বলেছিলেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nBoba Dhora (bobay dhora, the Bengali belief in a spirit that sits on your chest in the night, what science calls sleep paralysis): in the summer of 1991, in a small town in Burdwan, a fifteen-year-old girl studying for her Madhyamik wakes at two in the morning unable to move, with a shadow at the foot of her bed that comes closer every night. Load-shedding, a palm-leaf fan and her grandmother's old remedy. A Bengali horror story, bhuter golpo, bangla bhuter golpo, thakumar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি বাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#বোবায়ধরা #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #লোডশেডিং #গল্পজানলা",
+  "title": "মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বালিশের পাশে বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo",
+  "description": "জ্যৈষ্ঠ, ১৯৯১। বর্ধমানের এক ছোট শহর। গরমের ছুটি, রাত এগারোটায় রোজ লোডশেডিং, আর সামনের বছর মাধ্যমিক। পনেরো বছরের বাপ্পা রাত দুটোয় ঘুম ভেঙে দেখে, শরীর নড়ছে না। প্রথম রাতে খাটের পায়ের কাছে বসে থাকে একটা কালো ছায়া। দ্বিতীয় রাতে হাঁটুর কাছে। তৃতীয় রাতে বালিশের পাশে। আর চতুর্থ রাতে?\n\nঠাকুমা বলতেন: যার মনে কথা জমে থাকে, বোবা আসে তার কাছেই।\n\nএই ভিডিওতে:\n• বোবায় ধরা: রাতে ঘুম ভেঙে নড়তে না পারার লোকবিশ্বাস\n• নব্বইয়ের দশকের গরমের রাত: লোডশেডিং, হ্যারিকেন, তালপাতার পাখা, টিউবলাইট\n• মাধ্যমিকের পড়া, মশারি আর রেডিয়ামের কাঁটার দেওয়াল ঘড়ি\n• বালিশের নিচে লোহার ছুরি: ঠাকুমার শাশুড়ির শেখানো নিয়ম\n• ঠাকুমা আর নাতির এক রাতের গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনাকে বা আপনার বাড়ির কাউকে কি কখনও বোবায় ধরেছে? বড়রা তখন কী বলেছিলেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nBoba Dhora (bobay dhora, the Bengali belief in a spirit that comes in the night and leaves you unable to move, what science calls sleep paralysis): in the summer of 1991, in a small town in Burdwan, a fifteen-year-old boy studying for his Madhyamik wakes at two in the morning unable to move, with a shadow at the foot of his bed that comes closer every night. Load-shedding, a palm-leaf fan and his grandmother's old remedy. A Bengali horror story, bhuter golpo, bangla bhuter golpo, thakumar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি বাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#বোবায়ধরা #ভূতেরগল্প #গ্রামবাংলারভূতেরগল্প #bhutergolpo #লোডশেডিং #গল্পজানলা",
   "tags": [
    "বোবায় ধরা",
    "বোবায় ধরার গল্প",
-   "রাত দুটোয় বুকের ওপর",
+   "রাত দুটোয় বোবায় ধরা",
    "ভূতের গল্প",
    "গ্রামবাংলার ভূতের গল্প",
    "ভৌতিক গল্প",
@@ -1414,7 +1431,10 @@
     25,
     26
    ],
-   "title": "আজ ঘুমোবে না ঠিক করেছিলো… দুটোয় দম আটকে ঘুম ভাঙলো, বুকের ওপর কে? 😱"
+   "title": "আজ ঘুমোবে না ঠিক করেছিলো… দুটোয় দম আটকে ঘুম ভাঙলো, বালিশের পাশে কে? 😱"
   }
- ]
+ ],
+ "char_version": {
+  "THAMMA": 2
+ }
 }

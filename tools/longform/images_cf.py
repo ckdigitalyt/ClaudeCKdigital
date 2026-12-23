@@ -320,7 +320,9 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
         prompt = f"Scene: {sh['p']}.{where}{extra} Style: {style}"
     if sh.get("thumb"):
         prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + THUMB_STYLE
-    return prompt
+    # the style also leads: at the end of a ~2,300-character prompt the model sometimes ignored it and painted a
+    # photographic or pencil-sketch picture in the middle of a cartoon video (owner review, boba_dhora 1:52, 5:18)
+    return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
 
 
 def contact_sheet(spec: dict, out: Path) -> None:
