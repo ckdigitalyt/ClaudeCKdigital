@@ -1,0 +1,884 @@
+{
+ "title": "পিঠেচোর ভূত",
+ "title_sub": "নদিয়া · পৌষ সংক্রান্তি",
+ "series": "bhoot",
+ "lane": "bhoot",
+ "keyword": "পিঠেচোর ভূত",
+ "test": true,
+ "format": "cartoon",
+ "style": "bright colourful 2D cartoon animation still, clean bold dark outlines, flat vibrant colours with soft cel shading, rounded simple shapes, expressive friendly cartoon faces with big eyes, playful comic-spooky mood, deep blue night lit by warm orange lantern glow so every picture stays bright and cheerful, Bengali village details, children's animated TV series quality, no text",
+ "setting": "a village in Nadia district, West Bengal, India, winter 1998",
+ "characters": {
+  "TUBLU": "Tublu, a cheerful 10-year-old Bengali village boy with a round face, big bright eyes, a gap in his front teeth and spiky short black hair, a cartoon child, wearing a red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his head",
+  "MITHI": "Mithi, his 8-year-old sister, a small girl with a round face, big eyes and two short pigtails tied with red ribbons, a cartoon child, wearing a yellow woollen frock with a green cardigan and red socks",
+  "THAMMA": "Thamma, their plump cheerful grandmother of 65 with a kind round face, round glasses and white hair in a bun, wearing a plain white borderless sari and a brown woollen shawl",
+  "GHOTON": "Ghoton, a small round pot-bellied 100-year-old cartoon ghost, funny not frightening, with a pale grey-blue glowing body that fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin and two thin arms, wearing only a tiny frayed red gamchha tied round his round belly"
+ },
+ "voice_cast": {
+  "TUBLU": "BOY",
+  "MITHI": "TEEN_GIRL",
+  "THAMMA": "ELDER_WOMAN",
+  "GHOTON": "GHOST"
+ },
+ "img_dir": "tools/longform/pithe_bhoot",
+ "seed": 43,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "পৌষ সংক্রান্তির আগের রাতে ঠাকুমা চল্লিশখানা পাটিসাপটা ভেজে, গুনে গুনে থালায় সাজিয়ে রাখলেন। সকালে থালায় পড়ে রইলো ঠিক তিরিশটা।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "night in a village kitchen, Thamma smiling proudly and counting a tall stack of golden rolled patishapta pancakes on a big brass plate by the warm light of a clay oven and a hurricane lantern; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAMMA"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "morning in the same village kitchen, Thamma staring in comic shock at the brass plate where the stack of rolled patishapta pancakes is clearly smaller, her glasses slipping down her nose; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAMMA"
+     ]
+    }
+   ],
+   "chapter": "চল্লিশটা পিঠে",
+   "texts": [
+    {
+     "text": "৪০ থেকে ৩০!",
+     "say": "ঠিক তিরিশটা",
+     "at": 6.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "আর রান্নাঘরের কড়িকাঠে, ঠিক মাথার ওপরে, নলেন গুড়ের ছোট্ট ছোট্ট পায়ের ছাপ!",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "looking up at the dark wooden ceiling beams of a village kitchen, a funny trail of tiny round sticky brown footprints of date-palm jaggery walking upside down along the beam, a drip of jaggery hanging from one, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ছাদে পায়ের ছাপ!",
+     "say": "পায়ের ছাপ",
+     "at": 2.5,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "কে খায়? বেড়াল তো কড়িকাঠে উল্টো হয়ে হাঁটে না। আর ইঁদুরের পা এত বড়োও হয় না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s04",
+     "reuse": "s03",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "টুবলু বুক ফুলিয়ে বললো, আজ রাতে চোর ধরবোই। মিঠি বললো, আমিও জাগবো। ঠাকুমা হেসে বললেন, তোরা? ন'টা বাজতেই তো তোদের নাক ডাকে!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "daytime in a village courtyard, Tublu with his chest puffed out and one fist raised like a hero, Mithi beside him nodding seriously, Thamma behind them laughing with a hand on her cheek; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI",
+      "THAMMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUBLU",
+     "say": "আজ রাতে চোর ধরবোই।",
+     "tone": "excited"
+    },
+    {
+     "who": "MITHI",
+     "say": "আমিও জাগবো।"
+    },
+    {
+     "who": "THAMMA",
+     "say": "তোরা? ন'টা বাজতেই তো তোদের নাক ডাকে!",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "ফাঁদ পাতা হলো। থালার চারপাশে সুতো, আর সুতোয় বাঁধা ঠাকুরঘরের পেতলের ঘণ্টা। কেউ পিঠে ছুঁলেই, টুং!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "in a mud-walled village bedroom in winter with a big wooden bed, a red-and-blue quilt, a white mosquito net tied up, a wooden stool with a brass plate, a hurricane lantern, iron window bars, Tublu and Mithi kneeling by the wooden stool, carefully tying a white thread around the brass plate of rolled patishapta pancakes, a small brass prayer bell hanging from the thread, sneaky grins; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "chapter": "ফাঁদ",
+   "texts": [
+    {
+     "text": "ফাঁদ তৈরি!",
+     "say": "ফাঁদ পাতা হলো",
+     "at": 0.3,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "রাত বাড়লো। দূরে শেয়াল ডাকলো। টুবলুর চোখ ঢুলুঢুলু। আর মিঠি কখন যে ঘুমিয়ে পড়লো, নিজেই জানে না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "night in a mud-walled village bedroom in winter with a big wooden bed, a red-and-blue quilt, a white mosquito net tied up, a wooden stool with a brass plate, a hurricane lantern, iron window bars, Tublu and Mithi under the quilt on the bed, Tublu's eyes drooping half-closed, Mithi fast asleep with her mouth open, the plate on the stool across the room glowing in low lantern light; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 1.5
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "টুং! ঘণ্টা বেজে উঠলো। টুবলু ধড়মড় করে উঠে দেখে, একটা পাটিসাপটা নিজে নিজেই হাওয়ায় ভাসছে!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "a single golden rolled patishapta pancake floating by itself in the air above a brass plate on a wooden stool, nobody holding it, the little brass bell on the thread still swinging, lantern light, a village bedroom at night, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.0
+    }
+   ],
+   "texts": [
+    {
+     "text": "পিঠে ভাসছে!",
+     "say": "হাওয়ায় ভাসছে",
+     "at": 4.5,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "আর ভাসতে ভাসতেই, কামড়ের পর কামড়। কচ, কচ, কচ। পিঠেটা ছোটো হতে হতে, একেবারে উধাও!",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "close-up of Tublu sitting up in bed under the quilt, eyes huge and mouth wide open in comic shock, staring at a half-eaten rolled pancake floating in the air across the room with big bite marks in it; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "chars": [
+      "TUBLU"
+     ]
+    },
+    {
+     "id": "s10",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "মিঠির ঘুম ভাঙলো, আর সে এমন চিৎকার দিলো, যে উঠোনের মুরগিগুলো পর্যন্ত লাফিয়ে উঠলো!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Mithi sitting bolt upright in bed screaming in comic terror, her pigtails standing straight up, Tublu beside her covering his ears, a cartoon shock line around her; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "MITHI",
+      "TUBLU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "আর সেই চিৎকারে ভয় পেয়ে, অন্ধকার থেকে ঝুপ করে বেরিয়ে এলো, সে!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, popping out of the darkness beside the wooden stool across the room from the bed, startled, his cheeks stuffed with pancake, a far distance from the children, glowing softly in lantern light, a mud-walled village bedroom in winter with a big wooden bed, a red-and-blue quilt, a white mosquito net tied up, a wooden stool with a brass plate, a hurricane lantern, iron window bars",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON"
+     ]
+    }
+   ],
+   "chapter": "ঘোঁতন",
+   "texts": [
+    {
+     "text": "এ কে!",
+     "say": "বেরিয়ে এলো, সে",
+     "at": 2.6,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "গোল্লা গোল্লা হলুদ চোখ। ঢোল পেট। মাথায় একগোছা কোঁকড়া চুল। আর মুখভর্তি গুড়।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s12",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "সে ঢেঁকুর তুলে বললো, এ বাড়ির পাটিসাপটায় গুড়টা একটু কম হয়েছে গো।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, floating with his round belly out, patting it and burping happily, a little cloud of crumbs, looking like a fussy food critic, beside a wooden stool in a village bedroom at night",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "GHOTON",
+     "say": "এ বাড়ির পাটিসাপটায় গুড়টা একটু কম হয়েছে গো।"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "টুবলু ভয় ভুলে রেগে গেলো। চুরি করে খাবে, আবার খুঁতও ধরবে?",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Tublu standing up on the bed with his hands on his hips, frowning angrily, across the room from Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, who floats near the wall looking guilty; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "GHOTON"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUBLU",
+     "say": "চুরি করে খাবে, আবার খুঁতও ধরবে?",
+     "tone": "angry"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "মিঠি একটা বালিশ ছুঁড়লো। ভূত টুক করে সরে গেলো। আর বালিশটা গিয়ে পড়লো সোজা টুবলুর মুখে!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "comic chaos in a mud-walled village bedroom in winter with a big wooden bed, a red-and-blue quilt, a white mosquito net tied up, a wooden stool with a brass plate, a hurricane lantern, iron window bars: a pillow smacking into Tublu's face with feathers flying, Mithi with her throwing arm still out and her hand over her mouth, and Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly up near the ceiling beams on the far side of the room laughing; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI",
+      "GHOTON"
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "ধপাস!",
+     "say": "টুবলুর মুখে",
+     "at": 4.6,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "ভূতটা হেসে গড়িয়ে পড়লো। তারপর জানলার শিক গলে, ফুড়ুৎ!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, squeezing out between the iron bars of a village window like stretchy dough, laughing, his wispy tail last, into the blue winter night with a palm tree outside",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "পরদিন সকালে টুবলুর মাথায় দারুণ এক বুদ্ধি এলো। একটা পাটিসাপটায় গুড়ের বদলে পুর দেওয়া হলো, শুকনো লঙ্কার গুঁড়ো!",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "morning in the village kitchen, Tublu and Mithi secretly filling one rolled pancake with bright red chilli powder from a small tin, sneaky mischievous grins, the other golden pancakes on the brass plate beside them; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "chapter": "লঙ্কার পুর",
+   "texts": [
+    {
+     "text": "লঙ্কার পুর!",
+     "say": "শুকনো লঙ্কার গুঁড়ো",
+     "at": 5.5,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "মিঠি ফিসফিস করে বললো, দাদা, ভূতের জিভ পুড়ে যাবে না তো?",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s18",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "MITHI",
+     "say": "দাদা, ভূতের জিভ পুড়ে যাবে না তো?",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "রাত্তির হলো। এবার দুজনেই চোখ খোলা রেখে, লেপের ফাঁক দিয়ে তাকিয়ে রইলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "night, two pairs of wide watching cartoon eyes peeking out through a gap in a red-and-blue quilt on a bed, the brass plate on the wooden stool across the room in warm lantern light; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "ঠিক মাঝরাতে, থালা থেকে ভেসে উঠলো, সেই লঙ্কার পিঠেটাই। এক কামড়। দু কামড়।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly floating beside the wooden stool at midnight, happily taking a big bite of a rolled pancake with a little red powder puffing out of it, eyes closed in bliss, lantern light, a village bedroom",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON"
+     ]
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 19,
+   "narration_bn": "তারপর, বাবা গো! মা গো! ভূতের মুখ টুকটুকে লাল, দুই কান দিয়ে ধোঁয়া, আর সে ঘরময় বনবন করে পাক খেতে লাগলো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, his face turned bright tomato red, steam shooting from both ears, tongue out, spinning wildly around the room near the ceiling in a comic blur, the children laughing under the quilt far below; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON",
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "GHOTON",
+     "say": "বাবা গো! মা গো!",
+     "tone": "shouting"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ঝাল!",
+     "say": "টুকটুকে লাল",
+     "at": 2.5,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "শেষে সোজা গিয়ে ডুব দিলো জলের কলসির ভেতরে। ঝপাং!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "a round clay water pitcher in the corner of a village bedroom at night with a splash of water flying up out of it and only a wispy grey-blue ghost tail sticking out of its mouth, lantern light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "amb": "water"
+  },
+  {
+   "id": 21,
+   "narration_bn": "গোলমালে ঠাকুমার ঘুম ভাঙলো। লণ্ঠন তুলে তিনি কলসির দিকে তাকালেন। টুবলু মিঠি ভাবলো, এবার ঠাকুমা ভয়েই অজ্ঞান হবেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Thamma in a doorway holding up a hurricane lantern, peering at a clay water pitcher in the corner, Tublu and Mithi hiding behind her, peeking out nervously; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAMMA",
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "chapter": "ঠাকুমা"
+  },
+  {
+   "id": 22,
+   "narration_bn": "কিন্তু ঠাকুমা কোমরে হাত দিয়ে বললেন, ঘোঁতন! আবার তুই? পঞ্চাশ বছর আগে তো আমার মায়ের পিঠে চুরি করতিস!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Thamma with both hands on her hips scolding sternly but kindly, the lantern on the floor beside her, while Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly peeks sheepishly out of the clay water pitcher, dripping wet, ears drooping",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAMMA",
+      "GHOTON"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "ঘোঁতন! আবার তুই? পঞ্চাশ বছর আগে তো আমার মায়ের পিঠে চুরি করতিস!",
+     "tone": "angry"
+    }
+   ],
+   "texts": [
+    {
+     "text": "চেনা ভূত!",
+     "say": "ঘোঁতন! আবার তুই",
+     "at": 3.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "কলসি থেকে মুখ বের করে, জিভ বের করে ঘোঁতন হাঁপাতে হাঁপাতে বললো, জল! আরও জল!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s25",
+     "focus": [
+      0.7,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "GHOTON",
+     "say": "জল! আরও জল!",
+     "tone": "tired"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "ঠাকুমা হেসে বললেন, ঘোঁতন হলো আমাদের পুকুরপাড়ের বেলগাছের ভূত। কারও ক্ষতি করে না। শুধু পিঠের গন্ধ পেলে, আর থাকতে পারে না।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "a big old bel tree beside a village pond on a blue winter night under the stars, Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly sitting on a low branch hugging his round belly and sniffing the air happily towards a lit house in the distance",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "GHOTON"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "ঘোঁতন হলো আমাদের পুকুরপাড়ের বেলগাছের ভূত। কারও ক্ষতি করে না। শুধু পিঠের গন্ধ পেলে, আর থাকতে পারে না।",
+     "tone": "softly"
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 2.0
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "তারপর একটা নতুন থালায় দশখানা পাটিসাপটা সাজিয়ে দিয়ে বললেন, চুরি করবি না। চাইলেই পাবি।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Thamma holding out a brass plate of golden rolled pancakes with a warm smile towards Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, who floats a few steps away with his hands clasped shyly, Tublu and Mithi peeking from behind Thamma; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAMMA",
+      "GHOTON",
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAMMA",
+     "say": "চুরি করবি না। চাইলেই পাবি।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "পরদিন সকালে বেলতলায় গিয়ে দেখা গেলো, থালাটা ঝকঝকে করে মাজা। আর তার ওপর রাখা, তিনটে পাকা বেল। একটা টুবলুর, একটা মিঠির, আর সবচেয়ে বড়োটা, ঠাকুমার।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "sunny winter morning under the old bel tree by the pond, Tublu and Mithi crouching in delight over a shining clean brass plate on the grass with exactly three round ripe yellow bel fruits on it, one much bigger than the others; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUBLU",
+      "MITHI"
+     ]
+    }
+   ],
+   "chapter": "বেলতলা",
+   "texts": [
+    {
+     "text": "৩টে বেল!",
+     "say": "তিনটে পাকা বেল",
+     "at": 5.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "সেই থেকে প্রতি পৌষ সংক্রান্তিতে, ওদের বাড়িতে একথালা পিঠে আলাদা করে রাখা হয়। বেলতলার জন্য।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s30",
+     "reuse": "s27",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 28,
+   "narration_bn": "আপনাদের বাড়িতে সংক্রান্তিতে কোন পিঠে হয়? পাটিসাপটা, না পুলি? কমেন্টে লিখে জানান। আর এমন মজার ভূতের গল্প শুনতে, গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "GHOTON",
+    "TUBLU"
+   ],
+   "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, big and grinning, floating with a whole rolled golden patishapta pancake stuffed in his mouth above a brass plate, and Tublu peeking from behind a quilt in comic shock in the lower right; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; bright warm lantern light, cheerful bright colours; the main subject fills the right side of the picture, the left 40 percent of the picture is a plain soft deep-blue night wall; one single continuous full-bleed picture edge to edge, no border, no frame, no panels, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "GHOTON"
+   ],
+   "p": "extreme close-up of Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, his face bright tomato red, steam shooting from both ears, tongue out, eyes watering in comic agony, a bitten red-filled pancake in his hand; bright colours; the main subject fills the right side of the picture, the left 40 percent plain soft deep blue; one single continuous full-bleed picture, no border, no frame, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAMMA",
+    "GHOTON"
+   ],
+   "p": "Thamma with hands on her hips scolding, lantern glowing, and Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly peeking sheepishly and dripping out of a clay water pitcher; Thamma in her plain white borderless sari and brown woollen shawl, round glasses, white hair in a bun; bright warm colours; the main subjects fill the right side, the left 40 percent plain soft warm-brown wall; one single continuous full-bleed picture, no border, no frame, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "title": "থালা থেকে নিজে নিজেই ভেসে উঠলো পিঠে… কামড়, কামড়, উধাও! 👻"
+ },
+ "youtube": {
+  "title": "রোজ রাতে থালা থেকে পিঠে উধাও… কড়িকাঠে গুড়মাখা ছোট্ট পায়ের ছাপ! 👻 | পিঠেচোর ভূত | Bhuter Cartoon",
+  "description": "পৌষ সংক্রান্তির আগের রাতে ঠাকুমা চল্লিশখানা পাটিসাপটা ভেজে রাখলেন, সকালে রইলো তিরিশটা। আর কড়িকাঠে গুড়মাখা ছোট্ট পায়ের ছাপ! টুবলু আর মিঠি ঠিক করলো, চোর ধরবেই। ঘণ্টার ফাঁদ, লঙ্কার পুর, আর মাঝরাতে এক পেটুক ভূত।\n\nএই ভিডিওতে:\n• পৌষ সংক্রান্তির পাটিসাপটা আর নলেন গুড়\n• ভাইবোনের ফাঁদ আর লঙ্কার পুর\n• বেলগাছের পেটুক ভূত ঘোঁতন\n• ঠাকুমার পুরোনো চেনা ভূত\n\nCHAPTERS\n\nRELATED\n\nআপনাদের বাড়িতে সংক্রান্তিতে কোন পিঠে হয়? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nPithe Chor Bhoot: a funny Bengali ghost cartoon for the whole family. On the night before Poush Sankranti a greedy little ghost steals Thamma's patishapta every night, until Tublu and Mithi set a trap. Bhuter cartoon, bangla bhuter golpo, funny ghost story, thakumar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি কাল্পনিক।\n\n#পিঠেচোরভূত #ভূতেরগল্প #bhutergolpo #ভূতেরকার্টুন #পৌষসংক্রান্তি #পাটিসাপটা",
+  "category_id": 24,
+  "tags": [
+   "পিঠেচোর ভূত",
+   "ভূতের কার্টুন",
+   "মজার ভূতের গল্প",
+   "ভূতের গল্প",
+   "বাংলা কার্টুন",
+   "পৌষ সংক্রান্তি",
+   "পাটিসাপটা",
+   "ঠাকুমার গল্প",
+   "bhuter cartoon",
+   "bangla cartoon",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "funny ghost story",
+   "bengali cartoon",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের বাড়িতে সংক্রান্তিতে কোন পিঠে হয়? পাটিসাপটা, পুলি, না দুধপুলি? কমেন্টে লিখে জানান 👇"
+ }
+}

@@ -212,8 +212,10 @@ RULES = """Rules for the JSON:
 def validate(ep):
     assert isinstance(ep, dict) and ep.get("scenes") and ep.get("characters") and ep.get("youtube")
     words = sum(len(s["narration_bn"].split()) for s in ep["scenes"])
-    assert 860 <= words <= 1120, f"{words} words (target 900-1050)"
-    assert 40 <= len(ep["scenes"]) <= 64, f"{len(ep['scenes'])} scenes"
+    test = bool(ep.get("test"))  # a short format test (owner, 23 Dec 2026: the cartoon test), about 4 minutes
+    lo, hi = (380, 700) if test else (860, 1120)
+    assert lo <= words <= hi, f"{words} words (target {'420-650' if test else '900-1050'})"
+    assert (20 if test else 40) <= len(ep["scenes"]) <= 64, f"{len(ep['scenes'])} scenes"
     assert ep.get("series") in SERIES, "series must be bhoot or sekal"
     ids, painted = set(), set()
     for s in ep["scenes"]:
@@ -260,8 +262,8 @@ def validate(ep):
             assert quiet <= 60, f'scene {s["id"]}: over a minute of night with no spot sound (owl, jackal, dog, steps)'
         else:
             quiet = 0.0
-    assert 54 <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
-    assert 30 <= len(painted) <= 48, f"{len(painted)} new pictures (target 32-38)"
+    assert (24 if test else 54) <= len(ids) <= 84, f"{len(ids)} shots (target 60-78)"
+    assert (16 if test else 30) <= len(painted) <= 48, f"{len(painted)} new pictures (target 32-38)"
     seq = [sh for s in ep["scenes"] for sh in s["shots"]]
 
     def recut(a, b):  # same picture back to back is fine only as a real cut: punch-in/out or a jump to another part
