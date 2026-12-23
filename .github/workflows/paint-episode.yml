@@ -5,6 +5,9 @@ on:
       episode:
         description: "episode name (default: next in the queue)"
         default: ""
+      extra_neurons:
+        description: "owner-approved one-off extra Cloudflare neurons for today (max 2000, ~2 cents)"
+        default: "0"
 permissions:
   contents: write
 jobs:
@@ -17,6 +20,7 @@ jobs:
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+      CF_DAY_EXTRA: ${{ inputs.extra_neurons }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

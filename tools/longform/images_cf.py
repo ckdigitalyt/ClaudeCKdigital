@@ -194,7 +194,9 @@ def allowed(days: dict, today, cost: int) -> bool:
     over = sum(max(0, n - FREE_PER_DAY) for d, n in days.items() if start <= d < today.isoformat())
     t = int(days.get(today.isoformat(), 0)) + cost
     t_over = max(0, t - FREE_PER_DAY)
-    return t_over == 0 or (t_over <= CF_DAY_OVERAGE and over + t_over <= CF_PERIOD_OVERAGE)
+    # a one-off extra the owner approves for a few fix-up pictures (owner, 23 Dec 2026), never more than 2,000
+    extra = min(max(int(os.environ.get("CF_DAY_EXTRA", "0") or 0), 0), 2000)
+    return t_over == 0 or (t_over <= CF_DAY_OVERAGE + extra and over + t_over <= CF_PERIOD_OVERAGE)
 
 
 def _usage(add: int = 0):
