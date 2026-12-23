@@ -1,0 +1,71 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/zamindar_heshel/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "পেঁয়াজ নেই,",
+     "yellow"
+    ],
+    [
+     "রসুন নেই!",
+     "white"
+    ]
+   ],
+   "strip": "বিধবাদের নিরামিষ হেঁশেল",
+   "title": "মসুর ডালও তখন আমিষ! জমিদারবাড়ির হেঁশেলে দুশো পাতের ডাল রাঁধলেন এক বিধবা 😲 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/zamindar_heshel/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "এখন",
+     "yellow"
+    ],
+    [
+     "কী হবে?",
+     "white"
+    ]
+   ],
+   "strip": "ভোজের আগে বিপদ",
+   "title": "কাঠের উনুনে দুশো জনের ডাল… অতিথি বসার দু'ঘণ্টা আগে তলা ধরে গেলো 😮 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/zamindar_heshel/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "আমার নাম",
+     "yellow"
+    ],
+    [
+     "বলিস না",
+     "white"
+    ]
+   ],
+   "strip": "জমিদারবাড়ির গোপন কথা",
+   "title": "বিধবারা অন্ন খেতেন দিনে একবার… সেদিন সেই রান্না ফেলে রাঁধলেন দুশো জনের ডাল 😢 | Bengali Food History"
+  }
+ ]
+}

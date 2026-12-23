@@ -1,0 +1,1660 @@
+{
+ "title": "জমিদারবাড়ির হেঁশেল",
+ "title_sub": "হুগলি · ১৮৯৪",
+ "series": "sekal",
+ "lane": "food",
+ "keyword": "জমিদারবাড়ির হেঁশেল",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a big old brick zamindar house with a walled inner courtyard, a kitchen wing and its own bathing pond, in a flat village of Hooghly district, West Bengal, India, winter 1894",
+ "characters": {
+  "NITAI": "Nitai, a thin twelve-year-old Bengali village boy from a poor Brahmin family, small like a real twelve-year-old, with a smooth boyish face, smooth even brown skin with no marks or spots, big anxious dark eyes and short untidy black hair, wearing a knee-length coarse off-white cotton dhoti tied at the waist, bare-chested with a thin white sacred thread across his chest from the left shoulder, barefoot",
+  "THAKUR": "Haripada Thakur, the Brahmin head cook of the zamindar house, a lean tall Bengali man of sixty with a stern lined face, grey stubble and a shaved head with a small tuft of hair at the back, wearing a plain white knee-length cotton dhoti, bare-chested with a white sacred thread across his chest from the left shoulder, a white cotton gamchha over one shoulder, barefoot",
+  "PISHIMA": "Pishima, the zamindar's widowed elder sister, a small upright Bengali widow of sixty with a thin calm lined face, sharp kind eyes and short cropped grey hair, wearing a plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no sindoor, no ornaments except a string of tulsi beads at her neck, barefoot"
+ },
+ "voice_cast": {
+  "NITAI": "BOY",
+  "THAKUR": "GRANDFATHER",
+  "PISHIMA": "ELDER_WOMAN"
+ },
+ "img_dir": "tools/longform/zamindar_heshel",
+ "seed": 113,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "উঠোনে সার দিয়ে পাতা হয়ে গেছে দুশোটা কলাপাতা। অতিথিরা বসবেন আর ঘণ্টা দুয়েক পরে। ঠিক তখনই হেঁশেল থেকে ভেসে এলো পোড়া গন্ধ। দুশো জনের ডাল, হাঁড়ির তলায় ধরে গেছে। দোষ বারো বছরের নিতাইয়ের। সেদিন দুশো পাতে ডাল পড়েছিলো ঠিকই। কিন্তু কে রেঁধেছিলো সেই ডাল?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills, late morning in winter 1894: long straight rows of fresh green banana-leaf plates laid on the swept brick floor of a zamindar house's inner courtyard, a small red earthen tumbler beside each leaf, empty rows of plain jute floor mats, soft hazy sunlight, a thin line of grey smoke drifting across from a kitchen doorway, no people, no hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    },
+    {
+     "id": "s02",
+     "p": "close-up inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible: a huge round-bellied brass cooking pot of yellow mung dal on a long mud trench hearth of burning wood, the dal at the rim gone dark brown, a black scorched crust round the inside of the pot, grey-black smoke curling up, a long iron ladle left lying in the pot, wood fire glowing below, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "chars": []
+    },
+    {
+     "id": "s03",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, smoky firelight: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands frozen beside a big brass pot giving off grey smoke, his eyes wide with fear and his mouth open, both his hands pressed to his cheeks; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ],
+   "chapter": "পোড়া গন্ধ",
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.4,
+     "gain": 0.12
+    }
+   ],
+   "texts": [
+    {
+     "text": "ডাল পুড়েছে!",
+     "say": "হাঁড়ির তলায় ধরে গেছে",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "আজ চটি পায়েই রান্নাঘরে ঢুকি, অথচ সেকালের হেঁশেলে ঢোকার আগে ডুব দিতে হতো পুকুরে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "the low wooden threshold of the kitchen of an 1890s Bengal zamindar house before dawn: one pair of old wooden sandals (khadam, a flat wooden sole with a single wooden peg) left neatly outside on the brick step, beyond the open doorway the orange glow of wood fires and smoke inside, wet footprints on the step, dark blue pre-dawn light, no moon, starless sky, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ],
+   "card": true,
+   "amb": "crickets"
+  },
+  {
+   "id": 2,
+   "narration_bn": "ভোর হয়নি তখনও। কুয়াশায় ঢাকা পুকুরঘাটে ঠকঠক করে কাঁপছে নিতাই। জল যেন বরফ।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "before dawn on a misty winter morning at the old brick bathing ghat of a zamindar house's own pond, flat land, the pond enclosed by trees and the high brick wall of the house, no hills: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands on the lowest stone step, bare feet at the edge of the dark water, shivering with his arms wrapped round himself, mist on the dark water, deep blue pre-dawn light, no moon, starless sky; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "chars": [
+      "NITAI"
+     ],
+     "fade": true
+    }
+   ],
+   "place": "হুগলি · ১৮৯৪",
+   "amb": "water",
+   "amb_gain": 0.18
+  },
+  {
+   "id": 3,
+   "narration_bn": "সিঁড়ির ওপর থেকে হাঁক দিলেন বুড়ো হরিপদ ঠাকুর। ডুব দে! চান না করে হেঁশেলে পা দিলে আজই গাঁয়ে ফেরত পাঠাবো।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "before dawn at the brick bathing ghat of a zamindar house's pond, mist on the water, flat land, no hills: Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands on the top step pointing sternly down at the water with one hand, the other hand at his side; below him Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands waist-deep in the cold pond, shoulders hunched, looking up at him; deep blue pre-dawn light, no moon, starless sky; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUR",
+      "NITAI"
+     ]
+    }
+   ],
+   "amb": "water",
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "ডুব দে! চান না করে হেঁশেলে পা দিলে আজই গাঁয়ে ফেরত পাঠাবো।",
+     "tone": "shouting"
+    }
+   ],
+   "texts": [
+    {
+     "text": "আগে ডুব!",
+     "say": "ডুব দে",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "নিতাই চোখ বুজে ডুব দিলো। গরিব বামুনের ছেলে, এসেছে মোটে সাত দিন। মা বলে দিয়েছে, এ কাজ গেলে ঘরে আর হাঁড়ি চড়বে না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s07",
+     "reuse": "s06",
+     "focus": [
+      0.6,
+      0.62
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s08",
+     "reuse": "s05",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "amb": "water",
+   "texts": [
+    {
+     "text": "কাজ গেলে উপোস",
+     "say": "এ কাজ গেলে ঘরে আর হাঁড়ি চড়বে না",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "ভেজা গায়ে, কাচা ধুতি পরে সে এলো হেঁশেলের চৌকাঠে। এখানে জুতো তো দূরের কথা, বাইরের কাপড়েও ঢোকা বারণ।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.65
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ],
+   "chapter": "হেঁশেলের নিয়ম"
+  },
+  {
+   "id": 6,
+   "narration_bn": "ভেতরে দাউদাউ করে জ্বলছে মাটির লম্বা উনুন। কিন্তু নিতাইয়ের চোখ গেলো উঠোনের ওপারে, একটা বন্ধ দরজায়।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, before dawn, lit only by the wood fires: a long trench hearth dug into the mud floor with a row of fires burning in it, huge brass and iron cooking pots on top, thick wood smoke under the soot-black beams; Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands in the middle stirring a big pot with a long ladle held in both hands; behind him two kitchen helpers, left a plump man of forty with a round face and a thick black moustache in a white dhoti, right a thin young man of twenty with curly hair in a faded yellow dhoti, both bare-chested and splitting firewood; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUR"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "ঠাকুর আঙুল তুলে দরজাটা দেখালেন। ওদিকে ভুলেও যাবি না। ওটা নিরামিষ হেঁশেল।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "dawn light inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills: Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands at the kitchen doorway pointing with one arm across the small inner courtyard at a low closed wooden door in a freshly whitewashed little wing; Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands beside him, wet hair, staring at that door; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "THAKUR",
+      "NITAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "ওদিকে ভুলেও যাবি না। ওটা নিরামিষ হেঁশেল।",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ওখানে রাঁধেন বাড়ির বিধবারা। ওখানে পেঁয়াজ ঢোকে না, রসুন ঢোকে না। এমনকি মসুর ডালও না।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "close-up outside a low closed wooden door in a whitewashed wall, on the brick step: a round woven bamboo winnowing tray (kula) set down outside the door holding exactly three small heaps and nothing else, a heap of red-brown onions, a heap of white garlic bulbs and a heap of small flat orange-red split masoor lentils, soft dawn light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "chars": []
+    }
+   ],
+   "texts": [
+    {
+     "text": "মসুর ডালও না!",
+     "say": "এমনকি মসুর ডালও না",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "বিধবাদের কাছে মসুর ডালও আমিষ। কেন, তা নিয়ে নানা কথা শোনা যায়। বড় হেঁশেলটার নামই আঁশ হেঁশেল। নিতাই বুঝলো, ওই দরজার ওপারে অন্য নিয়ম।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s12",
+     "focus": [
+      0.7,
+      0.6
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s14",
+     "reuse": "s11",
+     "focus": [
+      0.62,
+      0.42
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "ঠিক তখনই দরজাটা খুলে গেলো। চৌকাঠে এসে দাঁড়ালেন একজন। পরনে সাদা থান, হাতে একগাছা চুড়িও নেই। জমিদারবাবুর বিধবা দিদি, সবার বড়পিসিমা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "early morning inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills: Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) stands in the open low wooden doorway of the little whitewashed vegetarian kitchen, upright and still, her hands folded in front of her, looking calmly out across the courtyard, soft grey morning light, a brass water pitcher by the door; she has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; her whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "PISHIMA"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 0.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "পিসিমা নিতাইয়ের দিকে চেয়ে শান্ত গলায় বললেন, নতুন এসেছিস? আঁশ হাতে কখনও এদিকে আসিস না বাবা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "reuse": "s15",
+     "focus": [
+      0.55,
+      0.32
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "PISHIMA",
+     "say": "নতুন এসেছিস? আঁশ হাতে কখনও এদিকে আসিস না বাবা।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "সূর্য ওঠার আগেই পুকুরে জাল পড়লো। জল ছিটিয়ে উঠে এলো ইয়া বড় বড় রুই।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "first light of a winter morning on a zamindar house's pond, flat land, no hills: two fishermen hauling a wet net out of the water onto the bank, left a stocky dark man of forty-five with a grey beard and a red checked gamchha round his head, right a wiry young man of twenty-five, clean-shaven, in a short brown loincloth; the net full of big leaping rohu carp with silver-grey scales tinged pink, water splashing, golden sunrise mist, both men have exactly two arms and two hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": [],
+     "fade": true
+    }
+   ],
+   "chapter": "দুশো পাত",
+   "amb": "water",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.5,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "নিতাইয়ের কাজ, বঁটির পাশে বসে মাছের আঁশ ছাড়ানো। খানিক পরেই দুহাত ভরে গেলো রুপোলি আঁশে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "morning in the courtyard by the kitchen of a zamindar house, inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) squats on the brick floor beside a Bengali bonti (a tall curved iron blade fixed upright on a low wooden plank), scraping the scales off a big whole rohu carp with a small knife, shining silver fish scales stuck all over his fingers and wrists, a heap of big rohu on a banana leaf beside him; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "আজ জমিদারবাবুর নাতির অন্নপ্রাশন। ঠাকুর বললেন, দুপুরে পাত পড়বে দুশো। একটা পাতও যেন খালি না যায়।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "দুপুরে পাত পড়বে দুশো। একটা পাতও যেন খালি না যায়।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুশো পাত",
+     "say": "পাত পড়বে দুশো",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "এক উনুনে শুক্তো, তাতে উচ্ছে, বেগুন, মুলো, কাঁচকলা। এক উনুনে মাছ ভাজা। আর সবচেয়ে বড় পেতলের হাঁড়িতে ফুটছে মুগের ডাল।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, morning: three fires in a long mud trench hearth with exactly three pots on them, left a clay pot of pale creamy shukto (a milky mixed vegetable stew with pieces of bitter gourd, aubergine, white radish and green banana), middle a big black iron wok of thick square boneless chunks of rohu fish, each with a strip of silver skin, frying golden in mustard oil, right the biggest pot, a huge round-bellied brass pot of bubbling golden-yellow mung dal, steam and smoke rising, no people, no hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "chars": []
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "ঠাকুর বললেন, ডালের হাঁড়ি তোর জিম্মায়। হাতা থামাবি না, চোখ সরাবি না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, firelight: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands on a low wooden stool at a mud trench hearth, stirring a huge round-bellied brass pot of golden-yellow mung dal with a long iron ladle held in both hands; Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands beside him, side-on, one finger raised in warning, the other hand at his side; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "NITAI",
+      "THAKUR"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "ডালের হাঁড়ি তোর জিম্মায়। হাতা থামাবি না, চোখ সরাবি না।",
+     "tone": "angry"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "নিতাই সাহস করে জিজ্ঞেস করলো, পাতে আগে কোনটা দেবো ঠাকুরমশাই?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s21",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "পাতে আগে কোনটা দেবো ঠাকুরমশাই?",
+     "tone": "nervous"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "ঠাকুর আঙুলে গুনলেন। আগে তেতো, শুক্তো। তারপর শাক, ভাজা। তারপর ডাল, তরকারি, মাছ। শেষে চাটনি, দই, মিষ্টি।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, warm firelight: medium close-up of Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot), his stern face softening, holding up his right hand and counting on its fingers with the other hand's forefinger, a big pot steaming behind him; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "THAKUR"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "আগে তেতো, শুক্তো। তারপর শাক, ভাজা। তারপর ডাল, তরকারি, মাছ। শেষে চাটনি, দই, মিষ্টি।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "আগে তেতো",
+     "say": "আগে তেতো",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "তেতো দিয়ে শুরু, মিষ্টি দিয়ে শেষ, এই ছিলো বাঙালির ভোজের নিয়ম। কোনও কোনও বাড়িতে মাছের পরে আসতো পাঁঠার মাংস। এ বাড়ির ভোজে মাংস হয় না।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "top-down close-up of a fresh green banana-leaf plate on the floor, exactly these items and nothing else, in separate heaps with leaf showing between them: a small bowl-shaped heap of pale creamy shukto (milky mixed vegetable stew with pieces of bitter gourd, aubergine, white radish and green banana), a small heap of dark green fried leafy greens, and three round slices of fried aubergine, golden-brown, warm light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    },
+    {
+     "id": "s25",
+     "reuse": "s20",
+     "focus": [
+      0.25,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "বেলা বাড়লো। বাইরের উঠোনে শুরু হলো পাত পাতা। সারি সারি কলাপাতা, প্রতিটার পাশে একটা মাটির গেলাস।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "late morning inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills: two servants laying fresh banana leaves in long straight rows on jute mats on the brick floor, left a thin elderly man of sixty with white hair and a white beard in a white dhoti bending over a leaf, right a broad young man of thirty with short black hair and a thin moustache in a brown dhoti carrying a tall stack of leaves and red earthen tumblers; bright hazy winter sun, each person has exactly two arms and two hands, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ],
+   "chapter": "ধরে গেলো ডাল",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.5,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "নিতাইয়ের মন আর হাঁড়িতে নেই। দুশো পাত! এত পাত সে জীবনে দেখেনি। একবার, শুধু একবার দেখে আসবে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands at the kitchen doorway with his back half turned to the room, leaning out to peek at the bright courtyard, an eager smile on his face; behind him, forgotten, a huge brass pot of mung dal sits on the trench hearth fire with the long iron ladle left standing in it; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "হাতাটা হাঁড়িতে রেখে সে দরজায় গিয়ে দাঁড়ালো। গুনতে শুরু করলো। এক, দুই, দশ, পঞ্চাশ, একশো।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s26",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.3,
+     "move": "pan_right"
+    },
+    {
+     "id": "s29",
+     "reuse": "s01",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": 1.35,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "একশো নিরানব্বই। দুশো। মুখে হাসি ফুটলো নিতাইয়ের।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s30",
+     "reuse": "s27",
+     "focus": [
+      0.62,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুশো!",
+     "say": "দুশো",
+     "pos": "top_left",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "আর ঠিক তখনই নাকে এলো গন্ধটা।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible: close-up of Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) at the doorway, his smile gone, eyes wide with sudden alarm, turning his head back towards the room as a thin curl of grey smoke drifts past his face; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ],
+   "mood_gain": 0.3,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.2,
+     "gain": 0.18
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ডালের হাঁড়ির তলা ধরে গেছে। কালচে ধোঁয়া উঠছে। পোড়া গন্ধ ছড়িয়ে পড়েছে গোটা হেঁশেলে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s33",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "পোড়া গন্ধ!",
+     "say": "পোড়া গন্ধ",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "ঠাকুর ছুটে এলেন। এক চুমুক মুখে দিয়েই ফেলে দিলেন। এ ডাল যাবে দুশো পাতে? জমিদারবাড়ির মান যাবে, আমার চাকরি যাবে!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, smoke in the firelight: Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands by the smoking brass pot, his face twisted in anger, holding the long iron ladle up in one hand, the other hand clenched at his side; Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) shrinks back against the wall a step away, frightened; they do not touch; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "THAKUR",
+      "NITAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "এ ডাল যাবে দুশো পাতে? জমিদারবাড়ির মান যাবে, আমার চাকরি যাবে!",
+     "tone": "shouting"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "নতুন ডাল বসানোর মতো খালি উনুন নেই। সবকটায় মাছ আর তরকারি ফুটছে। অতিথিরা আসবেন ঘণ্টা দুয়েকের মধ্যে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s10",
+     "focus": [
+      0.3,
+      0.6
+     ],
+     "zoom": 1.4,
+     "move": "pan_right"
+    }
+   ],
+   "texts": [
+    {
+     "text": "২ ঘণ্টা বাকি",
+     "say": "ঘণ্টা দুয়েকের মধ্যে",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "নিতাইয়ের চোখ জলে ভরে এলো। মায়ের মুখটা মনে পড়লো। আর মনে পড়লো, এ বাড়িতে আরও একটা হেঁশেল আছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s37",
+     "reuse": "s11",
+     "focus": [
+      0.8,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "সে ছুটলো উঠোন পেরিয়ে। সেই দরজার দিকে, যেখানে যাওয়া বারণ।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills, bright noon: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) running barefoot across the brick courtyard towards a low closed wooden door in a whitewashed little wing, seen from behind and to the side, his dhoti flapping, silver fish scales glinting on his hands; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ],
+   "chapter": "নিরামিষ হেঁশেল",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.2,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "চৌকাঠ পেরিয়ে এক লাফে ঢুকে পড়লো নিরামিষ হেঁশেলে। হাতে তখনও লেগে আছে মাছের আঁশ।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "inside a small, very clean widows' vegetarian kitchen of an 1890s Bengal zamindar house: smooth freshly mud-plastered floor and walls, one low clay hearth, shining brass pots on a wooden shelf, a brass water pitcher (kalshi), closed room with solid walls, no window, nothing outside visible: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) has burst in through the low doorway and stands panting, his right hand on the neck of the brass water pitcher, silver fish scales on his fingers; across the room Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) turns from her low clay hearth, startled; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "NITAI",
+      "PISHIMA"
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "আঁশ হাতে!",
+     "say": "মাছের আঁশ",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "আর সেই হাতেই ছুঁয়ে ফেললো জলের কলসি। পিসিমা চমকে উঠলেন। করলি কী! আঁশ হাতে কলসি ছুঁলি?",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "inside a small, very clean widows' vegetarian kitchen of an 1890s Bengal zamindar house: smooth freshly mud-plastered floor and walls, one low clay hearth, shining brass pots on a wooden shelf, a brass water pitcher (kalshi), closed room with solid walls, no window, nothing outside visible: close-up of Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot), her eyes wide and her mouth open in shock and anger, one hand raised palm out, the other holding the end of her sari; she has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; her whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "PISHIMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "PISHIMA",
+     "say": "করলি কী! আঁশ হাতে কলসি ছুঁলি?",
+     "tone": "shouting"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "নিরামিষ হেঁশেলে আঁশের ছোঁয়া মানে সব অশুদ্ধ। কলসির জল ফেলতে হবে, মেঝে নতুন করে নিকোতে হবে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s39",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "নিতাই কেঁদে ফেললো। পিসিমা, দুশো জনের ডাল পুড়ে গেছে। ঠাকুরমশাইয়ের চাকরি যাবে, আমারও।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s39",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "পিসিমা, দুশো জনের ডাল পুড়ে গেছে। ঠাকুরমশাইয়ের চাকরি যাবে, আমারও।",
+     "tone": "crying"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "পিসিমা এক মুহূর্ত চুপ। তারপর বললেন, যা, পুকুরে একটা ডুব দিয়ে আয়। এক দৌড়ে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s43",
+     "reuse": "s40",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "lines": [
+    {
+     "who": "PISHIMA",
+     "say": "যা, পুকুরে একটা ডুব দিয়ে আয়। এক দৌড়ে।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "ভিজে গায়ে ফিরে নিতাই দেখলো, মেঝে নিকোনো হয়ে গেছে, কলসিতে নতুন জল। পিসিমার ছোট উনুনে আগুন জ্বলছে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "inside a small, very clean widows' vegetarian kitchen of an 1890s Bengal zamindar house: smooth freshly mud-plastered floor and walls, one low clay hearth, shining brass pots on a wooden shelf, a brass water pitcher (kalshi), closed room with solid walls, no window, nothing outside visible: Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) kneels at the low clay hearth feeding a stick of wood into a bright new fire, the mud floor around her freshly wiped and still shining wet, a brass pitcher of fresh water beside her; Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot), wet from bathing, stands in the low doorway watching; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "PISHIMA",
+      "NITAI"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "বিধবার হেঁশেলে পেঁয়াজ নেই, রসুন নেই। পিসিমার ভরসা আদা, হিং আর এক বাটি ঘি।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "close-up on the clean mud floor of a widow's vegetarian kitchen, exactly these items and nothing else: a small brass plate with a knob of fresh ginger root and a tiny lump of brown asafoetida, a small brass bowl of golden ghee, and a brass bowl heaped with split yellow mung lentils, no onions, no garlic, soft warm firelight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ],
+   "chapter": "পিসিমার ডাল"
+  },
+  {
+   "id": 37,
+   "narration_bn": "শুকনো কড়াইয়ে মুগ ভাজা হলো সোনালি করে। তারপর জলে ফুটতেই সুবাসে ভরে গেলো ঘর।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "close-up of a black iron wok on a low clay hearth fire, full of split yellow mung lentils being dry-roasted to an even golden-brown, a wooden spatula resting in them, a wisp of fragrant steam, warm firelight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "ডাল নাড়তে নাড়তে পিসিমা আস্তে বললেন, আমিও একদিন এ বাড়িতে একটা হাঁড়ি পুড়িয়েছিলাম। সেদিন কেউ আমায় বাঁচায়নি।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "inside a small, very clean widows' vegetarian kitchen of an 1890s Bengal zamindar house: smooth freshly mud-plastered floor and walls, one low clay hearth, shining brass pots on a wooden shelf, a brass water pitcher (kalshi), closed room with solid walls, no window, nothing outside visible, warm firelight: Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) sits on a low wooden seat (piri) at the clay hearth, stirring a big brass pot of golden-yellow mung dal with a long brass ladle, her face gentle and faraway, remembering; Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) sits on the floor a little apart, his knees drawn up, listening; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.42,
+      0.42
+     ],
+     "chars": [
+      "PISHIMA",
+      "NITAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "PISHIMA",
+     "say": "আমিও একদিন এ বাড়িতে একটা হাঁড়ি পুড়িয়েছিলাম। সেদিন কেউ আমায় বাঁচায়নি।",
+     "tone": "sad"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "নিতাই তখনও জানতো না, এ বাড়ির বিধবারা অন্ন খান দিনে মোটে একবার।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s48",
+     "reuse": "s47",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "mood_gain": 0.3,
+   "texts": [
+    {
+     "text": "দিনে একবার!",
+     "say": "দিনে মোটে একবার",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "আর আজ পিসিমার সেই একবারের রান্নাটাই হলো না। তাঁর একমাত্র উনুনে চড়েছে দুশো জনের ডাল।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "still life in the corner of a clean widow's kitchen: on a low wooden stool, one small empty brass plate and one small brass tumbler, clean and untouched, no food on the plate, beside a small unused clay cooking pot with its lid on, a beam of soft light falling across them, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "ডাল নামলো ঠিক সময়ে। পিসিমা বললেন, ঠাকুরকে বলবি, ডাল তুই রেঁধেছিস। আমার নাম কাউকে বলিস না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "inside a small, very clean widows' vegetarian kitchen of an 1890s Bengal zamindar house: smooth freshly mud-plastered floor and walls, one low clay hearth, shining brass pots on a wooden shelf, a brass water pitcher (kalshi), closed room with solid walls, no window, nothing outside visible: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) stands holding by its curved wire handle one round brass bucket full to the brim of steaming golden-yellow mung dal, the only bucket in the picture; Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) stands facing him a step away, her hands folded, a quiet serious look, one finger near her lips; they do not touch; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "NITAI",
+      "PISHIMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "PISHIMA",
+     "say": "ঠাকুরকে বলবি, ডাল তুই রেঁধেছিস। আমার নাম কাউকে বলিস না।",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "নাম বলিস না",
+     "say": "আমার নাম কাউকে বলিস না",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "দুপুরে শাঁখ বাজলো। উঠোনে সার দিয়ে আসনে বসলেন অতিথিরা। ব্রাহ্মণদের পংক্তি আলাদা। বাড়ির মেয়েরা খাবেন সবার শেষে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "noon inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills, in a zamindar house: long rows of male guests sitting cross-legged on jute mats in front of banana-leaf plates, eating with their hands; in the front row, left to right, a bald old man of seventy with a white moustache and a white shawl, a plump man of forty with oiled black hair and a cream panjabi, a thin young man of twenty-two with spectacles and a white dhoti and chador, a grey-bearded Brahmin of sixty bare-chested with a sacred thread; bright winter sun, red earthen tumblers by each leaf, each person has exactly two arms and two hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ],
+   "chapter": "পংক্তিভোজ",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.2,
+     "gain": 0.2
+    },
+    {
+     "kind": "crowd",
+     "at": 2.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "প্রথমে পাতের কোণে নুন, লেবু আর কাঁচালঙ্কা। তারপর গরম ভাত, ওপরে এক হাতা ঘি।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "top-down close-up of a fresh green banana-leaf plate on the floor, exactly these items and nothing else: at one corner a small pinch of white salt, one wedge of green lemon and one green chili, in the middle a steaming mound of white rice with a spoonful of golden ghee melting on top, warm sunlight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "এলো শুক্তো। তারপর শাকভাজা আর বেগুনভাজা। নিতাইয়ের বুক ঢিপঢিপ করছে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s24",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s54",
+     "reuse": "s50",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "এবার তার পালা। পেতলের বালতি হাতে সে নামলো পংক্তিতে। মুগের ডাল।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "noon in the courtyard feast: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) bends at the end of a row of seated guests, holding by its curved wire handle one round brass bucket of golden-yellow mung dal, the only bucket in the picture, ladling dal from it onto a banana leaf with a small brass ladle; seated before him a bald old man of seventy with a white moustache and a white shawl, looking down at his leaf; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "মুগের ডাল",
+     "say": "মুগের ডাল",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "প্রথম পাতেই বসেছিলেন এক বুড়ো ভদ্রলোক। এক চুমুক ডাল মুখে দিয়ে তিনি থেমে গেলেন।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s55",
+     "focus": [
+      0.65,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "mood_gain": 0.3,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "তারপর হাত বাড়িয়ে আরও এক হাতা চাইলেন। তারপর তাঁর পাশের জন। তারও পাশের জন।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s57",
+     "reuse": "s51",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": 1.35,
+     "move": "pan_right"
+    },
+    {
+     "id": "s58",
+     "reuse": "s55",
+     "focus": [
+      0.35,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "তারপর এলো লাউঘণ্ট আর রুই মাছের কালিয়া। শেষে খেজুর আমসত্ত্বের চাটনি, মিষ্টি দই আর সন্দেশ।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "top-down close-up of a fresh green banana-leaf plate on the floor, exactly these items and nothing else, in separate heaps with leaf showing between them: a heap of soft pale-green grated bottle gourd cooked dry (lau ghonto), and two thick square boneless chunks of rohu fish, each with a strip of silver skin, in a rich orange-brown kalia gravy, no whole fish, warm light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    },
+    {
+     "id": "s60",
+     "p": "top-down close-up of a fresh green banana-leaf plate on the floor, exactly these items and nothing else, in separate heaps with leaf showing between them: a spoonful of glossy dark brown sweet chutney with pieces of dates and strips of orange dried mango leather, a small red earthen pot of set sweet curd with a caramel-brown top, and two small round flat pale cream sandesh sweets pressed with a simple flower pattern, warm light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "বিকেলে জমিদারবাবু নিজে হেঁশেলে এলেন। ঠাকুরকে বললেন, এমন ডাল তিনি বহুদিন খাননি।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s61",
+     "p": "late afternoon at the kitchen veranda of a zamindar house, inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills: the zamindar, a portly Bengali man of fifty-five with a thick grey moustache and oiled grey hair, in a fine white dhoti, a white panjabi and a cream Kashmiri shawl with a paisley border, gold ring on one finger, smiles and gestures with one hand; Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands before him with head bowed and both palms joined; warm low golden light; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUR"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "কে রেঁধেছিলো"
+  },
+  {
+   "id": 50,
+   "narration_bn": "সবাই চলে যেতে ঠাকুর নিতাইকে আড়ালে ডাকলেন। ডাল তুই রাঁধিসনি। ওই হিংয়ের গন্ধ আমি চিনি। আমি জানি, কে রেঁধেছে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "evening inside the big kitchen of an 1890s Bengal zamindar house, a closed room with old soot-blackened brick walls all round, no window, no opening, nothing outside visible, the fires burned down to red embers, one open earthen saucer oil lamp with cotton wick (no glass, no lantern, no glass chimney) on a ledge: Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) sits on a low stool, a small knowing smile on his stern face, looking at Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) who stands before him with his head down, guilty; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "THAKUR",
+      "NITAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUR",
+     "say": "ডাল তুই রাঁধিসনি। ওই হিংয়ের গন্ধ আমি চিনি। আমি জানি, কে রেঁধেছে।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "তারপর অন্ধকার উঠোনে দাঁড়িয়ে নিরামিষ হেঁশেলের দিকে ফিরে তিনি হাতজোড় করলেন। কাউকে কিছু বললেন না।",
+   "mood": "hush",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s63",
+     "p": "night inside a closed courtyard surrounded on all sides by old brick walls and a tiled veranda, nothing beyond visible, no hills, no moon, starless sky: Haripada Thakur (a lean tall Brahmin cook of sixty with a stern lined face, grey stubble, a shaved head with a small tuft at the back, bare-chested with a white sacred thread across his chest, in his plain white knee-length cotton dhoti, a white cotton gamchha over one shoulder, barefoot) stands alone in the dark courtyard seen from the side, his palms joined before his chest in a silent namaskar, facing a low open doorway in a whitewashed little wing where a small oil lamp glows warm; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "chars": [
+      "THAKUR"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 2.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "রাতে নিতাই চুপিচুপি পিসিমার চৌকাঠে রেখে এলো একটুকরো কলাপাতা। তাতে দুটো সন্দেশ। ভোজের পর তার ভাগে যা পড়েছিলো, তার পুরোটাই।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s64",
+     "reuse": "s60",
+     "focus": [
+      0.75,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 53,
+   "narration_bn": "পিসিমা দরজা খুলে দেখলেন। আর সেদিন প্রথম, নিতাই তাঁকে হাসতে দেখলো।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s65",
+     "p": "night, at the low open doorway of a small whitewashed kitchen lit warm from inside by an open earthen saucer oil lamp: Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot) stands in the doorway looking down at the doorstep, a soft surprised smile, eyes shining; Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) peeps from behind a veranda pillar a few steps away, smiling shyly; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "chars": [
+      "PISHIMA",
+      "NITAI"
+     ]
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 54,
+   "narration_bn": "দুশো পাতে সেদিন যে ডাল পড়েছিলো, তা রেঁধেছিলেন এমন একজন, যিনি নিজে কোনওদিন সেই পংক্তিতে বসেননি।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s66",
+     "reuse": "s65",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s67",
+     "reuse": "s51",
+     "focus": [
+      0.65,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 55,
+   "narration_bn": "নিতাই কথা রেখেছিলো। পরে সে নিজেও বড় ঠাকুর হয়েছিলো। কিন্তু পিসিমা যতদিন বেঁচে ছিলেন, এ গল্প সে কাউকে বলেনি।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s68",
+     "reuse": "s47",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 2.0,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "কিছু রান্নার স্বাদ মশলায় থাকে না। থাকে সেই হাতে, যে হাত নিজের নাম চায় না।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s69",
+     "reuse": "s44",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "আপনাদের বাড়িতে কি আলাদা নিরামিষ হেঁশেল ছিলো? ঠাকুমা দিদিমারা কোন নিয়ম মানতেন? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s70",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "NITAI"
+   ],
+   "p": "extreme close-up in warm firelight in an 1890s Bengal zamindar kitchen: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) with a big amazed face, wide eyes and open mouth, looking at a huge round-bellied shining brass pot of steaming golden-yellow mung dal in the foreground, large and lit, glistening with ghee, beside it a small bamboo tray with a knob of ginger and nothing else, no onions, no garlic; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "NITAI"
+   ],
+   "p": "extreme close-up in smoky firelight in an 1890s Bengal zamindar kitchen: Nitai (a thin twelve-year-old Bengali boy, small like a real child of twelve, smooth boyish face, smooth even brown skin with no marks or spots, short untidy black hair, bare-chested with a thin white sacred thread across his chest, in his knee-length coarse off-white cotton dhoti, barefoot) with a terrified face, eyes wide, both hands at his cheeks, beside a huge brass pot on a wood fire with grey-black smoke pouring out of it and a black scorched crust round the dark brown dal inside, the pot large and clearly lit; he has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; his whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "PISHIMA"
+   ],
+   "p": "close-up in warm firelight in a small clean widow's vegetarian kitchen of the 1890s: Pishima (a small upright Bengali widow looking about sixty, thin calm lined face, short cropped grey hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end drawn over her head, arms bare from the shoulder, no stitched blouse, no sleeves, no bangles, no bracelets, bare wrists, no sindoor, a string of tulsi beads at her neck, barefoot), her face gentle with shining tearful eyes and a small smile, stirring with a brass ladle a big brass pot of steaming golden-yellow mung dal in the foreground, large and lit; she has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; her whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "youtube": {
+  "title": "মসুর ডালও তখন আমিষ! জমিদারবাড়ির হেঁশেলে দুশো পাতের ডাল রাঁধলেন এক বিধবা 😲 | Bengali Food History",
+  "description": "বারো বছরের নিতাই জমিদারবাড়ির হেঁশেলে এসেছে মোটে সাত দিন। হুগলি, ১৮৯৪, জমিদারবাবুর নাতির অন্নপ্রাশন। ভোর থেকে কাঠের উনুনে রান্না চলছে, উঠোনে পাতা হয়ে গেছে দুশোটা কলাপাতা। আর অতিথিরা বসার ঘণ্টা দুয়েক আগে, হাঁড়ির তলায় ধরে গেলো দুশো জনের ডাল। সেদিন দুশো পাতে ডাল পড়েছিলো ঠিকই। কিন্তু কে রেঁধেছিলো সেই ডাল?\n\nসেকালের হেঁশেলে ঢুকতে হতো স্নান করে, কাচা কাপড়ে, খালি পায়ে; আর বিধবাদের নিরামিষ হেঁশেলে পেঁয়াজ, রসুন, এমনকি মসুর ডালও ঢুকতো না।\n\nএই ভিডিওতে:\n• জমিদারবাড়ির হেঁশেল: আঁশ হেঁশেল আর বিধবাদের নিরামিষ হেঁশেল\n• হেঁশেলের নিয়ম: আগে স্নান, কাচা ধুতি, চৌকাঠে জুতো নয়, আঁশের ছোঁয়া বারণ\n• বিধবাদের রান্না: পেঁয়াজ রসুন নয়, মসুর ডালও আমিষ; আদা, হিং আর ঘি\n• বাঙালির ভোজে পদের ক্রম: শুক্তো, শাকভাজা, বেগুনভাজা, মুগের ডাল, লাউঘণ্ট, রুই মাছের কালিয়া, খেজুর আমসত্ত্বের চাটনি, মিষ্টি দই, সন্দেশ\n• পংক্তিভোজ: কলাপাতা, মাটির গেলাস, নুন লেবু লঙ্কা, ব্রাহ্মণদের আলাদা পংক্তি\n• মাটি কেটে কাঠের উনুন, পুকুরে জাল ফেলে রুই\n\nCHAPTERS\n\nRELATED\n\nআপনাদের বাড়িতে কি আলাদা নিরামিষ হেঁশেল ছিলো? ঠাকুমা দিদিমারা কোন নিয়ম মানতেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nInside the kitchen (heshel) of a Bengal zamindar house in Hooghly, 1894, on the day of an annaprashan feast for two hundred guests. A twelve-year-old cook's helper, the Brahmin head cook (thakur) and the widowed aunt who runs the separate niramish kitchen, where onion, garlic and even masoor dal were not allowed. The rules of the old Bengali kitchen, the classic course order of a Bengali feast (shukto first, then shaak, bhaja, dal, torkari, fish, chutney, mishti doi and sandesh), and the pangti bhoj on banana leaves. Zamindar barir ranna, zamindar barir heshel, Bengali food history, sekaler golpo, bangla golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের বাংলার রীতিনীতির উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের। সেকালের নিয়ম বাড়ি ও অঞ্চলভেদে আলাদা হতো।\n\nদ্রষ্টব্য: নিতাই, ঠাকুর, পিসিমা ও জমিদারবাড়ি কাল্পনিক; মসুর ডাল আমিষ কেন, তার কারণগুলো শোনা কথা।\n#জমিদারবাড়িরহেঁশেল #বাঙালিরখাবারেরইতিহাস #bengalifoodhistory #নিরামিষরান্না #সেকালেরগল্প #গল্পজানলা",
+  "tags": [
+   "জমিদারবাড়ির হেঁশেল",
+   "জমিদারবাড়ির রান্না",
+   "জমিদার বাড়ির রান্না",
+   "নিরামিষ হেঁশেল",
+   "বিধবাদের রান্না",
+   "মসুর ডাল আমিষ",
+   "পংক্তিভোজ",
+   "কলাপাতায় ভোজ",
+   "বাঙালির খাবারের ইতিহাস",
+   "শুক্তো",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "জমিদারবাড়ির গল্প",
+   "অন্নপ্রাশন",
+   "zamindar barir ranna",
+   "zamindar bari",
+   "bengali food history",
+   "bengali feast course order",
+   "sekaler golpo",
+   "bangla golpo",
+   "old bengal",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের বাড়িতে কি আলাদা নিরামিষ হেঁশেল ছিলো? ঠাকুমা দিদিমাদের কোন রান্নার নিয়ম আজও মনে পড়ে? কমেন্টে লিখে জানান 🍃"
+ },
+ "short": {
+  "scenes": [
+   0,
+   2,
+   3
+  ],
+  "title": "দুশো পাত পাতা শেষ, আর হাঁড়ির তলায় পুড়লো দুশো জনের ডাল! 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "title": "দুশো কলাপাতা গুনতে গেলো নিতাই… ফিরে এসে নাকে পোড়া গন্ধ 😨"
+  },
+  {
+   "scenes": [
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "title": "যে দরজায় যাওয়া বারণ, আঁশ হাতে সেখানেই ঢুকে পড়লো নিতাই! 😮"
+  }
+ ]
+}
