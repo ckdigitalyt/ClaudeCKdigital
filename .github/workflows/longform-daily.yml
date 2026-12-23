@@ -35,11 +35,12 @@ jobs:
       - name: System packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 libharfbuzz0b
+          sudo apt-get install -y -qq ffmpeg libraqm0 libfribidi0 libharfbuzz0b libegl1 libgles2
 
       - name: Python packages
         run: |
           pip install -r requirements.txt requests soundfile gradio_client
+          pip install mediapipe rembg onnxruntime || echo "animation libraries missing: pictures stay still"
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow lacks raqm'"
 
       - name: Maya 2 voice on CPU (own venv)
