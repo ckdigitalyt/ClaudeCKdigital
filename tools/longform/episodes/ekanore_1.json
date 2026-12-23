@@ -1,0 +1,1706 @@
+{
+ "title": "একানড়ে · পর্ব ১",
+ "title_sub": "কেশবপুর, হাওড়া · ১৯৬৫",
+ "series": "bhoot",
+ "lane": "bhoot",
+ "keyword": "একানড়ে",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a village in Howrah district, West Bengal, India, winter 1965",
+ "characters": {
+  "MINU": "Minu, a slim fifteen-year-old Bengali village girl with a serious oval face, large dark eyes and a long black plait tied with a red ribbon, wearing a yellow cotton sari with a thin green border, a maroon woollen shawl over her shoulders and red glass bangles",
+  "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
+  "DIDA": "Dida, their grandmother, a small Bengali widow of sixty-five with a lightly lined, sharp-eyed face and grey-streaked white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck, no bangles, bare wrists",
+  "POTLAR_MA": "Potla's mother, a plump Bengali village woman of thirty-five with a round cheerful face and black hair in a bun, sindoor in her hair parting, wearing a dark green printed cotton sari with the end tucked at the waist, white shankha and red pola bangles on her wrists"
+ },
+ "voice_cast": {
+  "MINU": "TEEN_GIRL",
+  "BULU": "BOY",
+  "DIDA": "ELDER_WOMAN",
+  "POTLAR_MA": "MOTHER"
+ },
+ "img_dir": "tools/longform/ekanore_1",
+ "seed": 571,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [],
+   "p": "the Ekanore, a Bengali palm-tree spirit: an impossibly tall, gaunt, very thin figure about twice a man's height that stands on ONE single long thin leg in the middle of its body, no second leg at all, rough dark grey-brown skin like palm bark, two very long thin arms hanging below its knee, a long narrow hollow-cheeked face with small pale glinting eyes, a tangle of dry brown palm-frond hair, frightening but not gory, standing upright on its one single leg against the trunk of the tallest palmyra palm (taal palm with round fan-shaped leaves, not a coconut palm) at harsh white winter noon, seen from slightly below, large and close, its long narrow face brightly lit by the harsh white noon sun and glaring straight down at the viewer, its ONE single leg clearly visible from hip to foot, no second leg, its long thin arms hanging past its knee, dry palm fronds around its head, the fan leaves bright against a pale sky, frightening but not gory, no child in the picture; realistic painted faces, not cartoon, not chibi; bright, clear and readable at a glance; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain, calm and empty, soft hazy warm-brown shade; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "MINU"
+   ],
+   "p": "extreme close-up of Minu's terrified face as she kneels at the edge of a mud veranda in harsh white winter noon sunlight, clear daytime, eyes wide, hand at her mouth, and large and lit in the foreground, pressed into the smooth courtyard dust, a line of huge bare footprints that are all the same long narrow RIGHT foot with long thin toes, no left footprints at all, a grove of tall palmyra palms far behind; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; exactly two arms and two hands; realistic painted faces, not cartoon, not chibi; bright, clear and readable at a glance; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain, calm and empty, soft hazy warm-brown shade; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "MINU"
+   ],
+   "p": "extreme close-up of Minu's shocked face, mouth open in fear, looking down at an empty straw mat on a mud veranda beside her in bright white winter afternoon daylight, clear daytime, a pair of small black rubber sandals neatly side by side on the mat, large and lit, a red-and-white checked gamchha lying loose, tall palmyra palms blurred behind; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; exactly two arms and two hands; realistic painted faces, not cartoon, not chibi; bright, clear and readable at a glance; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain, calm and empty, soft hazy warm-brown shade; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   2,
+   3
+  ],
+  "title": "ভরদুপুরে তালবন থেকে বন্ধুর গলায় ডাক… অথচ বন্ধু তো কলকাতায় 😨"
+ },
+ "youtube": {
+  "title": "ভরদুপুরে তালবনে কে ডাকে?… উঠোনে তেরোটা ছাপ, সব একটাই পায়ের 😨 | একানড়ে | পর্ব ১",
+  "description": "ভরদুপুর, শীত, ১৯৬৫। হাওড়ার কেশবপুর গ্রাম। খাওয়ার পর বাড়িসুদ্ধ সবাই দাওয়ায় রোদে ঘুমোয়, জেগে থাকে শুধু পনেরো বছরের মিনু। পুকুরপাড়ের তালবন থেকে কে যেন ডাকে তার ভাই বুলুকে, একেবারে বন্ধু পটলার গলায়। পরদিন উঠোনের ধুলোয় তেরোটা পায়ের ছাপ, সব একটাই পায়ের, এসে থেমেছে ঘুমন্ত বুলুর মাদুরের পাশে। কিন্তু পটলার গলায় ডাকছে কে?\n\nদিদার নিয়ম: ভরদুপুরে তালবনের দিকে যাবি না, কেউ ডাকলে সাড়া দিবি না।\n\nএই ভিডিওতে:\n• একানড়ে: তালগাছের মাথায় থাকা এক পায়ের ভূতের লোকবিশ্বাস\n• দুপুরবেলা ভূতে মারে ঢেলা: ভরদুপুর নিয়ে গ্রামবাংলার পুরোনো কথা\n• ষাটের দশকের শীতের দুপুর: দাওয়ায় মাদুর, রোদ, ডাংগুলি, বড়ি দেওয়া\n• পুকুরপাড়ের তালবন, মাটির ঢেলা আর এক পায়ের ছাপ\n• মিনু, বুলু আর দিদার নতুন গল্প\n\nএটি দুই পর্বের গল্পের প্রথম পর্ব। গল্পের শেষ দ্বিতীয় পর্বে।\n\nCHAPTERS\n\nRELATED\n\nআপনি মিনুর জায়গায় থাকলে কী করতেন, সাড়া দিতেন? আপনার দিদা-ঠাকুমাও কি ভরদুপুরে বাইরে যেতে বারণ করতেন? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nEkanore (ekanore, ekanor, the one-legged spirit of Bengali folk belief said to live at the top of a palm tree; in our story it calls a child at the stillest hour of noon): in the winter of 1965, in Keshabpur village in Howrah, fifteen-year-old Minu lies awake while the whole house sleeps after lunch. A voice from the palm grove by the pond calls her little brother Bulu in his best friend's voice, and the next noon a line of footprints of one single foot crosses the courtyard to his mat. Part 1 of a two-part Bengali horror story: bhuter golpo, bangla bhuter golpo, dupur belar bhoot, taal gacher bhoot, didar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। মিনু, বুলু, দিদার পরিবার আর এই গল্প কাল্পনিক, গ্রামবাংলার লোকবিশ্বাস অবলম্বনে লেখা; গল্পের নিয়ম আর ঘটনাগুলো গল্পেরই অংশ।\n\n#একানড়ে #ভূতেরগল্প #bhutergolpo #গ্রামবাংলারভূতেরগল্প #তালগাছেরভূত #গল্পজানলা",
+  "tags": [
+   "একানড়ে",
+   "একানড়ের গল্প",
+   "এক পায়ের ভূত",
+   "তালগাছের ভূত",
+   "ভরদুপুরের ভূত",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "দিদার গল্প",
+   "বাংলা ভূতের গল্প",
+   "দুপুরবেলা ভূতে মারে ঢেলা",
+   "দুই পর্বের ভূতের গল্প",
+   "ekanore",
+   "ekanore bhoot",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "gram banglar bhuter golpo",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার ছোটবেলায় দিদা-ঠাকুমা কি ভরদুপুরে পুকুরপাড়ে বা তালতলায় যেতে বারণ করতেন? কী বলে ভয় দেখাতেন? কমেন্টে লিখে জানান 👇"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "title": "উঠোনের ধুলোয় তেরোটা ছাপ… সবকটা একটাই পায়ের, বাঁ পা কোথায়? 😨"
+  },
+  {
+   "scenes": [
+    43,
+    44,
+    45,
+    46
+   ],
+   "title": "ছাপ থেমেছে সবচেয়ে উঁচু তালগাছের গোড়ায়… মুখ তুলতেই দেখা গেলো ওকে 😱"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "তেরোটা পায়ের ছাপ। তালবন থেকে উঠোন পেরিয়ে এসে থেমেছে ঘুমন্ত বুলুর মাদুরের পাশে। মিনু দুবার গুনলো। তেরোটাই একটা পায়ের। ডান পা। বাঁ পায়ের ছাপ কোথাও নেই। আর তালবন থেকে তখনও ডাকছে পটলার গলা। কিন্তু ওটা কি সত্যিই পটলা?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "chapter": "শুরু",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 4.0,
+     "gain": 0.12
+    }
+   ],
+   "texts": [
+    {
+     "text": "একটাই পা!",
+     "say": "তেরোটাই একটা পায়ের",
+     "at": 7.6,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "the swept bare-earth courtyard of a thatched mud house, a raised mud veranda (dawa) with straw mats on it, at noon; a line of bare footprints pressed into the smooth fine dust, every print the same long narrow RIGHT foot with long thin toes, all of one single foot, no left footprints at all, the prints spaced very far apart like long hops, coming from a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms at the far edge of the courtyard and ending at the step of the veranda beside the edge of a straw mat; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; flat land, no hills, nobody visible; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s02",
+     "p": "Minu kneeling at the edge of a mud veranda at noon, staring down in horror at a line of single long narrow footprints in the courtyard dust, all of one right foot; behind her Bulu lies asleep on a straw mat in the sun; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms on the bank of a still village pond at noon, deep cold shade between the trunks, the tallest palm towering above the rest, an eerie silence, nobody visible; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; flat land, no hills; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "রাতের ভূতের গল্প অনেক শুনেছেন। কিন্তু ভরদুপুরের ভূত?",
+   "mood": "mystery",
+   "gap": 3.6,
+   "card": true,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of a West Bengal village in winter 1965 at noon: thatched mud houses with bamboo fences, haystacks, a village pond with a few brick steps, and on its far bank a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms, smoke-free still air; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; flat land, no hills, no electric poles, nobody visible; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "ঘুঘুটা ডাকতে ডাকতে হঠাৎ থেমে গেলো। কেশবপুরে ভরদুপুর। শীতের রোদে দাওয়ায় মাদুর পেতে বাড়িসুদ্ধ সবাই ঘুমিয়ে কাদা। জেগে শুধু পনেরো বছরের মিনু।",
+   "mood": "hush",
+   "gap": 0.7,
+   "place": "কেশবপুর, হাওড়া · ১৯৬৫",
+   "shots": [
+    {
+     "id": "s05",
+     "reuse": "s04",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "pan_right"
+    },
+    {
+     "id": "s06",
+     "p": "a sunny mud veranda of a thatched house at noon, straw mats spread in the sun; Bulu fast asleep on his side on a mat, and beside him Minu lying with her head on her arm, wide awake, eyes open and uneasy; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "আর তখনই পুকুরপাড়ের তালবন থেকে কে যেন ডাকলো, বুলু রে! লম্বা টানা ডাক। একেবারে পটলার গলা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "পটলার গলা?",
+     "say": "একেবারে পটলার গলা",
+     "at": 6.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s07",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "বুলু ধড়মড় করে উঠে বসলো। মিনুর মনে পড়লো, খেতে বসে দিদা বলেছিলেন, ভরদুপুরে তালবনের দিকে যাবি না। কেউ ডাকলে সাড়া দিবি না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "দিদার নিষেধ",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ভরদুপুরে তালবনের দিকে যাবি না। কেউ ডাকলে সাড়া দিবি না।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "সাড়া দিবি না!",
+     "say": "সাড়া দিবি না",
+     "at": 9.0,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s08",
+     "p": "on a sunny mud veranda at noon, Bulu sitting bolt upright on his straw mat, eyes wide, head turned towards the pond, and Minu half raised on one elbow beside him, alarmed; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s09",
+     "p": "earlier that day, lunch on the mud veranda: Dida sitting cross-legged on a low wooden plank seat, one finger raised in a stern warning, and Bulu sitting cross-legged on the floor opposite her with a brass plate of plain white rice in front of him, grinning; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; harsh white winter noon sunlight, short dark shadows, bright daytime; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.35,
+      0.4
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "বুলু তখন হেসে বলেছিলো, দুপুরে আবার ভূত কী? দিদা বলেছিলেন, দুপুরবেলা ভূতে মারে ঢেলা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দুপুরে আবার ভূত কী?",
+     "tone": "laughing"
+    },
+    {
+     "who": "DIDA",
+     "say": "দুপুরবেলা ভূতে মারে ঢেলা।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s10",
+     "reuse": "s09",
+     "focus": [
+      0.68,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "BULU"
+     ]
+    },
+    {
+     "id": "s11",
+     "reuse": "s09",
+     "focus": [
+      0.3,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "এখন সেই বুলুই ফিসফিস করে বললো, দিদি, পটলা ডাকছে। যাই?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দিদি, পটলা ডাকছে। যাই?",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "reuse": "s08",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মিনু চাপা গলায় বললো, চুপ! একদম সাড়া দিবি না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "চুপ! একদম সাড়া দিবি না।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s08",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ডাকটা আবার এলো, আরও কাছে। বুলু রে, ডাংগুলি খেলবি? তালবনে আয়।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "মাটির ঢেলা",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s14",
+     "p": "inside a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms at noon, between two tall trunks a long, impossibly thin shadow of a tall figure standing on ONE single leg only, no second leg, lies across the sunlit ground, but nothing visible casts it; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; flat land, no hills; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "পটলা আর বুলু ডাংগুলির জুটি। কিন্তু ডাংগুলি তো খেলা হয় ধানকাটা মাঠে। তালবনে কেউ খেলে না। ভরদুপুরে তালবনে কেউ যায়ই না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "memory of an earlier winter afternoon in a harvested paddy field: Bulu swinging a long stick to flick up a small wooden peg (the Bengali tip-cat game danguli), and his friend Potla, a chubby ten-year-old boy with a shaved round head, wearing a faded blue half-sleeve shirt and khaki shorts, laughing beside him; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; bright white winter afternoon sunlight, clear daytime, haystacks, flat land, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "pan_right",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "দুজনে দম বন্ধ করে রইলো। তারপর হঠাৎ, ধপ! উঠোনের মাঝখানে কী একটা এসে পড়লো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 3.4,
+     "gain": 0.25
+    }
+   ],
+   "shots": [
+    {
+     "id": "s16",
+     "reuse": "s06",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s17",
+     "p": "a dry lump of cracked earth (a clod) landing in the middle of the swept bare-earth courtyard of a thatched mud house, a raised mud veranda (dawa) with straw mats on it at noon, a small burst of dust around it; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; nobody visible; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "একটা শুকনো মাটির ঢেলা। ছোঁড়া হয়েছে তালবনের দিক থেকে। অথচ ওদিকে কেউ নেই।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "মাটির ঢেলা!",
+     "say": "একটা শুকনো মাটির ঢেলা",
+     "at": 0.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.58
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    },
+    {
+     "id": "s19",
+     "reuse": "s03",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "বুলুর মুখ শুকিয়ে গেছে। ফিসফিস করে বললো, দিদি, দিদা ঠিকই বলেছিলো। দুপুরবেলা ভূতে মারে ঢেলা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দিদি, দিদা ঠিকই বলেছিলো। দুপুরবেলা ভূতে মারে ঢেলা।",
+     "tone": "scared"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s19b",
+     "reuse": "s08",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.7,
+     "move": "punch",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "সেদিন বিকেলে মিনু দিদাকে সব বললো। ভেবেছিলো, দিদা হেসে উড়িয়ে দেবেন। দিদা হাসলেন না। অনেকক্ষণ শুধু তাকিয়ে রইলেন তালবনের দিকে। তারপর বললেন, কাল দুপুরে আমায় ডেকে দিস।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "কাল দুপুরে আমায় ডেকে দিস।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "p": "late afternoon at the edge of the courtyard by a bamboo fence, Dida standing very still, her face grave, gazing towards a distant grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms across the pond, and Minu beside her looking up at her face; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; low golden late-afternoon winter sunlight, long shadows, clear daytime sky, flat land, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA",
+      "MINU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "পরদিন সকালে মিনু নিজে হাতে গোটা উঠোন ঝাঁট দিলো। ধুলো একেবারে সমান করে রাখলো। বুলু হাসলো, দিদি গোয়েন্দা হয়েছে! মিনু হাসলো না। কেউ এলে, ছাপ পড়বেই।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "chapter": "দ্বিতীয় দুপুর",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দিদি গোয়েন্দা হয়েছে!",
+     "tone": "laughing"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "p": "early winter morning mist, Minu bent over sweeping the swept bare-earth courtyard of a thatched mud house, a raised mud veranda (dawa) with straw mats on it with a short bundle broom of coconut-leaf ribs, leaving the fine dust perfectly smooth, while Bulu sits on the veranda step behind her laughing at her; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; bright white winter morning sunlight, clear daytime; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "দুপুরে আবার সেই নিঝুম। মিনু ঠিক করেছিলো, ঘুমোবে না। কিন্তু রোদটা যেন ভারী কম্বলের মতো চেপে বসলো চোখের পাতায়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s06",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "চোখ খুললো একটা শব্দে। ধপ। একটু থেমে, আবার ধপ। যেন কেউ এক পায়ে লাফাচ্ছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.0,
+     "gain": 0.2
+    }
+   ],
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "close-up of Minu waking with a start on a sunny mud veranda at noon, her eyes snapping wide open, listening, her head lifting from her arm; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "punch",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "মিনু উঠে বসলো। উঠোনে কেউ নেই। কিন্তু ধুলোর ওপর পায়ের ছাপ।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s24",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "তালবন থেকে এসেছে। এসে থেমেছে বুলুর মাদুরের পাশে। তেরোটা ছাপ। মিনু আবার গুনলো। তেরো। সবকটা একটাই পায়ের। ডান পা।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "chapter": "একটাই পা",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "তেরোটা ছাপ",
+     "say": "তেরোটা ছাপ",
+     "at": 3.8,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "close-up of fine smooth courtyard dust at noon with three huge bare footprints in a line, each the same long narrow RIGHT foot with long thin root-like toes, no left footprint at all, the prints very far apart; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s26",
+     "reuse": "s02",
+     "focus": [
+      0.42,
+      0.38
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "আর ছাপগুলো অনেক দূরে দূরে। মানুষ অত লম্বা পা ফেলে হাঁটে না। এ যেন লাফিয়ে লাফিয়ে এসেছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s01",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "বুলু তখনও ঘুমোচ্ছে। মুখে একটা হাসি। যেন স্বপ্নে কেউ ওকে খেলতে ডাকছে। ঠোঁট দুটো নড়ছে। মিনুর বুক কেঁপে উঠলো। ঘুমের মধ্যে যদি সাড়া দিয়ে ফেলে?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "close-up of Bulu fast asleep on a straw mat in the noon sun on a mud veranda, a strange dreamy little smile on his face; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "আর তালবন থেকে আবার সেই পটলার গলা, এবার একেবারে আদুরে। বুলু রে, আয় না। মাঠে কেউ নেই, শুধু তুই আর আমি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.5,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s14",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "মিনু ছুটে গিয়ে দিদাকে ঠেলে তুললো। দিদা ছাপগুলো দেখেই সাদা হয়ে গেলেন। ফিসফিস করে বললেন, একানড়ে।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "chapter": "একানড়ে",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "একানড়ে।",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "একানড়ে",
+     "say": "একানড়ে।",
+     "at": 7.1,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s30",
+     "p": "on a mud veranda at noon, Dida standing just woken, staring down at the line of single footprints in the courtyard dust, her face drained white with fear, whispering; Minu beside her pointing at the prints; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "তারপর ঝাঁটা দিয়ে ছাপগুলো মুছতে মুছতে বললেন, একানড়ের একটাই পা। থাকে সবচেয়ে উঁচু তালগাছের মাথায়।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "একানড়ের একটাই পা। থাকে সবচেয়ে উঁচু তালগাছের মাথায়।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Dida bent over in the noon courtyard, sweeping away the line of single footprints with a short bundle broom, her mouth set grim, glancing over her shoulder towards the palm grove; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "ভরদুপুরে গোটা গ্রাম যখন ঘুমোয়, তখন ওর সময়। গাছের মাথায় বসে ও সব শোনে। কে কাকে কী নামে ডাকে, কে কী খেলে। তারপর সেই গলাতেই ডাকে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ভরদুপুরে গোটা গ্রাম যখন ঘুমোয়, তখন ওর সময়। গাছের মাথায় বসে ও সব শোনে। কে কাকে কী নামে ডাকে, কে কী খেলে। তারপর সেই গলাতেই ডাকে।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s32",
+     "p": "looking straight up the trunk of the tallest of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms against a white noon sky, its dense crown of fan-shaped leaves, and deep inside the crown the one-legged Ekanore, a long dark figure with ONE single thin leg only, no second leg, half hidden, two small pale glints like eyes; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s33",
+     "reuse": "s31",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "মিনু জিজ্ঞেস করলো, সাড়া দিলে কী হয়? দিদা একটু চুপ করে থেকে বললেন, যে সাড়া দেয়, সে ডাকের পেছন পেছন চলে যায়। আর পেছন ফিরে তাকায় না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "সাড়া দিলে কী হয়?",
+     "tone": "nervous"
+    },
+    {
+     "who": "DIDA",
+     "say": "যে সাড়া দেয়, সে ডাকের পেছন পেছন চলে যায়। আর পেছন ফিরে তাকায় না।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s30",
+     "focus": [
+      0.62,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s35",
+     "reuse": "s30",
+     "focus": [
+      0.35,
+      0.36
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "বুলু এবার আর হাসলো না। শুধু জিজ্ঞেস করলো, কোথায় যায়, দিদা? দিদা উত্তর দিলেন না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "কোথায় যায়, দিদা?",
+     "tone": "scared"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s36",
+     "p": "on the mud veranda, Bulu sitting on his mat hugging his knees, scared, looking up at Dida, who stands beside him silent, looking away towards the pond; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; bright white winter afternoon sunlight, clear daytime, pale hazy sky on the courtyard beyond; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "move": "push",
+     "chars": [
+      "BULU",
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "বুলু তখন মিনুর কানে কানে বললো, জানিস দিদি, স্বপ্নে পটলা হাত নেড়ে ডাকছিলো। বলছিলো, পুকুরঘাটে আয়, নতুন খেলা শেখাবো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "জানিস দিদি, স্বপ্নে পটলা হাত নেড়ে ডাকছিলো। বলছিলো, পুকুরঘাটে আয়, নতুন খেলা শেখাবো।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s36b",
+     "reuse": "s36",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "সেদিন বিকেলেই মিনু গেলো পটলাদের বাড়ি। পাড়ার শেষে, বাঁশঝাড়ের পাশে। মনে একটাই প্রশ্ন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "পটলার খোঁজ",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 3.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Minu walking quickly along a narrow village lane between mud walls and a tall bamboo grove in the afternoon, her face tense and determined; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; bright white winter afternoon sunlight, clear daytime, pale hazy sky, no distant view; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "pan_right",
+     "chars": [
+      "MINU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "পটলার মা উঠোনে বড়ি দিচ্ছিলেন। মিনুকে দেখে অবাক হলেন। বললেন, পটলা? সে তো সাতদিন হলো কলকাতায়, পিসির বাড়ি। সংক্রান্তির আগে ফিরবে না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "POTLAR_MA",
+     "say": "পটলা? সে তো সাতদিন হলো কলকাতায়, পিসির বাড়ি। সংক্রান্তির আগে ফিরবে না।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "সাতদিন কলকাতায়!",
+     "say": "সাতদিন হলো কলকাতায়",
+     "at": 6.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s38",
+     "p": "in a sunny village courtyard, Potla's mother squatting by a white cloth spread in the sun, dropping small cone-shaped dollops of pale lentil paste (bori) in neat rows onto it, looking up in surprise at Minu who stands at the gate; Potla's mother in her dark green printed cotton sari with the end tucked at the waist, sindoor in her hair parting, white shankha and red pola bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; bright white winter afternoon sunlight, clear daytime, pale hazy sky, short shadows; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.4,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "POTLAR_MA",
+      "MINU"
+     ]
+    },
+    {
+     "id": "s39",
+     "reuse": "s38",
+     "focus": [
+      0.35,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "POTLAR_MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "মিনুর পায়ের তলার মাটি যেন সরে গেলো। পটলা কলকাতায়। তাহলে দুদিন ধরে ভরদুপুরে পটলার গলায় ডাকছে কে?",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "close-up of Minu's shocked face at a courtyard gate in the afternoon, eyes wide, lips parted, the blood drained from her cheeks; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; bright white winter afternoon sunlight, clear daytime, pale hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "punch",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "ফেরার পথে তালবনের পাশ দিয়ে আসতে হয়। মিনু মুখ তুললো না। তবু মনে হলো, অনেক ওপর থেকে কেউ ওকে দেখছে। মাথার ওপর তালপাতা খড়খড় করে উঠলো, অথচ হাওয়া নেই।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s37",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s42",
+     "reuse": "s32",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "সে রাতে লেপের তলায় দিদা বললেন, কাল দুপুরে কেউ ঘুমোবে না। আমি জেগে বসে থাকবো। বুলু বললো, আমি একটুও ভয় পাইনি। কিন্তু সারারাত দিদার আঁচল ছাড়লো না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "তৃতীয় দুপুর",
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 4.5,
+     "gain": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "কাল দুপুরে কেউ ঘুমোবে না। আমি জেগে বসে থাকবো।"
+    },
+    {
+     "who": "BULU",
+     "say": "আমি একটুও ভয় পাইনি।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s43",
+     "p": "night inside a mud room with solid walls all round and no window, lit by one hurricane lantern on the floor, Dida sitting up on a floor bed under a quilt speaking firmly, and Bulu lying beside her under the quilt, trying to look brave, his eyes wide; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; warm lantern light, nothing outside visible; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.42,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA",
+      "BULU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "পরদিন দুপুরে দিদা দাওয়ায় বসলেন, হাতে জপের মালা। মিনু একটা গামছার এক মাথা বাঁধলো বুলুর কবজিতে, অন্য মাথা নিজের কবজিতে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "noon on the sunny mud veranda, Dida sitting upright and watchful against the mud wall, a string of wooden prayer beads in her hand, her eyes on the palm grove across the pond; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ],
+     "fade": true
+    },
+    {
+     "id": "s45",
+     "p": "close-up of a girl's wrist with red glass bangles resting on a straw mat, a red-and-white checked cotton gamchha towel knotted firmly round it, the cloth stretching away out of the frame; exactly one hand and one forearm in the whole picture, smooth even skin with no marks or spots; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "বুলু গজগজ করলো, আমি কি ছাগলছানা? মিনু বললো, আজ তুই আমার থেকে এক হাতও দূরে যাবি না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "আমি কি ছাগলছানা?",
+     "tone": "angry"
+    },
+    {
+     "who": "MINU",
+     "say": "আজ তুই আমার থেকে এক হাতও দূরে যাবি না।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s46",
+     "p": "on the noon veranda, Bulu sitting cross-legged sulking and holding up his wrist tied with a checked gamchha, and Minu sitting beside him with the other end tied to her own wrist, stern but loving; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; harsh white winter noon sunlight, short dark shadows, pale bright hazy sky; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "দুপুর গড়িয়ে চললো। কেশবপুর ঘুমিয়ে পড়লো। মিনু জোর করে চোখ খুলে রাখলো, পুকুরপাড়ের তালগাছগুলো একটা একটা করে গুনতে লাগলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s46b",
+     "reuse": "s04",
+     "focus": [
+      0.75,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "জপের মালা ঘুরছে। ঘুঘু থেমে গেছে। তালপাতায় এক ফোঁটা হাওয়া নেই। আর দিদার মাথাটা আস্তে আস্তে ঝুঁকে পড়ছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 3.0,
+     "gain": 0.06
+    }
+   ],
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s44",
+     "focus": [
+      0.48,
+      0.6
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s48",
+     "reuse": "s44",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "মিনুর চোখও ভারী হয়ে এলো। শেষ যা মনে আছে, তালবনের দিক থেকে খুব আস্তে কেউ গুনছে, এক, দুই, তিন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s49",
+     "reuse": "s46",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s50",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "যখন ঘুম ভাঙলো, রোদ সরে গেছে দাওয়া থেকে। গামছার গিঁটটা খোলা। খুব যত্ন করে খোলা।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "afternoon, Minu just woken on the veranda, staring in dread at her own wrist and at the checked gamchha lying loose and neatly untied on the straw mat beside her; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; the sun has moved off the veranda, cool shade on the veranda and bright white winter afternoon sunlight, clear daytime, pale hazy sky on the courtyard beyond; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "MINU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "বুলুর মাদুর খালি।",
+   "mood": "reveal",
+   "gap": 2.0,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.3,
+     "gain": 0.18
+    }
+   ],
+   "texts": [
+    {
+     "text": "মাদুর খালি!",
+     "say": "বুলুর মাদুর খালি",
+     "at": 0.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52",
+     "p": "an empty straw mat on a mud veranda in afternoon shade, still pressed where a small boy had lain, a pair of small black rubber sandals neatly side by side beside it, a checked gamchha lying loose; cool shade on the veranda, bright white winter afternoon sunlight, clear daytime, pale hazy sky on the courtyard beyond, nobody in the picture; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "পাশে পড়ে আছে বুলুর কালো রবারের চটিজোড়া। আর ধুলোয় আবার সেই একটাই পায়ের ছাপ। এবার উল্টোদিকে, তালবনের দিকে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "তালবনে",
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s52",
+     "focus": [
+      0.55,
+      0.62
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s54",
+     "p": "the swept bare-earth courtyard of a thatched mud house, a raised mud veranda (dawa) with straw mats on it in bright white winter afternoon sunlight, clear daytime, pale hazy sky seen from the veranda: a line of huge single footprints, all the same long narrow right foot, leading away across the dust towards a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms, and beside them a trail of small bare child footprints going the same way; flat land, no hills, nobody visible; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "ছাপের পাশে পাশে ছোট্ট দুটো খালি পায়ের ছাপ। বুলুর। ও খালি পায়ে গেছে, ডাকের পেছন পেছন।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "খালি পায়ে",
+     "say": "খালি পায়ের ছাপ",
+     "at": 2.4,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s55",
+     "reuse": "s54",
+     "focus": [
+      0.45,
+      0.62
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "মিনু দিদাকে ঠেলা দিলো। দিদা এমন ঘুমে, যেন অজ্ঞান। আর এক মুহূর্তও না দাঁড়িয়ে মিনু ছুটলো ছাপ ধরে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 7.5,
+     "gain": 0.18
+    }
+   ],
+   "shots": [
+    {
+     "id": "s56",
+     "p": "seen from the side on a shaded mud veranda: on the right Dida slumped asleep sitting against the mud wall, wooden prayer beads slipping from her lap, both of her own hands resting in her lap; on the left Minu kneeling and leaning towards her, reaching out with only her right arm, which runs from Minu's own right shoulder to Dida's near shoulder, her right hand resting on that shoulder; Minu's left arm hangs from her own left shoulder with the hand flat on her own knee; Minu's one right hand on Dida's shoulder is the only contact between them; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; cool shade on the veranda, bright white winter afternoon sunlight, clear daytime, pale hazy sky on the courtyard beyond; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "move": "push",
+     "chars": [
+      "MINU",
+      "DIDA"
+     ]
+    },
+    {
+     "id": "s57",
+     "reuse": "s54",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "তালবনে ঢুকতেই আলো মরে এলো। লম্বা লম্বা গুঁড়ি, মাথায় খটখটে তালপাতা। পুকুরের জল একদম স্থির। একটা পাখিও ডাকছে না। শুধু ধুলোয় সেই ছাপ, আর পাশে পাশে বুলুর ছোট্ট পা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 5.0,
+     "gain": 0.15
+    }
+   ],
+   "shots": [
+    {
+     "id": "s58",
+     "p": "inside a grove of tall straight palmyra palm trees (taal palms) with round fan-shaped leaves in a crown at the very top, not coconut palms on the bank of a dead-still village pond in the afternoon, Minu small among the giant grey trunks, walking forward following footprints on the ground, frightened; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; shafts of harsh white afternoon sunlight falling between the trunks through the high fan leaves, clear daytime, flat land, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "ছাপগুলো গিয়ে থেমেছে সবচেয়ে উঁচু তালগাছটার গোড়ায়। মিনু আস্তে আস্তে মুখ তুললো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "close-up of the base of a huge grey palmyra palm trunk with rough ringed bark rising from the dusty ground, and the last huge single footprint of a long narrow right foot pressed right against its root; harsh white afternoon sunlight, clear daytime; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s60",
+     "p": "low angle close-up of Minu slowly lifting her face to look straight up a towering palm trunk, terror dawning in her eyes; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; harsh white afternoon daylight on her face, clear daytime; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "গাছের মাথায়, সাদা আকাশের গায়ে, এক পায়ে দাঁড়িয়ে আছে একটা লম্বা রোগা কিছু। মানুষের মতো, কিন্তু মানুষের দ্বিগুণ লম্বা। হাত দুটো হাঁটু ছাড়িয়ে ঝুলছে। মাথায় শুকনো পাতার মতো জট। আর একটাই পা।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.5,
+     "gain": 0.16
+    }
+   ],
+   "texts": [
+    {
+     "text": "এক পায়ে!",
+     "say": "এক পায়ে দাঁড়িয়ে",
+     "at": 2.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s61",
+     "p": "seen from far below, at the very top of the tallest palmyra palm against a harsh white noon sky, the Ekanore, a Bengali palm-tree spirit: an impossibly tall, gaunt, very thin figure about twice a man's height that stands on ONE single long thin leg in the middle of its body, no second leg at all, rough dark grey-brown skin like palm bark, two very long thin arms hanging below its knee, a long narrow hollow-cheeked face with small pale glinting eyes, a tangle of dry brown palm-frond hair, frightening but not gory, standing upright on its one leg on the crown of fan leaves, looking down; bright white afternoon daylight behind it, clear daytime, flat land; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "ও নিচে তাকিয়ে আছে। মিনুর দিকে।",
+   "mood": "reveal",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "close-up of the long narrow face of the Ekanore, a Bengali palm-tree spirit: an impossibly tall, gaunt, very thin figure about twice a man's height that stands on ONE single long thin leg in the middle of its body, no second leg at all, rough dark grey-brown skin like palm bark, two very long thin arms hanging below its knee, a long narrow hollow-cheeked face with small pale glinting eyes, a tangle of dry brown palm-frond hair, frightening but not gory, peering down from among dry palm fronds high up, its small pale eyes fixed on the viewer below; harsh white afternoon sky behind it, bright clear daytime; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "আর ঠিক তখনই, কাছেই কোথাও থেকে, বুলুর গলা ভেসে এলো। দিদি! আমি এখানে! সাড়া দে! গলাটা বুলুরই। কিন্তু একটু বেশি টানা। একটু বেশি মিষ্টি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s58",
+     "focus": [
+      0.3,
+      0.55
+     ],
+     "zoom": 1.5,
+     "move": "pan_left"
+    },
+    {
+     "id": "s64",
+     "reuse": "s60",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "মিনুর ঠোঁট ফাঁক হয়ে গেলো। ভাইয়ের নামটা গলার কাছে উঠে এলো।",
+   "mood": "hush",
+   "gap": 2.2,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.5,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s65",
+     "p": "extreme close-up of Minu's face in the palm shade, lips parted as if about to cry out a name, eyes wet with fear; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; palm shade with harsh white afternoon daylight all around her, clear daytime; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "punch",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "মিনু আরেকবার মুখ তুললো। গাছের মাথা ফাঁকা। ওটা আর ওখানে নেই। আর ঠিক পেছনে, খুব কাছে, শব্দ হলো। ধপ।",
+   "mood": "reveal",
+   "gap": 2.5,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s66",
+     "p": "seen from far below, the crown of fan-shaped leaves at the very top of the tallest palmyra palm (taal palm, not a coconut palm) against a harsh white afternoon sky, completely empty, the dry fronds still swaying as if something has just left, nothing and nobody there; bright clear daytime, flat land, no hills; no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s66b",
+     "reuse": "s65",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "punch",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 5.6,
+     "gain": 0.28
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "ভরদুপুরে সবচেয়ে ভয়ের ডাক আসে সবচেয়ে চেনা গলায়। মিনু পেছন ফিরেছিলো কি না, সাড়া দিয়েছিলো কি না, দেখবেন দ্বিতীয় পর্বে। আপনি হলে কী করতেন? কমেন্টে লিখে জানান।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s67",
+     "reuse": "s04",
+     "focus": [
+      0.7,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ]
+  }
+ ]
+}
