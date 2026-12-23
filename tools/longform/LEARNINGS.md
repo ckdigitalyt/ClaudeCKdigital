@@ -269,3 +269,24 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
   joined to its own shoulder, five fingers, normal round head). Avoid touching between characters unless the
   narration needs it; when it does, compose from the side so each arm can be traced to its shoulder, and hide the
   other hand (in a lap, holding the sari end).
+
+## 2026-12-23 — First full review (8 long videos, 18 public Shorts, 7 days; 292 views, 5 subscribers)
+Small numbers: one viewer moves a percentage, so these are signals, not proof (confidence noted).
+- **Food history beat every ghost story** (moderate): biyer_bhoj ("রসগোল্লা তখনও জন্মায়নি!…", 22 Dec) went from 7 to
+  214 views in its first ~29 h; the ghost episode released the same evening (shankhachunni) has 6. Before it, the best
+  long video had 73 views in 5 days. The niche agrees: ROOTS বাংলা's food-history videos are its biggest (704k; "মাছ
+  ছাড়া বাঙালির চলে না…কেন?" 9k/day this week). Traffic source still to confirm when analytics catch up (24-25 Dec);
+  if it is Suggested next to those videos, food history is a repeatable lane.
+- **Ghost stories so far 6-73 views** each, while Moner Bhoot gets 35k-160k a day with the same genre: the demand is
+  there; our packaging and first minute are not yet. CTR where measured: 2.1% (skondhokata, 1,163 impressions),
+  4.1% (mechho_bhoot, 1,254), 4.3% (kanabhulo, 138). Healthy is 5-10%. Those used the old dark painted thumbnails.
+- **The first minute loses half the viewers** (high): retention at 10% of the video 38-46%, then nearly flat to the
+  end (skondhokata 29% still there at 90%). Those who get past the opening stay; the hook and the first scenes are
+  the problem, not the story's middle. Rules from 22 Dec (eerie event before 0:50, fast cuts) apply from boba_dhora on.
+- **Traffic is almost all Suggested** (RELATED_VIDEO): YouTube places us next to other Bengali story videos. No Browse,
+  no Search yet. So titles/thumbnails must win against the video beside them (Moner Bhoot, ROOTS) in that panel.
+- **Shorts are not working** (high): 18 public Shorts, about 200 views in total, 12-68 impressions each, 0 subscribers.
+  The Shorts feed barely tested them. Three Shorts per episode costs quota and build time for almost nothing.
+- **Rework cost**: most episodes were rebuilt 1-3 times for picture errors the owner found (hands, realistic
+  frames, wrong person on screen). The full-size picture review before every build (23 Dec) is the fix.
+- Superseded: "ghost stories only until one passes 1,000 views" (22 Dec). The first video near that pace is food history.
