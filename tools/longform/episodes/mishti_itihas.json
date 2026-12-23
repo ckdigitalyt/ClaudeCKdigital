@@ -1,0 +1,1821 @@
+{
+ "title": "রসগোল্লার আগে",
+ "title_sub": "বাগবাজার · ১৮৬৮",
+ "series": "sekal",
+ "lane": "food",
+ "keyword": "রসগোল্লার ইতিহাস",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "Bagbazar, north Calcutta, Bengal, India, 1868",
+ "paint_setting": "Bengal, India; each picture shows only the one moment, time and place its scene describes",
+ "characters": {
+  "FATIK": "Fatik, a thin eleven-year-old Bengali boy, small like a real eleven-year-old, with a round open face, smooth even brown skin with no marks or spots, big lively dark eyes and short curly black hair, wearing a knee-length coarse off-white cotton dhoti and a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot",
+  "NOBIN": "Nobin, a lean young Bengali sweet-maker of 23 years, with a long thoughtful face, bright tired eyes, short black hair and a thin black moustache, wearing a plain cream short-sleeved cotton tunic tied at the side with strings and a white cotton dhoti, barefoot",
+  "THAKURDA": "Thakurda, Fatik's grandfather, an old Bengali sweet-maker of 65 years, broad and upright, with a lined stern face, short white hair, bushy white eyebrows and a big white moustache, wearing a white knee-length cotton dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck, barefoot"
+ },
+ "voice_cast": {
+  "FATIK": "BOY",
+  "NOBIN": "YOUNG_MAN",
+  "THAKURDA": "GRANDFATHER"
+ },
+ "img_dir": "tools/longform/mishti_itihas",
+ "seed": 268,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "FATIK"
+   ],
+   "p": "Only one person in the picture: extreme close-up of Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot, with a big astonished face, eyes wide, eyebrows shot up, mouth open in a round O; in front of him, huge, lit and appetising in the lower right foreground, a round brown clay pot heaped with large glistening rosogollas in clear syrup, perfectly smooth round white spongy balls, each a plain sphere with no pleats, no folds, not dumplings, not momos, steam rising; the main subject fills the right 60 percent of the picture, the left 40 percent is plain, calm and empty (a soft blurred warm-brown wall) for text; bright, rich warm golden light on the face and the food, high contrast, readable at a glance on a phone; realistic painted face, not cartoon, not chibi; exactly two arms and two hands, five fingers on each hand, normal round head, whole head in the picture with room above; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "FATIK"
+   ],
+   "p": "Only one person in the picture: extreme close-up of Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot, with a horrified face, eyes huge, mouth open, both hands on his own cheeks; in the lower right foreground, large and brightly lit, a wide black iron wok of bubbling clear golden syrup in which big white cheese balls are bursting apart into ragged white pieces, steam rising; the main subject fills the right 60 percent of the picture, the left 40 percent is plain, calm and empty (a soft blurred warm-brown wall) for text; bright, rich warm golden light on the face and the food, high contrast, readable at a glance on a phone; realistic painted face, not cartoon, not chibi; exactly two arms and two hands, five fingers on each hand, normal round head, whole head in the picture with room above; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKURDA"
+   ],
+   "p": "Only one person in the picture: extreme close-up of Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck, eyes closed in bliss, one happy tear, shining syrup drops on his big white moustache, one hand holding up near his chin a small green leaf bowl with one huge glistening rosogolla, a perfectly smooth round white spongy ball, the other arm hidden under the chador; in the lower right foreground a clay pot of more smooth round white rosogollas; the main subject fills the right 60 percent of the picture, the left 40 percent is plain, calm and empty (a soft blurred warm-brown wall) for text; bright, rich warm golden light on the face and the food, high contrast, readable at a glance on a phone; realistic painted face, not cartoon, not chibi; exactly two arms and two hands, five fingers on each hand, normal round head, whole head in the picture with room above; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "title": "সাতাশ রাত হার… আর দরজায় দাঁড়িয়ে সেই মানুষ, যিনি ছানা ছোঁন না 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "title": "রাতের পর রাত রসে গোল্লা ছাড়ছেন ময়রা… একবার ইট, একবার ফট! 😂"
+  },
+  {
+   "scenes": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "title": "শেষ চিনিটুকু পড়ে আছে… আর অন্ধকার গলিতে পিছু নিয়েছে লণ্ঠন 😮"
+  }
+ ],
+ "youtube": {
+  "title": "দুধ কাটানো নাকি ছিল পাপ! সেই ছানাতেই কীভাবে জন্মালো বাগবাজারের রসগোল্লা? 😮 | Bengali Food History",
+  "description": "বাগবাজার, ১৮৬৮। মাঝরাতে ফুটন্ত রসের সামনে দম বন্ধ করে গুনছে এগারো বছরের ফটিক। ছানার গোল্লা আবার ভাঙলো। দেওয়ালে কাঠকয়লার সাতাশটা দাগ, শেষ চিনিটুকুও ফুরিয়ে এসেছে। আর ঠিক তখনই লণ্ঠন হাতে দরজায় এসে দাঁড়ালেন ঠাকুরদা, ক্ষীরের বুড়ো ময়রা, যিনি দিব্যি কেটেছিলেন জীবনে ছানা ছোঁবেন না। এত রাতে তিনি এখানে কেন?\n\nএকদিন বাংলার মিষ্টি মানেই ছিল ক্ষীর, চিনি আর নারকেল। দুধ কাটানো নাকি ছিল পাপ। সেই ছানা থেকেই কীভাবে এলো সন্দেশ আর রসগোল্লা?\n\nএই ভিডিওতে:\n• রসগোল্লার ইতিহাস: নবীনচন্দ্র দাস, বাগবাজার, ১৮৬৮\n• ছানার আগের মিষ্টি: চন্দ্রপুলি, ক্ষীরের নাড়ু, কদমা, বাতাসা\n• সন্দেশ কথাটার আসল মানে, আর ছানা ছাড়া সন্দেশ\n• দুধ কাটানো কেন অমঙ্গল ভাবতেন অনেকে\n• পর্তুগিজ, ব্যান্ডেলের পনির আর ছানা: যে তর্ক আজও মেটেনি\n• রসগোল্লা কার: বাংলা না ওড়িশা, আর দুই রাজ্যের জিআই স্বীকৃতি (২০১৭ ও ২০১৯)\n\nCHAPTERS\n\nRELATED\n\nআপনার কাছে সেরা রসগোল্লা কোন দোকানের? গরম, না ঠান্ডা? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nHow were Bengal's sweets born? Bagbazar, Calcutta, 1868: eleven-year-old Fatik, apprentice to the young sweet-maker Nobin Chandra Das, watches ball after ball of chhana break in boiling syrup, while his grandfather, an old maker of kheer sweets, has sworn never to touch split milk. Through their story we follow the history of Bengali sweets: kheer and sugar sweets before chhana, the old meaning of sandesh, the debated Portuguese origin of chhana, Bandel cheese, and the rosogolla, with Odisha's claim and the two GI tags of 2017 and 2019. Rosogollar itihas, sandesh history, Bengali food history.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সত্যিকার খাদ্য-ইতিহাসের উপর ভিত্তি করে লেখা।\n\nদ্রষ্টব্য: নবীনচন্দ্র দাস ঐতিহাসিক মানুষ; ফটিক, ঠাকুরদা গদাধর, সাতাশ রাতের হিসেব, সব সংলাপ আর 'দানা মরেনি'র ঘটনা কাল্পনিক। ১৮৬৮ সালটি প্রচলিত মত, সমসাময়িক দলিল আমরা পাইনি। দুধ কাটানো পাপ, ক্ষীরের পুরোনো সন্দেশ, নবীনের আগের দোকান, মারোয়াড়ি ব্যবসায়ীর গল্প আর হারাধন ও ব্রজ ময়রার দাবি শোনা কথা বা পরের যুগের লেখা। পর্তুগিজদের থেকে ছানা শেখার মত নিয়ে পণ্ডিতদের মধ্যে তর্ক আছে। রসগোল্লার উৎস নিয়ে বাংলা ও ওড়িশা দুই পক্ষেরই দাবি আছে; জিআই স্বীকৃতি কে আগে বানিয়েছে তার রায় নয়।\n#রসগোল্লারইতিহাস #রসগোল্লা #বাঙালিরখাবারেরইতিহাস #bengalifoodhistory #নবীনচন্দ্রদাস #গল্পজানলা",
+  "tags": [
+   "রসগোল্লার ইতিহাস",
+   "দুধ কাটানো পাপ",
+   "রসগোল্লা",
+   "নবীনচন্দ্র দাস",
+   "সন্দেশের ইতিহাস",
+   "ছানার ইতিহাস",
+   "বাংলার মিষ্টি",
+   "বাগবাজার",
+   "রসগোল্লা কার",
+   "বাঙালির খাবারের ইতিহাস",
+   "খাবারের ইতিহাস",
+   "পুরনো কলকাতা",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "rosogolla history",
+   "history of rasgulla",
+   "nobin chandra das",
+   "bengali food history",
+   "bengali sweets",
+   "old calcutta",
+   "bangla golpo",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার ছোটবেলার সবচেয়ে মনে থাকা রসগোল্লাটা কোথায় খেয়েছিলেন, কার হাত থেকে? গল্পটা লিখে যান, আমরা পড়বো 🤍"
+ },
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "মাঝরাত। ফুটন্ত রসে পড়লো ছানার গোল্লা। এগারো বছরের ফটিক দম বন্ধ করে গুনছে। এক, দুই, তিন… ফট! আবার ভাঙলো। দেওয়ালে সাতাশটা দাগ, সাতাশ বার হার। ঠিক তখনই দরজায় এসে দাঁড়ালেন ঠাকুরদা। দিব্যি কেটেছিলেন, জীবনে ছানা ছোঁবেন না। তাহলে এত রাতে তিনি এখানে কেন?",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "only one person in the picture: Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot leans over a wide black iron wok of boiling sugar syrup on a low clay oven, holding his breath, cheeks puffed, eyes huge with suspense, both hands gripping his own gamchha, steam rising from the wok, at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s02",
+     "p": "close-up from above of a wide black iron wok of bubbling clear sugar syrup over a wood fire in a clay oven, one white fresh-cheese ball bursting apart into ragged white crumbs and flakes that drift through the syrup, thick steam rising, firelight; no whole balls left; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "punch"
+    },
+    {
+     "id": "s03",
+     "p": "close-up of an old soot-dark brick wall lit by a flickering oil lamp, on it four rows of short plain vertical strokes drawn with charcoal, simple tally strokes only; a stub of charcoal lies on a small ledge below; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s04",
+     "p": "only one person in the picture: Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck stands in the dark doorway of a small brick sweet shop in 1868 Calcutta late at night, holding up a small iron-framed glass candle lantern in one hand, the other hand holding his chador closed, stern shadowed face lit from below, blackness behind him, no moon; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "move": "push"
+    }
+   ],
+   "chapter": "শুরু",
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "এক, দুই, তিন…",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "সাতাশ বার হার!",
+     "say": "সাতাশ বার হার",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 10.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "যে ছানা ছাড়া আজ বাঙালির মিষ্টি ভাবাই যায় না, সেই ছানা কাটানোই নাকি একদিন ছিল পাপ!",
+   "mood": "reveal",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "still life on a dark wooden board in warm lamplight: on the left a heap of fresh crumbly snow-white chhana cheese on an open wet muslin cloth, on the right a round brown clay pot filled with clear syrup and perfectly smooth round white spongy balls, each a plain sphere with no pleats, no folds, not dumplings, not momos; wisps of steam; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ],
+   "card": true
+  },
+  {
+   "id": 2,
+   "narration_bn": "হাত দেখি! ঠাকুরদার গলা শুনেই ফটিক হাত দুটো পেছনে লুকোলো। মাসখানেক আগের কথা।",
+   "mood": "mystery",
+   "gap": 0.6,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "only two people in the picture: on the right Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck stands tall and stern, one arm stretched out with open palm demanding to see something, the other hand holding his chador; on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot shrinks back guiltily with both arms behind his back, hands hidden; they do not touch; inside a poor one-room mud-floored hut with solid mud walls all round in 1868 Calcutta, evening, lit by one open earthen saucer oil lamp, no window; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA",
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "হাত দেখি!",
+     "tone": "angry"
+    }
+   ],
+   "place": "বাগবাজার, কলকাতা · ১৮৬৮"
+  },
+  {
+   "id": 3,
+   "narration_bn": "লাভ হলো না। আঙুলে লেগে আছে টক টক একটা গন্ধ। কাটা দুধের গন্ধ।",
+   "mood": "mystery",
+   "gap": 0.6,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "hand close-up: exactly one hand and one forearm of a thin brown-skinned boy in the whole picture, palm up, five fingers, tiny soft white crumbs of fresh cheese stuck to the fingertips, smooth even skin with no spots, warm light of an oil lamp, plain dark mud wall behind; no faces, no other hands, no text",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "কাটা দুধ!",
+     "say": "কাটা দুধের গন্ধ",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 4.8
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "ঠাকুরদার মুখ কালো হয়ে গেলো। ছানা ঘেঁটেছিস? জানিস না, দুধ কাটানো পাপ?",
+   "mood": "mystery",
+   "gap": 0.6,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "only one person in the picture: close-up of Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck, furious, white eyebrows drawn together, mouth open in anger, one hand raised beside his face with the palm out as if swearing an oath, the other arm hidden under the chador; inside a poor one-room mud-floored hut with solid mud walls all round in 1868 Calcutta, evening, lit by one open earthen saucer oil lamp, no window; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "punch"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "ছানা ঘেঁটেছিস? জানিস না, দুধ কাটানো পাপ?",
+     "tone": "angry"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুধ কাটানো পাপ!",
+     "say": "দুধ কাটানো পাপ",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 4.3
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "ভালো দুধ ইচ্ছে করে নষ্ট করা! আমি ক্ষীরের ময়রা। দিব্যি কাটছি, মরে গেলেও ওই জিনিস ছোঁবো না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "reuse": "s06",
+     "focus": [
+      0.7,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "THAKURDA"
+     ]
+    },
+    {
+     "id": "s10",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "ভালো দুধ ইচ্ছে করে নষ্ট করা! আমি ক্ষীরের ময়রা। দিব্যি কাটছি, মরে গেলেও ওই জিনিস ছোঁবো না।",
+     "tone": "angry"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "খবরদার, ছানা আর ছুঁবি না! ওই দোকানে ফের পা দিলে, এ বাড়ির দরজা তোর জন্য বন্ধ!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s11",
+     "reuse": "s06",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "zoom": 1.15,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "খবরদার, ছানা আর ছুঁবি না! ওই দোকানে ফের পা দিলে, এ বাড়ির দরজা তোর জন্য বন্ধ!",
+     "tone": "shouting"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দরজা বন্ধ!",
+     "say": "এ বাড়ির দরজা",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 4.8
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "ফটিক মাথা নিচু করে রইলো। একটা কথা সে কিছুতেই বলতে পারলো না। ঘরের চালটুকু আসে ওই দোকানের পয়সাতেই।",
+   "mood": "hush",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "only one person in the picture: Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot sits on the mud floor with his head bowed and eyes wet, his arms round his knees, on the floor at the lower right of the picture, large and clearly lit, a small open cloth bundle of white rice and an empty clay cooking pot; inside a poor one-room mud-floored hut with solid mud walls all round in 1868 Calcutta, evening, lit by one open earthen saucer oil lamp, no window; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ঠাকুরদার রাগের কারণ ছিল। গদাধর ময়রার মিষ্টি একদিন গোটা পাড়া খেতো। আর তাতে এক ফোঁটা ছানা থাকতো না।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "only one person in the picture: Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck sits cross-legged before a low clay oven, slowly stirring with one long wooden paddle a wide black iron wok of thick creamy ivory-coloured reduced milk, steam rising, a proud calm face; beside him one half coconut and a lump of brown jaggery; a mud-walled kitchen in old Calcutta, daylight, solid walls, no window; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push"
+    }
+   ],
+   "chapter": "ক্ষীরের যুগ"
+  },
+  {
+   "id": 9,
+   "narration_bn": "তাহলে থাকতো কী? ক্ষীর। দুধ জ্বাল দিতে দিতে ঘন, থকথকে। তার সঙ্গে চিনি, গুড় আর নারকেল।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s14",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.72
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ক্ষীর!",
+     "say": "ক্ষীর",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "তাই দিয়ে চন্দ্রপুলি, ক্ষীরের নাড়ু। আর ছিল শুধু চিনির বাতাসা, কদমা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "top-down close-up of a round brass tray on a mud floor in warm daylight with exactly four separate heaps of old Bengali sweets and nothing else, brass showing between them: ivory half-moon pressed sweets with one straight and one curved edge; small round light-brown milk-fudge balls; small flat white sugar drops; round white ridged hard sugar balls; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "সন্দেশও ছিল। কথাটার আসল মানে খবর। আত্মীয়বাড়িতে সুখবরের সঙ্গে যে মিষ্টি যেতো, তারই নাম হয়ে গেলো সন্দেশ।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "only two people in the picture: at the wooden door of an old brick house in a closed narrow lane of old Calcutta, morning, no distant view: on the left a smiling barefoot messenger of thirty with a black moustache, in a white dhoti and a blue cotton cloth over one shoulder, holds out a flat round leaf-covered basket of small light-brown sweets with both hands; on the right a delighted plump woman of forty in a white sari with a red border, the end over her head, white and red bangles, her hands joined at her chest; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "কিন্তু শোনা যায়, সেই পুরোনো সন্দেশে ছানা ছিল না! ছিল ক্ষীর আর চিনি।",
+   "mood": "reveal",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s17",
+     "reuse": "s16",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "সন্দেশে ছানা নেই!",
+     "say": "সন্দেশে ছানা ছিল না",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "শোনা যায়, বাংলায় ক্ষীর, দই, মাখন, ঘি দেবতার ভোগে লাগতো, কাটা দুধ লাগতো না। ফটিক সব জানতো। কিন্তু ঘরে চাল মোটে দু'দিনের।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    },
+    {
+     "id": "s19",
+     "reuse": "s12",
+     "focus": [
+      0.6,
+      0.55
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "পরদিন অন্ধকার থাকতেই ফটিক তবু বেরোলো। পা টিপে টিপে, গলি পেরিয়ে, সেই বারণ করা দোকানে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "only one person in the picture: Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot tiptoes barefoot along a narrow lane between tall old brick houses before dawn, looking back over his shoulder with frightened eyes, faint blue light and mist, no moon, no distant view, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "pan_left",
+     "fade": true
+    }
+   ],
+   "chapter": "ফিরিঙ্গির ছানা",
+   "amb": "crickets",
+   "amb_gain": 0.16,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2,
+     "gain": 0.15
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "দোকান নবীনচন্দ্র দাসের। বয়স মোটে বছর তেইশ। শোনা যায়, তাঁর আগের দোকানটা টেকেনি। এটাও টিমটিম করছে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "only one person in the picture: Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti sits behind the low wooden counter of a small poor brick sweet shop in 1868 Calcutta, chin on one hand, thoughtful tired eyes, the other hand flat on the counter; before him one brass tray with only a few pale square sweets; soft early morning light, solid brick wall behind; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "NOBIN"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "নবীনচন্দ্র দাস",
+     "say": "নবীনচন্দ্র দাসের",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "নবীন গরম দুধে টক জল ঢাললেন। আর চোখের সামনে দুধটা ফেটে গেলো। সাদা সাদা দলা, আর সবজে জল।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "close-up from above of a round brass pot of hot milk splitting: soft white curd lumps separating from thin pale greenish whey, a small clay cup tipped at the rim with a last thin stream of sour whey falling in, steam rising, morning light; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "ফটিক ঢোক গিলে বললো, পাপ হবে না তো? নবীন হেসে ফেললেন। পাপ হলে কলকাতার অর্ধেক ময়রা নরকে যাবে রে!",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "only two people in the picture: on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot stares with worried round eyes at a steaming brass pot of white curds on the floor, both hands on his own knees; on the right Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti sits cross-legged laughing heartily, one hand on his chest, the other resting on his knee; they do not touch; inside a small brick sweet shop in 1868 Calcutta, morning light, solid brick walls; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK",
+      "NOBIN"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "পাপ হবে না তো?",
+     "tone": "nervous"
+    },
+    {
+     "who": "NOBIN",
+     "say": "পাপ হলে কলকাতার অর্ধেক ময়রা নরকে যাবে রে!",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "কারণ ততদিনে শহরে ছানার সন্দেশের রমরমা। বাবুরা থালা থালা কেনেন। মুখ ফিরিয়ে আছেন শুধু গদাধরের মতো বুড়োরা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "close-up of a wooden counter in a sweet shop in 1868 Calcutta with two round brass trays of fresh chhana sandesh and nothing else: on one, small firm pale-cream square sweets; on the other, soft round slightly flattened creamy-white sweets each with a shallow thumb dent; warm morning light; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "move": "pan_right"
+    },
+    {
+     "id": "s25",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "THAKURDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "ফটিক বললো, দুধ কাটাতে শেখালো কে? নবীন বললেন, লোকে বলে, হুগলির ফিরিঙ্গিরা। মানে পর্তুগিজরা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s23",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.1,
+     "move": "pan_right",
+     "chars": [
+      "FATIK",
+      "NOBIN"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "দুধ কাটাতে শেখালো কে?"
+    },
+    {
+     "who": "NOBIN",
+     "say": "লোকে বলে, হুগলির ফিরিঙ্গিরা। মানে পর্তুগিজরা।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "পর্তুগিজরা?",
+     "say": "মানে পর্তুগিজরা",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 5.7
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "পর্তুগিজরা পনির খেতো। ব্যান্ডেলের পনির আজও বিখ্যাত। অনেকে বলেন, ওদের দেখেই বাঙালির ছানা কাটা শুরু।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "only two people in the picture: around 1650 at a Portuguese riverside settlement on the wide flat Hooghly river in Bengal: on the left a bearded Portuguese man of forty-five in a dark doublet, white collar and brown breeches sits at a wooden table with small round white cheeses in little baskets; on the right a curious lean Bengali milkman of thirty, clean-shaven, in a white dhoti with a yellow cloth on one shoulder, stands beside a clay milk pot, hands at his sides; an old wooden sailing ship far off on the river, flat green bank, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "move": "push"
+    }
+   ],
+   "amb": "water",
+   "amb_gain": 0.14
+  },
+  {
+   "id": 21,
+   "narration_bn": "কিন্তু সব পণ্ডিত মানেন না। দক্ষিণ ভারতের ন'শো বছরের পুরোনো এক বইয়েও টক দিয়ে দুধ কাটানোর কথা আছে। তর্ক আজও চলছে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s27",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s29",
+     "reuse": "s22",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "নবীনের মাথায় তখন অন্য নেশা। সন্দেশ তো শুকনো। তিনি চান এমন মিষ্টি, যা মুখে দিলেই রসে ভরে যাবে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s30",
+     "reuse": "s21",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "NOBIN"
+     ]
+    }
+   ],
+   "chapter": "সাতাশ রাত"
+  },
+  {
+   "id": 23,
+   "narration_bn": "রোজ রাতে ঝাঁপ বন্ধ হলে শুরু হতো পরীক্ষা। ফুটন্ত রসে ছানার গোল্লা। প্রথম রাতেই গোল্লা গলে রস ঘোলা। ফটিক দেওয়ালের দিকে তাকালো। আজ থেকে হারের হিসেব থাকবে ওখানে, কাঠকয়লার দাগে। এক।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "only two people in the picture: on the right Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti squats before a low clay oven, lowering one small white cheese ball on a long iron ladle into a wide black iron wok of boiling syrup, his other hand on his knee, intent face; on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot crouches watching, chin on his fists; steam rising, firelight; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "NOBIN",
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push",
+     "fade": true
+    },
+    {
+     "id": "s32",
+     "reuse": "s31",
+     "focus": [
+      0.28,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "FATIK"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "পাঁচ নম্বর রাত। এবার গোল্লা ভাঙলো না। কিন্তু হলো ইটের মতো শক্ত। ফটিকের নড়া দাঁতটা খুলে এলো!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "only one person in the picture: comic close-up of Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot, wincing with one eye shut, one hand pressed to his cheek, the other hand holding up a small hard yellowish-white ball with one tiny white milk tooth stuck in it; firelight; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "বারো নম্বর রাত। রস পাতলা করা হলো। গোল্লা ফুললো, আরও ফুললো। তারপর ফট!",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s02",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ফট!",
+     "say": "ফট",
+     "pos": "top_right",
+     "dur": 2,
+     "at": 5.7
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "ছানায় মিশলো এক চিমটে সুজি। আঁচ কমলো, আঁচ বাড়লো। পাড়ার লোক হাসে, নবীন ময়রা নাকি চিনি জলে দিচ্ছে। দেওয়ালে দাগ তখন কুড়িটা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s31",
+     "focus": [
+      0.7,
+      0.33
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "NOBIN"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "আর রোজ রাতে বাড়ি ঢোকার আগে ফটিক গঙ্গামাটি দিয়ে হাত ঘষতো। তিনবার। ঠাকুরদাকে বলা আছে, সে ঘাটে রাতের নৌকোর মাল নামায়। গন্ধ পেলেই সব শেষ।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "only one person in the picture: Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot squats alone on the lowest brick step of a river ghat at night, rubbing his two muddy hands together over the dark water, glancing sideways in fear, a small earthen oil lamp on the step beside him, wide dark calm river, starless sky, no moon, no hills; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "push",
+     "fade": true
+    },
+    {
+     "id": "s37",
+     "reuse": "s36",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "FATIK"
+     ]
+    }
+   ],
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 4,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "সাতাশ নম্বর রাত। নবীন চিনির বস্তা উপুড় করলেন। বললেন, আর নেই রে। ধারও কেউ দেবে না। আজ না হলে, আর কোনওদিনই হবে না।",
+   "mood": "hush",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "only one person in the picture: Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti stands holding a coarse jute sack upside down with both hands, only a last thin trickle of white sugar falling into a brass bowl on the floor, his face tired and defeated; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "NOBIN"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "push",
+     "fade": true
+    },
+    {
+     "id": "s39",
+     "reuse": "s38",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "NOBIN"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "NOBIN",
+     "say": "আর নেই রে। ধারও কেউ দেবে না। আজ না হলে, আর কোনওদিনই হবে না।",
+     "tone": "tired"
+    }
+   ],
+   "texts": [
+    {
+     "text": "শেষ চিনি!",
+     "say": "আর নেই রে",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 4.3
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "ফটিক জানতো না, সে রাতে অন্ধকার গলিতে একটা লণ্ঠন তার পিছু নিয়েছিলো।",
+   "mood": "mystery",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "only two people in the picture: a narrow dark lane between tall old brick houses at night, no moon: in front Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot walks quickly towards the viewer, unaware; far behind him in the dark an old man wrapped in a brown chador, his face in shadow, with a white moustache, follows holding a glowing iron-framed glass candle lantern in one hand; no distant view; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push"
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.5,
+     "gain": 0.18
+    },
+    {
+     "kind": "dog_howl",
+     "at": 5,
+     "gain": 0.1
+    }
+   ],
+   "texts": [
+    {
+     "text": "পিছু নিয়েছে কে?",
+     "say": "তার পিছু নিয়েছিলো",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 4.3
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "গোল্লা পড়লো রসে। এক, দুই, তিন… ফট!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "FATIK"
+     ]
+    },
+    {
+     "id": "s42",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.15,
+     "move": "punch"
+    }
+   ],
+   "chapter": "দরজায় লণ্ঠন",
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "এক, দুই, তিন…",
+     "tone": "whispers"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "সাতাশ নম্বর দাগ। আর দরজায়, লণ্ঠন হাতে, ঠাকুরদা।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s43",
+     "reuse": "s03",
+     "focus": [
+      0.7,
+      0.6
+     ],
+     "zoom": 1.8,
+     "move": "push"
+    },
+    {
+     "id": "s44",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "push",
+     "chars": [
+      "THAKURDA"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "ফটিকের গলা শুকিয়ে কাঠ। তবু সে আজ বলে ফেললো, আমাদের ভাতটা এখান থেকেই আসে, ঠাকুরদা।",
+   "mood": "hush",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s45",
+     "p": "only two people in the picture: on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot stands dry-eyed and trembling, chin raised, mouth open as he speaks, both hands clutching his gamchha; on the right, two steps away, Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck stands frozen with a lit iron-framed glass candle lantern in one lowered hand; they do not touch; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK",
+      "THAKURDA"
+     ],
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "আমাদের ভাতটা এখান থেকেই আসে, ঠাকুরদা।",
+     "tone": "nervous"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "বুড়ো মানুষটা যেন চড় খেলেন। ঘাটে মাল নামিয়ে এগারো বছরের ছেলে কত চাল আনতে পারে, সে হিসেব তিনি তো কোনওদিন করেননি। ঘরে তখন শুধু রস ফোটার শব্দ।",
+   "mood": "hush",
+   "gap": 1.5,
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s45",
+     "focus": [
+      0.68,
+      0.33
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "THAKURDA"
+     ]
+    }
+   ],
+   "mood_gain": 0.3,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "তারপর তিনি এগিয়ে গেলেন। নাতির দিকে নয়। কড়াইয়ের দিকে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "only one person in the picture: Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck bends over a steaming black iron wok on a low clay oven, staring at the broken white crumbs in the syrup with a craftsman's intense curious eyes, both hands clasped behind his back; his lit iron-framed glass candle lantern stands on the floor beside him; beside the oven a flat wooden tray with a heap of crumbly white chhana; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "ভাঙা গোল্লার দিকে চেয়ে রইলেন। যেমন করে তাকাতে পারে শুধু একজন ময়রা।",
+   "mood": "mystery",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s48",
+     "reuse": "s47",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "THAKURDA"
+     ]
+    }
+   ],
+   "mood_gain": 0.3
+  },
+  {
+   "id": 36,
+   "narration_bn": "তারপর বারকোশ থেকে তুলে নিলেন এক দলা ছানা।",
+   "mood": "reveal",
+   "gap": 2,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "hand close-up: exactly one hand and one forearm of an old brown-skinned man in the whole picture, five fingers, the edge of a brown woollen chador at the wrist, lifting a small lump of crumbly snow-white chhana cheese from a flat round wooden tray, firelight, dark background; smooth even skin with no spots; no faces, no other hands, no text",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ছানা ছুঁলেন!",
+     "say": "এক দলা ছানা",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "দু'আঙুলে ডলে চোখ বুজলেন। তারপর বললেন, দানা মরেনি।",
+   "mood": "reveal",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "only one person in the picture: close-up of Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck, eyes closed in concentration, one hand raised near his chest rubbing a bit of white chhana between thumb and fingertips, the other arm hidden under the chador, warm firelight on his face; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "move": "push"
+    }
+   ],
+   "chapter": "দানা মরেনি",
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "দানা মরেনি।",
+     "tone": "softly"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দানা মরেনি!",
+     "say": "দানা মরেনি",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "ক্ষীর হোক আর ছানা, ভেতরে দানা থাকলে আঁচে ফাটবেই। তালু দিয়ে ডলো। যতক্ষণ না মাখনের মতো হয়।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "only two people in the picture: on the left Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti kneels, pressing and smearing white chhana with the heel of one hand on a flat round wooden tray, the other hand holding the rim of the tray, sweat on his brow; on the right Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck squats beside the tray watching closely and speaking, his hands on his own knees; they do not touch; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "NOBIN",
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "ক্ষীর হোক আর ছানা, ভেতরে দানা থাকলে আঁচে ফাটবেই। তালু দিয়ে ডলো। যতক্ষণ না মাখনের মতো হয়।"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "নবীন ডলছেন তো ডলছেন। কপাল বেয়ে ঘাম। আস্তে আস্তে ছানা হয়ে এলো রেশমের মতো মসৃণ।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s52",
+     "reuse": "s51",
+     "focus": [
+      0.3,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "NOBIN"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "শেষ চিনিটুকুর রস ছেঁকে আবার চড়লো আঁচে। তাতে পড়লো মোটে তিনটে গোল্লা। এক… দুই… তিন…",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "close-up from above of a wide black iron wok of gently bubbling clear sugar syrup on a clay oven, exactly three small white balls, perfectly smooth plain spheres, sinking into the foaming syrup, steam rising, firelight; no broken pieces; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "push"
+    },
+    {
+     "id": "s54",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "FATIK"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "FATIK",
+     "say": "এক… দুই… তিন…",
+     "tone": "whispers"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 3,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "দশ। কুড়ি। গোল্লা ফুলছে, ফুলছে। ফটিক ভয়ে চোখ বুজে ফেললো।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s55",
+     "reuse": "s53",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s56",
+     "p": "only one person in the picture: close-up of Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot, both eyes squeezed tightly shut, teeth clenched, both fists pressed together under his chin, steam drifting past his face, golden firelight; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "move": "push"
+    }
+   ],
+   "mood_gain": 0.3,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.5,
+     "gain": 0.22
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "গুনতেও ভুলে গেলো।",
+   "mood": "hush",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s57",
+     "reuse": "s56",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "mood_gain": 0.2
+  },
+  {
+   "id": 43,
+   "narration_bn": "ফটিক চোখ খুললো। রসের ওপর দুলছে তিনটে ধবধবে সাদা, তুলতুলে গোল্লা। একটাও ভাঙেনি!",
+   "mood": "festive",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "glowing close-up of exactly three large rosogollas floating in clear golden-lit syrup in a black iron wok, perfectly smooth round white spongy balls, each a plain sphere with no pleats, no folds, not dumplings, not momos, plump, glistening and whole, gentle steam, warm firelight, very appetising; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "move": "pull"
+    },
+    {
+     "id": "s59",
+     "p": "only one person in the picture: close-up of Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot beaming with pure joy, mouth wide open in a laugh, eyes shining with tears, both arms thrown up, golden firelight and steam; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK"
+     ],
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "move": "punch"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ভাঙেনি!",
+     "say": "একটাও ভাঙেনি",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 5.2
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "নবীন প্রথমটা তুললেন শালপাতার বাটিতে। ধরলেন ঠাকুরদার সামনে। ঘর নিঃশব্দ।",
+   "mood": "hush",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s60",
+     "p": "only two people in the picture: seen from the side: on the left Nobin (a lean young Bengali man of twenty-three, short black hair, thin black moustache) in his plain cream short-sleeved cotton tunic tied at the side with strings and a white dhoti bows slightly and holds out with both hands a small bowl of stitched green leaves with one large smooth round white rosogolla in syrup; on the right Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck looks down at it, hesitating, his hands at his sides; they do not touch; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "NOBIN",
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push"
+    }
+   ],
+   "mood_gain": 0.3
+  },
+  {
+   "id": 45,
+   "narration_bn": "ঠাকুরদা মুখে দিলেন। চোখ বুজলেন। সাদা গোঁফ বেয়ে রস গড়ালো। কেউ নিঃশ্বাস ফেলছে না।",
+   "mood": "reveal",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s61",
+     "p": "only one person in the picture: close-up of Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck, eyes closed in wonder, one cheek full, shining drops of clear syrup on his big white moustache, one tear at the corner of his eye, one hand holding a small green leaf bowl near his chest, the other arm hidden under the chador, warm firelight; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "তারপর বললেন, এ যদি পাপ হয়, তবে আর একটা দে।",
+   "mood": "festive",
+   "gap": 2,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "only two people in the picture: Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck on the right laughing out loud with shining wet eyes, holding out an empty small green leaf bowl in one hand, the other hand on his chest; on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot laughing with delight, his hands clasped together; they do not touch; at night inside a small old brick sweet shop in 1868 Calcutta, a closed room with solid soot-dark brick walls all round, no window, nothing outside visible, lit by a wood fire in a low clay oven and one open earthen saucer oil lamp; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "THAKURDA",
+      "FATIK"
+     ],
+     "focus": [
+      0.6,
+      0.38
+     ],
+     "move": "punch"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "এ যদি পাপ হয়, তবে আর একটা দে।",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "শোনা যায়, একদিন এক ধনী মারোয়াড়ি ব্যবসায়ীর ঘোড়ার গাড়ি থামলো দোকানের সামনে। তাঁর ছোট ছেলের বড্ড তেষ্টা পেয়েছে।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s63",
+     "p": "only two people in the picture: in front of a small old brick sweet shop in a closed street of 1868 Calcutta, sunny morning, a black horse carriage standing behind: a rich Marwari merchant of forty-five with a big black moustache, a red turban, a long cream coat and white dhoti, standing with his hands folded in front; beside him his six-year-old son in a small yellow turban, green long tunic and white pyjama, eagerly holding with both hands a small green leaf bowl with one large smooth round white rosogolla in it; tall brick houses close behind, no distant view; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push",
+     "fade": true
+    }
+   ],
+   "chapter": "রসগোল্লা কার?"
+  },
+  {
+   "id": 48,
+   "narration_bn": "নবীন জলের সঙ্গে দিলেন একটা রসগোল্লা। ছেলে তো লাফিয়ে উঠলো! চেখে দেখলেন বাবাও। তারপর হাঁড়ি হাঁড়ি বায়না। রসগোল্লার নাম ছড়িয়ে পড়লো গোটা শহরে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s64",
+     "reuse": "s63",
+     "focus": [
+      0.6,
+      0.52
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s65",
+     "reuse": "s63",
+     "focus": [
+      0.4,
+      0.3
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "কিন্তু রসগোল্লার জন্ম কি এখানেই? ওড়িশার মানুষ বলেন, না। তাঁদের কথায়, পুরীর জগন্নাথ মন্দিরে মা লক্ষ্মীকে এই মিষ্টি ভোগ দেওয়ার রীতি বহু পুরোনো।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s66",
+     "p": "the tall curved white stone tower of the Jagannath temple at Puri in Odisha seen from the wide flat street in golden evening light, palm trees, a deep clear sky, in the foreground on a stone ledge a brown clay pot full of round cream-brown syrupy cheese balls; flat coast, no hills; no people, no hands, no text, no letters, no numbers",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "move": "pull"
+    },
+    {
+     "id": "s67",
+     "reuse": "s66",
+     "focus": [
+      0.5,
+      0.75
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ওড়িশার দাবি",
+     "say": "ওড়িশার মানুষ বলেন",
+     "pos": "top_left",
+     "dur": 2.6,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "বাংলাতেও দাবিদার কম নেই। কেউ বলেন ফুলিয়ার হারাধন ময়রা, কেউ বলেন কলকাতার ব্রজ ময়রা। তাঁরা নাকি নবীনেরও আগে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s68",
+     "reuse": "s05",
+     "focus": [
+      0.72,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "দু'হাজার সতেরোয় সরকারি স্বীকৃতি পেলো বাংলার রসগোল্লা। দু'বছর পরে ওড়িশার রসগোলাও। দুটোই, আলাদা আলাদা নামে। কে আগে, সে তর্ক মেটেনি।",
+   "mood": "mystery",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s69",
+     "reuse": "s58",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s70",
+     "reuse": "s66",
+     "focus": [
+      0.5,
+      0.8
+     ],
+     "zoom": 1.3,
+     "move": "pan_right"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুজনেই পেলো!",
+     "say": "দুটোই",
+     "pos": "top_right",
+     "dur": 2.6,
+     "at": 5.2
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "দেওয়ালে সাতাশের পর আর একটাও দাগ পড়েনি। আর ফটিক? তাকেও আর গঙ্গামাটি দিয়ে হাত ঘষতে হয়নি।",
+   "mood": "dawn",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s71",
+     "reuse": "s03",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "pan_right"
+    },
+    {
+     "id": "s72",
+     "reuse": "s59",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "FATIK"
+     ]
+    }
+   ],
+   "chapter": "সাতাশটা দাগ"
+  },
+  {
+   "id": 53,
+   "narration_bn": "কারণ রোজ ভোরে তার আগেই দোকানে হাজির ঠাকুরদা। ফটিকের ছানা টিপে দেখেন আর হাঁক দেন, দানা মরেনি, আরও ডলতে হবে!",
+   "mood": "dawn",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s73",
+     "p": "only two people in the picture: in a small brick sweet shop in 1868 Calcutta, golden morning light, solid brick walls: on the left Fatik (a thin eleven-year-old Bengali boy, small like a real eleven-year-old, curly black hair) in his knee-length coarse off-white cotton dhoti, a red-checked cotton gamchha cloth round his neck, bare-chested, barefoot kneels happily kneading smooth white chhana on a flat round wooden tray with both hands; on the right Thakurda (an old Bengali man looking about sixty-five, short white hair, big white moustache) in his white knee-length dhoti, a brown woollen chador over his bare shoulders and a string of tulsi beads at his neck sits on a low wooden stool, mock-stern with a hidden smile, one finger raised, the other hand on his knee; a black iron wok of syrup steams on a clay oven behind; they do not touch; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "chars": [
+      "FATIK",
+      "THAKURDA"
+     ],
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "move": "push",
+     "fade": true
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKURDA",
+     "say": "দানা মরেনি, আরও ডলতে হবে!",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "নবীনচন্দ্র দাস ইতিহাসের মানুষ। ফটিক আর তার ঠাকুরদা আমাদের কল্পনা। ঠিক কোন কায়দায় গোল্লা ভাঙা থামলো, তা নিশ্চিত করে কেউ জানে না।",
+   "mood": "farewell",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s74",
+     "reuse": "s21",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.2,
+     "move": "pull",
+     "chars": [
+      "NOBIN"
+     ]
+    },
+    {
+     "id": "s75",
+     "reuse": "s73",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "তবে একটা নরম রসগোল্লার পেছনে থাকে অনেকগুলো ভাঙা গোল্লা। আর সেই হিসেব লেখা থাকে শুধু একটা কালিঝুলি মাখা দেওয়ালে।",
+   "mood": "farewell",
+   "gap": 1.5,
+   "shots": [
+    {
+     "id": "s76",
+     "reuse": "s02",
+     "focus": [
+      0.4,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    },
+    {
+     "id": "s77",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "আপনার কাছে সেরা রসগোল্লা কোন দোকানের? গরম, না ঠান্ডা? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 1,
+   "shots": [
+    {
+     "id": "s78",
+     "reuse": "s05",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    }
+   ]
+  }
+ ]
+}

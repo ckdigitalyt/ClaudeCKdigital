@@ -1,0 +1,71 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/mishti_itihas/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "খবরদার!",
+     "yellow"
+    ],
+    [
+     "ছুঁবি না!",
+     "white"
+    ]
+   ],
+   "strip": "১৮৬৮, বাগবাজার",
+   "title": "দুধ কাটানো নাকি ছিল পাপ! সেই ছানাতেই কীভাবে জন্মালো বাগবাজারের রসগোল্লা? 😮 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/mishti_itihas/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "আবার",
+     "yellow"
+    ],
+    [
+     "ভাঙলো!",
+     "white"
+    ]
+   ],
+   "strip": "১৮৬৮, বাগবাজার",
+   "title": "সাতাশ রাত ফুটন্ত রসে হার মানলো ছানার গোল্লা… দরজায় তখন লণ্ঠন হাতে ঠাকুরদা 😲 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/mishti_itihas/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "আর একটা",
+     "yellow"
+    ],
+    [
+     "দে!",
+     "white"
+    ]
+   ],
+   "strip": "রসগোল্লার গল্প",
+   "title": "ক্ষীরের বুড়ো ময়রার দিব্যি, ছানা ছোঁবেন না… তারপর মুখে দিলেন রসগোল্লা 😢 | Bengali Food History"
+  }
+ ]
+}
