@@ -92,7 +92,7 @@ def fix(ep: dict, desc: str, tags: list, chan: dict, public: set) -> tuple[str, 
             out.append(x)
     while tag_len(out) > 480:
         out.pop()
-    if out != tags:
+    if {x.lower() for x in out} != {x.lower() for x in tags}:  # YouTube returns tags in its own order
         probs.append(f"tags ({tag_len(tags)} chars)")
     return desc[:5000], out, probs
 
