@@ -308,7 +308,8 @@ def main():
             log.warning("could not add to the playlist %s: %s", pl, e)
     if meta.get("comment"):
         comment(vid, meta["comment"])
-    short_id = upload_short(name, out, vid, meta, cfg)
+    shorts_on = json.loads((LF / "channel.json").read_text()).get("shorts", True)  # owner, 23 Dec 2026: off for now
+    short_id = upload_short(name, out, vid, meta, cfg) if shorts_on else None
     if short_id:  # point the full video's description at its Short too
         try:
             from bvg.upload import _service
@@ -327,7 +328,7 @@ def main():
         tz = ZoneInfo("Asia/Kolkata")
         fb_main = fb_reel(out / "short.mp4", ep["short"]["title"], vid, ep.get("series"),
                           dt.datetime.combine(dt.datetime.now(tz).date(), dt.time(19, 30), tz))
-    extras = upload_extra_shorts(name, out, vid, meta, cfg)
+    extras = upload_extra_shorts(name, out, vid, meta, cfg) if shorts_on else []
     pub = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     # a fixed re-upload keeps the episode's first date, so it doesn't take the next episode's day (next_episode)
     old = pub.get(name, {})

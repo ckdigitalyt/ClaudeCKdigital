@@ -80,11 +80,18 @@ picture stays up 9-12 s. Fixes made: the writer's first-minute rules (write_epis
 before 1:00, first eerie event before 0:50, 2-3 on-screen word callouts) and the build's opening pace
 (build_episode.quicken: no picture longer than ~4.5 s in the first 75 s). Check the retention table in
 reports/latest.md after every release: the target is 60%+ still watching at 10% of the video.
-- **Ghost stories only, until one ghost video passes 1,000 views** (from 22 Dec 2026). The one channel in our space
-  that grew fast is pure ghost stories (10-50x the history channels' views per video); our own sekal videos did
-  worse than our ghost videos; and a mixed channel confuses whom YouTube should show it to. The written sekal
-  episodes stay in the queue behind the ghost ones (not deleted); the wedding-feast video (22 Dec) is the last sekal
-  test: if its 7-day views beat the ghost median, revisit.
+- **Two lanes from 23 Dec 2026 (owner approved): ghost stories and Bengali food history.** The ghost-only rule
+  (22 Dec) is ended: the food-history video (biyer_bhoj, "রসগোল্লা তখনও জন্মায়নি!…") made 214 views in its first
+  day, 3x our best ghost video's five days, and ROOTS বাংলা's biggest videos are food history too. Food-history
+  episodes are series "sekal" with the title label "| Bengali Food History": a real food or custom of old Bengal
+  told through one family's day, a surprising then-and-now fact in the title's first 40 characters, honest about
+  what is hearsay (the "দ্রষ্টব্য" line). Alternate the lanes; the next two episodes are food history. The ghost
+  lane's test is boba_dhora (bright thumbnail, animation, fast first minute): if after 3 days its CTR and the
+  share still watching at 10% are clearly better than the older ghost videos, keep that recipe; if not, rethink the
+  ghost format before writing more of it. Other sekal episodes (no food) stay behind both lanes in the queue.
+- **No Shorts for now** (owner, 23 Dec 2026): 18 Shorts brought about 200 views and no subscribers. channel.json
+  "shorts": false stops rendering and uploading them; episodes still carry "short"/"extra_shorts" so they can be
+  turned back on later. Revisit with the owner.
 - **A recurring family for the ghost stories** (experiment 5 promoted): the same two or three children and their
   grandmother, with the same faces and clothes, in most ghost stories, so returning viewers recognise the show and
   binge it. Our own look and names; never a copy of another channel's characters or flat cartoon style.

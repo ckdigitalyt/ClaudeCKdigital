@@ -389,7 +389,8 @@ def main():
         sys.path.insert(0, str(ROOT / "tools/short"))
         import make_short
         make_short.main(str(out / "render.json"), str(out / "video.mp4"))
-        if teaser(ep, phrases, scenes, spec, out):
+        chan = json.loads((ROOT / "tools/longform/channel.json").read_text())
+        if chan.get("shorts", True) and teaser(ep, phrases, scenes, spec, out):  # Shorts off: channel.json
             subprocess.run([sys.executable, str(ROOT / "tools/short/make_short.py"), str(out / "short.json"),
                             str(out / "short.mp4")], check=True)  # own process: a clean 1080x1920 frame
             print("short.mp4 rendered", flush=True)
