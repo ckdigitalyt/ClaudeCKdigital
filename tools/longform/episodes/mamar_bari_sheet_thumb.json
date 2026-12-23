@@ -1,0 +1,68 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/mamar_bari_sheet/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "আর আমি,",
+     "yellow"
+    ],
+    [
+     "মা?",
+     "white"
+    ]
+   ],
+   "title": "দিদা নাম ডাকলেন মামার বাড়ির পাঁচ ভাইবোনের… লেপের তলা থেকে সাড়া দিলো ছ'জন 😨 | মামার বাড়ির ভূত"
+  },
+  {
+   "art": "tools/longform/mamar_bari_sheet/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "ছ'নম্বর",
+     "yellow"
+    ],
+    [
+     "কে?",
+     "white"
+    ]
+   ],
+   "title": "লণ্ঠনের আলোয় শীতের রাতে নাম ডাকা… বিছানার শেষে উঁকি দিলো আরও একটা ভেজা মুখ 😨 | মামার বাড়ির ভূত"
+  },
+  {
+   "art": "tools/longform/mamar_bari_sheet/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "কার",
+     "yellow"
+    ],
+    [
+     "জন্য?",
+     "white"
+    ]
+   ],
+   "title": "দিদা তুলে রাখলেন একখানা পাটিসাপটা… ভোরে রেকাবি খালি, মেঝেতে ভেজা পায়ের ছাপ 😨 | মামার বাড়ির ভূত"
+  }
+ ]
+}

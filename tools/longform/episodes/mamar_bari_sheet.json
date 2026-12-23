@@ -1,0 +1,1749 @@
+{
+ "title": "মামার বাড়ির ছ'নম্বর সাড়া",
+ "title_sub": "হুগলি · ১৯৬৬",
+ "series": "bhoot",
+ "lane": "bhoot",
+ "keyword": "মামার বাড়ির ভূত",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "an old brick house in a village in Hooghly district, West Bengal, India, winter 1966",
+ "characters": {
+  "MINU": "Minu, a slim fifteen-year-old Bengali village girl with a serious oval face, large dark eyes and a long black plait tied with a red ribbon, wearing a yellow cotton sari with a thin green border, a maroon woollen shawl over her shoulders and red glass bangles",
+  "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
+  "DIDA": "Dida, their grandmother, a small Bengali widow of sixty-five with a lightly lined, sharp-eyed face and grey-streaked white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck, no bangles, bare wrists",
+  "KHOKON": "Khokon, their cousin, a sturdy twelve-year-old Bengali village boy with a broad face, thick eyebrows and short crew-cut black hair, wearing a navy-blue hand-knitted woollen sweater over a white shirt and grey cotton shorts, barefoot",
+  "TUNI": "Tuni, their cousin, a small eight-year-old Bengali village girl with a round face, bright eyes and two short plaits tied with white ribbons, wearing a pink cotton frock under a brown hand-knitted cardigan, barefoot",
+  "MAMI": "Mami, their aunt, a plump Bengali village woman of forty with a kind round face and black hair in a bun, sindoor in her hair parting and a red dot on her forehead, wearing a blue-checked cotton sari with a red border and a brown woollen shawl, white shankha and red pola bangles on her wrists",
+  "JHUNU": "Jhunu, the ghost of a seven-year-old Bengali village girl who drowned long ago, small like a real seven-year-old, a thin oval face with pale bluish-white smooth skin, large dark eyes that catch the light, wet black hair cut straight at the jaw and dripping, wearing a faded red cotton frock with puffed sleeves, soaked through, barefoot, eerie but never gory"
+ },
+ "voice_cast": {
+  "MINU": "TEEN_GIRL",
+  "BULU": "BOY",
+  "DIDA": "ELDER_WOMAN",
+  "KHOKON": "BOY",
+  "TUNI": "TEEN_GIRL",
+  "MAMI": "MOTHER",
+  "JHUNU": "GHOST"
+ },
+ "img_dir": "tools/longform/mamar_bari_sheet",
+ "seed": 457,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "JHUNU"
+   ],
+   "p": "extreme close-up of the small pale wet face of a ghost girl peeping out from under the edge of a thick cotton quilt at the end of a row of sleeping children on a floor bed at night, only her face and her dripping wet black hair visible above the quilt edge, no hands visible, her large dark eyes wide and glowing in the hurricane-lantern light, water drops falling from her hair, frightening but never gory; behind her, softly out of focus, two sleeping children's heads on pillows an arm's length away, she does not touch them; Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, bright readable colours, warm lantern light on the face; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "MINU",
+    "JHUNU"
+   ],
+   "p": "close-up of Minu sitting bolt upright under a quilt at night, her face frozen in terror, eyes wide and mouth open, lit by a hurricane lantern; further back, at the far end of the floor bed by the wall, an arm's length away and not touching her, a small pale wet ghost girl's face peeps from under the quilt edge with glowing dark eyes and dripping hair, frightening but never gory; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, bright readable colours, warm lantern light on the face; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "DIDA",
+    "JHUNU"
+   ],
+   "p": "Dida kneeling on a red cement floor at night, her lined face wet with tears but calm and loving, holding out with both hands a small round bell-metal plate with one large rolled patishapta crepe (a thin pale cream crepe rolled into a tube with brown coconut-and-jaggery filling), lit large and warm by a hurricane lantern on the floor; a little way off, not touching, a small barefoot pale ghost girl in a soaked faded red frock with dripping jaw-length black hair stands in the shadow looking at the plate; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, bright readable colours, warm lantern light on the face; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   19,
+   20
+  ],
+  "title": "পাঁচটা নাম ডাকা হলো, সাড়া এলো ছ'টা… শেষেরটা কার গলা? 😨"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    24,
+    25,
+    26,
+    27
+   ],
+   "title": "মামি দুধ দিয়েছিলেন পাঁচ গেলাস… সকালে খালি গেলাস ছ'টা কেন? 😨"
+  },
+  {
+   "scenes": [
+    29,
+    30,
+    31,
+    32
+   ],
+   "title": "কুয়াশার পুকুরঘাটে একা হাসছিলো টুনি… ওর সঙ্গে খেলছিলো কে? 😱"
+  }
+ ],
+ "youtube": {
+  "title": "দিদা নাম ডাকলেন মামার বাড়ির পাঁচ ভাইবোনের… লেপের তলা থেকে সাড়া দিলো ছ'জন 😨 | মামার বাড়ির ভূত",
+  "description": "পৌষের কুয়াশা, হুগলির এক গ্রামে দিদার পুরনো বাড়ি, ১৯৬৬। শীতের ছুটিতে মামার বাড়ি এসেছে পনেরো বছরের মিনু আর দশ বছরের বুলু। রোজ রাতে লণ্ঠন নেভানোর আগে দিদা একে একে নাম ডাকেন, আর সবাই সাড়া দেয়, \"এই তো দিদা\"। এক রাতে দিদা নাম ডাকলেন পাঁচজনের। সাড়া দিলো ছ'জন। ছ'নম্বর সাড়াটা দিলো কে?\n\nমামার বাড়ির নিয়ম: লণ্ঠন নেভানোর আগে প্রত্যেকের নাম ডেকে গুনে নিতে হয়, সবাই আছে কিনা।\n\nএই ভিডিওতে:\n• শীতের ছুটিতে মামার বাড়ি: এক ঘরে সব ভাইবোন, মেঝের বিছানা, মোটা লেপ\n• রাতে নাম ডেকে গোনার পুরনো নিয়ম, হ্যারিকেন লণ্ঠন\n• খেজুর রস, গাছি, নলেন গুড় জ্বাল দেওয়া\n• পৌষ সংক্রান্তির পাটিসাপটা আর দুধপুলি\n• কুয়াশা-ঢাকা পুকুরঘাট, ভেজা পায়ের ছাপ আর ছ'নম্বর গেলাস\n• দিদা, মিনু আর বুলুর আরেকটা গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনার মামার বাড়ির শীতের ছুটির কোন রাতটা আজও মনে পড়ে? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nMamar Bari (the maternal uncle's village house): in the winter of 1966, in a village in Hooghly, fifteen-year-old Minu and her brother Bulu spend the winter holidays at their grandmother's old house, all the cousins sleeping in one room under thick quilts. Every night before blowing out the lantern Dida calls their names, and each answers. One night she calls five names and six voices answer. Wet footprints, a sixth glass of milk, a game by the pond that nobody started, and Dida's old answer. A Bengali horror story, bhuter golpo, mamar barir bhuter golpo, bangla bhuter golpo, shiter raat, didar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি বাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#মামারবাড়িরভূত #ভূতেরগল্প #bhutergolpo #মামারবাড়ি #শীতেরছুটি #গল্পজানলা",
+  "tags": [
+   "মামার বাড়ির ভূত",
+   "মামার বাড়ির ভূতের গল্প",
+   "দিদা নাম ডাকলেন",
+   "মামার বাড়ি",
+   "শীতের ছুটি",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "শীতের রাতের ভূতের গল্প",
+   "দিদার গল্প",
+   "পুকুরঘাট",
+   "লেপের তলায়",
+   "বাংলা ভূতের গল্প",
+   "mamar bari",
+   "mamar barir bhuter golpo",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "ছোটবেলায় মামার বাড়ির শীতের রাতে কে আপনাদের গল্প শোনাতেন, আর কোন নিয়মটা না মানলে বকুনি জুটত? কমেন্টে লিখে জানান 🙏"
+ },
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "লণ্ঠনটা উঁচু করে দিদা একে একে নাম ডাকলেন। মিনু। এই তো দিদা। বুলু। এই তো দিদা। খোকন, টুনি, পল্টু। পাঁচটা নাম, পাঁচটা সাড়া। তারপর ঘরের একেবারে শেষ মাথা থেকে, লেপের তলা থেকে, একটা সরু ভেজা গলা বললো, এই তো দিদা। ঘরে শুয়ে ছিলো পাঁচজন। ছ'নম্বর সাড়াটা দিলো কে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "inside the big bedroom of an old brick village house at night, a closed room with solid lime-washed walls all round, no window, a red cement floor, a long bed made on the floor with thick cotton quilts, lit only by one hurricane lantern held up high by Dida, who sits on a low wooden cot by the door, her face lit orange and tense; in front of her five children lie in one row under the thick quilts with only their heads showing, and at the far end of the row, by the wall, after a clear gap, the quilt rises in one more small hump with nobody's head visible; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu lies first in the row and Bulu next to her; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "close-up at floor level of the far end of a row of thick cotton quilts on a red cement floor at night beside a lime-washed wall, warm hurricane-lantern light from the side, the quilt's edge lifted a little and from under it only the top of a small head of wet black hair shows, a dark wet patch spreading on the floor and one drop of water falling from the quilt edge, eerie, no face visible; this is Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory, almost entirely hidden; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": [
+      "JHUNU"
+     ]
+    }
+   ],
+   "chapter": "শুরু",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "মিনু।"
+    },
+    {
+     "who": "MINU",
+     "say": "এই তো দিদা।"
+    },
+    {
+     "who": "DIDA",
+     "say": "বুলু।"
+    },
+    {
+     "who": "BULU",
+     "say": "এই তো দিদা।"
+    },
+    {
+     "who": "JHUNU",
+     "say": "এই তো দিদা।",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ছ'নম্বর সাড়া?",
+     "say": "ছ'নম্বর সাড়াটা",
+     "at": 21.0,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 15.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "মামার বাড়ির সেই ঘরে আজও কেউ একা শোয় না।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "an old two-storey brick village house in Hooghly district at night in thick winter fog, a thatched cowshed beside it, coconut and date palms, a village pond in front with worn brick steps (a ghat) going down into the water, one faint orange lantern glow at a doorway, flat land, no hills, no moon, starless sky; no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "card": true,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.5,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "কুয়াশায় ঢাকা পুকুরঘাটের পাশে গরুর গাড়ি থামলো। দিদা নেমেই থমকে দাঁড়ালেন। ঘাটের ধাপ ভেজা। যেন এইমাত্র কেউ জল থেকে উঠে এসেছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "a misty winter morning beside a village pond in Hooghly district, a bullock cart with a curved bamboo-matting hood has stopped on the mud path, Dida has just stepped down and stands frozen staring at the pond steps, Minu still sitting in the cart behind her looking at Dida's face; date palms in the fog, flat land, no hills; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "MINU"
+     ]
+    },
+    {
+     "id": "s05",
+     "p": "close-up of old worn brick steps of a village pond ghat on a foggy winter morning, the top steps wet and shining as if someone has just climbed out of the water, water still trickling down them, the dark still pond below, the rest of the brick dry and dusty; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "হুগলির গ্রাম · ১৯৬৬",
+   "amb": "water",
+   "texts": [
+    {
+     "text": "ধাপ ভেজা!",
+     "say": "ঘাটের ধাপ ভেজা",
+     "at": 5.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "শীতে দিদা কখনও এ বাড়িতে রাত কাটান না। কেন, কেউ জানে না। এবার এসেছেন বড়মামার জোরাজুরিতে, মিনু আর বুলুকে সঙ্গে নিয়ে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s06",
+     "reuse": "s04",
+     "focus": [
+      0.36,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "রাতে পাঁচ ভাইবোনের বিছানা পড়লো এক ঘরে, মেঝেতে, পাশাপাশি। লণ্ঠন হাতে দিদা বললেন, এ বাড়ির একটা নিয়ম আছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "inside the big bedroom of an old brick village house at night, a closed room with solid lime-washed walls all round, no window, a red cement floor, a long bed made on the floor with thick cotton quilts, warm light of one hurricane lantern falling in from the left edge of the picture where someone holds it by the door, out of the picture; five children lie side by side under the quilts with their heads on pillows, all looking up towards the lantern light, from left: Minu, Bulu, then Khokon, a sturdy twelve-year-old boy with a crew cut, then Tuni, a small eight-year-old girl with two short plaits, then little Poltu, a six-year-old boy with close-cropped black hair, fast asleep with only his head out of the quilt next to the wall; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "chapter": "প্রথম রাত",
+   "amb": "crickets"
+  },
+  {
+   "id": 5,
+   "narration_bn": "লণ্ঠন নেভানোর আগে আমি নাম ডাকবো। প্রত্যেকে সাড়া দিবি, এই তো দিদা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "medium close-up of Dida sitting on a low wooden cot at night, holding up a lit hurricane lantern in her right hand by its wire handle, her left hand resting in her lap, her sharp eyes stern and serious, the lantern light on her face, a lime-washed wall behind her, no window; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "লণ্ঠন নেভানোর আগে আমি নাম ডাকবো। প্রত্যেকে সাড়া দিবি, এই তো দিদা।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "নাম ডাকা",
+     "say": "নাম ডাকবো",
+     "at": 1.9,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "বুলু ফিক করে হাসলো, এ কি ইস্কুল নাকি? দিদা হাসলেন না। পাঁচটা নাম, পাঁচটা সাড়া। তারপর লণ্ঠনে ফুঁ।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "reuse": "s08",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "BULU",
+      "MINU"
+     ]
+    },
+    {
+     "id": "s11",
+     "reuse": "s09",
+     "focus": [
+      0.42,
+      0.55
+     ],
+     "zoom": 1.45,
+     "move": "punch",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "এ কি ইস্কুল নাকি?",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "অন্ধকারে মিনুর ঘুম আসছিলো না। হঠাৎ ঘরের শেষ মাথায়, দেওয়ালের দিকে, কে যেন খিলখিল করে হাসলো। খুব আস্তে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "the same bedroom in near darkness after the lantern is blown out, faint bluish night glow, Minu lying awake under the quilt in the foreground with her eyes wide open, turning her head towards the far end of the row, where little Poltu, a six-year-old boy with close-cropped black hair, fast asleep with only his head out of the quilt lies last beside the bare cold lime-washed wall with only empty floor beyond him; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "chars": [
+      "MINU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "amb_gain": 0.15,
+   "texts": [
+    {
+     "text": "খিলখিল হাসি",
+     "say": "খিলখিল করে হাসলো",
+     "at": 6.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "মিনু উঠে বসলো। শেষে শুয়ে আছে ছোট্ট পল্টু, ঘুমে কাদা। তার ওপাশে শুধু ঠান্ডা দেওয়াল।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s12",
+     "focus": [
+      0.72,
+      0.5
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 4.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "আর দরজার পাশে, অন্ধকারে, দিদা বসে আছেন। জেগে। তাকিয়ে আছেন ঠিক ওই কোণটার দিকে।",
+   "mood": "reveal",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Dida sitting upright and wide awake on a low wooden cot beside a closed wooden door in a dark room at night, her shawl pulled round her, her face faintly lit by the bluish glow, staring fixedly at one corner of the room, her hands folded in her lap; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 10,
+   "narration_bn": "ভোর হলো কুয়াশায় মুড়ে। আর ঘরের মেঝেতে, দরজা থেকে বিছানার শেষ মাথা পর্যন্ত, ছোট্ট ছোট্ট ভেজা পায়ের ছাপ।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.6
+     ],
+     "zoom": 1.3,
+     "move": "push",
+     "fade": true
+    },
+    {
+     "id": "s16",
+     "p": "morning light falling across a red cement floor inside an old village bedroom, a line of small wet bare footprints of a seven-year-old child going from the closed wooden door straight to the far end of a row of rumpled quilts on the floor, the footprints glistening, all pointing in one direction towards the bed; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "ভেজা পায়ের ছাপ",
+   "texts": [
+    {
+     "text": "ভেজা পায়ের ছাপ",
+     "say": "ভেজা পায়ের ছাপ",
+     "at": 6.5,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "মামি বললেন, নিশ্চয়ই পল্টু ভোরবেলা পুকুরে গেছিলো। কিন্তু পল্টুর পা দুটো লেপের তলায়, শুকনো, গরম।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "morning in the village bedroom, Mami standing near the doorway with a broom in one hand, frowning down at small wet footprints on the red cement floor, behind her on the floor bed little Poltu, a six-year-old boy with close-cropped black hair, still asleep with only his head out of the quilt; Mami in her blue-checked cotton sari with a red border and brown woollen shawl, sindoor in her hair parting, white shankha and red pola bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "MAMI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAMI",
+     "say": "নিশ্চয়ই পল্টু ভোরবেলা পুকুরে গেছিলো।"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "ছাপগুলো এতো ছোট, যেন সাত আট বছরের কোনও বাচ্চার। সব ছাপ ঘরে ঢুকেছে। একটাও ছাপ ঘর থেকে বেরোয়নি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s16",
+     "focus": [
+      0.3,
+      0.55
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "বেরোয়নি!",
+     "say": "বেরোয়নি",
+     "at": 8.1,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "দিদা কিছু বললেন না। ভেজা ন্যাতা এনে নিজের হাতে ছাপগুলো মুছে দিলেন। মিনু দেখলো, দিদার হাত কাঁপছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "close-up of one old woman's hand with smooth even skin and a bare wrist with no bangles, the edge of a plain white sari falling over it, wiping a small wet child's footprint off a red cement floor with a folded wet rag, the hand slightly trembling, morning light, exactly one hand and one forearm in the whole picture; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s20",
+     "reuse": "s17",
+     "focus": [
+      0.7,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "সকালে বড়মামা ঘাটের ধারে উনুনে রস জ্বাল দিচ্ছেন। নলেন গুড়ের গন্ধে চারদিক ম ম করছে। কিন্তু মিনুর চোখ বারবার চলে যাচ্ছে ঘাটের ধাপের দিকে।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "a sunny winter morning beside the village pond, a big shallow iron pan of bubbling golden-brown date-palm juice on a long clay oven dug in the ground, steam rising; Baromama, a tall thin Bengali man of forty-five with a thin moustache and short greying hair, in a white dhoti and a brown woollen chador, stirring it with a long wooden paddle; Bulu and Khokon standing beside him at the edge of the pond steps, Khokon leaning to whisper to Bulu with a glance at the dark water; flat land, date palms, no hills; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Khokon in his navy-blue hand-knitted woollen sweater over a white shirt and grey cotton shorts, short crew-cut black hair, a sturdy boy of twelve; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BULU",
+      "KHOKON"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "বুলু জিজ্ঞেস করলো, পুকুরে চান করা যায়? খোকন গলা নামিয়ে বললো, শীতকালে এ পুকুরে কেউ নামে না। দিদার বারণ।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s21",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "KHOKON",
+      "BULU"
+     ]
+    }
+   ],
+   "amb": "water",
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "পুকুরে চান করা যায়?"
+    },
+    {
+     "who": "KHOKON",
+     "say": "শীতকালে এ পুকুরে কেউ নামে না। দিদার বারণ।",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "কেন বারণ, খোকন জানে না। শুধু জানে, পুরনো আলমারিতে একটা ছোট্ট লাল জামা রাখা আছে। কেউ ছোঁয় না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "an old dark wooden almirah with one door slightly open in a dim room of an old village house, inside on a shelf lies one small folded faded red cotton child's frock with puffed sleeves, a thin beam of light on it, dust in the air; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "লাল জামা",
+     "say": "লাল জামা",
+     "at": 5.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "দ্বিতীয় রাতে মামি পাঁচ গেলাস গরম দুধ দিয়ে গেলেন, নলেন গুড় মেশানো। গুনে গুনে পাঁচটা। তারপর লণ্ঠন হাতে দিদা।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "night in the village bedroom by lantern light, Mami setting down a brass tray holding exactly five brass tumblers of steaming hot milk on the floor beside the floor bed, the milk pale golden-brown from date-palm jaggery; Mami in her blue-checked cotton sari with a red border and brown woollen shawl, sindoor in her hair parting, white shankha and red pola bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MAMI"
+     ]
+    }
+   ],
+   "chapter": "ছ'নম্বর সাড়া",
+   "amb": "crickets"
+  },
+  {
+   "id": 18,
+   "narration_bn": "দিদা নাম ডাকলেন একে একে। মিনু, বুলু, খোকন, টুনি, পল্টু। পাঁচটা সাড়া এলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s25",
+     "reuse": "s08",
+     "focus": [
+      0.3,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "mood_gain": 0.3
+  },
+  {
+   "id": 19,
+   "narration_bn": "দিদা ফুঁ দিতে যাবেন, তখনই ঘরের শেষ মাথা থেকে আরও একটা সরু গলা। এই তো দিদা।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "JHUNU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "JHUNU",
+     "say": "এই তো দিদা।",
+     "tone": "whispers"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 3.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "দিদা নাম ডাকলেন পাঁচজনের। সাড়া দিলো ছ'জন।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s09",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.6,
+     "move": "punch",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "সাড়া দিলো ছ'জন",
+     "say": "সাড়া দিলো ছ'জন",
+     "at": 1.9,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "বুলু লেপের তলা থেকে ফিসফিস করলো, দিদি, কে বললো? মিনু চোখের ইশারায় চুপ করতে বললো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Minu and Bulu lying side by side under a thick quilt at night, only their frightened faces out, Bulu whispering with huge eyes, Minu with one finger raised to her own lips, lantern light from the side; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "দিদি, কে বললো?",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "দিদা লণ্ঠনটা উঁচু করলেন। শেষ মাথায় পল্টুর ওপাশে লেপটা একটু উঁচু, যেন ছোট্ট কেউ শুয়ে। তারপর আস্তে আস্তে লেপটা নেমে গেলো, সমান হয়ে।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "lantern light falling on the far end of a row of thick quilts on a red cement floor beside a lime-washed wall, little Poltu, a six-year-old boy with close-cropped black hair, fast asleep with only his head out of the quilt, and beyond him, after a clear gap of empty quilt, the quilt raised in one small hump the size of a seven-year-old child with no head showing, a wet dark patch on the floor beside it, nothing touching Poltu; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "id": "s30",
+     "reuse": "s29",
+     "focus": [
+      0.7,
+      0.55
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ],
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 8.0,
+     "gain": 0.09
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "দিদা শুধু বললেন, ঘুমো সব। আর সারারাত লণ্ঠনটা নেভালেন না। ঘুমের ঘোরে মিনু শুনলো, দিদা বিড়বিড় করে গুনছেন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s14",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ঘুমো সব।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "সকালে মামি গেলাস তুলতে এসে থমকে গেলেন। পাঁচটা নয়। বিছানার পাশে ছ'টা খালি গেলাস।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "morning light on a red cement floor beside a rumpled floor bed, a row of exactly six empty brass tumblers with traces of milk: five identical ones and, at the end of the row, one smaller, older, darker brass tumbler; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ছ'টা গেলাস",
+   "texts": [
+    {
+     "text": "ছ'টা গেলাস!",
+     "say": "ছ'টা খালি গেলাস",
+     "at": 5.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ছ'নম্বরটা ছোট্ট, পেতলের, পুরনো। মামি বললেন, এ গেলাস তো তোলা থাকে পুরনো আলমারিতে। এটা এলো কী করে?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Mami crouching by the floor bed in morning light holding up one small old dark brass tumbler and staring at it in confusion, five other brass tumblers on the floor beside her; Mami in her blue-checked cotton sari with a red border and brown woollen shawl, sindoor in her hair parting, white shankha and red pola bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MAMI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAMI",
+     "say": "এ গেলাস তো তোলা থাকে পুরনো আলমারিতে। এটা এলো কী করে?",
+     "tone": "nervous"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "দিদা গেলাসটা নিয়ে বুকের কাছে চেপে ধরলেন। কিছু না বলে নিজের ঘরে চলে গেলেন। দরজা বন্ধ।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Dida walking away down a dim veranda of an old brick house in morning light, clutching a small old brass tumbler to her chest with both hands, her face full of grief, tears in her eyes; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "মিনু দেখেছিলো, গেলাসের তলায় একটু দুধ তখনও লেগে ছিলো। অথচ দুধ ঢালা হয়েছিলো পাঁচটা গেলাসেই। কেউ সত্যিই খেয়েছে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s32",
+     "focus": [
+      0.85,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "বিকেলে উঠোনে পিঠে গড়া চলছে, কাল পৌষ সংক্রান্তি। মামি নারকেল কুরছেন, নলেন গুড়ের পুর হচ্ছে। হঠাৎ খেয়াল হলো, টুনি নেই।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "a winter afternoon in the courtyard of an old brick village house, Mami sitting on a low wooden stool grating a coconut on a curved iron grater (bonti-style coconut scraper), a brass bowl of brown coconut-and-jaggery filling beside her, Minu sitting next to her rolling rice-flour dough, Minu suddenly looking up and around, worried; Mami in her blue-checked cotton sari with a red border and brown woollen shawl, sindoor in her hair parting, white shankha and red pola bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MAMI",
+      "MINU"
+     ]
+    }
+   ],
+   "chapter": "লাল জামার মেয়ে"
+  },
+  {
+   "id": 29,
+   "narration_bn": "মিনু ছুটলো পুকুরঘাটে। কুয়াশা নামছে। টুনি বসে আছে একেবারে নিচের ধাপে, জলের কাছে। একা একা হাসছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "a foggy winter dusk at the village pond ghat, Minu hurrying down the top brick steps, alarmed, and far below on the lowest step right beside the dark water, Tuni sitting alone, laughing happily at nobody, and on the step beside her six small pale freshwater shells laid out in a neat circle as if for a game, mist over the water, date palms faint behind, flat land, no hills; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Tuni in her pink cotton frock under a brown hand-knitted cardigan, two short plaits tied with white ribbons, small like a real eight-year-old; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": [
+      "MINU",
+      "TUNI"
+     ]
+    }
+   ],
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.5,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "পাশের ধাপে গোল করে সাজানো ছ'টা ঝিনুক। যেন কেউ খেলছিলো। এ খেলা কে পাতলো?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s37",
+     "focus": [
+      0.62,
+      0.78
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ],
+   "amb": [
+    "water",
+    "crickets"
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "টুনি বললো, লাল জামা পরা একটা মেয়ে আমার সঙ্গে খেলছিলো। ওর চুল ভেজা। ও বললো, ওকে কেউ ডাকে না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s39",
+     "reuse": "s37",
+     "focus": [
+      0.45,
+      0.68
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUNI",
+      "MINU"
+     ]
+    }
+   ],
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "lines": [
+    {
+     "who": "TUNI",
+     "say": "লাল জামা পরা একটা মেয়ে আমার সঙ্গে খেলছিলো। ওর চুল ভেজা। ও বললো, ওকে কেউ ডাকে না।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ওকে কেউ ডাকে না",
+     "say": "ওকে কেউ ডাকে না",
+     "at": 7.1,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "মিনুর গা দিয়ে ঠান্ডা স্রোত নেমে গেলো। ধাপের ওপর, টুনির পাশে, একটা ছোট্ট ভেজা হাতের ছাপ। শুকোচ্ছে।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "close-up of a dry worn brick step of a pond ghat at dusk, on it one single small wet handprint of a seven-year-old child, slowly drying at its edges, mist and dark water just below; no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 6.0,
+     "gain": 0.09
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "সে রাতে মিনু দিদার তক্তপোশে গিয়ে বসলো। দিদা, ও কে? লাল জামা পরা মেয়েটা কে?",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "night, Minu sitting beside Dida on a low wooden cot by a closed door, a hurricane lantern turned low on the floor between their feet, Minu turned towards Dida asking urgently, Dida looking down at her own hands in her lap; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "DIDA"
+     ]
+    }
+   ],
+   "chapter": "ঝুনু",
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "দিদা, ও কে? লাল জামা পরা মেয়েটা কে?",
+     "tone": "nervous"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "দিদা অনেকক্ষণ চুপ। তারপর বললেন, ঝুনু। আমার ছোট মেয়ে। তোর মায়ের ছোট বোন।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s41",
+     "focus": [
+      0.66,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ঝুনু। আমার ছোট মেয়ে। তোর মায়ের ছোট বোন।",
+     "tone": "sad"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ঝুনু",
+     "say": "ঝুনু।",
+     "at": 2.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.5,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "অনেক বছর আগের এক শীতের ভোর। এমনই কুয়াশা। গাছি রসের হাঁড়ি নামাচ্ছে। সাত বছরের ঝুনু একা চলে গেছিলো ঘাটে, ঝিনুক কুড়োতে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "long ago, a very foggy winter dawn at the same village pond, seen from behind: a small seven-year-old girl with jaw-length black hair in a bright red cotton frock with puffed sleeves, barefoot, walking alone down the brick ghat steps towards the water, a small cloth bundle for shells in one hand; far away in the mist a date-palm tapper on a tall palm; soft warm sepia-tinted light like a memory, flat land, no hills; only the girl's back is visible, her face is not shown; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fade": true
+    }
+   ],
+   "amb": "water"
+  },
+  {
+   "id": 36,
+   "narration_bn": "কেউ দেখেনি। বেলা বাড়লে সবাই খুঁজতে বেরোলো। ডাকাডাকি, হাঁকাহাঁকি। পুকুরের জলে ভাসছিলো শুধু লাল জামাটা।",
+   "mood": "farewell",
+   "gap": 1.5,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "the misty still surface of a village pond in pale winter morning light, close to the brick steps a small red cotton child's frock floating alone on the water, ripples around it, nothing else in the water, sad and quiet, not gory; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "amb": "water"
+  },
+  {
+   "id": 37,
+   "narration_bn": "দিদার গলা ভেঙে এলো। সেই রাতে ঘুমের মধ্যে বারবার গুনতাম। এক, দুই, তিন। চার নম্বর নেই। সেই থেকে এ বাড়িতে রোজ রাতে নাম ডাকি। গুনে দেখি, সবাই আছে কিনা।",
+   "mood": "farewell",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s45",
+     "reuse": "s41",
+     "focus": [
+      0.62,
+      0.38
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    },
+    {
+     "id": "s46",
+     "reuse": "s14",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "সেই রাতে ঘুমের মধ্যে বারবার গুনতাম। এক, দুই, তিন। চার নম্বর নেই। সেই থেকে এ বাড়িতে রোজ রাতে নাম ডাকি। গুনে দেখি, সবাই আছে কিনা।",
+     "tone": "crying"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "মিনু ফিসফিস করে বললো, তাহলে ও আসে কেন? দিদা বললেন, শীতে আমি এ বাড়িতে থাকি না। এত বছর ওর নামটা কেউ ডাকেনি। ও শুধু গোনায় পড়তে চায়। তোদের মতো করেই সাড়া দিয়েছে। খেলার সাথী পেয়েছে তো।",
+   "mood": "farewell",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s41",
+     "focus": [
+      0.36,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU",
+      "DIDA"
+     ]
+    },
+    {
+     "id": "s47b",
+     "reuse": "s12",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "তাহলে ও আসে কেন?",
+     "tone": "whispers"
+    },
+    {
+     "who": "DIDA",
+     "say": "শীতে আমি এ বাড়িতে থাকি না। এত বছর ওর নামটা কেউ ডাকেনি। ও শুধু গোনায় পড়তে চায়। তোদের মতো করেই সাড়া দিয়েছে। খেলার সাথী পেয়েছে তো।",
+     "tone": "sad"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 12.0,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "পরদিন পৌষ সংক্রান্তি। উঠোন জুড়ে পাটিসাপটা আর দুধপুলি। বুলু একাই খেলো সাতখানা পাটিসাপটা।",
+   "mood": "festive",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "top-down close-up of a large round bell-metal plate on a woven mat in winter sunlight, on one side a neat pile of patishapta: thin pale cream crepes rolled into tubes with a brown coconut-and-jaggery filling showing at their open ends, and beside the plate a bell-metal bowl of dudh puli: small white oval rice-flour dumplings with pinched edges in thick creamy milk; exactly these two sweets and nothing else; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "শেষ নাম"
+  },
+  {
+   "id": 40,
+   "narration_bn": "সন্ধেবেলা দিদা একটা ছোট্ট কাঁসার রেকাবিতে একখানা পাটিসাপটা আলাদা করে তুলে রাখলেন। পাশে রাখলেন একটা ছোট্ট ঝিনুক। কাউকে কিছু বললেন না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "evening in a dim room by the glow of a small clay oil lamp, Dida kneeling alone and placing one rolled patishapta crepe on a small round bell-metal saucer-plate with one small pale freshwater shell beside it, her face quiet and sad, her other hand resting on her knee; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "সে রাতে কুয়াশা ঢুকে আসছিলো দরজার ফাঁক দিয়ে। দিদা লণ্ঠন তুলে ডাকলেন। মিনু, বুলু, খোকন, টুনি, পল্টু।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "inside the big bedroom of an old brick village house at night, a closed room with solid lime-washed walls all round, no window, a red cement floor, a long bed made on the floor with thick cotton quilts, white winter fog creeping in under and around a closed wooden door and spreading low across the floor, Dida sitting on the low wooden cot beside the door holding up the hurricane lantern and calling out, the children's heads in a row under the quilts in the foreground; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.42
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": [
+    "crickets",
+    "wind"
+   ],
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 2.0,
+     "gain": 0.08
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "পাঁচটা সাড়া। তারপর চুপ। ছ'নম্বর সাড়া এলো না।",
+   "mood": "mystery",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s52",
+     "reuse": "s01",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "amb": "crickets",
+   "mood_gain": 0.3
+  },
+  {
+   "id": 43,
+   "narration_bn": "তার বদলে, টপ, টপ। জল পড়ার শব্দ। বিছানার শেষ মাথা থেকে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "extreme close-up of drops of water dripping one by one from the edge of a thick cotton quilt onto a red cement floor at night, a small dark pool spreading, warm hurricane-lantern light glinting in the drops; no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "টপ, টপ",
+     "say": "টপ, টপ।",
+     "at": 1.0,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.0,
+     "gain": 0.15
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "লণ্ঠনের আলো কাঁপলো। আর মিনু দেখলো, পল্টুর ওপাশে, দেওয়াল ঘেঁষে, লেপের কিনারা থেকে উঁকি দিচ্ছে একটা ছোট্ট মুখ। ফ্যাকাশে, ভেজা। চোখদুটো লণ্ঠনের আলোয় জ্বলছে।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "at the far end of a row of thick quilts on a floor bed at night, beside a lime-washed wall, a small pale wet child's face peeping out from under the edge of the quilt, only her face and wet hair visible, eyes catching the hurricane-lantern light, water dripping from her hair onto the floor; little Poltu, a six-year-old boy with close-cropped black hair, fast asleep with only his head out of the quilt a clear arm's length away from her, nothing touching him; frightening but not gory; Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "chars": [
+      "JHUNU"
+     ]
+    },
+    {
+     "id": "s55",
+     "p": "Minu sitting bolt upright under the quilt at night, both hands clutching the quilt edge at her chest, her eyes wide with terror and mouth open, staring towards the far end of the row, lantern light flickering on her face; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU"
+     ]
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 45,
+   "narration_bn": "সরু ভেজা গলায় মুখটা বললো, আর আমি, মা?",
+   "mood": "reveal",
+   "gap": 2.4,
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s54",
+     "focus": [
+      0.62,
+      0.42
+     ],
+     "zoom": 1.55,
+     "move": "push",
+     "chars": [
+      "JHUNU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "JHUNU",
+     "say": "আর আমি, মা?",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "আর আমি, মা?",
+     "say": "আর আমি, মা?",
+     "at": 2.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "দিদা চিৎকার করলেন না। লণ্ঠনটা মেঝেতে নামিয়ে রাখলেন। তারপর খুব নরম গলায় ডাকলেন, ঝুনু।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "Dida kneeling on the red cement floor at night near the end of the floor bed, setting the hurricane lantern down on the floor beside her, her face calm and tender with tears in her eyes, looking towards the far end of the row, one hand on her knee; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ঝুনু।",
+     "tone": "softly"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 6.0,
+     "gain": 0.07
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "বিছানার শেষ মাথা থেকে সাড়া এলো, এই তো মা।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s58",
+     "reuse": "s54",
+     "focus": [
+      0.6,
+      0.48
+     ],
+     "zoom": 1.3,
+     "move": "pull",
+     "chars": [
+      "JHUNU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "JHUNU",
+     "say": "এই তো মা।",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "দিদা রেকাবিটা এগিয়ে দিলেন মেঝের ওপর। বললেন, তোকে গুনেছি মা, রোজ গুনি। এই নে, তোর পাটিসাপটা। এবার যা, ঘুমো গে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "night by lantern light, Dida kneeling on the floor and sliding a small round bell-metal saucer-plate with one rolled patishapta crepe across the red cement floor towards the far end of the floor bed, keeping her distance; there, by the wall, half hidden under the edge of the quilt, the small pale wet face of the ghost girl watches the plate; they do not touch; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Jhunu, a small ghost girl exactly like a real seven-year-old, a pale bluish-white face with smooth even skin, large dark eyes catching the lantern light, wet black jaw-length hair dripping, in her faded red cotton frock with puffed sleeves soaked through, eerie but never gory; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "DIDA",
+      "JHUNU"
+     ]
+    }
+   ],
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "তোকে গুনেছি মা, রোজ গুনি। এই নে, তোর পাটিসাপটা। এবার যা, ঘুমো গে।",
+     "tone": "softly"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "মুখটা একবার মিনুর দিকে তাকালো। একটুখানি হাসলো, যেন লজ্জা পেয়েছে। তারপর লেপের কিনারা আস্তে নেমে গেলো। জলের শব্দ থেমে গেলো।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s60",
+     "reuse": "s55",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s61",
+     "reuse": "s29",
+     "focus": [
+      0.66,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 50,
+   "narration_bn": "ভোরে রেকাবি খালি। মেঝেতে আবার ভেজা পায়ের ছাপ, এবার উল্টো দিকে। দরজা পেরিয়ে, উঠোন পেরিয়ে, পুকুরঘাটের সিঁড়ি বেয়ে, জলের ভেতর।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "first light of a foggy winter dawn on a red cement floor, an empty small round bell-metal saucer-plate lying by the end of a floor bed, and a line of small wet bare child's footprints leading away from it to an open wooden door with white fog beyond; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fade": true
+    },
+    {
+     "id": "s63",
+     "p": "a foggy winter dawn at the village pond ghat, a line of small wet bare child's footprints going down the worn brick steps one by one and disappearing into the still misty water, nobody there, date palms faint in the fog, flat land, no hills; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ],
+   "chapter": "ভোরের ঘাট",
+   "amb": "water",
+   "texts": [
+    {
+     "text": "উল্টো দিকে",
+     "say": "এবার উল্টো দিকে",
+     "at": 3.8,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "সেদিন দিদা পুরনো আলমারি খুলে লাল জামাটা রোদে দিলেন। অনেক বছর পর।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s64",
+     "p": "a bright sunny winter morning in the courtyard of an old brick village house, one small faded red cotton child's frock with puffed sleeves hung alone to air on a bamboo clothes pole in warm golden sunlight, softly moving in a light breeze, an old dark wooden almirah with its doors open visible through the open doorway of the house behind, a tulsi plant on its brick stand, flat land, date palms beyond the wall, no hills, peaceful and sad; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "তারপর থেকে প্রতি শীতে, যেখানেই থাকুন, দিদা নাম ডাকতেন ছ'জনের। শেষ নামটা ঝুনু। সাড়া আর আসেনি। কিন্তু মিনু জানতো, ও শুনছে।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s65",
+     "p": "a later winter night in a village bedroom by hurricane-lantern light, Dida sitting on a low wooden cot calling names with a gentle smile, Minu lying under the quilt in the foreground with her eyes open, smiling softly towards the empty far end of the row by the wall, closed room with solid walls, no window; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "DIDA",
+      "MINU"
+     ]
+    }
+   ],
+   "amb": "crickets"
+  },
+  {
+   "id": 53,
+   "narration_bn": "যারা চলে যায়, তারা হয়তো বেশি কিছু চায় না। শুধু চায়, কেউ রোজ তাদের নামটা ডাকুক।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s66",
+     "reuse": "s63",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "amb": "water"
+  },
+  {
+   "id": 54,
+   "narration_bn": "আপনার মামার বাড়ির শীতের ছুটির কোন রাতটা আজও মনে পড়ে? কেউ কি নাম ধরে গুনে তবে আলো নেভাতেন? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s67",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "amb": "crickets"
+  }
+ ]
+}
