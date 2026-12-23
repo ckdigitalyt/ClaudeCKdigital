@@ -347,7 +347,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, exactly one ghost in the whole picture, alone, floating with his round belly out, one hand patting it, burping happily with a little cloud of crumbs, eyes half closed like a fussy food critic, beside a wooden stool with a brass plate in a village bedroom at night",
+     "p": "Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, exactly one ghost, alone, with exactly two arms and two hands: his left hand pats his round belly and his right hand is raised to his mouth as he burps happily with a little cloud of crumbs, eyes half closed like a fussy food critic, beside a wooden stool with a brass plate in a village bedroom at night",
      "move": "push",
      "focus": [
       0.5,
@@ -401,7 +401,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "comic chaos in a village bedroom at night: a white pillow smacking into Tublu's face with feathers flying as he stumbles beside the bed, Mithi standing on the other side of the bed with her throwing arm still out and her other hand over her mouth, and Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, exactly one ghost in the whole picture, high up near the ceiling beams in the far corner of the room, far away from both children, laughing; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "p": "comic chaos in a village bedroom at night, only two children and no one else: a white pillow smacking into Tublu's face with feathers flying as he stumbles beside the bed, and Mithi standing on the other side of the bed with her throwing arm still out and her other hand over her mouth; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
      "move": "punch",
      "focus": [
       0.5,
@@ -409,8 +409,7 @@
      ],
      "chars": [
       "TUBLU",
-      "MITHI",
-      "GHOTON"
+      "MITHI"
      ]
     }
    ],
@@ -613,16 +612,14 @@
    "shots": [
     {
      "id": "s24",
-     "p": "inside a mud-walled village bedroom at night: Thamma standing in the doorway holding up a hurricane lantern, peering at a clay water pitcher in the corner, Tublu and Mithi hiding behind her, peeking out nervously on either side of her; Thamma in her plain white borderless widow's sari wrapped fully down to her ankles over a white blouse, never trousers or shorts, a brown woollen shawl, round glasses, white hair in a bun; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "p": "inside a mud-walled village bedroom at night, only one person in the picture: Thamma alone standing in the doorway holding up a hurricane lantern, peering curiously at a clay water pitcher in the corner of the room; Thamma in her plain white borderless widow's sari wrapped fully down to her ankles over a white blouse, never trousers or shorts, a brown woollen shawl, round glasses, white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "chars": [
-      "THAMMA",
-      "TUBLU",
-      "MITHI"
+      "THAMMA"
      ]
     }
    ],
@@ -732,7 +729,7 @@
    "shots": [
     {
      "id": "s28",
-     "p": "inside a mud-walled village bedroom at night: Thamma holding out a brass plate of rolled patishapta with a warm smile towards Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, exactly one ghost in the whole picture, who floats a few steps away from her with his hands clasped shyly; Tublu and Mithi peek from behind Thamma's other side, far from the ghost; Thamma in her plain white borderless widow's sari wrapped fully down to her ankles over a white blouse, never trousers or shorts, a brown woollen shawl, round glasses, white hair in a bun; the ghost has only his one curly tuft of hair; Tublu in his red-and-white striped half-sleeve sweater over a white vest and blue shorts, a black woollen monkey cap pushed up on his spiky black hair; Mithi in her yellow woollen frock with a green cardigan and red socks, two short pigtails with red ribbons",
+     "p": "inside a mud-walled village bedroom at night, only two figures in the picture: Thamma holding out a brass plate of rolled patishapta with a warm smile towards Ghoton the small round pot-bellied grey-blue cartoon ghost whose body fades into a wisp instead of legs, big round yellow eyes, one curly tuft of hair, a wide buck-toothed grin, a tiny red gamchha tied round his belly, exactly one ghost, who floats a few steps away from her with his hands clasped shyly; Thamma in her plain white borderless widow's sari wrapped fully down to her ankles over a white blouse, never trousers or shorts, a brown woollen shawl, round glasses, white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -740,9 +737,7 @@
      ],
      "chars": [
       "THAMMA",
-      "GHOTON",
-      "TUBLU",
-      "MITHI"
+      "GHOTON"
      ]
     }
    ],
