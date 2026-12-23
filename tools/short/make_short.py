@@ -508,7 +508,9 @@ def main(spec_path, out_path):
                                                birds=bool(lv.get("birds", False)),
                                                parallax=float(lv.get("parallax", spec.get("parallax", 1.0))),
                                                **{k: bool(lv.get(k, False)) for k in
-                                                  ("water", "wind", "stars", "fog", "fireflies", "ghost")})
+                                                  ("water", "wind", "stars", "fog", "fireflies", "ghost",
+                                                   "sway", "dusk")},
+                                               window=lv.get("window"))
                     print("animated", s["img"], "layers", len(made[key].layers), "faces", len(made[key].lms),
                           "flames", len(made[key].flames), flush=True)
                 lives[k] = None if made[key].still else made[key]

@@ -192,6 +192,13 @@ def live_extras(pp: str, ep: dict, o: dict) -> dict:
             "fog": outdoor and night and ep.get("series") == "bhoot" and ep.get("format") != "cartoon",
             "fireflies": _has(pp, ("firefly", "fireflies", "jonaki")),
             # float only when the ghost is the only figure (a cut-out of a person would float with it)
+            # moving light: a carried lantern swings its light; a night window lets in moonlight (a shot can place
+            # it with "light": {"window": [fx, fy]}); a dusk picture darkens as we watch
+            "sway": _has(pp, ("lantern", "hurricane lamp", "lamp", "torch")) and
+                    _has(pp, ("holding", "holds", "carrying", "carries", "raising", "raises", "holding up", "lifts")),
+            "window": ((o.get("light") or {}).get("window") or
+                       ("auto" if _has(pp, ("window", "moonlight", "moonlit")) and night and not outdoor else None)),
+            "dusk": _has(pp, ("dusk", "sunset", "twilight", "evening", "sundown")),
             "ghost": (bool(o.get("chars")) and set(o["chars"]) <= ghosts) or
                      (not o.get("chars") and _has(pp, GHOST_WORDS) and not _has(pp, LIVE_WORDS))}
 
@@ -224,7 +231,7 @@ def plan(ep, phrases, scenes, total, out: Path):
         tot_w = sum(x.get("w", 1.0) for x in sh)
         t = st["t0"]
         for x in sh:
-            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w", "reuse")}
+            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w", "reuse", "light")}
             if x.get("reuse"):  # a new framing of an earlier picture (saves the daily image allowance)
                 d["img"] = f'{ep["img_dir"]}/{x["reuse"]}.jpg'
             if isinstance(d.get("zoom"), (int, float)):  # a single zoom: hold it with a slow creep
