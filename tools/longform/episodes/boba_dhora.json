@@ -61,9 +61,18 @@
   },
   {
    "id": 1,
-   "narration_bn": "ঘুম ভেঙে দেখেছেন, শরীরটা আর নড়ছে না? বর্ধমানের এক বাড়িতে, এক গরমের ছুটিতে, ঠিক তাই হয়েছিলো।",
    "mood": "mystery",
-   "gap": 3.6,
+   "gap": 1.8,
+   "card": true,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 1.0,
+     "gain": 0.08
+    }
+   ],
+   "amb": "crickets",
+   "narration_bn": "ঘুম ভেঙে দেখেছেন, শরীরটা আর নড়ছে না? পনেরো বছরের টুম্পার সঙ্গে ঠিক তাই হয়েছিলো।",
    "shots": [
     {
      "id": "s03",
@@ -74,41 +83,29 @@
       0.5
      ]
     }
-   ],
-   "card": true,
-   "sfx": [
-    {
-     "kind": "bell",
-     "at": 1.0,
-     "gain": 0.08
-    }
-   ],
-   "amb": "crickets"
+   ]
   },
   {
    "id": 2,
-   "narration_bn": "গরমের ছুটি। দুপুরে রাস্তা খাঁ খাঁ, ছাদে শুকোচ্ছে আমের আচার, আর বিকেলে কালবৈশাখীর অপেক্ষা।",
-   "mood": "dawn",
-   "gap": 0.7,
-   "shots": [
+   "mood": "hush",
+   "gap": 0.6,
+   "place": "বর্ধমান · ১৯৯১",
+   "texts": [
     {
-     "id": "s04",
-     "p": "a blazing hot summer afternoon in a small Bengal town lane, empty road shimmering, shutters closed, a dog sleeping in the shade of a tea stall, dark storm clouds gathering far away, no text, no letters, no numbers",
-     "move": "pan_right",
-     "focus": [
-      0.5,
-      0.5
-     ]
+     "text": "মাধ্যমিক",
+     "say": "সামনের বছর মাধ্যমিক",
+     "at": 0.3,
+     "pos": "top_right",
+     "dur": 2.6
     }
    ],
-   "place": "বর্ধমান · ১৯৯১",
-   "amb": "rain"
-  },
-  {
-   "id": 3,
-   "narration_bn": "পনেরো বছরের টুম্পার অবশ্য ছুটি নেই। সামনের বছর মাধ্যমিক। বাবা বলে দিয়েছেন, স্টার পেতেই হবে।",
-   "mood": "hush",
-   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "স্টার পেতেই হবে।"
+    }
+   ],
+   "narration_bn": "গরমের ছুটি, তবু ওর ছুটি নেই। সামনের বছর মাধ্যমিক। বাবা বলে দিয়েছেন, স্টার পেতেই হবে।",
    "shots": [
     {
      "id": "s05",
@@ -123,70 +120,14 @@
       "TUMPA"
      ]
     }
-   ],
-   "texts": [
-    {
-     "text": "মাধ্যমিক",
-     "say": "সামনের বছর মাধ্যমিক",
-     "at": 3.1,
-     "pos": "top_right",
-     "dur": 2.8
-    }
-   ],
-   "lines": [
-    {
-     "who": "BABA",
-     "say": "স্টার পেতেই হবে।"
-    }
    ]
   },
   {
-   "id": 4,
-   "narration_bn": "বাবার কথাগুলো সারাদিন মাথায় ঘোরে। পাশের বাড়ির মিঠুদি গতবার স্টার পেয়েছে, পাড়ার সবাই সেই গল্প করে। আর টুম্পার বুকের ভেতর কী যেন একটা ভারী হয়ে থাকে।",
-   "mood": "hush",
+   "id": 3,
+   "mood": "mystery",
    "gap": 0.7,
-   "shots": [
-    {
-     "id": "s06",
-     "p": "Tumpa watching sadly from behind her window grille as neighbours in the lane congratulate an older girl with a box of sweets, afternoon light; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
-     "move": "push",
-     "focus": [
-      0.5,
-      0.42
-     ],
-     "chars": [
-      "TUMPA"
-     ]
-    }
-   ]
-  },
-  {
-   "id": 5,
-   "narration_bn": "রাতে খাওয়ার পর টুম্পা বই খুলে বসে দোতলার ছোট ঘরে। টিউবলাইটের আলো, মাথার ওপর ঘটঘট করে ঘুরছে পাখা। দেওয়ালে টিকটিকি।",
-   "mood": "hush",
-   "gap": 0.7,
-   "shots": [
-    {
-     "id": "s07",
-     "p": "night in a small upstairs bedroom in the early 1990s, Tumpa studying at a wooden table under a white tube light on the wall, an old ceiling fan turning, books piled up, a lizard on the wall, a bed with a mosquito net behind her; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
-     "move": "push",
-     "focus": [
-      0.5,
-      0.42
-     ],
-     "chars": [
-      "TUMPA"
-     ],
-     "fade": true
-    }
-   ],
-   "chapter": "লোডশেডিং"
-  },
-  {
-   "id": 6,
-   "narration_bn": "আর ঠিক এগারোটায়, রোজকার মতো, লোডশেডিং।",
-   "mood": "hush",
-   "gap": 1.2,
+   "amb": "crickets",
+   "narration_bn": "সে রাতেও এগারোটায় লোডশেডিং। হ্যারিকেনের আলোয় পড়তে পড়তে কখন যেন চোখ বুজে এলো। তালপাতার পাখাটা বুকের ওপর।",
    "shots": [
     {
      "id": "s08",
@@ -196,24 +137,7 @@
       0.5,
       0.45
      ]
-    }
-   ],
-   "texts": [
-    {
-     "text": "রাত ১১টা, লোডশেডিং",
-     "say": "আর ঠিক এগারোটায়",
-     "at": 0.2,
-     "pos": "top_left",
-     "dur": 2.8
-    }
-   ]
-  },
-  {
-   "id": 7,
-   "narration_bn": "অন্ধকার। পাখা থেমে যায়। গরমে গা চটচট করে। টুম্পা হ্যারিকেন জ্বালে, আর হাতে নেয় তালপাতার পাখা।",
-   "mood": "hush",
-   "gap": 0.7,
-   "shots": [
+    },
     {
      "id": "s09",
      "p": "Tumpa lighting a hurricane lantern on her study table in the dark, a round palm-leaf hand fan in her other hand, sweat on her face, warm orange light; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
@@ -225,40 +149,7 @@
      "chars": [
       "TUMPA"
      ]
-    }
-   ]
-  },
-  {
-   "id": 8,
-   "narration_bn": "পাশের ঘরে ঠাকুমা। নিচে বাবা মা। গোটা পাড়া নিঝুম। শুধু দূরে কুকুরের ডাক, আর দেওয়াল ঘড়ির টিকটিক।",
-   "mood": "mystery",
-   "gap": 0.7,
-   "shots": [
-    {
-     "id": "s10",
-     "p": "a small-town lane at night during a power cut, every house dark, a stray dog barking under a dead street lamp, stars above the flat rooftops, no text, no letters, no numbers",
-     "move": "pan_left",
-     "focus": [
-      0.5,
-      0.5
-     ]
-    }
-   ],
-   "amb": "crickets",
-   "sfx": [
-    {
-     "kind": "dog_howl",
-     "at": 5.2,
-     "gain": 0.1
-    }
-   ]
-  },
-  {
-   "id": 9,
-   "narration_bn": "সেই রাতে পড়তে পড়তে কখন যেন টুম্পা ঘুমিয়ে পড়লো। পাখাটা বুকের ওপর।",
-   "mood": "hush",
-   "gap": 0.7,
-   "shots": [
+    },
     {
      "id": "s11",
      "p": "Tumpa asleep on her bed under the mosquito net at night, the round palm-leaf fan resting on her chest, the hurricane lantern turned low on the table; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
@@ -271,11 +162,10 @@
       "TUMPA"
      ]
     }
-   ],
-   "amb": "crickets"
+   ]
   },
   {
-   "id": 10,
+   "id": 4,
    "narration_bn": "ঘুম ভাঙলো হঠাৎ। ঘর অন্ধকার। হ্যারিকেন নিভে গেছে। দেওয়াল ঘড়ির রেডিয়ামের কাঁটায় রাত দুটো।",
    "mood": "mystery",
    "gap": 0.7,
@@ -302,7 +192,7 @@
    ]
   },
   {
-   "id": 11,
+   "id": 5,
    "narration_bn": "টুম্পা পাশ ফিরতে গেলো। পারলো না। হাত, পা, আঙুল, কিছুই নড়ছে না। যেন গোটা শরীরটা পাথর।",
    "mood": "mystery",
    "gap": 0.7,
@@ -330,7 +220,7 @@
    ]
   },
   {
-   "id": 12,
+   "id": 6,
    "narration_bn": "আর তখনই চোখে পড়লো। খাটের পায়ের কাছে, অন্ধকারের চেয়েও কালো একটা কিছু বসে আছে। মানুষের মতো, কিন্তু মানুষ নয়।",
    "mood": "reveal",
    "gap": 1.2,
@@ -348,7 +238,7 @@
    ]
   },
   {
-   "id": 13,
+   "id": 7,
    "narration_bn": "টুম্পা চিৎকার করতে চাইলো। গলা দিয়ে একটা শব্দও বেরোলো না।",
    "mood": "hush",
    "gap": 1.4,
@@ -366,7 +256,7 @@
    ]
   },
   {
-   "id": 14,
+   "id": 8,
    "narration_bn": "কতক্ষণ এভাবে কাটলো, জানে না। তারপর দপ করে জ্বলে উঠলো টিউবলাইট। কারেন্ট এসেছে। খাটের পায়ের কাছে কেউ নেই।",
    "mood": "reveal",
    "gap": 1.0,
@@ -383,7 +273,7 @@
    ]
   },
   {
-   "id": 15,
+   "id": 9,
    "narration_bn": "শুধু তালপাতার পাখাটা, যেটা বুকের ওপর ছিলো, পড়ে আছে খাটের ঠিক পায়ের কাছে।",
    "mood": "reveal",
    "gap": 1.6,
@@ -409,7 +299,7 @@
    ]
   },
   {
-   "id": 16,
+   "id": 10,
    "narration_bn": "সকালে টুম্পা মাকে বললো। মা হাসলেন, রাত জেগে পড়লে অমন স্বপ্ন হয়। বাবা খবরের কাগজ থেকে মুখ না তুলেই বললেন, ভূতের চিন্তা ছেড়ে অঙ্কটা করো।",
    "mood": "dawn",
    "gap": 0.7,
@@ -442,7 +332,27 @@
    ]
   },
   {
-   "id": 17,
+   "id": 11,
+   "mood": "hush",
+   "gap": 0.7,
+   "narration_bn": "পাশের বাড়ির মিঠুদি গতবার স্টার পেয়েছে, পাড়ার সবাই সেই গল্প করে। আর টুম্পার বুকের ভেতর কী যেন একটা ভারী হয়ে থাকে।",
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Tumpa watching sadly from behind her window grille as neighbours in the lane congratulate an older girl with a box of sweets, afternoon light; Tumpa in her pale blue cotton salwar kameez with small white flowers and a thin white dupatta, her hair in a single long plait",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TUMPA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
    "narration_bn": "সারাদিন টুম্পা নিজেকে বোঝালো। স্বপ্ন। শুধুই স্বপ্ন।",
    "mood": "hush",
    "gap": 0.7,
@@ -463,7 +373,25 @@
    "amb": "rain"
   },
   {
-   "id": 18,
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "rain",
+   "narration_bn": "দুপুরে রাস্তা খাঁ খাঁ। কালবৈশাখীর অপেক্ষায় আকাশ থমথমে। টুম্পা বই খুলে বসে থাকে, কিন্তু একটা অক্ষরও মাথায় ঢোকে না।",
+   "shots": [
+    {
+     "id": "s04",
+     "p": "a blazing hot summer afternoon in a small Bengal town lane, empty road shimmering, shutters closed, a dog sleeping in the shade of a tea stall, dark storm clouds gathering far away, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "id": 13
+  },
+  {
+   "id": 14,
    "narration_bn": "বিকেলে ঠাকুমা ছাদে আমের আচার রোদে দিচ্ছিলেন। টুম্পার মুখের দিকে একবার তাকিয়ে কী যেন বলতে গিয়েও থেমে গেলেন।",
    "mood": "hush",
    "gap": 0.7,
@@ -484,7 +412,32 @@
    ]
   },
   {
-   "id": 19,
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 5.0,
+     "gain": 0.1
+    }
+   ],
+   "narration_bn": "সে রাতে শোয়ার আগে টুম্পা দরজার ছিটকিনিটা দুবার দেখলো। গোটা পাড়া নিঝুম। দূরে কুকুরের ডাক, আর দেওয়াল ঘড়ির টিকটিক।",
+   "shots": [
+    {
+     "id": "s10",
+     "p": "a small-town lane at night during a power cut, every house dark, a stray dog barking under a dead street lamp, stars above the flat rooftops, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "id": 15
+  },
+  {
+   "id": 16,
    "narration_bn": "রাত এগারোটা। লোডশেডিং। হ্যারিকেন। পাখা। আর রাত দুটোয় আবার সেই ঘুম ভাঙা।",
    "mood": "mystery",
    "gap": 0.7,
@@ -512,7 +465,7 @@
    ]
   },
   {
-   "id": 20,
+   "id": 17,
    "narration_bn": "শরীর আবার পাথর। আর ছায়াটা এবার বসে আছে হাঁটুর কাছে। আরও কাছে। টুম্পা টের পাচ্ছে তার ভার। ভেজা কাঁথার মতো ভারী, অথচ বরফের মতো ঠান্ডা।",
    "mood": "mystery",
    "gap": 1.0,
@@ -538,7 +491,7 @@
    ]
   },
   {
-   "id": 21,
+   "id": 18,
    "narration_bn": "আর একটা শব্দ। খুব আস্তে। কেউ যেন শ্বাস নিচ্ছে। ঠিক ওর শ্বাসের তালে তালে।",
    "mood": "hush",
    "gap": 1.2,
@@ -556,7 +509,7 @@
    ]
   },
   {
-   "id": 22,
+   "id": 19,
    "narration_bn": "কারেন্ট এলো ভোর চারটেয়। ছায়া নেই। পাখাটা আবার খাটের পায়ের কাছে।",
    "mood": "reveal",
    "gap": 1.4,
@@ -574,7 +527,7 @@
    ]
   },
   {
-   "id": 23,
+   "id": 20,
    "narration_bn": "তৃতীয় দিন টুম্পা ঘুমোতে ভয় পেলো। চোখের নিচে কালি। বইয়ের পাতায় অক্ষরগুলো যেন নাচছে।",
    "mood": "hush",
    "gap": 0.7,
@@ -595,7 +548,7 @@
    "chapter": "তৃতীয় রাত"
   },
   {
-   "id": 24,
+   "id": 21,
    "narration_bn": "রাতে সে ঠিক করলো, ঘুমোবেই না। চোখে জল দিয়ে, পাখা নেড়ে, জোরে জোরে পড়া মুখস্থ করতে লাগলো।",
    "mood": "hush",
    "gap": 0.7,
@@ -616,7 +569,7 @@
    "amb": "crickets"
   },
   {
-   "id": 25,
+   "id": 22,
    "narration_bn": "কিন্তু দুটো বাজার আগেই চোখ বুজে এলো।",
    "mood": "hush",
    "gap": 1.0,
@@ -644,7 +597,7 @@
    ]
   },
   {
-   "id": 26,
+   "id": 23,
    "narration_bn": "এবার ঘুম ভাঙলো দম আটকে। বুকের ওপর একটা ভার। ভীষণ ভার। কেউ বসে আছে। ঠিক বুকের ওপর।",
    "mood": "reveal",
    "gap": 1.0,
@@ -673,7 +626,7 @@
    ]
   },
   {
-   "id": 27,
+   "id": 24,
    "narration_bn": "অন্ধকারে খুব কাছে একটা মুখের আদল। চোখ নেই, মুখ নেই। শুধু একটা কালো, ঝুঁকে পড়া মাথা। নেমে আসছে টুম্পার মুখের দিকে।",
    "mood": "reveal",
    "gap": 1.4,
@@ -691,7 +644,7 @@
    "amb": "crickets"
   },
   {
-   "id": 28,
+   "id": 25,
    "narration_bn": "টুম্পা মনে মনে ডাকলো, ঠাকুমা।",
    "mood": "hush",
    "gap": 2.4,
@@ -709,7 +662,7 @@
    ]
   },
   {
-   "id": 29,
+   "id": 26,
    "narration_bn": "আর পাশের ঘরে, কোনও শব্দ ছাড়াই, ঠাকুমার ঘুম ভেঙে গেলো।",
    "mood": "mystery",
    "gap": 1.2,
@@ -729,7 +682,7 @@
    ]
   },
   {
-   "id": 30,
+   "id": 27,
    "narration_bn": "দরজা খুলে ঠাকুমা ঢুকলেন হ্যারিকেন হাতে। আলো পড়তেই বুকের ভার উধাও। টুম্পা উঠে বসে হাঁপাতে হাঁপাতে কেঁদে ফেললো।",
    "mood": "farewell",
    "gap": 0.7,
@@ -750,7 +703,7 @@
    ]
   },
   {
-   "id": 31,
+   "id": 28,
    "narration_bn": "ঠাকুমা কিছু জিজ্ঞেস করলেন না। শুধু পাশে বসে বললেন, বোবায় ধরেছিলো, না?",
    "mood": "hush",
    "gap": 0.7,
@@ -788,7 +741,7 @@
    ]
   },
   {
-   "id": 32,
+   "id": 29,
    "narration_bn": "টুম্পা অবাক। তুমি জানলে কী করে? ঠাকুমা হাসলেন। আমাকেও ধরতো। চোদ্দো বছর বয়সে, বিয়ে হয়ে যখন এ বাড়িতে এলাম।",
    "mood": "hush",
    "gap": 0.7,
@@ -817,7 +770,7 @@
    ]
   },
   {
-   "id": 33,
+   "id": 30,
    "narration_bn": "নতুন বাড়ি, অচেনা লোক। মনের কথা বলার কেউ নেই। রোজ রাতে বুকের ওপর এসে বসতো।",
    "mood": "mystery",
    "gap": 0.7,
@@ -840,7 +793,7 @@
    ]
   },
   {
-   "id": 34,
+   "id": 31,
    "narration_bn": "কেউ বলতো ভূত, কেউ বলতো শরীরের দোষ। কে ঠিক, আজও জানি না। শুধু জানি, ও আসে।",
    "mood": "mystery",
    "gap": 1.2,
@@ -864,7 +817,7 @@
    ]
   },
   {
-   "id": 35,
+   "id": 32,
    "narration_bn": "শাশুড়ি একদিন টের পেয়ে বালিশের নিচে রেখে দিলেন একটা লোহার ছুরি। আর বললেন, বোবা চাপে তার বুকে, যার মনে কথা জমে থাকে। কথা বলে ফেল, বউমা। ভার নেমে যাবে।",
    "mood": "mystery",
    "gap": 0.7,
@@ -896,7 +849,7 @@
    ]
   },
   {
-   "id": 36,
+   "id": 33,
    "narration_bn": "ঠাকুমা টুম্পার মাথায় হাত রাখলেন। বললেন, তোর বুকে কী জমে আছে রে?",
    "mood": "farewell",
    "gap": 1.4,
@@ -924,7 +877,7 @@
    ]
   },
   {
-   "id": 37,
+   "id": 34,
    "narration_bn": "আর যে কথা টুম্পা কাউকে বলেনি, সেটা বলে ফেললো। মাধ্যমিকের ভয়। বাবার মুখ। স্টার না পেলে কী হবে, সেই ভয়।",
    "mood": "farewell",
    "gap": 1.2,
@@ -946,7 +899,7 @@
    "amb": "crickets"
   },
   {
-   "id": 38,
+   "id": 35,
    "narration_bn": "বাকি রাতটা বলে গেলো। ঠাকুমা শুনে গেলেন। চুপচাপ, মাথায় হাত বুলিয়ে।",
    "mood": "farewell",
    "gap": 0.7,
@@ -965,7 +918,7 @@
    "amb": "crickets"
   },
   {
-   "id": 39,
+   "id": 36,
    "narration_bn": "চতুর্থ রাতে ঠাকুমা নিজের বিছানা পাতলেন টুম্পার ঘরে, মেঝেতে। টুম্পার বালিশের নিচে রাখলেন একটা পুরনো লোহার ছুরি। শাশুড়ির দেওয়া।",
    "mood": "hush",
    "gap": 0.7,
@@ -997,7 +950,7 @@
    ]
   },
   {
-   "id": 40,
+   "id": 37,
    "narration_bn": "বললেন, আজ ঘুমো। আমি আছি।",
    "mood": "farewell",
    "gap": 1.0,
@@ -1031,7 +984,7 @@
    ]
   },
   {
-   "id": 41,
+   "id": 38,
    "narration_bn": "এগারোটায় লোডশেডিং। গুমোট গরম। ঠাকুমা পাখা নাড়তে লাগলেন। টুম্পা কখন যেন ঘুমিয়ে পড়লো।",
    "mood": "hush",
    "gap": 0.7,
@@ -1052,7 +1005,7 @@
    ]
   },
   {
-   "id": 42,
+   "id": 39,
    "narration_bn": "ঘুমের মধ্যে টুম্পা শুনলো, ঠাকুমা গুনগুন করে গাইছেন। খুব পুরনো একটা ঘুমপাড়ানি গান।",
    "mood": "farewell",
    "gap": 0.7,
@@ -1073,7 +1026,7 @@
    "amb": "crickets"
   },
   {
-   "id": 43,
+   "id": 40,
    "narration_bn": "রাত দুটোয় আবার ঘুম ভাঙলো। কিন্তু এবার টুম্পা আঙুল নাড়াতে পারছে। হাত, পা, সব।",
    "mood": "mystery",
    "gap": 0.7,
@@ -1100,7 +1053,7 @@
    ]
   },
   {
-   "id": 44,
+   "id": 41,
    "narration_bn": "সে আস্তে আস্তে মাথা তুললো। আর দেখলো।",
    "mood": "hush",
    "gap": 1.0,
@@ -1120,7 +1073,7 @@
    ]
   },
   {
-   "id": 45,
+   "id": 42,
    "narration_bn": "ছায়াটা আছে। কিন্তু টুম্পার খাটে নয়। মেঝেতে, ঠাকুমার পায়ের কাছে বসে আছে। আর ঠাকুমা জেগে। সোজা হয়ে বসে, ছায়াটার দিকে তাকিয়ে আছেন।",
    "mood": "reveal",
    "gap": 1.6,
@@ -1140,7 +1093,7 @@
    ]
   },
   {
-   "id": 46,
+   "id": 43,
    "narration_bn": "ঠাকুমা খুব নিচু গলায় বললেন, ওকে ছেড়ে দে। ও ছোট। আয়, আমার কাছে আয়। তুই তো আমার পুরনো চেনা।",
    "mood": "reveal",
    "gap": 2.4,
@@ -1174,7 +1127,7 @@
    ]
   },
   {
-   "id": 47,
+   "id": 44,
    "narration_bn": "ছায়াটা যেন একটু দুললো। তারপর ধোঁয়ার মতো মিলিয়ে গেলো জানলার গরাদের ফাঁক দিয়ে।",
    "mood": "mystery",
    "gap": 1.6,
@@ -1192,7 +1145,7 @@
    "amb": "crickets"
   },
   {
-   "id": 48,
+   "id": 45,
    "narration_bn": "টুম্পা কিছু জিজ্ঞেস করতে পারলো না। কখন ঘুমিয়ে পড়েছে, মনে নেই।",
    "mood": "hush",
    "gap": 0.7,
@@ -1210,7 +1163,7 @@
    ]
   },
   {
-   "id": 49,
+   "id": 46,
    "narration_bn": "সকালে ঘুম ভাঙলো রোদ্দুরে। অনেক দিন পরে এমন ঘুম। মা অবাক হয়ে বললেন, তিন দিন পরে মেয়েটা হাসছে। আর তালপাতার পাখাটা আজ বালিশের পাশে। যেখানে রেখে শুয়েছিলো, ঠিক সেখানে।",
    "mood": "dawn",
    "gap": 0.7,
@@ -1238,7 +1191,7 @@
    ]
   },
   {
-   "id": 50,
+   "id": 47,
    "narration_bn": "ঠাকুমা ততক্ষণে স্নান সেরে তুলসীতলায় জল দিচ্ছেন। টুম্পা জিজ্ঞেস করলো, কাল রাতে কার সঙ্গে কথা বলছিলে? ঠাকুমা শুধু হাসলেন। বললেন, স্বপ্ন দেখেছিস।",
    "mood": "dawn",
    "gap": 0.7,
@@ -1269,7 +1222,7 @@
    ]
   },
   {
-   "id": 51,
+   "id": 48,
    "narration_bn": "কিন্তু ঘরে ফিরে টুম্পা দেখলো, ঠাকুমার মেঝের বিছানার পায়ের কাছে, ধুলোর ওপর একটা গোল দাগ। যেন কেউ সারারাত ঠিক ওখানে বসে ছিলো।",
    "mood": "reveal",
    "gap": 1.8,
@@ -1296,7 +1249,7 @@
    ]
   },
   {
-   "id": 52,
+   "id": 49,
    "narration_bn": "তারপর থেকে বোবা আর কোনওদিন আসেনি। আর সেই সপ্তাহেই টুম্পা প্রথমবার বাবাকে মুখ ফুটে বললো তার ভয়ের কথা। বাবা অনেকক্ষণ চুপ করে রইলেন। তারপর বললেন, নম্বর নয়, তুই ভালো থাক। সেটাই আসল।",
    "mood": "farewell",
    "gap": 1.2,
@@ -1324,7 +1277,7 @@
    ]
   },
   {
-   "id": 53,
+   "id": 50,
    "narration_bn": "পরের বছর মাধ্যমিকে টুম্পা খুব ভালো নম্বর পেয়েছিলো। আর ফল বেরোনোর দিন প্রথম প্রণামটা করেছিলো ঠাকুমাকে।",
    "mood": "festive",
    "gap": 0.7,
@@ -1345,7 +1298,7 @@
    ]
   },
   {
-   "id": 54,
+   "id": 51,
    "narration_bn": "কিছু ভার চোখে দেখা যায় না। কিন্তু কাউকে বলতে পারলে, তার অর্ধেকটা নেমে যায়।",
    "mood": "farewell",
    "gap": 2.2,
@@ -1364,7 +1317,7 @@
    "amb": "crickets"
   },
   {
-   "id": 55,
+   "id": 52,
    "narration_bn": "আপনাকে বা আপনার বাড়ির কাউকে কি কখনও বোবায় ধরেছে? বড়রা তখন কী বলেছিলেন? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
    "mood": "outro",
    "gap": 0.7,
@@ -1409,9 +1362,9 @@
  "short": {
   "scenes": [
    0,
-   10,
-   11,
-   12
+   4,
+   5,
+   6
   ],
   "title": "রাত দুটোয় ঘুম ভাঙলো, শরীর পাথর… খাটের পায়ের কাছে কে বসে? 😨"
  },
@@ -1445,20 +1398,20 @@
  "extra_shorts": [
   {
    "scenes": [
-    19,
-    20,
-    21
+    16,
+    17,
+    18
    ],
    "title": "দ্বিতীয় রাতে ছায়াটা আরও কাছে… শ্বাস নিচ্ছে ঠিক ওর তালে তালে 😨"
   },
   {
    "scenes": [
+    21,
+    22,
+    23,
     24,
     25,
-    26,
-    27,
-    28,
-    29
+    26
    ],
    "title": "আজ ঘুমোবে না ঠিক করেছিলো… দুটোয় দম আটকে ঘুম ভাঙলো, বুকের ওপর কে? 😱"
   }
