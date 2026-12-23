@@ -1,0 +1,1829 @@
+{
+ "title": "পাত্রী দেখা",
+ "title_sub": "হুগলি · ১৯৬৬",
+ "series": "bhoot",
+ "lane": "bhoot",
+ "keyword": "পাত্রী দেখা",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a village in Hooghly district, West Bengal, India, winter 1966",
+ "characters": {
+  "MINU": "Minu, a slim fifteen-year-old Bengali village girl with a serious oval face, large dark eyes and a long black plait tied with a red ribbon, wearing a yellow cotton sari with a thin green border, a maroon woollen shawl over her shoulders and red glass bangles",
+  "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
+  "DIDA": "Dida, their grandmother, a small Bengali widow of sixty-five with a lightly lined, sharp-eyed face and grey-streaked white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck, no bangles, bare wrists",
+  "CHHOTOMAMA": "Chhotomama, their young uncle, a shy slim twenty-six-year-old Bengali man with a gentle clean-shaven narrow face, soft downcast eyes and side-parted oiled black hair, wearing a white cotton dhoti, a cream long-sleeved cotton panjabi, a brown woollen shawl folded over one shoulder and black canvas shoes",
+  "BURI": "the old woman in white, a tall gaunt Bengali widow of sixty-five with a hollow-cheeked ash-pale grey face, deep-set dark eyes that catch the lamplight and long loose unbraided white hair falling past her shoulders, wearing a coarse faded yellowish-white plain borderless widow's sari with the end over her head, thin bare arms with no shawl in the winter cold, no tulsi beads, no bangles, no jewellery, barefoot",
+  "KONER_MA": "Usha's mother, a plump Bengali housewife of forty-two with a round kind face, sindoor in her hair parting and a red sindoor dot, black hair in a bun, wearing a dark red cotton sari with a black border and the end over her head, a cream woollen shawl, white shankha and red pola bangles on both wrists",
+  "KONER_BABA": "Usha's father, a stout Bengali man of fifty with a broad face, round steel-rimmed spectacles, a thick grey moustache and a balding head, wearing a white dhoti, a white long-sleeved cotton shirt and a brown checked woollen shawl wrapped round him"
+ },
+ "voice_cast": {
+  "MINU": "TEEN_GIRL",
+  "BULU": "BOY",
+  "DIDA": "ELDER_WOMAN",
+  "CHHOTOMAMA": "YOUNG_MAN",
+  "BURI": "GHOST",
+  "KONER_MA": "MOTHER",
+  "KONER_BABA": "FATHER"
+ },
+ "img_dir": "tools/longform/patri_dekha",
+ "seed": 227,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "BURI"
+   ],
+   "p": "close-up of the old woman in white standing in a village room at night, lit full on from below by a glass-chimney hurricane lantern on the floor, her gaunt ash-pale face staring straight at the viewer with a cold unblinking glare and a thin, icy half-smile, leaning slightly forward out of the dark, her deep-set eyes catching the lamplight and glinting like a cat's eyes, holding a round brass plate of small fish-shaped sweets against her waist with both hands, and the whitewashed wall right behind her glowing bright and completely empty, no shadow behind her at all; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands; the main subject fills the right side of the picture, the left 40 percent of the picture is plain and calm, a soft misty warm-brown lamplit wall, empty; bright, clear and readable at a glance, warm lantern light on the faces; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "MINU",
+    "BURI"
+   ],
+   "p": "extreme close-up of Minu's terrified face in warm hurricane-lantern light, eyes wide and filling with tears, mouth open, and right beside her the gaunt pale face of the old woman in white bending towards her ear as if whispering, a hand's width away, not touching her, eyes glinting; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands; the main subject fills the right side of the picture, the left 40 percent of the picture is plain and calm, a soft misty warm-brown lamplit wall, empty; bright, clear and readable at a glance, warm lantern light on the faces; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "KONER_MA",
+    "BURI"
+   ],
+   "p": "close-up of Usha's mother weeping with shock and love, holding up an empty round bell-metal plate in both hands in lantern light, and in the doorway behind her, softly glowing, the old woman in white smiling gently at her; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; eerie but tender, not gory; each person has exactly two arms and two hands; the main subject fills the right side of the picture, the left 40 percent of the picture is plain and calm, a soft misty warm-brown lamplit wall, empty; bright, clear and readable at a glance, warm lantern light on the faces; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "youtube": {
+  "title": "পাত্রী দেখার সন্ধ্যায় হ্যারিকেনের আলোয়… ঘরে আটজন, দেওয়ালে সাতটা ছায়া 😨 | ভূতের গল্প",
+  "description": "শীতের সন্ধ্যা, ১৯৬৬। হুগলির এক গ্রামে ছোটমামার জন্য পাত্রী দেখতে এসেছে মিনু, বুলু আর দিদা। কুয়াশার উঠোনে তুলসীতলায় দাঁড়িয়ে এক বুড়ি, সাদা থান পরা, এই শীতেও গায়ে চাদর নেই, নিঃশ্বাসে ধোঁয়া নেই। হ্যারিকেনের আলোয় পনেরো বছরের মিনু গোনে: ঘরে আটজন মানুষ, দেওয়ালে সাতটা ছায়া। বুড়ি নিজের হাতে মাছের ছাঁচের সন্দেশ দিয়ে মিনুর কানে কানে কী বলে গেলেন? আর তিনি কে?\n\nদিদার নিয়ম: ছায়া যার পড়ে না, তার দেওয়া খাবার ফেরাতে নেই, আর তার কথা না রেখে বাড়ি ফিরতে নেই।\n\nএই ভিডিওতে:\n• ষাটের দশকের গ্রামবাংলায় পাত্রী দেখা: কনে দেখার দিনের রীতি\n• হ্যারিকেনের আলো, মাদুর পাতা বৈঠকখানা, গরুর গাড়ি আর শীতের কুয়াশা\n• খেজুর গুড়ের সন্দেশ, মাছের ছাঁচ আর নারকেল নাড়ু\n• ঘটকের পরামর্শ, লুকোনো কথা আর সত্যি বলার সাহস\n• মিনু, বুলু আর দিদার আরেকটি শীতের গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনার বাড়িতে পাত্রী দেখার দিনের এমন কোনও গল্প আছে, বড়দের মুখে শোনা? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nPatri Dekha (the Bengali custom of visiting a prospective bride's home): on a foggy winter evening in 1966, fifteen-year-old Minu, her brother Bulu and their grandmother take their shy young uncle to a village in Hooghly to see a bride. Under the hurricane lantern Minu counts eight people in the room but only seven shadows on the wall. The old widow in white who serves them date-palm jaggery sandesh casts none, and she whispers a secret about the groom. A Bengali ghost story, bhuter golpo, patri dekhar bhuter golpo, gram banglar bhuter golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি বাংলার লোকবিশ্বাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\n#পাত্রীদেখা #ভূতেরগল্প #bhutergolpo #গ্রামবাংলারভূতেরগল্প #শীতেরগল্প #গল্পজানলা",
+  "tags": [
+   "পাত্রী দেখা",
+   "পাত্রী দেখার ভূতের গল্প",
+   "ঘরে আটজন দেওয়ালে সাতটা ছায়া",
+   "ছায়া নেই",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "কনে দেখা",
+   "শীতের রাতের ভূতের গল্প",
+   "দিদার গল্প",
+   "বাংলা ভূতের গল্প",
+   "মিনু বুলু দিদা",
+   "patri dekha",
+   "kone dekha",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "bengali ghost story",
+   "gram banglar bhuter golpo",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের বাড়িতে পাত্রী দেখা বা কনে দেখার দিনের কোনও অদ্ভুত গল্প আছে? দিদা ঠাকুমারা কী বলতেন, কমেন্টে লিখে জানান 👇"
+ },
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "হ্যারিকেনের আলোয় মিনু গুনলো। ঘরে আটজন মানুষ। দেওয়ালে সাতটা ছায়া। আবার গুনলো। সাতটাই। মিষ্টির রেকাবি হাতে এক বুড়ি ওর সামনে এসে দাঁড়ালেন। তাঁর পেছনের দেওয়ালটা একদম ফাঁকা। তিনি ঝুঁকে মিনুর কানে কানে কিছু বললেন। মিনুর হাত থেকে সন্দেশ পড়ে গেলো। কে তিনি? আর কী বলেছিলেন?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "chapter": "শুরু",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "texts": [
+    {
+     "text": "আটজন মানুষ, সাতটা ছায়া",
+     "say": "দেওয়ালে সাতটা ছায়া",
+     "pos": "top_left",
+     "dur": 3.0
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the old woman in white stands in the middle of the picture holding a round brass plate of sweets, the hurricane lantern on the floor in front of her lighting her fully, and the whitewashed wall right behind her is bright and completely empty, she casts no shadow at all, while at the left edge the dark shadows of seated people fall on the wall; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "BURI"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "close-up of Minu sitting on a reed mat in a lamp-lit village room at night, frozen with terror, eyes wide, lips parted, a small pale-brown fish-shaped sweet slipping from her fingers and falling, warm orange hurricane-lantern light on her face, whitewashed mud wall behind; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the old woman in white bends slowly towards Minu's ear from the side as if whispering, a hand's width away, not touching her, holding a brass plate against her own waist with both hands, her eyes glinting in the lamplight; Minu sits rigid on the mat staring ahead in fear; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; frightening but not gory; each person has exactly two arms and two hands",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BURI",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "ছোটমামার বিয়েটা আসলে কে পাকা করেছিলো, মামার বাড়িতে আজও সে কথা ফিসফিস করে বলা হয়।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "card": true,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view of a flat village in Hooghly district, West Bengal in the mid-1960s at a winter dusk: thatched mud houses, harvested paddy fields with haystacks, bamboo clumps and date palms with clay pots tied high on their trunks, blue smoke from cooking fires, thick white fog lying low over the flat land, no hills, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "কুয়াশার ভেতর গরুর গাড়িটা থামতেই মিনু দেখলো, উঠোনের তুলসীতলায় দাঁড়িয়ে এক বুড়ি। সাদা থান। এই শীতে গায়ে একটা চাদরও নেই।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "place": "হুগলির গ্রাম · ১৯৬৬",
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.8,
+     "gain": 0.08
+    }
+   ],
+   "texts": [
+    {
+     "text": "গায়ে চাদর নেই",
+     "say": "গায়ে একটা চাদরও নেই",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "dusk in thick white fog in the courtyard of a mud-walled thatched village house, a bullock cart with a curved woven bamboo hood has just stopped at the edge, two white bullocks, and across the courtyard beside a raised tulsi plant altar stands the old woman in white, still, hands folded, smiling faintly; a narrow courtyard closed in by mud walls, no distant view; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "chars": [
+      "BURI"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "সবার মুখ দিয়ে কুয়াশার মতো ধোঁয়া বেরোচ্ছে। শুধু ওঁর নিঃশ্বাসে কোনও ধোঁয়া নেই।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s06",
+     "p": "close-up of Minu sitting under the woven bamboo hood of a bullock cart at foggy dusk, wrapped in her shawl, a visible puff of white breath steam coming from her mouth in the cold, staring ahead with a frown of unease; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MINU"
+     ]
+    },
+    {
+     "id": "s07",
+     "reuse": "s05",
+     "focus": [
+      0.62,
+      0.42
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "নামার আগে দিদা চাপা গলায় বললেন, ও বাড়িতে কানের কথা কেউ তুলবি না। ছোটমামা মাথা নিচু করলেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "কানের কথা চুপ!",
+     "say": "কানের কথা",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ও বাড়িতে কানের কথা কেউ তুলবি না।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s08",
+     "p": "inside the woven bamboo hood of a bullock cart at foggy dusk, Dida leaning close to Chhotomama and speaking low and sternly with one finger raised, Chhotomama sitting beside her with his head bowed, quiet and uneasy, a folded cotton quilt on their knees; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; Chhotomama, a shy slim man of twenty-six, in his white cotton dhoti, cream long-sleeved cotton panjabi and brown woollen shawl over one shoulder, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "CHHOTOMAMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "কনের বাবা হাঁকডাক করে সবাইকে বৈঠকখানায় নিয়ে গেলেন। তুলসীতলার বুড়ির দিকে কেউ ফিরেও তাকালো না। মেঝেতে হ্যারিকেন। দেওয়ালে সবার বড় বড় ছায়া কাঁপছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "কনের বাড়ি",
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s09",
+     "reuse": "s05",
+     "focus": [
+      0.3,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "pan_left"
+    },
+    {
+     "id": "s10",
+     "p": "inside a small village sitting room at night, a whitewashed mud wall lit warm orange from below by one glass-chimney hurricane lantern standing on a reed mat in the foreground, the big dark trembling shadows of several seated people thrown across the wall, the people themselves outside the picture, a wooden doorway at the right edge, no window, no people visible, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "মিনুর অভ্যেস সব কিছু গোনা। দিদা, ছোটমামা, বুলু, নিজে। কনের বাবা, কাকা, কনের মা। আর দরজার পাশে সেই বুড়ি। আটজন।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Minu sitting on the mat counting quietly with her lips moving and her eyes going from person to person, Bulu sitting beside her fidgeting, both lit by the lantern; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s12",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "তারপর গুনলো দেওয়ালের ছায়া। এক, দুই, তিন, চার, পাঁচ, ছয়, সাত। সাতটা।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 3.5,
+     "gain": 0.16
+    }
+   ],
+   "texts": [
+    {
+     "text": "সাতটা ছায়া!",
+     "say": "সাতটা।",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s13",
+     "p": "close-up of a whitewashed mud wall at night lit warm orange from below by a hurricane lantern, exactly seven dark human shadows of seated people in a row on the wall, and at the right end a bright empty patch of wall where an eighth shadow should be, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বুড়ি দাঁড়িয়ে আছেন ঠিক হ্যারিকেন আর দেওয়ালের মাঝখানে। পেছনের দেওয়ালে আলো পড়ছে। কিন্তু তাঁর ছায়া নেই।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "ছায়া নেই!",
+     "say": "কিন্তু তাঁর ছায়া নেই।",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s14",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the old woman in white standing beside a wooden doorway between the hurricane lantern on the floor and the wall, lit full on, the wall behind her glowing bright and completely empty, no shadow behind her at all, her face calm and strange; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "BURI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "আর তখনই বুড়ি মুখ ফিরিয়ে সোজা মিনুর দিকে তাকালেন। হ্যারিকেনের আলোয় তাঁর চোখদুটো জ্বলে উঠলো, বেড়ালের চোখের মতো।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 6.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s14",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "zoom": 1.9,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "মিনু চোখ নামিয়ে নিলো। বুক ধড়ফড় করছে। পাশে বুলু উসখুস করছে। ওর চোখও দেওয়ালে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "বুলুর প্রশ্ন",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s16",
+     "reuse": "s11",
+     "focus": [
+      0.62,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "আর তারপর, সবাইকে চমকে দিয়ে, বুলু জোরে বলে উঠলো, ওই দিদাটার ছায়া কই?",
+   "mood": "reveal",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "ছায়া কই?",
+     "say": "দিদাটার ছায়া কই?",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "ওই দিদাটার ছায়া কই?",
+     "tone": "excited"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s17",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Bulu sitting on the mat suddenly pointing at the wall near the doorway with a puzzled loud face, mouth open mid-question; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "ঘর একদম চুপ। কনের বাবা অবাক হয়ে বললেন, কোন দিদা? মিনু দরজার দিকে তাকালো। দরজার পাশটা ফাঁকা।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 4.0,
+     "gain": 0.08
+    }
+   ],
+   "lines": [
+    {
+     "who": "KONER_BABA",
+     "say": "কোন দিদা?"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Usha's father sitting cross-legged on the mat looking puzzled towards the doorway, and beside him the bride's uncle, a thin bald man with grey stubble in a grey shawl, also staring blankly; Usha's father, a stout man of fifty, in his white dhoti, white long-sleeved cotton shirt and brown checked woollen shawl, round steel-rimmed spectacles, thick grey moustache, balding; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "chars": [
+      "KONER_BABA"
+     ]
+    },
+    {
+     "id": "s19",
+     "reuse": "s14",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "দিদা তাড়াতাড়ি সামলে নিলেন। বললেন, ছেলেমানুষ, হ্যারিকেনের আলোয় কী দেখেছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ছেলেমানুষ, হ্যারিকেনের আলোয় কী দেখেছে।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Dida sitting on the mat giving a small forced smile and waving one hand lightly as if it were nothing, Usha's father facing her relieved; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; Usha's father, a stout man of fifty, in his white dhoti, white long-sleeved cotton shirt and brown checked woollen shawl, round steel-rimmed spectacles, thick grey moustache, balding; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "KONER_BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "তারপর মিনুর দিকে ঝুঁকে খুব নিচু গলায় বললেন, চুপ করে বস। ও কিছু খেতে দিলে ফিরিয়ে দিস না। আর ওর দিকে আঙুল তুলবি না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "mood_gain": 0.3,
+   "texts": [
+    {
+     "text": "ফিরিয়ে দিস না",
+     "say": "ফিরিয়ে দিস না",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "চুপ করে বস। ও কিছু খেতে দিলে ফিরিয়ে দিস না। আর ওর দিকে আঙুল তুলবি না।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Dida leaning sideways towards Minu and whispering urgently, her face grave, not touching her, Minu listening frozen with wide eyes; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "মিনু দিদার মুখের দিকে তাকালো। দিদার মুখ সাদা হয়ে গেছে। দিদাও দেখেছেন।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 3.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s21",
+     "focus": [
+      0.35,
+      0.36
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "কনের মা উঠে গিয়ে নিয়ে এলেন নারকেল নাড়ু আর জল। সাজিয়ে দিলেন সবার সামনে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "মাছের ছাঁচের সন্দেশ",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "close-up of a small round brass plate on a reed mat in warm hurricane-lantern light holding exactly four narkel naru, small round brown coconut-and-jaggery sweet balls with a rough grated-coconut surface, and beside it one brass tumbler of water, nothing else, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "আর তাঁর ঠিক পেছন পেছন, নিঃশব্দে, আবার সেই বুড়ি। হাতে একটা কাঁসার রেকাবি।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Usha's mother walking in through the wooden doorway carrying a jug, unaware, and close behind her, silent, the old woman in white carrying a round bell-metal plate, the wall behind the old woman bright with no shadow; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; eerie, frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "chars": [
+      "KONER_MA",
+      "BURI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "রেকাবিতে খেজুর গুড়ের সন্দেশ, মাছের ছাঁচে গড়া। বুড়ি একটা করে রাখলেন শুধু তিনজনের পাতে। দিদার, মিনুর আর বুলুর।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 1.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s26",
+     "p": "close-up from above of a round polished bell-metal plate in warm lantern light holding exactly three small sandesh sweets made of date-palm jaggery, pale caramel-brown, each pressed in a mould into the shape of a little fish with fine scale marks and a tail, smooth and soft, nothing else on the plate, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "মিনুর সামনে রাখতে গিয়ে বুড়ি ফিসফিস করে বললেন, খাও মা। নিজের হাতে গড়া।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "BURI",
+     "say": "খাও মা। নিজের হাতে গড়া।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s27",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the old woman in white stooping to place a small fish-shaped sweet on the brass plate in front of Minu, not touching her, her deep-set eyes fixed on Minu's face, Minu sitting very still and staring up at her; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; eerie, frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "BURI",
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "সন্দেশটা হাতে নিতেই মিনু চমকে উঠলো। এত ঠান্ডা, যেন সারারাত শিশিরে পড়ে ছিলো।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "দিদার কথা মনে পড়লো। চোখ বুজে একটা কামড় দিলো। মিষ্টি, নতুন গুড়ের গন্ধ। আর কনের বাড়ির কেউ সন্দেশগুলো দেখতেই পেলো না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s27",
+     "focus": [
+      0.35,
+      0.42
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s30",
+     "reuse": "s18",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "হ্যারিকেনের শিখাটা হঠাৎ নিচু হয়ে এলো। ঘরে যেন কুয়োর জলের মতো ঠান্ডা নামলো।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 2.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.75
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "তারপর এলো কনে। ঊষা। লাল পাড় শাড়ি, মাথায় ঘোমটা, হাতে পানের রেকাবি। ছোটমামা মাথা নিচু করে বসে রইলেন। একবারও চোখ তুললেন না।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "কনে দেখা",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the bride-to-be walking in shyly through the wooden doorway with her eyes lowered, carrying a small brass plate of green betel leaves each folded into a neat triangle; the bride-to-be Usha, a shy slender Bengali woman with a gentle oval face, kohl-lined downcast eyes and a long black plait, in a white cotton sari with a broad red border, the end drawn over her head as a veil, small gold earrings, unmarried so no sindoor; each person has exactly two arms and two hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ]
+    },
+    {
+     "id": "s33",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Chhotomama sitting cross-legged on the mat with his head bowed and his hands in his lap, ears red with shyness, eyes fixed on the floor; Chhotomama, a shy slim man of twenty-six, in his white cotton dhoti, cream long-sleeved cotton panjabi and brown woollen shawl over one shoulder, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "CHHOTOMAMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "আর বুড়ি? দাঁড়িয়ে আছেন ঠিক কনের পেছনে। ঊষার দিকে চেয়ে আছেন এমন করে, যেন কতদিন দেখেননি।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.5,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; the old woman in white standing just behind the bride-to-be, close but not touching her, gazing down at her with aching love and longing, tears shining in her deep-set eyes; the bride unaware, eyes lowered; the wall behind the old woman bright with no shadow; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; the bride-to-be Usha, a shy slender Bengali woman with a gentle oval face, kohl-lined downcast eyes and a long black plait, in a white cotton sari with a broad red border, the end drawn over her head as a veil, small gold earrings, unmarried so no sindoor; eerie but tender; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "BURI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "কনের বাবা ছোটমামাকে জিজ্ঞেস করলেন, বাবাজীবন, কাজ করো কোথায়? ছোটমামা চুপ।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "lines": [
+    {
+     "who": "KONER_BABA",
+     "say": "বাবাজীবন, কাজ করো কোথায়?"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s35",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Usha's father leaning forward with a friendly questioning face towards Chhotomama, who sits on his right side with his head bowed, not answering; Usha's father, a stout man of fifty, in his white dhoti, white long-sleeved cotton shirt and brown checked woollen shawl, round steel-rimmed spectacles, thick grey moustache, balding; Chhotomama, a shy slim man of twenty-six, in his white cotton dhoti, cream long-sleeved cotton panjabi and brown woollen shawl over one shoulder, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "KONER_BABA",
+      "CHHOTOMAMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "কনের বাবা আবার জিজ্ঞেস করলেন, একটু জোরে। ছোটমামা তবু চুপ। কাকা ভুরু কোঁচকালেন।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s33",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "দিদা তাড়াতাড়ি সরে এসে ছোটমামার বাঁ পাশে বসলেন। বললেন, ও বড্ড লাজুক। হাওড়ায় রেলের অফিসে কাজ করে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ও বড্ড লাজুক। হাওড়ায় রেলের অফিসে কাজ করে।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Dida quickly moving to sit close at Chhotomama's left side and answering for him with a nervous smile, Chhotomama beside her with his head lowered; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; Chhotomama, a shy slim man of twenty-six, in his white cotton dhoti, cream long-sleeved cotton panjabi and brown woollen shawl over one shoulder, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "CHHOTOMAMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "আর তখন বুড়ি ঘাড় ফেরালেন। খুব ধীরে। তাকালেন ছোটমামার ডান কানের দিকে। তারপর সোজা দিদার দিকে।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2.0,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s14",
+     "focus": [
+      0.55,
+      0.32
+     ],
+     "zoom": 1.6,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "কনের বাবা মেয়েকে বললেন, একটা গান শোনা মা। ঊষা নিচু গলায় রবীন্দ্রসঙ্গীত ধরলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "কানে কানে",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "lines": [
+    {
+     "who": "KONER_BABA",
+     "say": "একটা গান শোনা মা।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s39",
+     "reuse": "s35",
+     "focus": [
+      0.3,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    },
+    {
+     "id": "s40",
+     "reuse": "s32",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "বুড়ির চোখে জল চিকচিক করছে। কিন্তু সে জল গাল বেয়ে নামছে না। যেন জমে আছে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s41",
+     "reuse": "s34",
+     "focus": [
+      0.45,
+      0.3
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "গান শেষ হতেই ঊষা ভেতরে চলে গেলো। তখন বুড়ি আবার এলেন, রেকাবি হাতে। এসে দাঁড়ালেন ঠিক মিনুর সামনে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.5,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s01",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "বুড়ির পেছনেই হ্যারিকেন। তবু মিনুর গায়ে কোনও ছায়া পড়লো না। আলো যেন ওঁর শরীরের ভেতর দিয়ে আসছে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Minu sitting on the mat looking up in fear at the old woman in white who stands right in front of her between her and the hurricane lantern, yet Minu's face and lap are lit fully bright with no shadow falling on her, the lamplight seeming to pass through the old woman's thin body, her edges faintly glowing; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "BURI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "বুড়ি ঝুঁকে পড়লেন। মিনুর কানের কাছে এক ঝলক ঠান্ডা হাওয়া। তিনি ফিসফিস করে বললেন, ছেলেটা ডান কানে শোনে না। লুকোস না। লুকোনো সম্বন্ধে আমি একবার পুড়েছি।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s44",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s45",
+     "reuse": "s03",
+     "focus": [
+      0.6,
+      0.3
+     ],
+     "zoom": 1.75,
+     "move": "punch"
+    }
+   ],
+   "lines": [
+    {
+     "who": "BURI",
+     "say": "ছেলেটা ডান কানে শোনে না। লুকোস না। লুকোনো সম্বন্ধে আমি একবার পুড়েছি।",
+     "tone": "whispers"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ডান কানে শোনে না",
+     "say": "ডান কানে শোনে না",
+     "pos": "top_left",
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 7.5,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "মিনুর হাত থেকে আধখাওয়া সন্দেশটা পড়ে গেলো। মুখ তুলে দেখলো, সামনে কেউ নেই। দেওয়ালে সাতটা ছায়া। এবার ঘরেও সাতজন।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "এবার সাতজন",
+     "say": "এবার ঘরেও সাতজন",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    },
+    {
+     "id": "s47",
+     "reuse": "s13",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "কানের কথাটা মিনু জানে। বারো বছর বয়সে ছোটমামার একুশ দিনের জ্বর হয়েছিলো। সেরে উঠলেন, কিন্তু ডান কানটা আর শোনে না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "chapter": "লুকোনো কথা",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s48",
+     "reuse": "s33",
+     "focus": [
+      0.45,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "ঘটকমশাই বলেছিলেন, এ কথা জানাজানি হলে সম্বন্ধ ভাঙবে। পরপর তিনটে ভেঙেওছিলো। দিদা শেষে চুপ করে মেনে নিয়েছিলেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "daytime on the mud veranda of a village house, a plump middle-aged matchmaker with a black cloth umbrella, a white dhoti, a tan shawl, a bald head with a tuft of hair and a sly smile, talking and wagging a finger, and Dida sitting opposite him listening unhappily with her eyes lowered; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "DIDA"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "কিন্তু এ বাড়ির কেউ তো এ কথা জানে না। তাহলে ওই বুড়ি জানলেন কী করে?",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 2.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "মিনু দিদার কানে কানে সব বললো। দিদা অনেকক্ষণ চুপ। তারপর বললেন, ছায়া যার পড়ে না, তার কথা না রেখে বাড়ি ফিরতে নেই।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "না রেখে ফিরতে নেই",
+     "say": "না রেখে বাড়ি ফিরতে নেই",
+     "pos": "top_left",
+     "dur": 3.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ছায়া যার পড়ে না, তার কথা না রেখে বাড়ি ফিরতে নেই।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s51",
+     "reuse": "s21",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "ঠিক তখন দমকা হাওয়ায় দরজার পাল্লা দড়াম করে খুলে গেলো। হ্যারিকেনের শিখা কাঁপতে কাঁপতে নিভে গেলো।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "wind",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 1.8,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52",
+     "p": "close-up of a glass-chimney hurricane lantern standing on a reed mat at night, its small flame bent over and dying out in a sudden gust, the last orange glow on a whitewashed mud wall, the room falling into darkness, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "অন্ধকারে, দরজার মুখে, সাদা একটা কিছু দাঁড়িয়ে। নড়ছে না। অপেক্ষা করছে।",
+   "mood": "hush",
+   "gap": 1.8,
+   "amb": "wind",
+   "amb_gain": 0.18,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s53",
+     "p": "a pitch-dark village room seen from inside, the open wooden doorway a faint grey rectangle of foggy night with a full moon glow, and standing in the doorway, still and waiting, the pale glowing figure of the old woman in white, her eyes catching a faint gleam; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; frightening but not gory; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "chars": [
+      "BURI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "কনের মা কাঁপা হাতে আবার হ্যারিকেন জ্বাললেন। দরজা ফাঁকা। দিদা ছোটমামার বাঁ কানের কাছে মুখ নিয়ে বললেন, বলে দে, বাবা।",
+   "mood": "hush",
+   "gap": 1.0,
+   "chapter": "সত্যি কথা",
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "বলে দে, বাবা।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s54",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Usha's mother kneeling with trembling hands relighting the hurricane lantern with a match, fear on her face, the wooden doorway behind her empty; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "KONER_MA"
+     ]
+    },
+    {
+     "id": "s55",
+     "reuse": "s37",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "ছোটমামা মাথা তুললেন। এই প্রথম। বললেন, আমার একটা কথা বলার আছে। আমি ডান কানে শুনতে পাই না। আপনি কী জিজ্ঞেস করেছিলেন, শুনিনি। বাঁ দিক থেকে বললে সব শুনি।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "CHHOTOMAMA",
+     "say": "আমার একটা কথা বলার আছে। আমি ডান কানে শুনতে পাই না। আপনি কী জিজ্ঞেস করেছিলেন, শুনিনি। বাঁ দিক থেকে বললে সব শুনি।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s56",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Chhotomama lifting his head for the first time and speaking with brave, trembling honesty, looking straight ahead, his hands pressed together in his lap; Chhotomama, a shy slim man of twenty-six, in his white cotton dhoti, cream long-sleeved cotton panjabi and brown woollen shawl over one shoulder, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "CHHOTOMAMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "ঘর চুপ। কনের বাবার মুখ থমথমে। দরজার আড়ালে ঊষা মাথা নিচু করে দাঁড়িয়ে। আর তখন কেঁদে ফেললেন কনের মা। বললেন, মা ঠিক এটাই চাইতেন।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s57",
+     "reuse": "s18",
+     "focus": [
+      0.38,
+      0.36
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s58",
+     "reuse": "s32",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.9,
+     "move": "push"
+    },
+    {
+     "id": "s59",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; close-up of Usha's mother sitting on the mat in tears, one hand holding the end of her sari to her mouth, the other in her lap, lamplight on her wet face; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "KONER_MA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "KONER_MA",
+     "say": "মা ঠিক এটাই চাইতেন।",
+     "tone": "crying"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "মিনু জিজ্ঞেস করলো, কোন মা? কনের মা বললেন, আমার শাশুড়ি। ঊষাকে উনিই মানুষ করেছিলেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "কোন মা?"
+    },
+    {
+     "who": "KONER_MA",
+     "say": "আমার শাশুড়ি। ঊষাকে উনিই মানুষ করেছিলেন।",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s60",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; Minu sitting on the mat asking a quiet question with a pale face, and Usha's mother beside her answering with tears on her cheeks; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "MINU",
+      "KONER_MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "ওঁর বিয়েতে বরের হাঁপানির কথা লুকোনো হয়েছিলো। চার বছরের মাথায় বিধবা হন। সারা জীবন বলতেন, অসুখে দোষ নেই, দোষ লুকোনোয়। ঊষার বেলায় একটা কথাও যেন লুকোনো না হয়।",
+   "mood": "farewell",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s59",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "মিনুর গলা শুকিয়ে গেলো। বললো, উনি তো এই ঘরেই ছিলেন। সাদা থান পরা। আমাদের সন্দেশ দিলেন।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "mood_gain": 0.3,
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "উনি তো এই ঘরেই ছিলেন। সাদা থান পরা। আমাদের সন্দেশ দিলেন।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s62",
+     "reuse": "s60",
+     "focus": [
+      0.35,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "কনের মা স্থির হয়ে গেলেন। ফিসফিস করে বললেন, মা তো গত মাঘে চলে গেছেন।",
+   "mood": "reveal",
+   "gap": 2.4,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 5.5,
+     "gain": 0.08
+    }
+   ],
+   "texts": [
+    {
+     "text": "গত মাঘে চলে গেছেন",
+     "say": "গত মাঘে চলে গেছেন",
+     "pos": "top_left",
+     "dur": 3.2
+    }
+   ],
+   "lines": [
+    {
+     "who": "KONER_MA",
+     "say": "মা তো গত মাঘে চলে গেছেন।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s63",
+     "p": "inside a small village sitting room at night with whitewashed mud walls all round, a reed mat on the beaten-earth floor, one glass-chimney hurricane lantern standing on the floor giving warm orange light, no window, nothing outside visible; close-up of Usha's mother frozen in shock, her eyes wide and her lips barely moving in a whisper, tear tracks on her cheeks, lamplight from below; Usha's mother, a plump woman of forty-two, in her dark red cotton sari with a black border and the end over her head, cream woollen shawl, sindoor in her hair parting and a red sindoor dot, white shankha and red pola bangles on both wrists; each person has exactly two arms and two hands",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "KONER_MA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "ছুটে গিয়ে খোলা হলো বুড়ির ঘর। প্রায় এক বছর তালা দেওয়া, ধুলো জমা। তক্তপোশের ওপর একটা কাঁসার রেকাবি।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "chapter": "খালি রেকাবি",
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s64",
+     "p": "a small locked village room just opened at night, an old iron padlock hanging open on the wooden door, dust on everything, an old wooden cot with a bare mat, and on it one round bell-metal plate gleaming in the light of a hurricane lantern held at the door, mud walls all round, no window, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "রেকাবি খালি। শুধু তলায় লেগে আছে টাটকা খেজুর গুড়। পাশে কাঠের একটা মাছের ছাঁচ।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "texts": [
+    {
+     "text": "টাটকা গুড়!",
+     "say": "টাটকা খেজুর গুড়",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s65",
+     "p": "close-up of an empty round bell-metal plate on a dusty wooden cot in lantern light, a fresh sticky smear of dark golden date-palm jaggery on its bottom, and beside it one small carved wooden sweet mould with a hollow in the shape of a little fish, nothing else, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "কনের বাবা অনেকক্ষণ রেকাবিটার দিকে চেয়ে রইলেন। তারপর ছোটমামার বাঁ পাশে বসে বললেন, যে ছেলে নিজের মুখে সত্যি বলে, তার হাতে মেয়ে দিতে আমার ভয় নেই।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "lines": [
+    {
+     "who": "KONER_BABA",
+     "say": "যে ছেলে নিজের মুখে সত্যি বলে, তার হাতে মেয়ে দিতে আমার ভয় নেই।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s66",
+     "reuse": "s35",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "ফেরার পথে কুয়াশায় গরুর গাড়ি চলছে। মিনু পেছন ফিরে তাকালো। তুলসীতলায় সেই সাদা থান। একটা হাত তোলা।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "amb": "crickets",
+   "amb_gain": 0.2,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 3.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s67",
+     "p": "night in thick fog under a full moon, seen from the back of a bullock cart with a woven bamboo hood moving away along a flat village path, Minu looking back over the tailboard, and far behind beside the tulsi altar of the house, the pale old woman in white standing with one hand raised in farewell; flat land, no hills; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; the old woman in white, tall, gaunt and hollow-cheeked with an ash-pale grey face, deep-set dark eyes and long loose white hair hanging unbraided (no bun) under the end of her coarse faded yellowish-white plain borderless widow's sari, thin bare arms with no shawl in the cold, no tulsi beads, no bangles, no jewellery, barefoot, looking about sixty-five; each person has exactly two arms and two hands",
+     "move": "pull",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BURI"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "দিদা বললেন, ভয় পাস না। যার ছায়া পড়ে না, সে কিছু নিতে আসে না। একটা কথা রাখাতে আসে। কথা রাখা হলে আর আসে না।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.2,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "ভয় পাস না। যার ছায়া পড়ে না, সে কিছু নিতে আসে না। একটা কথা রাখাতে আসে। কথা রাখা হলে আর আসে না।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s68",
+     "p": "night under the woven bamboo hood of a moving bullock cart, a hurricane lantern hanging from the hood, Dida sitting calm and wise under a cotton quilt and talking gently, Bulu asleep curled up beside her under the same quilt, fog outside; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles, small, with warm brown living skin and grey-streaked hair in a neat bun; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "সত্যিই আর আসেননি। ফাল্গুনে বিয়ে হলো। আর মিনু দেখলো, মামি সবসময় বসেন ছোটমামার বাঁ দিকে, হাসিমুখে, যাতে একটা কথাও ফসকে না যায়।",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s69",
+     "p": "a bright spring morning in a decorated village courtyard with banana plants and marigold garlands, Chhotomama as a new groom in a cream silk panjabi and white dhoti with a sandalwood-dotted forehead, and Usha, the new bride, a shy slender Bengali woman with a gentle oval face, kohl-lined eyes and a long black plait, sitting close at his left side and leaning towards his left ear to speak in a red Benarasi silk sari with gold border, sindoor in her parting, white shankha and red pola bangles, a gold nose ring, both smiling shyly; Chhotomama, a shy slim man of twenty-six, dressed as a groom, side-parted oiled black hair, clean-shaven; each person has exactly two arms and two hands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "CHHOTOMAMA"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "মামার বাড়িতে আজও বলে, ছোটমামার বিয়েটা পাকা করেছিলেন এমন একজন, যাঁর ছায়া পড়ে না।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s70",
+     "reuse": "s67",
+     "focus": [
+      0.7,
+      0.45
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "লুকিয়ে যে সম্বন্ধ হয়, তা একদিন ভাঙে। সত্যি বলে যা জোড়া লাগে, সেটাই টেকে।",
+   "mood": "farewell",
+   "gap": 2.0,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s71",
+     "reuse": "s69",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "আপনার বাড়িতে পাত্রী দেখার দিনের এমন কোনও গল্প আছে, বড়দের মুখে শোনা? কমেন্টে লিখে জানান। আর পরের গল্পের জন্য গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s72",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   6,
+   7,
+   8
+  ],
+  "title": "হ্যারিকেনের আলোয় গুনলো আটজন… দেওয়ালে ছায়া কেন সাতটা? 😨"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "title": "পাত্রী দেখার আসরে বুলু চেঁচিয়ে উঠলো… ওই দিদাটার ছায়া কই? 😨"
+  },
+  {
+   "scenes": [
+    30,
+    31,
+    32,
+    33
+   ],
+   "title": "সাদা থান পরা বুড়ি কানে কানে বললেন… লুকোস না! 😱"
+  }
+ ]
+}
