@@ -5,6 +5,11 @@ background; their eyes blink (MediaPipe face landmarks); lantern and lamp flames
 marked "tremble" (a terrified, paralysed close-up) shakes slightly and does not blink.
 Mouths never move (owner, 23 Dec 2026: animated talking mouths do not look good).
 
+2.5D depth parallax (owner, 23 Dec 2026: "deep research how best to animate the images"): a depth map from
+Depth Anything V2 Small (ONNX, CPU, about a second a picture) lets a slow camera drift move near things more than
+far things, so every painting gains real depth: the standard free technique for illustrated story videos (as in
+DepthFlow). The drift is small (about 1% of the width) so painted edges never tear.
+
 Everything is optional: when a library or model is missing, or a picture has no person or face, the picture
 just gets what it can (at worst it stays still). Used by make_short.py when the spec has "animate": true.
 """
@@ -20,6 +25,9 @@ MODEL = Path(os.environ.get("FACE_MODEL", Path.home() / ".cache/face_landmarker.
 FACE_URL = "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task"
 _DET = None
 _REMBG = None
+_DEPTH = None
+DEPTH_MODEL = Path(os.environ.get("DEPTH_MODEL", Path.home() / ".cache/depth/da2s.onnx"))
+DEPTH_URL = "https://huggingface.co/onnx-community/depth-anything-v2-small/resolve/main/onnx/model_quantized.onnx"
 
 
 def _cv2():
@@ -57,6 +65,28 @@ def person_mask(rgb: np.ndarray) -> np.ndarray:
         _REMBG = new_session("u2net")
     m = np.array(remove(Image.fromarray(rgb), session=_REMBG, only_mask=True))
     return (m > 128).astype(np.uint8) * 255
+
+
+def depth_map(rgb: np.ndarray) -> np.ndarray:
+    """Relative depth, 0 far .. 1 near, smoothed so the parallax bends painted edges instead of tearing them."""
+    global _DEPTH
+    cv2 = _cv2()
+    if _DEPTH is None:
+        import onnxruntime as ort
+        if not DEPTH_MODEL.exists():
+            import requests
+            DEPTH_MODEL.parent.mkdir(parents=True, exist_ok=True)
+            DEPTH_MODEL.write_bytes(requests.get(DEPTH_URL, timeout=300).content)
+        _DEPTH = ort.InferenceSession(str(DEPTH_MODEL), providers=["CPUExecutionProvider"])
+    h, w = rgb.shape[:2]
+    sw, sh = 518, int(round(518 * h / w / 14)) * 14
+    x = cv2.resize(rgb, (sw, sh), interpolation=cv2.INTER_AREA).astype(np.float32) / 255
+    x = ((x - [0.485, 0.456, 0.406]) / [0.229, 0.224, 0.225]).transpose(2, 0, 1)[None].astype(np.float32)
+    d = _DEPTH.run(None, {"pixel_values": x})[0][0]
+    lo, hi = np.percentile(d, 2), np.percentile(d, 98)
+    d = np.clip((d - lo) / max(hi - lo, 1e-6), 0, 1).astype(np.float32)
+    d = cv2.resize(d, (w, h), interpolation=cv2.INTER_CUBIC)
+    return cv2.GaussianBlur(d, (0, 0), max(2.0, w / 220))
 
 
 def flames(rgb: np.ndarray) -> list:
@@ -110,7 +140,7 @@ class Living:
     """One painting brought to life. frame(t) -> RGB uint8 array of the same size, t in seconds."""
 
     def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7, lights: bool = True,
-                 birds: bool = False):
+                 birds: bool = False, parallax: float = 1.0):
         cv2 = _cv2()
         self.img = np.asarray(img.convert("RGB")).copy()
         self.rng = np.random.default_rng(seed)
@@ -170,9 +200,22 @@ class Living:
                 for b in range(int(self.rng.integers(2, 5))):
                     self.birds.append((t0 + b * 0.35, y + float(self.rng.normal(0, h * 0.02)), d,
                                        float(self.rng.uniform(0.8, 1.2)) * h * 0.009, float(self.rng.uniform(0, 6))))
+        self.depth = None
+        if parallax > 0:
+            try:
+                d = depth_map(self.img)
+                if float(d.std()) > 0.08:  # a flat picture (a close-up on a wall, a letter) gains nothing
+                    self.depth = d - float(np.median(d))  # the middle distance stays put, near and far move apart
+                    yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+                    self.grid = (xx, yy)
+                    self.amp = parallax * w * 0.011
+                    self.phase = float(self.rng.uniform(0, 6.28))
+            except Exception as e:  # noqa: BLE001
+                print("  animate: no depth:", str(e)[:120], flush=True)
         self.dust = self.rng.uniform([0, 0], [w, h], (46, 2))
         self.dvel = self.rng.normal(0, 7, (46, 2)) + [4, -5]
-        self.still = not (self.layers or self.lms or self.flames or self.tremble or self.birds)
+        self.still = not (self.layers or self.lms or self.flames or self.tremble or self.birds
+                          or self.depth is not None)
 
     def frame(self, t: float) -> np.ndarray:
         cv2 = _cv2()
@@ -223,6 +266,12 @@ class Living:
             fall = (np.clip(1 - np.hypot(yy - cy, xx - cx) / r, 0, 1) ** 1.5)[..., None].astype(np.float32)
             sub = fr[y0:y1, x0:x1].astype(np.float32)
             fr[y0:y1, x0:x1] = np.clip(sub * (1 + (g - 1) * fall * 1.6), 0, 255).astype(np.uint8)
+        if self.depth is not None:  # a slow figure-of-eight camera drift: near things move more than far ones
+            ox = self.amp * math.sin(2 * math.pi * t / 9.0 + self.phase)
+            oy = self.amp * 0.35 * math.sin(2 * math.pi * t / 13.0 + self.phase)
+            xx, yy = self.grid
+            fr = cv2.remap(fr, xx - self.depth * ox, yy - self.depth * oy, cv2.INTER_LINEAR,
+                           borderMode=cv2.BORDER_REFLECT)
         if self.tremble:
             dx, dy = (self.rng.normal(0, self.tremble, 2)).tolist()
             fr = cv2.warpAffine(fr, np.float32([[1, 0, dx], [0, 1, dy]]), (w, h), borderMode=cv2.BORDER_REFLECT)
