@@ -3,3 +3,4 @@
 # every picture of the latest paint-episode run was checked with the checklist in PLAYBOOK.md.
 biyer_bhoj
 boba_dhora
+pithe_bhoot
