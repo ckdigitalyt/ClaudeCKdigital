@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import os
 import subprocess
 import sys
@@ -161,6 +162,14 @@ def quicken(shots: list, total: float, until: float = 75.0, max_len: float = 4.5
     return out
 
 
+LIGHT_WORDS = ("lantern", "lamp", "candle", "diya", "flame", "fire", "hearth", "clay oven", "bulb", "torch")
+def _has(text: str, words) -> bool:
+    """Whole-word match ("woven" is not an oven, "roommate" is not a room)."""
+    return any(re.search(rf"\b{re.escape(w)}s?\b", text) for w in words)
+
+
+SKY_WORDS = ("sky", "clouds", "rooftop", "lane", "street", "courtyard", "river bank", "paddy field")
+NIGHT_WORDS = ("night", "indoors", "inside", "bedroom", "room", "kitchen", "no sky", "power cut", "darkness")
 LIVE_WORDS = ("man", "men", "woman", "women", "boy", "girl", "people", "child", "children", "widow", "bride",
               "groom", "villager", "villagers", "person", "family")
 
@@ -184,7 +193,10 @@ def plan(ep, phrases, scenes, total, out: Path):
             o = src.get(x.get("reuse"), x)  # what the picture shows decides how it comes alive
             pp = (o.get("p") or "").lower()
             d["live"] = {"people": bool(o.get("chars")) or any(f" {w}" in f" {pp}" for w in LIVE_WORDS),
-                         "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0}
+                         "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0,
+                         "lights": _has(pp, LIGHT_WORDS),
+                         "birds": _has(pp, SKY_WORDS) and not _has(pp, NIGHT_WORDS)
+                         and not o.get("bw_photo")}
             d["t0"] = round(t, 2)
             shots.append(d)
             t += span * x.get("w", 1.0) / tot_w

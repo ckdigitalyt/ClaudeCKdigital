@@ -255,3 +255,17 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
 - Grandmothers are about 65 and use ELDER_WOMAN (the ~80 GRANDMOTHER voice sounded too old).
 - End card says "পরের ভিডিওতে আবার নতুন গল্প" (not ভূতের: the channel has other stories too).
 - No animated talking mouths (owner: does not look good). Blinks, breathing, flicker and dust are fine.
+
+## 2026-12-23 — Owner review of the animated boba_dhora (9B4Sg6vykeg)
+- 2:04–2:14 (s19 rooftop at dusk, s04 empty lane): the lamp-flicker effect fired on bright patches of sunset sky and
+  wall, so one spot pulsed in the open air. Flicker now runs only when the shot's prompt names a lamp, lantern, candle,
+  fire or bulb (whole-word match: "woven" is not an "oven"), and it is slower and softer. Outdoor day and dusk skies get
+  a few distant birds crossing slowly instead (white egrets under dark cloud, crows in light), drawn behind people.
+  Rule from the research: move only what would move in life, slowly, and never draw the eye from the story.
+- Hands: 5:09 (s40) Thamma had three hands, 5:20 (s41) a hand on her shoulder from nowhere, 6:06 (s49) a malformed
+  hand close-up, 7:51 (s59) a misshapen head and three hands. All four slipped through my review: the review sampled
+  one frame every 6 s at thumbnail size. From now on every painted picture is looked at once at full size and its
+  people's arms and hands are counted before a build. Prompts with people now carry an anatomy line (two arms, each
+  joined to its own shoulder, five fingers, normal round head). Avoid touching between characters unless the
+  narration needs it; when it does, compose from the side so each arm can be traced to its shoulder, and hide the
+  other hand (in a lap, holding the sari end).

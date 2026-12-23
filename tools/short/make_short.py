@@ -474,7 +474,9 @@ def main(spec_path, out_path):
                 if key not in made:
                     made[key] = animate.Living(bases[k], people=bool(lv.get("people", True)) and
                                                s.get("grade", "none") not in ("bw_photo",),
-                                               tremble=float(lv.get("tremble", 0)), seed=k + 7)
+                                               tremble=float(lv.get("tremble", 0)), seed=k + 7,
+                                               lights=bool(lv.get("lights", True)),
+                                               birds=bool(lv.get("birds", False)))
                     print("animated", s["img"], "layers", len(made[key].layers), "faces", len(made[key].lms),
                           "flames", len(made[key].flames), flush=True)
                 lives[k] = None if made[key].still else made[key]
