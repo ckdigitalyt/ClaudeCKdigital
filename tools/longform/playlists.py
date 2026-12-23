@@ -97,11 +97,18 @@ def main(apply: bool) -> int:
     for key, items in by_lane.items():
         pid = ids.get(key)
         have = set()
+        other = {vid for k2, its in by_lane.items() if k2 != key for _, vid, _ in its}
         if pid and pid in mine:
             req = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50)
             while req is not None:
                 res = req.execute()
-                have |= {i["contentDetails"]["videoId"] for i in res.get("items", [])}
+                for i in res.get("items", []):
+                    vid = i["contentDetails"]["videoId"]
+                    have.add(vid)
+                    if vid in other:  # e.g. a food video left in the old sekal (now history) playlist
+                        print(f"  {key}: remove {vid} (another lane)")
+                        if apply:
+                            yt.playlistItems().delete(id=i["id"]).execute()
                 req = yt.playlistItems().list_next(req, res)
         for views, vid, name in sorted(items, reverse=True):
             if vid in have:

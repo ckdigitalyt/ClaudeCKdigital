@@ -368,7 +368,10 @@ def metadata(ep, chapters, out: Path):
     desc = y["description"].replace("CHAPTERS", "অধ্যায়:\n" + ch).replace("SUBSCRIBE", sub)
     if "RELATED" in desc:
         desc = desc.replace("RELATED", related(ep))
-    meta = {"title": y["title"], "description": desc, "tags": y["tags"]}
+    import seo  # keyword first, hashtags, tags within YouTube's limit (seo.py)
+    chan = json.loads((ROOT / "tools/longform/channel.json").read_text())
+    desc, tags, _ = seo.fix(ep, desc, y["tags"], chan, set())
+    meta = {"title": y["title"], "description": desc, "tags": tags}
     if y.get("comment"):
         meta["comment"] = y["comment"]
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
