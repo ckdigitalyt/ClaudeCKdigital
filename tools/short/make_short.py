@@ -476,7 +476,8 @@ def main(spec_path, out_path):
                                                s.get("grade", "none") not in ("bw_photo",),
                                                tremble=float(lv.get("tremble", 0)), seed=k + 7,
                                                lights=bool(lv.get("lights", True)),
-                                               birds=bool(lv.get("birds", False)))
+                                               birds=bool(lv.get("birds", False)),
+                                               parallax=float(lv.get("parallax", spec.get("parallax", 1.0))))
                     print("animated", s["img"], "layers", len(made[key].layers), "faces", len(made[key].lms),
                           "flames", len(made[key].flames), flush=True)
                 lives[k] = None if made[key].still else made[key]
