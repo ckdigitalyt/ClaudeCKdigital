@@ -2,7 +2,28 @@
  "badge": "১৯৯১ · বর্ধমান",
  "variants": [
   {
-   "art": "tools/longform/boba_dhora/t1.jpg",
+   "art": "tools/longform/boba_dhora/s31.jpg",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "text_side": "right",
+   "text_w": 0.4,
+   "badge": null,
+   "lines": [
+    [
+     "বালিশের",
+     "yellow"
+    ],
+    [
+     "পাশে কে?",
+     "white"
+    ]
+   ],
+   "title": "প্রথম রাতে পায়ের কাছে, তারপর হাঁটুর কাছে, তারপর বালিশের পাশে… চতুর্থ রাতে কী হলো? 😨 | বোবায় ধরা"
+  },
+  {
+   "art": "tools/longform/boba_dhora/t2.jpg",
    "focus": [
     0.6,
     0.4
@@ -20,45 +41,28 @@
      "white"
     ]
    ],
-   "title": "মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বালিশের পাশে বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo"
+   "title": "রাত দুটোয় ঘুম ভাঙে, শরীর পাথর… আর প্রতি রাতে ছায়াটা আরও কাছে এসে বসে 😨 | বোবায় ধরা | Bhuter Golpo"
   },
   {
-   "art": "tools/longform/boba_dhora/t2.jpg",
+   "art": "tools/longform/boba_dhora/s23.jpg",
    "focus": [
-    0.6,
-    0.4
+    0.55,
+    0.5
    ],
-   "text_side": "left",
-   "text_w": 0.44,
+   "text_side": "right",
+   "text_w": 0.42,
    "badge": null,
    "lines": [
     [
-     "ঠাকুমা…",
-     "yellow"
-    ]
-   ],
-   "title": "প্রথম রাতে পায়ের কাছে, তারপর হাঁটুর কাছে… তারপর বালিশের পাশে 😨 | বোবায় ধরা | Bhuter Golpo"
-  },
-  {
-   "art": "tools/longform/boba_dhora/t3.jpg",
-   "focus": [
-    0.6,
-    0.4
-   ],
-   "text_side": "left",
-   "text_w": 0.44,
-   "badge": null,
-   "lines": [
-    [
-     "পুরনো চেনা",
+     "রোজ রাতে",
      "yellow"
     ],
     [
-     "তুই",
+     "আরও কাছে",
      "white"
     ]
    ],
-   "title": "ঠাকুমা ছায়াটাকে বললেন, ওকে ছেড়ে দে… আয় আমার কাছে 😨 | বোবায় ধরা | Bhuter Golpo"
+   "title": "মাধ্যমিকের আগে রোজ রাতে বোবায় ধরতো… ঠাকুমা বললেন, \"তোর মনে কী জমে আছে রে?\" | বোবায় ধরা"
   }
  ]
 }
