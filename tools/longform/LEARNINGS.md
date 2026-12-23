@@ -244,3 +244,14 @@ Top Bengali food/wedding-history long videos: "বাঙালির পাত �
 - YouTube's 2026 "inauthentic content" guidance names narrated stories and slideshows with only superficial
   differences as demonetisable: each episode needs a genuinely different story and hook, never a template refill.
 - Strategy: ghost stories only until one passes 1,000 views; sekal episodes wait in the queue.
+
+## 2026-12-23 — Owner review of boba_dhora (private build)
+- Hero changed to a boy (বাপ্পা); a ghost never sits on or touches a child, it sits nearby and comes closer
+  (rule added to write_episode SYSTEM). Thumbnails and titles follow ("বালিশের পাশে", not "বুকের ওপর").
+- Whoever speaks a line must be in that scene's picture (Ma's line was shown over Baba): scene 10 now has a Ma shot.
+- A quoted line inside a quote confused the owner ("বউমা" with no bride on screen): keep nested quotes plain.
+- Two pictures came out photographic / pencil-sketch: the style string sat at the end of a ~2,300-character prompt.
+  images_cf.shot_prompt now puts the art style first as well.
+- Grandmothers are about 65 and use ELDER_WOMAN (the ~80 GRANDMOTHER voice sounded too old).
+- End card says "পরের ভিডিওতে আবার নতুন গল্প" (not ভূতের: the channel has other stories too).
+- No animated talking mouths (owner: does not look good). Blinks, breathing, flicker and dust are fine.
