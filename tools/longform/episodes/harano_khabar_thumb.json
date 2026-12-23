@@ -1,0 +1,71 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/harano_khabar/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "জেঠিমা কি",
+     "yellow"
+    ],
+    [
+     "ভুলে গেলেন?",
+     "white"
+    ]
+   ],
+   "strip": "হারিয়ে যাওয়া বিয়ের পাত",
+   "title": "বিয়ের ভোজে মাছ নেই, নুনও নেই!… প্রথম গ্রাসে থেমে গেলো একুশ জনের হাত 😮 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/harano_khabar/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "এক দানাও",
+     "yellow"
+    ],
+    [
+     "নুন নেই!",
+     "white"
+    ]
+   ],
+   "strip": "দেড়শো বছর আগের ভোজ",
+   "title": "সেকালের বিয়ের তরকারিতে নুন দেওয়া মানা!… বাইশ জনের একজনই শুধু খেয়ে চললেন 😲 | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/harano_khabar/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.44,
+   "badge": "",
+   "lines": [
+    [
+     "তিনটে নয়,",
+     "yellow"
+    ],
+    [
+     "চারটে!",
+     "white"
+    ]
+   ],
+   "strip": "সেকালের ভোজের সরা",
+   "title": "লুচি আছে, আলুর দম নেই!… সেকালের ভোজে মাটির সরায় সাজানো হতো চার রকম মিষ্টি 😲 | Bengali Food History"
+  }
+ ]
+}
