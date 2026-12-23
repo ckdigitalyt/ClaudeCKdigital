@@ -297,7 +297,9 @@ def main():
     meta = json.loads((out / "meta.json").read_text())
     vid = upload(out / "video.mp4", out / "thumbnail.jpg", meta, cfg, out / "captions.srt")
     chan = json.loads((LF / "channel.json").read_text()) if (LF / "channel.json").exists() else {}
-    for pl in (chan.get("playlist_id"), (chan.get("series_playlists") or {}).get(ep.get("series"))):
+    from playlists import lane
+    for pl in (chan.get("playlist_id"), (chan.get("lane_playlists") or {}).get(lane(ep))
+               or (chan.get("series_playlists") or {}).get(ep.get("series"))):
         if not pl:
             continue
         try:

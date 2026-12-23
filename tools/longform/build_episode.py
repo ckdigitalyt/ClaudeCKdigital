@@ -295,9 +295,12 @@ def related(ep, n: int = 3) -> str:
         items.append((series != ep.get("series"), v))
     items.sort(key=lambda x: x[0])  # stable: same series first, newest first within each
     lines = [f"▶ {v['title'].split('|')[0].strip()}: https://youtu.be/{v['video']}" for _, v in items[:n]]
-    series_pl = (chan.get("series_playlists") or {}).get(ep.get("series"))
+    sys.path.insert(0, str(lf))
+    from playlists import lane
+    ln = lane(ep)
+    series_pl = (chan.get("lane_playlists") or {}).get(ln) or (chan.get("series_playlists") or {}).get(ep.get("series"))
     if series_pl:
-        label = "সব ভূতের গল্প" if ep.get("series") == "bhoot" else "সব সেকালের গল্প"
+        label = {"bhoot": "সব ভূতের গল্প", "food": "বাঙালির খাবারের ইতিহাসের সব গল্প"}.get(ln, "বাংলার ইতিহাসের সব গল্প")
         lines.append(f"▶ {label} এক প্লেলিস্টে: https://www.youtube.com/playlist?list={series_pl}")
     if chan.get("playlist_id"):
         lines.append(f"▶ সব গল্প এক প্লেলিস্টে: https://www.youtube.com/playlist?list={chan['playlist_id']}")
