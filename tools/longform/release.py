@@ -111,9 +111,20 @@ def main(argv: list[str]) -> None:
     action, name = argv[0], argv[1]
     f = LF / "published.json"
     pub = json.loads(f.read_text())
-    v = pub[name]
     from bvg.upload import _service
     yt = _service()
+    if action == "hold_shorts":  # owner, 23 Dec 2026: no Shorts for now; scheduled ones go back to plain private
+        for e in ([pub[name]] if name != "all" else [x for x in pub.values() if isinstance(x, dict)]):
+            for vid in [x for x in [e.get("short"), *e.get("extra_shorts", [])] if x]:
+                items = yt.videos().list(part="status", id=vid).execute().get("items", [])
+                if not items:
+                    continue
+                if items[0]["status"]["privacyStatus"] == "private":
+                    set_status(yt, vid, None)
+                else:
+                    print(f"{vid}: left {items[0]['status']['privacyStatus']}", flush=True)
+        return
+    v = pub[name]
     shorts = [s for s in [v.get("short"), *v.get("extra_shorts", [])] if s]
     if action == "hold":
         for vid in [v["video"], *shorts]:
