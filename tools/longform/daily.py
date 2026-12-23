@@ -155,13 +155,18 @@ def delete_replaced(old: dict, keep: set) -> list:
 def post_pending_comments() -> None:
     """Evening run: post the comments that waited for their videos to go public."""
     from bvg.upload import _service
+    from ensure_comments import has_own_comment
     f = LF / "published.json"
     pub = json.loads(f.read_text()) if f.exists() else {}
+    chan = _service().channels().list(part="id", mine=True).execute()["items"][0]["id"]
     for name, v in pub.items():
         left = []
         for vid, text in v.get("pending_comments", []):
             st = _service().videos().list(part="status", id=vid).execute().get("items", [])
-            if st and st[0]["status"]["privacyStatus"] == "public" and comment(vid, text):
+            public = bool(st) and st[0]["status"]["privacyStatus"] == "public"
+            if public and has_own_comment(_service(), vid, chan):  # already there (ensure_comments.py): no twin
+                continue
+            if public and comment(vid, text):
                 log.info("comment posted on %s", vid)
             else:
                 left.append([vid, text])
