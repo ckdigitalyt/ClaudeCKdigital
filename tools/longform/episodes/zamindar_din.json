@@ -1,0 +1,1878 @@
+{
+ "title": "জমিদার বাড়ির নতুন ছেলে",
+ "title_sub": "মুর্শিদাবাদ · ১৯০৫",
+ "series": "sekal",
+ "lane": "history",
+ "keyword": "জমিদার বাড়ি",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a big old brick zamindar house with a pillared estate office, a walled front courtyard, a lion gate and women's inner quarters, near a river in flat Murshidabad district, Bengal, British India, spring 1905",
+ "characters": {
+  "BISHU": "Bishu, a thin twelve-year-old Bengali orphan boy, small like a real twelve-year-old, with sharp bright dark eyes, a narrow boyish face, smooth even brown skin with no marks or spots and short curly black hair, wearing a knee-length coarse pale-ochre cotton dhoti tied at the waist, bare-chested, a finger-long copper amulet on a black thread round his neck, barefoot",
+  "NAIB": "the Naib, estate manager of the zamindar, a thin Bengali man of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, wearing a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at the waist, black slippers",
+  "KARTA": "the Zamindar, a big heavy Bengali landlord of fifty with a broad proud face, a thick curled black moustache and combed-back black hair greying at the temples, wearing a fine white muslin panjabi and a white dhoti with a thin black border, one gold ring",
+  "GINNIMA": "Ginnima, the zamindar's wife, a graceful Bengali lady of 40 with a pale gentle oval face, large sad eyes, long black hair and red sindoor in her hair parting, wearing a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles and a small bunch of keys tied to her sari end",
+  "BHIM": "Bhim, head of the zamindar's guards, a huge broad-shouldered Bengali man of thirty-five with a dark square face and a big bushy black moustache, wearing a red turban and a short white dhoti with a red sash at the waist, bare-chested, barefoot"
+ },
+ "voice_cast": {
+  "BISHU": "BOY",
+  "NAIB": "GRANDFATHER",
+  "KARTA": "FATHER",
+  "GINNIMA": "MOTHER",
+  "BHIM": "YOUNG_MAN"
+ },
+ "img_dir": "tools/longform/zamindar_din",
+ "seed": 605,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "গড়গড়ার শব্দটা হঠাৎ থেমে গেলো। গোটা কাচারি কাঠ। মাঝখানে বারো বছরের বিশু, হাতে জমিদারের লাল খাতা। সকালেও নায়েব জানতেন, এ ছেলে অক্ষর চেনে না। অথচ বিশু পড়ছে। একটা নাম শুনেই নায়েবের হাত থেকে খসে পড়লো বেত। কার নাম লেখা ছিলো ওই পাতায়?",
+   "mood": "mystery",
+   "gap": 1.2,
+   "chapter": "পড়তে জানা বারণ",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.5,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: extreme close-up of a tall ornate silver hookah standing on the white sheet, its long red velvet pipe lying still, the last thin curl of smoke fading above the clay bowl, warm lamplight, deep shadows behind, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    },
+    {
+     "id": "s02",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands alone in the middle of the hall between two white pillars, holding a big ledger bound in plain red cloth open in both hands, only the red cloth cover turned towards us, his frightened eyes lifted from it, his mouth open as he reads aloud; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: close-up of the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist), his face gone pale with shock, eyes wide behind his spectacles, mouth half open, one hand open and empty in front of him as a thin bamboo cane falls from it, the other hand at his side; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "chars": [
+      "NAIB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "এ বাড়ির কাচারিতে ফাইফরমাশ খাটার ছেলে চাই। শর্ত একটাই। পড়তে জানা চলবে না।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "card": true,
+   "shots": [
+    {
+     "id": "s04",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "অন্ধকার থাকতেই মুখের ওপর লণ্ঠন। নতুন ছেলেটাকে মেপে দেখছেন নায়েবমশাই।",
+   "mood": "mystery",
+   "gap": 0.6,
+   "place": "মুর্শিদাবাদ · ১৯০৫",
+   "amb": [
+    "crickets"
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "Exactly two people in the whole picture and nobody else: before dawn, dark, on the pillared veranda of a 1905 Bengal zamindar's estate office: the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist) stands on the left raising a lit hurricane lantern high in one hand, his other hand behind his back, peering down with narrowed eyes at Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) who stands on the right looking up at him, arms straight at his sides; warm lantern light on both faces, dark blue shadows, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "NAIB",
+      "BISHU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "নায়েব খসখস করে কাগজে একটা লাইন লিখে সামনে ধরলেন। তোর পেছনে সাপ।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "amb": [
+    "crickets"
+   ],
+   "texts": [
+    {
+     "text": "তোর পেছনে সাপ!",
+     "say": "তোর পেছনে সাপ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "mood_gain": 0.5,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Exactly one person in the whole picture and nobody else: before dawn, dark, on the veranda of a 1905 Bengal zamindar's estate office: the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist) faces us, holding up one sheet of paper by its top corners with both hands at chest height, only the plain blank back of the paper towards us, watching sharply over its top edge with a thin sly smile, a lit hurricane lantern on the floor beside him, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.36
+     ],
+     "chars": [
+      "NAIB"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "বল, কী লেখা? বিশু ফ্যালফ্যাল করে চেয়ে রইলো। জানি না হুজুর।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": [
+    "crickets"
+   ],
+   "lines": [
+    {
+     "who": "NAIB",
+     "say": "বল, কী লেখা?"
+    },
+    {
+     "who": "BISHU",
+     "say": "জানি না হুজুর।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s07",
+     "reuse": "s05",
+     "focus": [
+      0.32,
+      0.36
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    },
+    {
+     "id": "s08",
+     "p": "Exactly one person in the whole picture and nobody else: before dawn, dark, on the veranda of a 1905 Bengal zamindar's estate office: close-up of Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot), his face held carefully blank, eyes wide and fixed straight ahead, lips pressed shut, a drop of sweat at his temple, warm lantern light on his face, deep blue darkness behind him, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "সে একবারও পেছনে তাকালো না। সাপ ছিলো না, পড়ে ছিলো একগাছা দড়ি। ওটা ছিলো ফাঁদ।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": [
+    "crickets"
+   ],
+   "texts": [
+    {
+     "text": "ফাঁদ!",
+     "say": "ওটা ছিলো ফাঁদ",
+     "pos": "top_right",
+     "dur": 2.4
+    }
+   ],
+   "shots": [
+    {
+     "id": "s09",
+     "p": "before dawn, dark, the empty brick floor of the veranda of a 1905 Bengal zamindar's estate office: only a thick coil of old brown jute rope lying on the floor at the foot of a white pillar, looking for a moment like a sleeping snake, a slanting patch of lantern light across it, no snake, no moon, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "কারণ বিশু পড়তে জানে। প্রতিটা অক্ষর। বাবা চিনিয়েছিলো, উঠোনের ধুলোয় কাঠি দিয়ে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Exactly two people in the whole picture and nobody else: late afternoon in a flat Bengal village, the bare swept mud yard of a small thatched mud hut, about 1901: a lean kind Bengali farmer of thirty-eight with a short black beard-stubble and tousled black hair, bare-chested in a patched white dhoti, squats on the ground drawing lines in the dust with a thin stick held in one hand, his other hand on his knee; beside him squats his small eight-year-old son with curly black hair, bare-chested in a short ochre cloth, both hands on his knees, watching with delight; soft golden light, the marks in the dust only faint scratches, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মরার আগে বাবা তার গলায় পরিয়ে দিয়েছে এই তামার মাদুলি। বলে গেছে, নায়েবকে কক্ষনো দেখাবি না। দেখাবি শুধু কর্তাবাবুকে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "নায়েবকে নয়!",
+     "say": "নায়েবকে কক্ষনো দেখাবি না",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "amb": [
+    "crickets"
+   ],
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Exactly one person in the whole picture and nobody else: before dawn, dark, a corner of a servants' veranda in a 1905 Bengal zamindar house: close-up of Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) sitting on a straw mat, looking down at the copper amulet lying in the open palm of his one raised hand, the black thread still round his neck, his other hand in his lap, his face sad and secretive, light from a small oil lamp, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "নায়েব জানেন, ছেলেটা অনাথ। কার ছেলে, সেটা আর জিজ্ঞেস করেননি।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": [
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 0.8,
+     "gain": 0.07
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "reuse": "s06",
+     "focus": [
+      0.55,
+      0.32
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "ভোরের আলো ফুটতেই সিংহদরজার মাথায় বেজে উঠলো নহবতের সানাই। আজ পুণ্যাহ। নতুন বছরের খাজনা জমা শুরুর দিন।",
+   "mood": "dawn",
+   "gap": 0.7,
+   "chapter": "কর্তার মেজাজ",
+   "texts": [
+    {
+     "text": "আজ পুণ্যাহ",
+     "say": "আজ পুণ্যাহ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Exactly two people in the whole picture and nobody else: first light of dawn at the lion gate of a 1905 Bengal zamindar house: a tall old brick gateway with two stone lions on its pillars and a small open music balcony (nahabatkhana) on top, on the balcony two seated musicians, left a thin old man of sixty-five with a white beard and white turban blowing a shehnai, right a stout clean-shaven man of thirty in a green cap behind a pair of small kettledrums, pale pink sky, flat land, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "পাইকদের সর্দার ভীম ফিসফিস করে বললো, কর্তার মেজাজ মাপবি কান দিয়ে। গড়গড়া যতক্ষণ ডাকছে, ততক্ষণ ভয় নেই।",
+   "mood": "mystery",
+   "gap": 0.6,
+   "lines": [
+    {
+     "who": "BHIM",
+     "say": "কর্তার মেজাজ মাপবি কান দিয়ে। গড়গড়া যতক্ষণ ডাকছে, ততক্ষণ ভয় নেই।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Exactly two people in the whole picture and nobody else: early morning on a pillared veranda of a 1905 Bengal zamindar house, solid wall behind: Bhim (a huge broad-shouldered Bengali guard of thirty-five with a dark square face and a big bushy black moustache, a red turban, bare-chested, in a short white dhoti with a red sash at the waist, barefoot) bends down a little on the left, one finger raised to his own lips, his other hand holding a tall bamboo staff, warning Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) who stands on the right listening with wide eyes, arms at his sides, full daylight, plain pale daytime sky, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.36
+     ],
+     "chars": [
+      "BHIM",
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "আর থেমে গেলে? ভীম ঠোঁটে আঙুল রেখে চারদিক দেখে নিলো। পালাবি।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "থামলেই পালা!",
+     "say": "পালাবি",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BISHU",
+     "say": "আর থেমে গেলে?",
+     "tone": "nervous"
+    },
+    {
+     "who": "BHIM",
+     "say": "পালাবি।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s14",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "কাল কলকে একটু ঠান্ডা ছিলো বলে কর্তাবাবু তাড়িয়েছেন আঠারো বছরের পুরোনো হুঁকোবরদারকে। আবার পরশু এক বাউলের গান শুনে হাতের আংটি খুলে দিয়েছেন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: the Zamindar (a big heavy Bengali landlord of fifty with a broad proud face, a thick curled black moustache and combed-back black hair greying at the temples, in a fine white muslin panjabi and a white dhoti with a thin black border, one gold ring) sits cross-legged on the white-sheeted platform leaning on a big white bolster, his face turned aside, heavy-lidded, cold and impossible to read, the silver mouthpiece of a long red hookah pipe held in one hand near his lips, his other hand on his knee, a tall silver hookah beside him, thin smoke; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.52,
+      0.38
+     ],
+     "chars": [
+      "KARTA"
+     ]
+    },
+    {
+     "id": "s17",
+     "reuse": "s16",
+     "focus": [
+      0.62,
+      0.62
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "মন্দির মোটে পাঁচ মিনিটের হাঁটা পথ। কর্তাবাবু তবু চললেন হাতির পিঠে। শোনা যায়, কোনও কোনও জমিদার হাতির খরচটাও তুলতেন গরিব প্রজার কাছ থেকে। তার নামই ছিলো হাতি খরচা।",
+   "mood": "festive",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "হাতি খরচা!",
+     "say": "নামই ছিলো হাতি খরচা",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.4,
+     "gain": 0.1
+    }
+   ],
+   "amb": [
+    "wind"
+   ],
+   "amb_gain": 0.13,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "Exactly two people in the whole picture and nobody else: morning, a straight brick path between two rows of palm trees from a 1905 Bengal zamindar house, flat green fields, no hills: a big grey elephant with a red and gold cloth on its back walking towards us, the Zamindar (a big heavy Bengali landlord of fifty with a broad proud face, a thick curled black moustache and combed-back black hair greying at the temples, in a fine white muslin panjabi and a white dhoti with a thin black border, one gold ring) sitting upright on its back in a wooden seat, one hand on the seat rail, the other on his knee, and a thin dark mahout of twenty-five with a white turban, bare-chested, sitting on the elephant's neck, full daylight, plain pale daytime sky, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "chars": [
+      "KARTA"
+     ]
+    },
+    {
+     "id": "s19",
+     "reuse": "s18",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "zoom": 1.4,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "থামের আড়াল থেকে গলা বাড়ালো বিশু। একবার যদি কর্তাবাবু তাকান! ভীম ফিসফিস করে বললো, মরবি নাকি? কর্তার দিকে চোখ তুলতে নেই।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "lines": [
+    {
+     "who": "BHIM",
+     "say": "মরবি নাকি? কর্তার দিকে চোখ তুলতে নেই।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "reuse": "s14",
+     "focus": [
+      0.42,
+      0.36
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "এবার ফরমাশ, অন্দরমহলে পান পৌঁছে দেওয়া। বাইরের পুরুষের সেখানে ঢোকা মানা। বিশু ছোট বলেই ছাড় পেলো। যত ভেতরে যায়, তত কমে আসে বাইরের শব্দ।",
+   "mood": "hush",
+   "gap": 0.7,
+   "chapter": "অন্দরমহল",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.4,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Exactly one person in the whole picture and nobody else: inside a long narrow corridor of the women's quarters of a 1905 Bengal zamindar house, solid walls, one side a row of tall arches covered with lowered split-bamboo blinds, thin stripes of daylight (daytime, no moon) across the floor: Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) seen from the front walking carefully towards us, carrying a small round brass tray with folded green betel-leaf triangles held in both hands, looking about in wonder; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BISHU"
+     ],
+     "fade": true
+    },
+    {
+     "id": "s22",
+     "reuse": "s21",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "গিন্নিমা পানের দিকে তাকালেনই না। জিজ্ঞেস করলেন, হ্যাঁ রে, নদীটা এখন কেমন দেখতে?",
+   "mood": "hush",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "হ্যাঁ রে, নদীটা এখন কেমন দেখতে?",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Exactly two people in the whole picture and nobody else: inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) sits on the edge of the carved bed on the right, both hands in her lap, leaning forward with a hungry curious smile, and Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands on the left holding a small round brass tray with folded green betel-leaf triangles in both hands, surprised; soft daylight falling in stripes through a lowered split-bamboo blind, daytime, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.38
+     ],
+     "chars": [
+      "GINNIMA",
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "নদী তো সিংহদরজা থেকে মোটে দুশো পা! গিন্নিমা হাসলেন। এগারো বছর ও দরজা পেরোইনি রে। যেটুকু দেখি, এই চিকের ফাঁক দিয়ে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "texts": [
+    {
+     "text": "এগারো বছর!",
+     "say": "এগারো বছর ও দরজা",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "এগারো বছর ও দরজা পেরোইনি রে। যেটুকু দেখি, এই চিকের ফাঁক দিয়ে।",
+     "tone": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Exactly one person in the whole picture and nobody else: inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: close-up from the side of Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end), standing at a lowered split-bamboo blind and gazing out through its thin gaps, stripes of daylight (daytime, no moon) across her pale face, her eyes full of longing, one hand resting on the window frame, the other holding her sari end; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "তারপর বার করলেন একটা চিঠি। মায়ের চিঠি। আমি তো পড়তে জানি না। নায়েব খবর পাঠিয়েছেন, সবাই ভালো আছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "মায়ের চিঠি। আমি তো পড়তে জানি না। নায়েব খবর পাঠিয়েছেন, সবাই ভালো আছে।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Exactly one person in the whole picture and nobody else: inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) sits on the edge of the carved bed holding one creased old sheet of paper by its edges in both hands in front of her, only its plain blank back towards us, looking at it with a trusting happy smile, soft striped daylight (daytime, no moon); this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.52,
+      0.38
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "চিঠিটা উল্টো করে ধরা। সোজা করে দিতে গিয়ে লেখায় চোখ পড়লো বিশুর। মুখটা শুকিয়ে গেলো।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "Exactly one person in the whole picture and nobody else: inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: close-up of Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) holding one creased old sheet of paper by its edges in both hands, only its plain blank back towards us, his face falling as he reads, eyebrows raised in pain, eyes wet, soft striped daylight (daytime, no moon), plain wall behind; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "সবাই ভালো নেই। চিঠিতে লেখা, আমি আর বিছানা ছাড়তে পারি না। একবার আয়, মুখটা দেখি।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "texts": [
+    {
+     "text": "একবার আয়…",
+     "say": "একবার আয়",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "mood_gain": 0.4,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s26",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "বলে দিলে ধরা পড়ে যাবে। আর না বললে? গিন্নিমা তখনও হাসছেন।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s23",
+     "focus": [
+      0.68,
+      0.32
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "বিশু ফিসফিস করে পড়ে শোনালো। গিন্নিমার হাসিটা আস্তে আস্তে নিভে গেলো। বাপের বাড়ি পাঠাতে গেলে খরচ, আর খরচ মানেই তহবিলের হিসেব। নায়েব তাই কথাটা চেপে গেছেন।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "Exactly two people in the whole picture and nobody else: inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) sits on the carved bed on the right, her smile gone, tears running down her cheeks, both hands folded over a creased sheet of paper in her lap, listening; Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands on the left, head bowed, hands clasped in front of him, speaking softly; dim striped daylight (daytime, no moon); each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.38
+     ],
+     "chars": [
+      "GINNIMA",
+      "BISHU"
+     ]
+    },
+    {
+     "id": "s30",
+     "reuse": "s29",
+     "focus": [
+      0.32,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "অনেকক্ষণ পরে তিনি বললেন, তুই যে পড়তে পারিস, সে কথা আমার কাছে রইলো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "তুই যে পড়তে পারিস, সে কথা আমার কাছে রইলো।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s29",
+     "focus": [
+      0.66,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "কাচারির উঠোনে শামিয়ানা, আমপাতার মালা, মঙ্গলঘট। কর্তাবাবুর মেজাজ আজ ভালো। গড়গড়া ডাকছে, গুড়গুড়, গুড়গুড়।",
+   "mood": "festive",
+   "gap": 0.6,
+   "chapter": "হলদে টাকা",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.2,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s32",
+     "p": "inside the great front courtyard of a 1905 Bengal zamindar house, enclosed on all sides by high old brick walls and pillared verandas, nothing beyond visible, no hills: late morning under a white cloth canopy with a string of fresh mango leaves hung across the front: on a low white-sheeted platform a big round silver tray heaped with plain worn silver coins, beside it a small brass bowl of white sandalwood paste, a brass plate of folded green betel-leaf triangles, a clay bowl of small white round sugar drops, and on the left a round brass water pot with mango leaves and a green coconut on top, full daylight, plain pale daytime sky, no moon, no people, no hands, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "chars": [],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "প্রজারা একে একে রুপোর থালায় খাজনা রাখছে। বদলে পাচ্ছে চন্দনের ফোঁটা, পান আর বাতাসা।",
+   "mood": "festive",
+   "gap": 0.6,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.2,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s33",
+     "reuse": "s32",
+     "focus": [
+      0.6,
+      0.58
+     ],
+     "zoom": 1.45,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "এলেন বুড়ো রহিম শেখ। দিলেন পাঁচটা টাকা। পাঁচটাই হলদে! বউ সারা বছর হলুদের হাঁড়িতে লুকিয়ে রেখেছিলো যে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "পাঁচটা হলদে টাকা",
+     "say": "পাঁচটাই হলদে",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Exactly one person in the whole picture and nobody else: inside the great front courtyard of a 1905 Bengal zamindar house, enclosed on all sides by high old brick walls and pillared verandas, nothing beyond visible, no hills: late morning under a white cloth canopy: Rahim (a stooped lean Bengali Muslim farmer of seventy with a deeply lined kind face and a short white beard, a white cotton skullcap, bare-chested, a blue-checked lungi, a thin white cotton gamchha over one shoulder, barefoot) kneels before a big round silver tray, smiling shyly, holding out on his one open palm exactly five coins stained bright turmeric-yellow, his other hand on his knee, full daylight, plain pale daytime sky, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": []
+    },
+    {
+     "id": "s35",
+     "reuse": "s34",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "নায়েবের পাশে দোয়াত ধরে দাঁড়িয়ে বিশু। দেখলো, খাতায় লেখা হলো, রহিম শেখ, তিন টাকা।",
+   "mood": "reveal",
+   "gap": 1.1,
+   "texts": [
+    {
+     "text": "পাঁচ নয়, তিন!",
+     "say": "তিন টাকা",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Exactly two people in the whole picture and nobody else: inside the great front courtyard of a 1905 Bengal zamindar house, enclosed on all sides by high old brick walls and pillared verandas, nothing beyond visible, no hills: late morning under a white cloth canopy: the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist) sits cross-legged on the left beside a small low wooden desk, turned towards us so that the red cloth money pouch at his waist is clearly visible, writing with a reed pen held in one hand in a big ledger bound in red cloth, its raised red cover hiding the page from us, his other hand flat on the desk; Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands on the right just behind the desk holding a small brass inkpot in both hands, staring down at the ledger with alarmed eyes, full daylight, plain pale daytime sky, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "NAIB",
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "দোয়াত কেঁপে কালি চলকে পড়লো। নায়েব গলা নামিয়ে রহিমকে বললেন, দাখিলা পরে নিয়ে যাস।",
+   "mood": "mystery",
+   "gap": 0.6,
+   "lines": [
+    {
+     "who": "NAIB",
+     "say": "দাখিলা পরে নিয়ে যাস।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37",
+     "reuse": "s36",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "দাখিলা মানে খাজনার রসিদ। প্রজার হাতে ওটাই একমাত্র প্রমাণ। রহিম পড়তে জানেন না। খুশি মনে বাতাসা নিয়ে চলে গেলেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s34",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "আর ভিড়ের আড়ালে নায়েবের কোমরের থলিতে আওয়াজ হলো। টুং। টুং।",
+   "mood": "mystery",
+   "gap": 1.1,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 2.8,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s39",
+     "reuse": "s36",
+     "focus": [
+      0.3,
+      0.62
+     ],
+     "zoom": 1.75,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "দুপুরে ভোজ। দালানে বাবুদের রুপোর থালায় পোলাও, মাংস। উঠোনে প্রজাদের কলাপাতায় চিঁড়ে, দই, গুড়। বিশুর গলা দিয়ে কিছু নামলো না। কর্তাবাবু মোটে দশ হাত দূরে, কিন্তু মাঝখানে নায়েব। মুখ খুললেই কাজ যাবে, মাদুলি আর পৌঁছোবে না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "chapter": "সকালের সেই দড়ি",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.2,
+     "gain": 0.07
+    }
+   ],
+   "shots": [
+    {
+     "id": "s40",
+     "p": "inside the great front courtyard of a 1905 Bengal zamindar house, enclosed on all sides by high old brick walls and pillared verandas, nothing beyond visible, no hills: midday, long view from above: on the raised pillared veranda at the back a row of shining silver plates heaped with yellow pulao and small silver bowls laid out on a white cloth; below on the bare courtyard floor a long row of green banana leaves, each with only a small heap of flattened rice, a little white yogurt and a lump of brown jaggery, full daylight, plain pale daytime sky, no moon, no people, no hands, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [],
+     "fade": true
+    },
+    {
+     "id": "s41",
+     "reuse": "s36",
+     "focus": [
+      0.7,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "সন্ধে নামতেই আবার নহবত। রহিম শেখ এসেছিলেন দাখিলা চাইতে। নায়েবের হুকুমে ভীম তাঁকে ধরে আনলো কাচারিতে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "drum_roll",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ],
+   "amb": [
+    "crickets"
+   ],
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s43",
+     "p": "Exactly three people in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: a wide view, the three standing well apart: on the left the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist) stands stiffly with a cold little smile, one hand on his chest, a thin bamboo cane in the other; in the middle Rahim (a stooped lean Bengali Muslim farmer of seventy with a deeply lined kind face and a short white beard, a white cotton skullcap, bare-chested, a blue-checked lungi, a thin white cotton gamchha over one shoulder, barefoot) stands in front of a thick white pillar, hands joined pleading in front of his chest, eyes full of fear; on the right Bhim (a huge broad-shouldered Bengali guard of thirty-five with a dark square face and a big bushy black moustache, a red turban, bare-chested, in a short white dhoti with a red sash at the waist, barefoot) holds a thick coil of old brown jute rope in both hands, his eyes lowered, unwilling; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "NAIB",
+      "BHIM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "নায়েব বললেন, এ লোকের খাজনা বাকি, হুজুর। থামে বেঁধে রাখার হুকুম দিন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "NAIB",
+     "say": "এ লোকের খাজনা বাকি, হুজুর। থামে বেঁধে রাখার হুকুম দিন।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s44",
+     "reuse": "s43",
+     "focus": [
+      0.22,
+      0.34
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "সেকালে খাজনা বাকি পড়লে এমন শাস্তির কথাও শোনা যায়। ভীম হাতে তুলে নিলো সেই দড়ি, ভোরে যেটা পড়ে ছিলো বিশুর পেছনে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 3.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s45",
+     "reuse": "s43",
+     "focus": [
+      0.78,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s46",
+     "reuse": "s09",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "রহিম কাঁদছেন, তিনি পুরো পাঁচ টাকাই দিয়েছেন। কর্তাবাবু অন্যদিকে চেয়ে। গুড়গুড়, গুড়গুড়।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s16",
+     "focus": [
+      0.52,
+      0.38
+     ],
+     "zoom": 1.2,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "উনি পাঁচ টাকাই দিয়েছেন! কথাটা কে বললো? বিশু চমকে বুঝলো, গলাটা তার নিজের।",
+   "mood": "reveal",
+   "gap": 1.3,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2.6,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    {
+     "who": "BISHU",
+     "say": "উনি পাঁচ টাকাই দিয়েছেন!",
+     "tone": "shouting"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s48",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: close-up of Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stepping out from behind a white pillar, mouth open in a shout, eyes blazing and wet, one arm stretched out in front of him, palm open, the other hand clenched at his side; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "নায়েব বেত তুললেন। তুই কী জানিস রে? বিশু বললো, খাতায় আপনি তিন লিখেছেন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "চিকের আড়াল",
+   "lines": [
+    {
+     "who": "NAIB",
+     "say": "তুই কী জানিস রে?",
+     "tone": "angry"
+    },
+    {
+     "who": "BISHU",
+     "say": "খাতায় আপনি তিন লিখেছেন।",
+     "tone": "scared"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s49",
+     "p": "Exactly two people in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: the Naib (a thin Bengali estate manager of fifty-eight with a narrow sly face, small round steel spectacles, a thin grey moustache and oiled grey hair parted in the middle, in a long buttoned cream cotton coat over a white dhoti, a small red cloth money pouch tied at his waist) stands on the left, a thin bamboo cane raised above his own shoulder in one hand, the other hand at his side, his face twisted with anger; Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands on the right two steps away, chin up, arms straight at his sides, afraid but not moving; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "NAIB",
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "নায়েব গর্জে উঠলেন। এ ছেলে তো অক্ষরই চেনে না হুজুর! নিশ্চয়ই রহিমের কাছে ঘুষ খেয়েছে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "lines": [
+    {
+     "who": "NAIB",
+     "say": "এ ছেলে তো অক্ষরই চেনে না হুজুর! নিশ্চয়ই রহিমের কাছে ঘুষ খেয়েছে।",
+     "tone": "shouting"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s49",
+     "focus": [
+      0.32,
+      0.34
+     ],
+     "zoom": 1.55,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "ঠিক তখনই দোতলার চিকের আড়াল থেকে ভেসে এলো এক মেয়ের গলা।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s51",
+     "reuse": "s49",
+     "focus": [
+      0.68,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "ও পড়তে জানে।",
+   "mood": "reveal",
+   "gap": 1.8,
+   "mood_gain": 0.3,
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "ও পড়তে জানে।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52",
+     "p": "Exactly one person in the whole picture and nobody else: inside a dark balcony behind a lowered split-bamboo blind in a 1905 Bengal zamindar house, thin stripes of warm lamplight across the face: close-up of Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end), chin raised, eyes shining with tears and courage, lips parted, one hand on the wooden rail, the other holding her sari end; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "কাচারি পাথর। এ বাড়ির অন্দরের গলা এর আগে বাইরের কেউ শোনেনি। আর গড়গড়াটা থেমে গেলো। ভীম বলেছিলো পালাতে। বিশু পালালো না।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "texts": [
+    {
+     "text": "অন্দরের গলা!",
+     "say": "অন্দরের গলা",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "mood_gain": 0.3,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 5.0,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s52",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.4,
+     "move": "pull"
+    },
+    {
+     "id": "s54",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "কর্তাবাবু লাল খাতাটা বাড়িয়ে দিলেন। পড়। বিশু পড়লো। রহিম শেখ, তিন টাকা।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "lines": [
+    {
+     "who": "KARTA",
+     "say": "পড়।"
+    },
+    {
+     "who": "BISHU",
+     "say": "রহিম শেখ, তিন টাকা।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s55",
+     "p": "Exactly two people in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: the Zamindar (a big heavy Bengali landlord of fifty with a broad proud face, a thick curled black moustache and combed-back black hair greying at the temples, in a fine white muslin panjabi and a white dhoti with a thin black border, one gold ring) sits on the white-sheeted platform on the left, leaning forward, his face hard as stone, holding out a big closed ledger bound in plain red cloth in one hand, the hookah pipe lying dropped on the sheet, his other hand on his knee; Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands on the right, looking at the ledger, both hands at his sides; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "KARTA",
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "বিশু বললো, ওঁর পাঁচটা টাকাই হলদে ছিলো, হুজুর। রুপোর থালায় হলদে টাকা পাওয়া গেলো তিনটে। ভীম নায়েবের কোমরের থলিটা উপুড় করলো। ঠং। ঠং। আরও দুটো।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "texts": [
+    {
+     "text": "আরও দুটো হলদে!",
+     "say": "আরও দুটো",
+     "pos": "top_right",
+     "dur": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 10.6,
+     "gain": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "BISHU",
+     "say": "ওঁর পাঁচটা টাকাই হলদে ছিলো, হুজুর।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s48",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s57",
+     "p": "inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: close-up on a white sheet: on the left a big round silver tray heaped with plain worn silver coins, and lying on top of the heap exactly three coins stained bright turmeric-yellow; on the right, apart from the tray, a small red cloth money pouch lying open upside down with exactly two coins stained bright turmeric-yellow in front of it, warm lamplight glinting on the coins, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.32,
+      0.5
+     ],
+     "chars": []
+    },
+    {
+     "id": "s58",
+     "reuse": "s57",
+     "focus": [
+      0.75,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "বিশু কিন্তু থামলো না। পাতা উল্টে গেলো পেছনে, গত সনের হিসেবে। নিমাই দাস। বাকি, নয় টাকা। জমি নিলাম।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "chapter": "তামার মাদুলি",
+   "lines": [
+    {
+     "who": "BISHU",
+     "say": "নিমাই দাস। বাকি, নয় টাকা। জমি নিলাম।",
+     "tone": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s59",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) stands alone, a big ledger bound in plain red cloth open in both hands, only the red cover towards us, tears on his cheeks, looking up from the page straight ahead with a steady brave face; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "BISHU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "নায়েবের হাত থেকে খসে পড়লো বেত। কর্তাবাবু ভুরু কুঁচকোলেন। কে এই নিমাই দাস?",
+   "mood": "mystery",
+   "gap": 1.0,
+   "lines": [
+    {
+     "who": "KARTA",
+     "say": "কে এই নিমাই দাস?"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s60",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.25,
+     "move": "push"
+    },
+    {
+     "id": "s61",
+     "reuse": "s55",
+     "focus": [
+      0.22,
+      0.3
+     ],
+     "zoom": 1.8,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "আমার বাবা।",
+   "mood": "reveal",
+   "gap": 2.4,
+   "mood_gain": 0.3,
+   "lines": [
+    {
+     "who": "BISHU",
+     "say": "আমার বাবা।",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s62",
+     "reuse": "s59",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "বিশু মাদুলিটা খুললো। ভেতর থেকে বেরোলো ভাঁজ করা এক টুকরো কাগজ। একটা দাখিলা।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s63",
+     "p": "inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: extreme close-up on a white sheet: a finger-long copper amulet case lying open with its cap off and its black thread curled beside it, and next to it one small old yellowed sheet of paper with fold creases, lying face down, its back plain and blank, warm lamplight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "এবার কর্তাবাবু নিজে পড়লেন। নিমাই দাসের নয় টাকা জমা। নিচে নায়েবের নিজের সই।",
+   "mood": "reveal",
+   "gap": 1.5,
+   "texts": [
+    {
+     "text": "নায়েবের সই!",
+     "say": "নায়েবের নিজের সই",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s64",
+     "reuse": "s03",
+     "focus": [
+      0.55,
+      0.33
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "সব টাকা দিয়েও বাবার জমি গিয়েছিলো। বাবা কতবার এসেছিলো এই কাগজ দেখাতে। নায়েব সিংহদরজা পেরোতে দেননি। গত শীতে বাবা চলেই গেলো।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s65",
+     "p": "Exactly one person in the whole picture and nobody else: late afternoon outside the closed lion gate of a 1905 Bengal zamindar house, a tall old brick gateway with two stone lions: a lean Bengali farmer of thirty-eight with black stubble and tousled black hair, bare-chested in a patched white dhoti, stands alone before the shut heavy wooden doors, seen from the side, thin and tired, one hand holding a small folded paper to his chest, the other hanging at his side, golden dusty light, flat land, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "কর্তাবাবু অনেকক্ষণ চুপ। তারপর খুব আস্তে বললেন, নিলামের আরজিতে সই তো আমার। না পড়েই করেছিলাম।",
+   "mood": "hush",
+   "gap": 1.8,
+   "texts": [
+    {
+     "text": "না পড়েই সই!",
+     "say": "না পড়েই করেছিলাম",
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "KARTA",
+     "say": "নিলামের আরজিতে সই তো আমার। না পড়েই করেছিলাম।",
+     "tone": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s66",
+     "p": "Exactly one person in the whole picture and nobody else: inside the kachari (estate office) of a 1905 Bengal zamindar house, a long hall with thick white pillars, solid whitewashed walls and a white-sheeted low platform, evening, lit by a candle chandelier and oil lamps, no window, nothing outside visible: close-up of the Zamindar (a big heavy Bengali landlord of fifty with a broad proud face, a thick curled black moustache and combed-back black hair greying at the temples, in a fine white muslin panjabi and a white dhoti with a thin black border, one gold ring), sitting, his proud face broken with shame, eyes lowered to one small old yellowed sheet of paper held in one hand, its plain blank back towards us, his other hand on his knee, lamplight; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "KARTA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "সে রাতেই নায়েবের হাত থেকে চাবি কেড়ে নেওয়া হলো। রহিম শেখ বাড়ি ফিরলেন দাখিলা হাতে। আর কিছুদিন পরে বিশু ফিরে পেলো বাবার তিন বিঘে জমি।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s67",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.15,
+     "move": "push"
+    },
+    {
+     "id": "s68",
+     "reuse": "s10",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "কর্তাবাবু বললেন, কাল থেকে খাতা তুই পড়বি। সব প্রজার সামনে। জোরে জোরে।",
+   "mood": "dawn",
+   "gap": 0.9,
+   "lines": [
+    {
+     "who": "KARTA",
+     "say": "কাল থেকে খাতা তুই পড়বি। সব প্রজার সামনে। জোরে জোরে।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s69",
+     "reuse": "s55",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.1,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "মাঝরাতে ডাক এলো অন্দরমহল থেকে। প্রদীপের পাশে গিন্নিমা। চিঠির কথা শুনে কর্তাবাবু হুকুম দিয়েছেন, ভোরেই পালকি যাবে তাঁর বাপের বাড়ি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "chapter": "মাঝরাতের অক্ষর",
+   "amb": [
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 3.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s70",
+     "p": "Exactly two people in the whole picture and nobody else: midnight, dark, inside the women's inner quarters of a 1905 Bengal zamindar house, a quiet high-walled room with a carved wooden bed: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) sits on the floor on the right beside a small brass oil lamp, both hands in her lap, a big round brass plate spread evenly with fine white rice flour on the floor before her, smiling through tears; Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) sits cross-legged on the left facing her, both hands on his knees; pale moonlight through a tall barred window behind them, no moon visible; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "chars": [
+      "GINNIMA",
+      "BISHU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "থালায় চালের গুঁড়ো ছড়িয়ে গিন্নিমা বললেন, আমায় একটা শব্দ শেখাবি? শুধু, মা।",
+   "mood": "hush",
+   "gap": 1.1,
+   "amb": [
+    "crickets"
+   ],
+   "lines": [
+    {
+     "who": "GINNIMA",
+     "say": "আমায় একটা শব্দ শেখাবি? শুধু, মা।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s71",
+     "reuse": "s70",
+     "focus": [
+      0.68,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "বিশু আঙুল দিয়ে লিখলো। ঠিক যেমন বাবা লিখতো, উঠোনের ধুলোয়।",
+   "mood": "farewell",
+   "gap": 1.5,
+   "amb": [
+    "crickets"
+   ],
+   "shots": [
+    {
+     "id": "s72",
+     "p": "midnight, warm light of a small brass oil lamp: extreme close-up from the side of a big round brass plate spread evenly with fine white rice flour on a red floor, a child's one hand and one forearm reaching in from the left with one finger touching the flour at the start of a short curved line; exactly one hand and one forearm in the whole picture, smooth even brown skin with no marks or spots, no faces, no moon, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "ভোরের নহবত বাজতেই এগারো বছর পরে সিংহদরজা পেরোলো তাঁর পালকি। পর্দা সরিয়ে গিন্নিমা দেখলেন, নদীটা এখন কেমন দেখতে।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "amb": [
+    "water"
+   ],
+   "shots": [
+    {
+     "id": "s73",
+     "p": "Exactly two people in the whole picture and nobody else: first light of dawn at the open lion gate of a 1905 Bengal zamindar house: a closed wooden palanquin with red curtains carried on two long poles by exactly two bearers, in front a tall thin dark man of thirty with a white turban, behind a short stocky man of forty-five with a grey moustache and a red gamchha round his head, both bare-chested in short white dhotis, walking out through the gateway onto a path, seen from the side, the gateway on the left, a wide flat river shining pale gold on the right, pink sky, no moon, no wheels; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; nobody touches anybody; whole heads in the picture with room above them, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [],
+     "fade": true
+    },
+    {
+     "id": "s74",
+     "p": "Exactly one person in the whole picture and nobody else: dawn, close-up of the side of a wooden palanquin with a red curtain: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) looks out from inside, holding the red curtain aside with one hand, her other hand in her lap, pale gold river light on her amazed tearful smiling face, no moon; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "chars": [
+      "GINNIMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "মা তখনও বেঁচে ছিলেন। দরজার দিকেই তাকিয়ে।",
+   "mood": "farewell",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s75",
+     "p": "Exactly one person in the whole picture and nobody else: morning, inside a modest old brick house in a Bengal village, 1905: a frail Bengali widow of sixty-five with a gentle lined face and thin white hair, in a plain borderless white widow's sari with its end over her head, bare wrists, lies propped on pillows on a wooden bed under a light cotton quilt, both hands resting on the quilt, her face turned to the bright open doorway, beginning to smile, soft golden daylight on her; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "narration_bn": "হাতি গেছে, নহবত গেছে, রুপোর থালাও গেছে। কিন্তু একবার যে অক্ষর চিনেছে, তার কাছ থেকে সেটা আর কেউ কেড়ে নিতে পারেনি।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s76",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    },
+    {
+     "id": "s77",
+     "reuse": "s72",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "narration_bn": "আপনাদের বাড়িতে প্রথম পড়তে শিখেছিলেন কে? ঠাকুমা, দাদু, না তারও আগের কেউ? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s78",
+     "reuse": "s70",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.1,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "BISHU"
+   ],
+   "p": "Exactly one person in the whole picture and nobody else: extreme close-up in bright warm lantern light on a 1905 Bengal zamindar house veranda: Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) with a big terrified frozen face, eyes very wide and staring straight at us, lips pressed tight, a drop of sweat on his temple, a big glowing hurricane lantern beside his face, and on the floor behind him the thick dark coil of an old jute rope that looks like a snake; both arms down at his sides; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "BISHU"
+   ],
+   "p": "Exactly one person in the whole picture and nobody else: close-up in bright golden lamplight inside a 1905 Bengal zamindar's estate office: Bishu (a thin twelve-year-old Bengali boy, small like a real child of twelve, sharp bright dark eyes, short curly black hair, smooth even brown skin with no marks or spots, bare-chested, in a knee-length coarse pale-ochre cotton dhoti, a finger-long copper amulet on a black thread round his neck, barefoot) with a big brave tearful face, mouth open reading aloud, holding a very large ledger bound in bright plain red cloth open in both hands under his chin, only its red cover towards us; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "GINNIMA"
+   ],
+   "p": "Exactly one person in the whole picture and nobody else: extreme close-up in soft bright daylight falling in thin stripes through a split-bamboo blind in a 1905 Bengal zamindar house: Ginnima (a graceful Bengali lady of about forty with a pale gentle oval face, large sad eyes, red sindoor in her hair parting, in a fine white cotton sari with a broad red border, its end drawn over her head, a red full-sleeved blouse, white conch-shell and red bangles, a small bunch of keys tied to her sari end) with a big heartbroken face, large eyes full of tears, lips trembling, holding one creased old letter to her chest with both hands, its plain blank back towards us; this person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; the whole head in the picture with room above; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "youtube": {
+  "title": "জমিদারবাড়িতে কাজের শর্ত, পড়তে জানা চলবে না… অথচ নতুন ছেলেটা সব পড়তে পারে 😲 | সেকালের গল্প",
+  "description": "জমিদার বাড়ি · বাংলার ইতিহাস · গল্পজানলা\n\nমুর্শিদাবাদ, ১৯০৫। ভোর হওয়ার আগে জমিদার বাড়ির কাচারিতে কাজ নিতে এসেছে বারো বছরের অনাথ বিশু। নায়েব কাগজে লিখে সামনে ধরেছেন একটা লাইন: তোর পেছনে সাপ। বিশু পড়তে পেরেছে। কিন্তু মুখের একটা রেখাও নড়তে দেয়নি। কারণ যে ছেলে পড়তে জানে, এ কাচারিতে তার কাজ জোটে না। আর সন্ধেবেলা, গোটা কাচারির সামনে, জমিদার নিজে তার হাতে তুলে দিলেন লাল খাতা। কার নাম লেখা ছিলো সেই পাতায়?\n\nপুণ্যাহ: বাংলা নতুন বছরের খাজনা জমা শুরুর দিন। আর দাখিলা: খাজনার রসিদ, গরিব প্রজার একমাত্র প্রমাণ।\n\nএই ভিডিওতে:\n• জমিদার বাড়ির একটা গোটা দিন, ভোরের নহবত থেকে মাঝরাত\n• কাচারি, নায়েব, পাইক আর লাল খেরোর খাতা\n• পুণ্যাহ: মঙ্গলঘট, চন্দনের ফোঁটা, পান, বাতাসা আর খাজনার টাকা\n• দাখিলা আর হাতি খরচা: প্রজার পাওনা আর প্রজার বোঝা\n• অন্দরমহল: চিকের আড়ালে বাড়ির মেয়েদের জীবন\n• হাতি, পালকি আর রুপোর গড়গড়া\n\nCHAPTERS\n\nRELATED\n\nআপনাদের বাড়িতে প্রথম পড়তে শিখেছিলেন কে? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nOne day in a Bengal zamindar house in Murshidabad, 1905, from the nahabat music before sunrise to midnight, seen by a twelve-year-old orphan errand boy who was hired because he cannot read, and who secretly can. The kachari (rent office) and its naib, Punyaha (the new-year rent day), the dakhila (rent receipt), the andarmahal where the women lived behind bamboo blinds, the elephant, the palki and the red ledger that changes his life. Zamindar bari, zamindar barir golpo, punyaha, kachari bari, andarmahal, sekaler golpo, bangla golpo, Bengal history.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সেকালের বাংলার রীতিনীতির উপর ভিত্তি করে লেখা একটি কাল্পনিক কাহিনি।\n\n#জমিদারবাড়ি #বাংলারইতিহাস #banglaritihas #পুণ্যাহ #সেকালেরগল্প #গল্পজানলা\n\nদ্রষ্টব্য: বিশু, নায়েব, গিন্নিমা, রহিম শেখ ও এই জমিদার বাড়ি কাল্পনিক। পুণ্যাহ, নহবত, নায়েব-কাচারি, অন্দরমহলের পর্দা আর খাজনার দাখিলা সেকালের সত্যিকারের রীতি; হাতি খরচা আর থামে বেঁধে শাস্তির কথা শোনা যায়, সব বাড়িতে এমন হতো না।",
+  "tags": [
+   "জমিদার বাড়ি",
+   "জমিদারবাড়ির গল্প",
+   "পড়তে জানা চলবে না",
+   "জমিদারের কাচারি",
+   "নায়েব",
+   "পুণ্যাহ",
+   "খাজনা",
+   "অন্দরমহল",
+   "নহবত",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "বাংলার ইতিহাস",
+   "জমিদারি প্রথা",
+   "zamindar bari",
+   "zamindar barir golpo",
+   "sekaler golpo",
+   "bangla golpo",
+   "bengali history",
+   "old bengal",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের বাড়িতে প্রথম পড়তে শিখেছিলেন কে? দাদু-ঠাকুমার পড়াশোনার কোন গল্প আজও বাড়িতে বলা হয়? কমেন্টে লিখে জানান 📖"
+ },
+ "short": {
+  "scenes": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "title": "কাগজে লেখা, তোর পেছনে সাপ! ছেলেটা তবু কেন নড়লো না? 😨"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "title": "মায়ের চিঠি উল্টো করে ধরা… পড়তে গিয়েই থমকে গেলো ছেলেটা 😢"
+  },
+  {
+   "scenes": [
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "title": "বুড়ো চাষি দিলেন পাঁচ টাকা, নায়েবের খাতায় উঠলো তিন! 😲"
+  }
+ ]
+}
