@@ -1,0 +1,1812 @@
+{
+ "title": "লঙ্কা ছাড়া ঝাল",
+ "title_sub": "হুগলি · ১৯৭৪",
+ "series": "sekal",
+ "lane": "food",
+ "keyword": "লঙ্কার ইতিহাস",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a village in Hooghly district, West Bengal, India, winter 1974",
+ "paint_setting": "West Bengal, India; each picture shows only the one moment, time and place its scene describes",
+ "characters": {
+  "TUKAI": "Tukai, a ten-year-old Bengali boy from Kolkata, small and thin like a real ten-year-old, with a round face, smooth even skin, big lively dark eyes and short untidy black hair, wearing a hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck",
+  "THAKUMA": "Thakuma, his grandmother, a small brisk Bengali woman of sixty-five, looking about sixty-five, with a warm lightly lined round face, sharp laughing eyes and grey hair in a low bun, sindoor in her hair parting, wearing a white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, and a brown woollen shawl over her shoulders",
+  "MAA": "Maa, Tukai's mother, a Bengali woman of thirty-four with a gentle oval face, a red bindi, sindoor in her hair parting and black hair in a loose bun, wearing a green cotton sari with a thin red border, white shell and red bangles, and a cream hand-knitted cardigan"
+ },
+ "voice_cast": {
+  "TUKAI": "BOY",
+  "THAKUMA": "ELDER_WOMAN",
+  "MAA": "MOTHER"
+ },
+ "img_dir": "tools/longform/alu_lonka_age",
+ "seed": 341,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "TUKAI"
+   ],
+   "p": "extreme close-up of Tukai's astonished face, eyes wide and watering, eyebrows shot up, mouth open in a round O, cheeks flushed from a fiery taste, one tear on his cheek; in front of him, large, lit and appetising in the lower right foreground, a gleaming golden bell-metal kansa plate: a mound of white rice with golden ghee, a heap of tiny whole silver fish in thick glossy mustard-yellow gravy speckled with black pepper, a small bowl of light-brown banana-flower ghonto, and a few black peppercorns and thin dark-grey long-pepper catkins scattered on the rim; no chilies or chili peppers, nothing red in the food, no potatoes, no tomatoes; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt and a green woollen muffler; the main subject fills the right 60 percent of the picture, the left 40 percent is calm and plain (a soft blurred warm-brown mud wall) for text; bright, rich warm light on the faces and the food, high contrast, sharp detail, readable at a glance on a phone; realistic painted faces, not cartoon, not chibi, the boy clearly looks ten; exactly two arms and two hands for each person; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "TUKAI"
+   ],
+   "p": "close-up of Tukai fanning his open mouth with one hand, tongue out, eyes squeezed and streaming with tears, ears red, a comic fiery-taste face; beside him, large and steaming in the right foreground, a black iron wok of tiny whole silver mourola fish in bubbling mustard-yellow gravy speckled with black pepper, and a small bell-metal bowl of black peppercorns and long-pepper catkins; no chilies or chili peppers anywhere, nothing red in the food; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt and a green woollen muffler; the main subject fills the right 60 percent of the picture, the left 40 percent is calm and plain (a soft blurred warm-brown mud wall) for text; bright, rich warm light on the faces and the food, high contrast, sharp detail, readable at a glance on a phone; realistic painted faces, not cartoon, not chibi, the boy clearly looks ten; exactly two arms and two hands for each person; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA",
+    "TUKAI"
+   ],
+   "p": "Thakuma, looking about sixty-five, smiling warmly and holding up close to the viewer one thin dark-grey long-pepper catkin between her fingers, a big bell-metal bowl of black peppercorns large in the foreground, and Tukai beside her with a stunned, open-mouthed face; behind the bowl a whole pineapple, a cut papaya and a heap of peanuts in shells lie aside; Thakuma in her white cotton sari with a broad red border, white shell and red bangles, sindoor, a brown woollen shawl; Tukai in his hand-knitted mustard-yellow woollen sweater and green muffler; the main subject fills the right 60 percent of the picture, the left 40 percent is calm and plain (a soft blurred warm-brown mud wall) for text; bright, rich warm light on the faces and the food, high contrast, sharp detail, readable at a glance on a phone; realistic painted faces, not cartoon, not chibi, the boy clearly looks ten; exactly two arms and two hands for each person; one single continuous full-bleed painting edge to edge, no border, no frame, no margin, no panels, no inset, no text, no letters, no numbers"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   4,
+   5
+  ],
+  "title": "যে ছেলে আলু ছাড়া খায় না… তাকে লঙ্কা ছাড়াই কাঁদালেন ঠাকুমা 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "title": "মরিচ মানে আসলে লঙ্কা নয়!… মা কেন বলেন কাঁচামরিচ? 😮"
+  },
+  {
+   "scenes": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+   ],
+   "title": "আলু তো বাংলা কথা, তবু গোল আলু বিদেশি… চিনাবাদামও? 😲"
+  }
+ ],
+ "youtube": {
+  "title": "লঙ্কা এসেছে আমেরিকা থেকে!… তাহলে সেকালে বাঙালির রান্নায় ঝাল দিতো কে? 😮 | Bengali Food History",
+  "description": "কলকাতা থেকে শীতের ছুটিতে হুগলির গ্রামে এসেছে দশ বছরের টুকাই, ১৯৭৪। আলুভাজা ছাড়া সে এক গ্রাস ভাতও মুখে তোলে না। আর ঠাকুমা ঘোষণা করলেন, আজ দুপুরের রান্নায় আলু নেই, লঙ্কা নেই, টমেটোও নেই। শুরু হলো বাজি। দুপুরে মৌরলা মাছ মুখে দিতেই টুকাইয়ের চোখে জল, জিভ জ্বলছে। অথচ বাড়িতে একটাও লঙ্কা ঢোকেনি। তাহলে এই ঝাল এলো কোথা থেকে?\n\nসেকালে 'মরিচ' মানে ছিল গোলমরিচ। লঙ্কা, গোল আলু, টমেটো এসেছে আমেরিকা থেকে, গত পাঁচশো বছরে।\n\nএই ভিডিওতে:\n• লঙ্কার ইতিহাস: পর্তুগিজদের জাহাজে আমেরিকা থেকে ভারতে লঙ্কা\n• মরিচ মানে গোলমরিচ: কেন ওপার বাংলায় আজও কাঁচামরিচ, এপারে কাঁচালঙ্কা\n• পিপুল, গোলমরিচ, আদা আর সরষে: লঙ্কার আগে বাঙালির ঝাল\n• আলুর ইতিহাস: মেটে আলু, চুপড়ি আলু থেকে দক্ষিণ আমেরিকার গোল আলু\n• আনারস, পেঁপে, কাজু, চিনাবাদাম, ভুট্টা, রাঙা আলু: সবই আমেরিকার\n• এ দেশের পুরোনো সবজি: বেগুন, লাউ, মোচা, থোড়, কচু, পটল, ঝিঙে, কাঁকরোল\n• আলু-লঙ্কা ছাড়া সেকালের থালা: মোচার ঘণ্ট, মুগ ডালে লাউ, বেগুন পোড়া, মৌরলার ঝাল, দই\n\nCHAPTERS\n\nRELATED\n\nআপনার বাড়িতে ঠাকুমা দিদিমার কোন রান্নাটা আজও কেউ রাঁধে? আলু ছাড়া কোন পদটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nWhat did Bengalis eat before the potato and the chilli? Hooghly, winter 1974: a ten-year-old Kolkata boy who will not eat without aloo bets his grandmother that her \"old\" meal with no potato, no chilli and no tomato cannot be tasty. Through her kitchen we hear the history of chilli in India (lanka, brought by the Portuguese from the Americas in the sixteenth century, which took over the old name morich, black pepper, still kancha morich in Bangladesh), long pepper (pipul), ginger and mustard as the old heat, the old meaning of aloo (yams such as mete alu and chupri alu), the potato's spread in nineteenth-century Bengal, and the old vegetables and fish of Bengal: mochar ghonto, begun pora, lau with moong dal, mourola macher jhal. Bengali food history, aloo lonkar itihas, sekaler ranna.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি সত্যিকার খাদ্য-ইতিহাসের উপর ভিত্তি করে লেখা একটি কাল্পনিক পরিবারের।\n\nদ্রষ্টব্য: টুকাই, ঠাকুমা, মা ও দিদিমা কাল্পনিক; হেস্টিংসের আলু-চাষের কথা শোনা কথা মাত্র।\n#লঙ্কারইতিহাস #বাঙালিরখাবারেরইতিহাস #bengalifoodhistory #আলুরইতিহাস #সেকালেররান্না #গল্পজানলা",
+  "tags": [
+   "লঙ্কার ইতিহাস",
+   "আলুর ইতিহাস",
+   "আলু লঙ্কার ইতিহাস",
+   "মরিচ মানে গোলমরিচ",
+   "পিপুল",
+   "সেকালের রান্না",
+   "বাঙালির খাবারের ইতিহাস",
+   "খাবারের ইতিহাস",
+   "ঠাকুমার রান্না",
+   "মোচার ঘণ্ট",
+   "মৌরলা মাছের ঝাল",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "সেকালের বাংলা",
+   "history of chilli in india",
+   "bengali food history",
+   "potato history bengal",
+   "before chilli and potato",
+   "old bengali recipes",
+   "bangla golpo",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনার ঠাকুমা দিদিমার কোন রান্নায় আলু-লঙ্কা ছাড়াই অমন স্বাদ হতো? সেই পদের নাম কমেন্টে লিখে যান, আমরা পড়বো 🍲"
+ },
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "চোখ দিয়ে জল গড়াচ্ছে। জিভ জ্বলছে। দশ বছরের টুকাই চেঁচিয়ে উঠলো, লঙ্কা দিয়েছো! তুমি বাজি হেরে গেছো ঠাকুমা! ঠাকুমা মুচকি হাসলেন। এ বাড়িতে আজ একটাও লঙ্কা ঢোকেনি, দাদুভাই। তাহলে এই ঝাল এলো কোথা থেকে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "close-up of Tukai sitting cross-legged on a floor mat on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills, tears running down his cheeks, eyes wide and watering, mouth open, cheeks flushed from a fiery taste, pushing away a round golden bell-metal kansa plate; on the plate white rice and a small heap of tiny whole silver fish in thick mustard-yellow gravy speckled with black pepper, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "TUKAI"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Thakuma standing on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills, laughing with a knowing smile, holding up in one hand a small empty round tin box with its lid open, the other hand holding the end of her sari; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "chapter": "শুরু",
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "লঙ্কা দিয়েছো! তুমি বাজি হেরে গেছো ঠাকুমা!",
+     "tone": "shouting"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "এ বাড়িতে আজ একটাও লঙ্কা ঢোকেনি, দাদুভাই।",
+     "tone": "laughing"
+    }
+   ],
+   "texts": [
+    {
+     "text": "লঙ্কা নেই!",
+     "say": "একটাও লঙ্কা ঢোকেনি",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 11.4
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "লঙ্কা আসার আগে বাঙালির রান্নায় ঝাল দিতো কে, জানেন?",
+   "mood": "mystery",
+   "gap": 3.6,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "close-up still life on a black grinding stone on a mud floor in soft side light: a heap of black wrinkled peppercorns, thin dark-grey long-pepper catkins like tiny knobbly cones as long as a finger joint, a knob of fresh ginger root and a heap of small yellow-brown mustard seeds, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; warm light; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ]
+    }
+   ],
+   "card": true
+  },
+  {
+   "id": 2,
+   "narration_bn": "ঘষ ঘষ ঘষ। কুয়াশা-ভেজা উঠোনে সরষে বাটছেন ঠাকুমা। দাওয়া থেকে টুকাই ঘোষণা করলো, আজ সে কিছু খাবে না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "wide view in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills: Thakuma squats at a flat black grinding stone, rolling a stone pestle over yellow mustard paste; behind her on the raised mud veranda Tukai stands with his arms folded and his chin up, sulking; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ],
+   "place": "হুগলির গ্রাম · ১৯৭৪",
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 3,
+   "narration_bn": "কারণ আজ দুপুরের রান্নায় আলু নেই। লঙ্কা নেই। টমেটোও নেই।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "close-up of Tukai on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills, horrified, mouth open, both hands pressed to his cheeks in disbelief; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "punch",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "আলু নেই!",
+     "say": "আলু নেই",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 1.9
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 4,
+   "narration_bn": "টুকাই বললো, আলু ছাড়া রান্না হয় নাকি? ঠাকুমা বললেন, যে লঙ্কা ছাড়া তুই খাস না, সে তো এ দেশেরই নয়!",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s06",
+     "reuse": "s04",
+     "focus": [
+      0.62,
+      0.3
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    },
+    {
+     "id": "s07",
+     "reuse": "s04",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "আলু ছাড়া রান্না হয় নাকি?",
+     "tone": "angry"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "যে লঙ্কা ছাড়া তুই খাস না, সে তো এ দেশেরই নয়!"
+    }
+   ],
+   "texts": [
+    {
+     "text": "লঙ্কা বিদেশি!",
+     "say": "সে তো এ দেশেরই নয়",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 7.1
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 5,
+   "narration_bn": "টুকাই হাঁ। সত্যিই তাই। পাঁচশো বছর আগেও এ দেশে কেউ লঙ্কা চোখে দেখেনি। সে এসেছে সমুদ্র পেরিয়ে, পর্তুগিজদের জাহাজে। আর তার আদি বাড়ি আরও দূরে, আমেরিকায়।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s08",
+     "reuse": "s05",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s09",
+     "p": "around 1500: a Portuguese caravel with plain white sails with no markings sailing across a vast blue ocean towards a green tropical coast with palm trees, dramatic clouds, golden light; no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "বাজি",
+   "amb": "water",
+   "amb_gain": 0.14
+  },
+  {
+   "id": 6,
+   "narration_bn": "টুকাই তবু নাছোড়। বললো, বেশ, তাহলে বাজি। তোমার ওই সেকেলে রান্না খেয়ে আমি একবারও আরেকটু চাইবো না।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills: Tukai stands at the edge of the raised mud veranda pointing one finger in a bold challenge, the other hand on his hip; a few steps away Thakuma sits by the black grinding stone looking up at him with raised eyebrows and a half smile, her hands resting in her lap; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "বেশ, তাহলে বাজি। তোমার ওই সেকেলে রান্না খেয়ে আমি একবারও আরেকটু চাইবো না।",
+     "tone": "excited"
+    }
+   ],
+   "texts": [
+    {
+     "text": "বাজি!",
+     "say": "তাহলে বাজি",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 2.4
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 7,
+   "narration_bn": "ঠাকুমা ভুরু তুললেন। টুকাই বললো, চাইবো না। আমি জিতলে সারা ছুটি রোজ দুবেলা আলুভাজা!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s11",
+     "reuse": "s10",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s12",
+     "reuse": "s10",
+     "focus": [
+      0.32,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "চাইবো না। আমি জিতলে সারা ছুটি রোজ দুবেলা আলুভাজা!",
+     "tone": "excited"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ঠাকুমা হাত মুছে বললেন, আর হারলে কাল ভোরে আমার সঙ্গে বসে শিলে মশলা বাটবি। রাজি?",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s04",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "আর হারলে কাল ভোরে আমার সঙ্গে বসে শিলে মশলা বাটবি। রাজি?",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "রান্নাঘরের দরজায় মা ফিসফিস করে বললেন, মা, ও কিন্তু সত্যিই না খেয়ে থাকবে। গ্রামে আসার পর থেকে আলুভাজা ছাড়া কিছু মুখে তোলেনি। ঠাকুমা শুধু মুচকি হাসলেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "at the doorway of a mud-walled village kitchen in winter 1974, Maa leans close and whispers worriedly to Thakuma, glancing towards the courtyard; Thakuma answers calmly with a confident little smile; the two women stand side by side without touching; Maa in her green cotton sari with a thin red border, white shell and red bangles, sindoor in her parting and a cream hand-knitted cardigan; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MAA",
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAA",
+     "say": "মা, ও কিন্তু সত্যিই না খেয়ে থাকবে। গ্রামে আসার পর থেকে আলুভাজা ছাড়া কিছু মুখে তোলেনি।",
+     "tone": "whispers"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "টুকাই ঠিক করলো, ঠাকুমা যাতে লুকিয়ে লঙ্কা না দেন, সারা সকাল সে রান্নাঘরে পাহারা দেবে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s15",
+     "reuse": "s10",
+     "focus": [
+      0.3,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "মাটির রান্নাঘর। উনুনে কাঠের আগুন। টুকাই প্রথমেই খুললো মশলার কৌটোগুলো। লঙ্কার কৌটো? একদম খালি!",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Tukai crouches by a low wooden shelf of small round tin spice boxes, peering suspiciously into one open tin that is completely empty, the fire glowing beside him; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "chapter": "আসল মরিচ",
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "তার বদলে একটা বাটিতে কালো কালো কোঁচকানো দানা। আরেকটায় সরু, কালচে, লম্বাটে কী সব।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "close-up of two small bell-metal bowls on a mud floor by firelight: one full of black wrinkled peppercorns, the other full of thin dark-grey long-pepper catkins, each like a tiny knobbly cone as long as a finger joint, nothing else in the bowls, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "ঠাকুমা বললেন, এটা গোলমরিচ। আর এটা পিপুল। সেকালে ঝাল দিতো এরাই। আর দিতো আদা, আর ঝাঁঝালো সরষে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Thakuma sits on a low wooden plank and holds up between her fingers one thin dark-grey long-pepper catkin to show it, a small bowl of black peppercorns in her lap; Tukai squats beside her, staring at it with a frown of suspicion; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "এটা গোলমরিচ। আর এটা পিপুল। সেকালে ঝাল দিতো এরাই। আর দিতো আদা, আর ঝাঁঝালো সরষে।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "গোলমরিচ আর পিপুল",
+     "say": "আর এটা পিপুল",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 1.9
+    }
+   ],
+   "mood_gain": 0.3
+  },
+  {
+   "id": 14,
+   "narration_bn": "জানিস, আগে মরিচ বলতে বোঝাতো শুধু এই গোলমরিচ। লঙ্কা এসে নামটাই কেড়ে নিলো। আসলটা রয়ে গেলো গোলমরিচ হয়ে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s19",
+     "reuse": "s17",
+     "focus": [
+      0.32,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    },
+    {
+     "id": "s20",
+     "reuse": "s18",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "জানিস, আগে মরিচ বলতে বোঝাতো শুধু এই গোলমরিচ। লঙ্কা এসে নামটাই কেড়ে নিলো। আসলটা রয়ে গেলো গোলমরিচ হয়ে।"
+    }
+   ],
+   "texts": [
+    {
+     "text": "আসল মরিচ!",
+     "say": "শুধু এই গোলমরিচ",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "টুকাই চমকে উঠলো। মা তো লঙ্কাকে বলেন কাঁচামরিচ! তাই নিয়ে সে কত হেসেছে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s21",
+     "reuse": "s16",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "মা এসে দাঁড়ালেন দরজায়। হেসে বললেন, ওপার বাংলায় আমরা আজও বলি মরিচ, কাঁচামরিচ। ভুল কিছু বলি না রে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s14",
+     "focus": [
+      0.38,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "MAA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAA",
+     "say": "ওপার বাংলায় আমরা আজও বলি মরিচ, কাঁচামরিচ। ভুল কিছু বলি না রে।",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "এই গোলমরিচের খোঁজেই একদিন সাগর পেরিয়ে এসেছিলো পর্তুগিজদের জাহাজ। দক্ষিণের মালাবার উপকূলে তার বাস।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "around 1500 on the flat Malabar coast of south India: dark green black-pepper vines with hanging clusters of small green and red berries climbing the trunks of tall trees, local traders in white cloth wraps spreading dried black peppercorns on woven mats on the sand, a caravel with white sails anchored offshore, bright tropical light; no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "মালাবার উপকূল · পনেরো শতক",
+   "amb": "water",
+   "amb_gain": 0.14
+  },
+  {
+   "id": 18,
+   "narration_bn": "আর মজাটা দেখুন। সেই পর্তুগিজরাই আমেরিকা থেকে এনে দিলো লঙ্কা। চাষ সহজ, দাম কম, ঝাল বেশি। দেখতে দেখতে গোলমরিচের জায়গা নিয়ে নিলো সে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s24",
+     "reuse": "s09",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pan_right"
+    },
+    {
+     "id": "s25",
+     "reuse": "s18",
+     "focus": [
+      0.42,
+      0.4
+     ],
+     "zoom": 1.0,
+     "move": "pull",
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "পরীক্ষা করতে টুকাই একটা গোলমরিচ দাঁতে কাটলো। তারপরেই জলের ঘটির দিকে এক দৌড়।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Tukai, his face scrunched up and tongue sticking out after biting a black peppercorn, eyes watering, lunges with one hand for a round brass water pot standing on the floor, comic; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "টুকাই এবার মোক্ষম চাল দিলো। বললো, আলু তো খাঁটি বাংলা কথা! আলু কি বিদেশি হতে পারে?",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s18",
+     "focus": [
+      0.66,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "chapter": "আলুর আসল মানে",
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "আলু তো খাঁটি বাংলা কথা! আলু কি বিদেশি হতে পারে?",
+     "tone": "excited"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "ঠাকুমা উঠোনের কোণ খুঁড়ে মাটিমাখা একটা লম্বা কন্দ তুলে আনলেন। এই দ্যাখ, মেটে আলু।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills, by a small vegetable patch in the corner: Thakuma holds up in one hand a long earthy brown yam root freshly dug, smiling; Tukai stands beside her looking at it, puzzled; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "এই দ্যাখ, মেটে আলু।"
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 22,
+   "narration_bn": "আলু কথাটা পুরোনো ঠিকই। কিন্তু সেকালে আলু বলতে বোঝাতো মেটে আলু, চুপড়ি আলু, এইরকম মাটির নিচের কন্দ। আর আজকের গোল আলু?",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s28",
+     "focus": [
+      0.42,
+      0.38
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s30",
+     "p": "close-up on bare mud ground in soft morning light: one long earthy brown yam root and two purple-skinned yams, exactly these and nothing else, absolutely no round potatoes; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "আলু মানে কন্দ",
+     "say": "মাটির নিচের কন্দ",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 7.1
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "তার বাড়ি সাত সমুদ্র দূরে, দক্ষিণ আমেরিকার পাহাড়ে। বাংলার মাঠে আর হেঁশেলে সে ছড়িয়েছে ইংরেজ আমলে, মোটামুটি উনিশ শতকে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "a terraced green field high in the Andes of South America about five hundred years ago, daytime, steep green slopes behind: two Andean farmers, a young man in a red woven poncho and a grey-haired woman in a brown shawl and a wide dark skirt, digging small round potatoes from a terraced field, a llama nearby; no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "place": "দক্ষিণ আমেরিকা",
+   "texts": [
+    {
+     "text": "দক্ষিণ আমেরিকা",
+     "say": "দক্ষিণ আমেরিকার পাহাড়ে",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 2.4
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "শোনা যায়, ওয়ারেন হেস্টিংস সাহেবও নাকি আলুর চাষে উৎসাহ দিতেন। সে কথা কতটা সত্যি, কেউ জানে না।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s31",
+     "focus": [
+      0.5,
+      0.68
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "টুকাইয়ের হাতে তখন একঠোঙা চিনাবাদাম, মেলা থেকে কেনা। সেটাও এসেছে আমেরিকা থেকে। আনারস, পেঁপে, কাজু, ভুট্টা, রাঙা আলুও।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills: Tukai holds a paper cone full of roasted peanuts in their shells, one peanut halfway to his open mouth, frozen in shock, eyes wide; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "punch",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "chars": [
+      "TUKAI"
+     ]
+    },
+    {
+     "id": "s34",
+     "p": "still life on a woven palm-leaf mat in soft daylight: a whole pineapple, a ripe orange papaya cut in half showing its black seeds, a small heap of cashew nuts, one yellow maize cob, two pink-skinned sweet potatoes and a heap of peanuts in their shells, exactly these items and nothing else, separate heaps with mat showing between them; no people, no hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "সব আমেরিকার!",
+     "say": "এসেছে আমেরিকা থেকে",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 4.3
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "টুকাই বাদাম চিবোনো থামিয়ে দিলো। তাহলে আমাদের নিজের কী ছিল?",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s33",
+     "focus": [
+      0.55,
+      0.36
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "তাহলে আমাদের নিজের কী ছিল?",
+     "tone": "nervous"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "ঠাকুমা ঝুড়ি উপুড় করলেন। বেগুন, লাউ, মোচা, থোড়, কচু, শিম, মুলো। আর পুকুর থেকে আনা একঝাঁক মৌরলা মাছ।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "top-down view of a woven bamboo basket tipped over on a mud floor, vegetables spilling out: glossy purple eggplants, one long pale-green bottle gourd, one purple banana flower, a peeled white banana stem, a few hairy brown taro roots, flat green lablab beans and long white radishes, exactly these and nothing else, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s37",
+     "p": "close-up of a flat round bamboo basket full of tiny fresh silvery mourola fish, each the size of a finger, glistening wet, a few green leaves under them, soft daylight; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "গরমকালে আসতো পটল, ঝিঙে, কাঁকরোল, চালকুমড়ো। ডাল বলতে মুগ, মুসুর। এরাই এ দেশের বহু পুরোনো বাসিন্দা।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "still life on a mud floor: small striped green pointed gourds, long ridged green ridge gourds, small round green spiny gourds covered in soft spines, one large pale ash gourd with a white powdery skin, and two small bowls, one of green mung beans and one of orange split red lentils, exactly these and nothing else, separate heaps with floor showing between them; no people, no hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "এ দেশের সবজি",
+     "say": "বহু পুরোনো বাসিন্দা",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 6.2
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "আর মাছ-ভাত? সে তো বাঙালির বহু শতকের সঙ্গী। পুকুর, খাল, বিল, নদী, মাছ সবখানে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s39",
+     "reuse": "s37",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "তারপর শুরু হলো রান্না। লোহার কড়াইয়ে সরষের তেল। ফোড়ন পড়তেই ছ্যাঁক।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Thakuma sits by the clay oven tipping a pinch of whole spices into a black iron wok of smoking mustard oil that spits and sizzles; Tukai sits a little behind her on a low plank, pinching his nose against the pungent smoke; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ],
+   "chapter": "সেকালের রান্না",
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 2.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "প্রথমে মোচার ঘণ্ট। আজকাল লোকে তাতেও আলু দেয়। ঠাকুমার মোচায় শুধু মোচা, নারকেল কোরা, আর ঘিয়ের গন্ধ।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "close-up of a small bell-metal bowl of banana-flower ghonto: finely chopped cooked banana flower, a dry light-brown mash flecked with white grated coconut, glistening with a little golden ghee, a curl of steam, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; warm light; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "তারপর মুগ ডালে লাউ। আর বেগুন পোড়া, সরষের তেল আর আদাকুচি দিয়ে মাখা।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "two small bell-metal bowls side by side on a mud floor: one of thin yellow mung dal with soft pale-green pieces of bottle gourd, one of smoky mashed roasted eggplant, soft and grey-brown, glistening with mustard oil and flecked with fine shreds of ginger, exactly these two and nothing else, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "শেষে আসল খেলা। শিলে বাটা হলো সরষে, আদা, গোলমরিচ আর পিপুল। সেই বাটায় ফুটলো মৌরলা মাছ।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "close-up of a flat black grinding stone with a smooth pile of yellow mustard paste in the middle, beside it a knob of ginger, a few black peppercorns and three thin dark-grey long-pepper catkins, the stone pestle resting on it, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s44",
+     "p": "close-up of a black iron wok over a wood fire: tiny whole silvery mourola fish simmering in thick bubbling mustard-yellow gravy speckled with black pepper, steam rising, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "মৌরলার ঝাল",
+     "say": "মৌরলা মাছ",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 6.7
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 5.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "টুকাই নাক কুঁচকে বললো, এ তো হলদে, লাল কই? এতে ঝাল হবেই না।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s45",
+     "reuse": "s40",
+     "focus": [
+      0.68,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "এ তো হলদে, লাল কই? এতে ঝাল হবেই না।",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "ঠাকুমা কিছু বললেন না। শুধু আগুনের দিকে তাকিয়ে রইলেন, যেন অনেক পুরোনো একটা দুপুর মনে পড়ছে।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "close-up of Thakuma's face lit warm orange by the fire of a clay oven in a dim mud-walled kitchen, gazing into the flames with a faraway, tender look, a faint smile, eyes shining; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "দুপুর। দাওয়ায় আসন পাতা। কাঁসার থালায় গরম ভাত, একটু ঘি। চারপাশের বাটিতে মোচার ঘণ্ট, লাউ, বেগুন পোড়া, মৌরলার ঝাল। শেষপাতে দই।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "top-down close-up of a round golden bell-metal kansa plate on a small floor mat, a mound of white rice with a spoon of golden ghee on top; around it five small bell-metal bowls: banana-flower ghonto (a dry light-brown mash with white coconut flecks), yellow mung dal with pale-green bottle gourd, smoky grey-brown mashed roasted eggplant, tiny whole silver fish in thick mustard-yellow gravy, and a small red clay pot of thick white curd, exactly these and nothing else, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; warm midday light; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "বাজির দুপুর"
+  },
+  {
+   "id": 37,
+   "narration_bn": "টুকাই প্রথম গ্রাস মুখে দিলো মুখ বেঁকিয়ে, যেন ওষুধ খাচ্ছে। মোচার ঘণ্ট। তারপর হঠাৎ থেমে গেলো।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "Tukai sits cross-legged on a floor mat on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills: Tukai sits before a bell-metal plate of rice and small bowls, eating with his right hand, frozen mid-bite with a look of sudden surprise, his face still half screwed up as if he had expected medicine; Thakuma sits a little apart on the veranda watching him sideways; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "দ্বিতীয় গ্রাস। তৃতীয়। বেগুন পোড়ার বাটি কখন খালি হয়ে গেলো, সে নিজেও টের পেলো না।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s49",
+     "reuse": "s48",
+     "focus": [
+      0.38,
+      0.42
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    },
+    {
+     "id": "s50",
+     "reuse": "s47",
+     "focus": [
+      0.62,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "মা মিষ্টি গলায় বললেন, আরেকটু বেগুন পোড়া দিই? টুকাই প্রায় হ্যাঁ বলে ফেলছিলো। সামলে নিয়ে চেঁচালো, না না! আমি কিছু চাইনি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills: Maa sits holding a small bell-metal bowl of smoky mashed roasted eggplant and a spoon, offering it with a sweet sly smile; Thakuma sits beside her a little apart, not touching, pressing her lips together to hide a smile; Maa in her green cotton sari with a thin red border, white shell and red bangles, sindoor in her parting and a cream hand-knitted cardigan; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MAA",
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s52",
+     "reuse": "s48",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "punch",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "MAA",
+     "say": "আরেকটু বেগুন পোড়া দিই?",
+     "tone": "softly"
+    },
+    {
+     "who": "TUKAI",
+     "say": "না না! আমি কিছু চাইনি!",
+     "tone": "shouting"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "মা আর ঠাকুমা চোখাচোখি করলেন। কেউ একটা কথাও বললেন না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s53",
+     "reuse": "s51",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "তারপর এলো মৌরলার ঝাল। এক গ্রাস মুখে দিতেই কান গরম। নাক দিয়ে জল। চোখ জ্বলছে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s54",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.72
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s55",
+     "reuse": "s01",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "punch",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2.0,
+     "gain": 0.12
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "টুকাই চেঁচিয়ে উঠলো, লঙ্কা দিয়েছো! তুমি বাজি হেরে গেছো ঠাকুমা!",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.0,
+     "move": "punch",
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "লঙ্কা দিয়েছো! তুমি বাজি হেরে গেছো ঠাকুমা!",
+     "tone": "shouting"
+    }
+   ],
+   "mood_gain": 0.3
+  },
+  {
+   "id": 43,
+   "narration_bn": "ঠাকুমা হেসে কৌটোটা উপুড় করে দেখালেন। খালি। এ ঝাল পিপুলের, দাদুভাই। গোলমরিচের, আদার, সরষের। এই ঝালেই বাঙালি খেয়েছে হাজার বছর।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s57",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s58",
+     "reuse": "s03",
+     "focus": [
+      0.42,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "এ ঝাল পিপুলের, দাদুভাই। গোলমরিচের, আদার, সরষের। এই ঝালেই বাঙালি খেয়েছে হাজার বছর।",
+     "tone": "laughing"
+    }
+   ],
+   "texts": [
+    {
+     "text": "পিপুলের ঝাল!",
+     "say": "এ ঝাল পিপুলের",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 3.3
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "টুকাই হাঁপাতে হাঁপাতে থালার দিকে তাকালো। তারপর খুব আস্তে বললো, আরেকটু দেবে?",
+   "mood": "hush",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s59",
+     "p": "on the raised mud veranda of a thatched village house in winter 1974, a mud wall behind, soft daylight, nothing beyond visible, no hills: Tukai, his face still flushed and wet with tears from the fiery taste, shyly holds out his empty bell-metal plate with both hands towards Thakuma, a sheepish embarrassed smile; Thakuma sits facing him holding a brass serving bowl in her lap; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "আরেকটু দেবে?",
+     "tone": "softly"
+    }
+   ],
+   "texts": [
+    {
+     "text": "আরেকটু দেবে?",
+     "say": "আরেকটু দেবে?",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 4.8
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "মা হেসে ফেললেন। ঠাকুমা চুপচাপ আরেক হাতা মাছ তুলে দিলেন। তাঁর চোখ দুটো চিকচিক করছে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s60",
+     "reuse": "s51",
+     "focus": [
+      0.36,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "MAA"
+     ]
+    },
+    {
+     "id": "s61",
+     "reuse": "s59",
+     "focus": [
+      0.68,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "বিকেলে রোদে পিঠ দিয়ে বসে টুকাই জিজ্ঞেস করলো, তুমি এসব রান্না শিখলে কোথায়?",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "the courtyard of a mud-walled thatched village house on a winter afternoon in 1974, closed in by mud walls and banana plants, nothing beyond visible, low golden sunlight: Thakuma sits on a straw mat warming her back in the sun, Tukai sits beside her a little apart, looking up at her face with curiosity; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "ঠাকুমার দিদিমা",
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "তুমি এসব রান্না শিখলে কোথায়?"
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 47,
+   "narration_bn": "ঠাকুমা বললেন, আমার দিদিমার কাছে। তাঁর হেঁশেলে আলু, লঙ্কা, কোনও বিদেশি জিনিস ঢুকতো না। টমেটোকে বলতেন বিলিতি বেগুন, ছুঁতেনও না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s62",
+     "focus": [
+      0.35,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s64",
+     "p": "a warm sepia-golden memory of about 1919, inside an old mud-walled village kitchen with solid walls all round, no window, nothing outside visible, a clay oven with a wood fire; a thin Bengali grandmother looking about sixty-five with grey hair in a low bun and sindoor in her parting, in a plain white cotton sari with a thin red border, white shell and red bangles; a ten-year-old Bengali girl, small as a real child, with two thin black plaits, in a plain orange cotton child's sari; the grandmother sits at the clay oven stirring a black iron wok with a long iron ladle, the girl squats beside her watching closely; small bowls of black peppercorns and yellow mustard paste on the floor, no potatoes, no tomatoes, absolutely no chilies or chili peppers of any kind, nothing red in the food; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "place": "স্মৃতি · ১৯১৯",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "আমার দিদিমার কাছে। তাঁর হেঁশেলে আলু, লঙ্কা, কোনও বিদেশি জিনিস ঢুকতো না। টমেটোকে বলতেন বিলিতি বেগুন, ছুঁতেনও না।"
+    }
+   ],
+   "mood_gain": 0.3
+  },
+  {
+   "id": 48,
+   "narration_bn": "আর জানিস? দশ বছর বয়সে আমিও আলু ছাড়া খেতে চাইতাম না। দিদিমা আমার সঙ্গেও ঠিক এই বাজিটাই ধরেছিলেন।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s65",
+     "reuse": "s46",
+     "focus": [
+      0.55,
+      0.38
+     ],
+     "zoom": 1.3,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s66",
+     "reuse": "s64",
+     "focus": [
+      0.65,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "আর জানিস? দশ বছর বয়সে আমিও আলু ছাড়া খেতে চাইতাম না। দিদিমা আমার সঙ্গেও ঠিক এই বাজিটাই ধরেছিলেন।",
+     "tone": "softly"
+    }
+   ],
+   "texts": [
+    {
+     "text": "সেই একই বাজি!",
+     "say": "ঠিক এই বাজিটাই",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 6.7
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "টুকাই সোজা হয়ে বসলো। তারপর? ঠাকুমা হাসলেন। তারপর আমিও বলেছিলাম, আরেকটু দাও। সেই মৌরলার ঝালে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s67",
+     "reuse": "s62",
+     "focus": [
+      0.65,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s68",
+     "p": "a warm sepia-golden memory of about 1919, inside an old mud-walled village kitchen with solid walls all round, no window, nothing outside visible, a clay oven with a wood fire; a thin Bengali grandmother looking about sixty-five with grey hair in a low bun and sindoor in her parting, in a plain white cotton sari with a thin red border, white shell and red bangles; a ten-year-old Bengali girl, small as a real child, with two thin black plaits, in a plain orange cotton child's sari; the girl, her eyes wet from a fiery taste and smiling shyly, holds out her empty bell-metal plate with both hands towards the grandmother, who sits laughing with a brass serving bowl in her lap; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "তারপর?",
+     "tone": "excited"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "তারপর আমিও বলেছিলাম, আরেকটু দাও। সেই মৌরলার ঝালে।",
+     "tone": "laughing"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "হারার শাস্তি ছিল রোজ ভোরে শিলে মশলা বাটা। বাটতে বাটতে কবে যে সব রান্না ঠাকুমার হাতে চলে এলো, তিনি টেরই পাননি।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s69",
+     "p": "a sepia-golden memory of about 1919 at dawn in the misty courtyard of an old mud-walled thatched village house, closed in by mud walls, nothing beyond visible: a ten-year-old Bengali girl, small as a real child, with two thin black plaits, in a plain orange cotton child's sari, squats at a flat black grinding stone rolling the stone pestle over yellow mustard paste; beside her a thin Bengali grandmother looking about sixty-five with grey hair in a low bun and sindoor in her parting, in a plain white cotton sari with a thin red border, white shell and red bangles, sits watching and guiding with a smile; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi; no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 51,
+   "narration_bn": "দিদিমা কবেই চলে গেছেন। তাঁর রান্না আজ আর কেউ রাঁধে না। আমি ছাড়া।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s70",
+     "reuse": "s62",
+     "focus": [
+      0.4,
+      0.38
+     ],
+     "zoom": 1.45,
+     "move": "push",
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "দিদিমা কবেই চলে গেছেন। তাঁর রান্না আজ আর কেউ রাঁধে না। আমি ছাড়া।",
+     "tone": "sad"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "পরদিন ভোরে কুয়াশার মধ্যে উঠোন থেকে ঘষ ঘষ শব্দ। ঠাকুমা দরজা খুলে দেখেন, শিলের সামনে বসে আছে টুকাই।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s71",
+     "p": "in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills; at dawn, thick white mist, soft pale light: Tukai squats at the flat black grinding stone, rolling the stone pestle over a few black peppercorns, concentrating hard; in the doorway of the house behind him Thakuma stands surprised, one hand at her chest; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "TUKAI",
+      "THAKUMA"
+     ],
+     "fade": true
+    }
+   ],
+   "chapter": "হারজিত",
+   "amb": "wind",
+   "amb_gain": 0.14
+  },
+  {
+   "id": 53,
+   "narration_bn": "নোড়া হাতে টুকাই বললো, বাজি তো বাজি। আজ গোলমরিচ আমি বাটবো। আর কাল তুমি আমায় মোচা কাটা শেখাবে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s72",
+     "reuse": "s71",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "TUKAI"
+     ]
+    }
+   ],
+   "lines": [
+    {
+     "who": "TUKAI",
+     "say": "বাজি তো বাজি। আজ গোলমরিচ আমি বাটবো। আর কাল তুমি আমায় মোচা কাটা শেখাবে।"
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 54,
+   "narration_bn": "ঠাকুমা কিছু বললেন না। পাশে এসে বসলেন। কুয়াশা সরিয়ে দুজনের গায়ে প্রথম রোদ পড়লো।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s73",
+     "p": "in the courtyard of a mud-walled thatched village house on a foggy winter morning in 1974, the courtyard closed in by mud walls, a bamboo fence and banana plants, nothing beyond visible, flat land, no hills, early morning, the mist lifting and the first golden sunlight falling on them: Thakuma and Tukai sit side by side a little apart at the flat black grinding stone, seen from the side, Tukai rolling the pestle with both hands, Thakuma watching him with a tender smile, her hands resting in her lap; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA",
+      "TUKAI"
+     ]
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.12
+  },
+  {
+   "id": 55,
+   "narration_bn": "লঙ্কা এসেছে, আলু এসেছে, তারা থেকেও যাবে। কিন্তু পুরোনো রান্না বাঁচে শুধু এক হাত থেকে আরেক হাতে।",
+   "mood": "farewell",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s74",
+     "reuse": "s73",
+     "focus": [
+      0.5,
+      0.62
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    },
+    {
+     "id": "s75",
+     "reuse": "s03",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "আপনার বাড়িতে ঠাকুমা দিদিমার কোন রান্নাটা আজও কেউ রাঁধে? আর আলু ছাড়া কোন পদটা আপনার সবচেয়ে প্রিয়? কমেন্টে লিখে জানান।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s76",
+     "reuse": "s47",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  }
+ ]
+}
