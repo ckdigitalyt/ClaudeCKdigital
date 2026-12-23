@@ -290,3 +290,14 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - **Rework cost**: most episodes were rebuilt 1-3 times for picture errors the owner found (hands, realistic
   frames, wrong person on screen). The full-size picture review before every build (23 Dec) is the fix.
 - Superseded: "ghost stories only until one passes 1,000 views" (22 Dec). The first video near that pace is food history.
+
+## 2026-12-23 — What already works for our audience (viral.py; full report is the "viral" workflow artifact)
+- Owner: don't reinvent the wheel; take topics that are already viral for this audience and vary them. Rule: the
+  theme yes, never another channel's plot, script, title wording or characters (copyright, reused-content policy).
+- Ghost: the biggest Bengali ghost videos by far (10-127M views) are bright, funny-scary family CARTOONS (a fish-
+  eating ghost and the barber 127M; witch/ghost cartoons 10-32M in months). Adult nostalgic ghost stories top out
+  near 2.6M (Moner Bhoot: winter at the mama-bari, a three-part nishir daak series, a bride-viewing visit, a new
+  bride's conch bangles). Multi-part series binge well.
+- History/food: zamindar life (a zamindar's day 1.26M; the zamindar kitchen; a zamindar's wedding), pirates of
+  Bengal 2M, the Bargis, Thugs, Raghu Dakat, lost wedding foods 1.4M, food before potato and chilli 0.55M,
+  history of Bengali food 0.7M. Shortlist added at the top of topics.txt.
