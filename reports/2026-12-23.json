@@ -3,9 +3,31 @@
  "channel": {
   "viewCount": 292,
   "subscriberCount": 5,
-  "videoCount": 22
+  "videoCount": 23
  },
  "videos": [
+  {
+   "id": "FcDoN-Iydc0",
+   "title": "রোজ রাতে থালা থেকে পিঠে উধাও… কড়িকাঠে গুড়মাখা ছোট্ট পায়ের ছাপ! 👻 | পিঠেচোর ভূত | Bhuter Cartoon",
+   "published": "2026-12-23T19:22:32Z",
+   "privacy": "private",
+   "publishAt": null,
+   "secs": 259,
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "4x6nQuIVspo",
+   "title": "প্রথম রাতে পায়ের কাছে, তারপর হাঁটুর কাছে, তারপর বালিশের পাশে… চতুর্থ রাতে কী হলো? 😨 | বোবায় ধরা",
+   "published": "2026-12-23T14:47:11Z",
+   "privacy": "public",
+   "publishAt": null,
+   "secs": 510,
+   "views": 11,
+   "likes": 3,
+   "comments": 1
+  },
   {
    "id": "v91KWYzV_zg",
    "title": "আজ ঘুমোবে না ঠিক করেছিলো… দুটোয় দম আটকে ঘুম ভাঙলো, বালিশের পাশে কে? 😱",
@@ -40,26 +62,15 @@
    "comments": 0
   },
   {
-   "id": "4x6nQuIVspo",
-   "title": "প্রথম রাতে পায়ের কাছে, তারপর হাঁটুর কাছে, তারপর বালিশের পাশে… চতুর্থ রাতে কী হলো? 😨 | বোবায় ধরা",
-   "published": "2026-12-23T13:09:58Z",
-   "privacy": "private",
-   "publishAt": null,
-   "secs": 510,
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "2GHTsrEcSHQ",
    "title": "আটশো বছর আগের বিয়ের পাত… রসগোল্লা নেই, আলু নেই, লঙ্কাও নেই! 😲",
    "published": "2026-12-23T12:30:09Z",
    "privacy": "public",
    "publishAt": null,
    "secs": 42,
-   "views": 1,
+   "views": 25,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "f_NNA6Zf2I0",
@@ -71,8 +82,20 @@
    "views": 4,
    "likes": 1,
    "comments": 1,
+   "a_views": 1,
+   "minutes": 0,
+   "avg_dur": 18,
+   "avg_pct": 44.51,
+   "subs": 0,
    "impr": 12,
-   "ctr": 0.0
+   "ctr": 0.0,
+   "kept": {},
+   "sources": {
+    "YT_CHANNEL": [
+     1,
+     45
+    ]
+   }
   },
   {
    "id": "cfOVOJee6cI",
@@ -83,7 +106,19 @@
    "secs": 538,
    "views": 6,
    "likes": 2,
-   "comments": 1
+   "comments": 1,
+   "a_views": 1,
+   "minutes": 2,
+   "avg_dur": 170,
+   "avg_pct": 31.670000000000005,
+   "subs": 0,
+   "kept": {},
+   "sources": {
+    "YT_CHANNEL": [
+     1,
+     32
+    ]
+   }
   },
   {
    "id": "uttdDUKxZro",
@@ -92,8 +127,8 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 584,
-   "views": 214,
-   "likes": 6,
+   "views": 791,
+   "likes": 9,
    "comments": 1
   },
   {
@@ -116,7 +151,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 50,
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 1,
    "impr": 25,
@@ -127,7 +162,7 @@
    "title": "বিয়েবাড়িতে একাই বাইশটা রসগোল্লা! সেকালের খাইয়ে জ্যাঠামশাই 😂",
    "published": "2026-12-22T06:08:28Z",
    "privacy": "private",
-   "publishAt": "2026-12-25T12:30:00Z",
+   "publishAt": null,
    "secs": 32,
    "views": 0,
    "likes": 0,
@@ -138,7 +173,7 @@
    "title": "বরযাত্রীর পানে কাঁকড়াবিছে!… আটশো বছর আগে কনের ভাইয়ের দুষ্টুমি 😂",
    "published": "2026-12-22T06:06:06Z",
    "privacy": "private",
-   "publishAt": "2026-12-24T12:30:00Z",
+   "publishAt": null,
    "secs": 32,
    "views": 0,
    "likes": 0,
@@ -182,11 +217,16 @@
    "title": "নুনের বয়াম অনেক উঁচুতে… বসে বসেই হাত বাড়ালো বউদি 😱",
    "published": "2026-12-21T18:20:34Z",
    "privacy": "private",
-   "publishAt": "2026-12-25T04:30:00Z",
+   "publishAt": null,
    "secs": 49,
    "views": 1,
    "likes": 0,
    "comments": 0,
+   "a_views": 1,
+   "minutes": 0,
+   "avg_dur": 7,
+   "avg_pct": 14.59,
+   "subs": 0,
    "impr": 16,
    "ctr": 6.2
   },
@@ -195,7 +235,7 @@
    "title": "শাঁখ বাজতেই কানে হাত চাপলো নতুন বউদি… হাঁটলে পায়ের শব্দও নেই 😨",
    "published": "2026-12-21T18:16:51Z",
    "privacy": "private",
-   "publishAt": "2026-12-24T04:30:00Z",
+   "publishAt": null,
    "secs": 51,
    "views": 0,
    "likes": 0,
@@ -213,8 +253,24 @@
    "views": 2,
    "likes": 0,
    "comments": 1,
+   "a_views": 2,
+   "minutes": 0,
+   "avg_dur": 12,
+   "avg_pct": 31.03,
+   "subs": 0,
    "impr": 28,
-   "ctr": 0.0
+   "ctr": 0.0,
+   "kept": {},
+   "sources": {
+    "SHORTS": [
+     2,
+     31
+    ],
+    "NO_LINK_OTHER": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "x3RTZdR17dQ",
@@ -226,8 +282,24 @@
    "views": 12,
    "likes": 0,
    "comments": 1,
+   "a_views": 11,
+   "minutes": 1,
+   "avg_dur": 15,
+   "avg_pct": 36.8,
+   "subs": 0,
    "impr": 21,
-   "ctr": 0.0
+   "ctr": 0.0,
+   "kept": {},
+   "sources": {
+    "SHORTS": [
+     11,
+     37
+    ],
+    "NO_LINK_OTHER": [
+     0,
+     0
+    ]
+   }
   },
   {
    "id": "cuAPCLQIjag",
@@ -239,18 +311,18 @@
    "views": 32,
    "likes": 0,
    "comments": 1,
-   "a_views": 16,
-   "minutes": 2,
-   "avg_dur": 18,
-   "avg_pct": 38.02,
+   "a_views": 33,
+   "minutes": 7,
+   "avg_dur": 45,
+   "avg_pct": 94.81,
    "subs": 0,
    "impr": 25,
    "ctr": 0.0,
    "kept": {},
    "sources": {
     "SHORTS": [
-     16,
-     38
+     33,
+     95
     ],
     "NO_LINK_OTHER": [
      0,
@@ -268,10 +340,10 @@
    "views": 9,
    "likes": 0,
    "comments": 1,
-   "a_views": 7,
+   "a_views": 9,
    "minutes": 1,
-   "avg_dur": 12,
-   "avg_pct": 41.86,
+   "avg_dur": 13,
+   "avg_pct": 42.13,
    "subs": 0,
    "impr": 40,
    "ctr": 5.0,
@@ -281,6 +353,10 @@
      4,
      55
     ],
+    "SHORTS": [
+     3,
+     43
+    ],
     "NO_LINK_OTHER": [
      1,
      39
@@ -288,10 +364,6 @@
     "YT_SEARCH": [
      1,
      18
-    ],
-    "SHORTS": [
-     1,
-     0
     ]
    }
   },
@@ -305,10 +377,10 @@
    "views": 10,
    "likes": 4,
    "comments": 1,
-   "a_views": 8,
-   "minutes": 23,
-   "avg_dur": 161,
-   "avg_pct": 27.51,
+   "a_views": 10,
+   "minutes": 42,
+   "avg_dur": 211,
+   "avg_pct": 36.04,
    "subs": 0,
    "impr": 33,
    "ctr": 21.2,
@@ -317,6 +389,10 @@
     "SUBSCRIBER": [
      6,
      33
+    ],
+    "YT_CHANNEL": [
+     2,
+     96
     ],
     "NO_LINK_OTHER": [
      1,
@@ -338,7 +414,7 @@
    "views": 10,
    "likes": 0,
    "comments": 1,
-   "a_views": 9,
+   "a_views": 10,
    "minutes": 1,
    "avg_dur": 26,
    "avg_pct": 51.67,
@@ -348,7 +424,7 @@
    "kept": {},
    "sources": {
     "SHORTS": [
-     7,
+     8,
      65
     ],
     "YT_CHANNEL": [
@@ -371,7 +447,7 @@
    "views": 7,
    "likes": 0,
    "comments": 1,
-   "a_views": 5,
+   "a_views": 7,
    "minutes": 0,
    "avg_dur": 13,
    "avg_pct": 32.4,
@@ -383,6 +459,10 @@
     "SHORTS": [
      5,
      32
+    ],
+    "YT_CHANNEL": [
+     2,
+     0
     ],
     "NO_LINK_OTHER": [
      0,
@@ -400,18 +480,18 @@
    "views": 17,
    "likes": 0,
    "comments": 1,
-   "a_views": 12,
+   "a_views": 13,
    "minutes": 2,
-   "avg_dur": 27,
-   "avg_pct": 52.47999999999999,
+   "avg_dur": 24,
+   "avg_pct": 46.71,
    "subs": 0,
    "impr": 46,
    "ctr": 0.0,
    "kept": {},
    "sources": {
     "YT_SEARCH": [
-     6,
-     54
+     7,
+     42
     ],
     "SHORTS": [
      5,
@@ -434,7 +514,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 547,
-   "views": 14,
+   "views": 16,
    "likes": 3,
    "comments": 1,
    "a_views": 10,
@@ -629,22 +709,22 @@
    "views": 73,
    "likes": 3,
    "comments": 1,
-   "a_views": 71,
-   "minutes": 139,
-   "avg_dur": 108,
-   "avg_pct": 21.08,
+   "a_views": 74,
+   "minutes": 142,
+   "avg_dur": 106,
+   "avg_pct": 20.83,
    "subs": 1,
    "impr": 1254,
    "ctr": 4.1,
    "kept": {
     "1%": 1.03,
-    "5%": 0.64,
+    "5%": 0.63,
     "10%": 0.38,
     "20%": 0.25,
-    "30%": 0.18,
-    "50%": 0.15,
-    "75%": 0.15,
-    "90%": 0.15
+    "30%": 0.17,
+    "50%": 0.14,
+    "75%": 0.14,
+    "90%": 0.14
    },
    "sources": {
     "RELATED_VIDEO": [
@@ -652,12 +732,12 @@
      20
     ],
     "SUBSCRIBER": [
-     4,
-     50
+     6,
+     35
     ],
     "YT_OTHER_PAGE": [
-     4,
-     40
+     5,
+     35
     ],
     "NO_LINK_OTHER": [
      2,
@@ -866,8 +946,8 @@
   ],
   [
    "2026-12-19",
-   87,
-   143,
+   83,
+   120,
    3
   ],
   [
@@ -875,6 +955,12 @@
    64,
    77,
    1
+  ],
+  [
+   "2026-12-21",
+   54,
+   84,
+   0
   ]
  ],
  "traffic_sources_28d": [
