@@ -17,6 +17,7 @@ release schedules the video at the time, the Short two hours later and the extra
 (daily.EXTRA_SLOTS); a time already past makes the video public now. Needs the YT_* secrets.
 """
 import datetime as dt
+import time
 import json
 import sys
 from pathlib import Path
@@ -45,6 +46,12 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
             st["publishAt"] = z(when)
     yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
     got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    for _ in range(3):  # a schedule sometimes does not take on the first call (boba_dhora's Shorts, 23 Dec 2026)
+        if not when or public_now or got.get("publishAt"):
+            break
+        time.sleep(5)
+        yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
+        got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
     if not when and not public_now and got.get("publishAt"):
         # YouTube keeps a schedule when publishAt is left out or null (20 Dec 2026); a schedule only exists on a private
         # video, so a moment as unlisted (link-only, never listed or public) drops it, then back to private
