@@ -193,31 +193,40 @@
   "shorts_at": "2026-12-23T18:00:00+05:30"
  },
  "boba_dhora": {
-  "video": "iwyb9i54ONg",
+  "video": "9B4Sg6vykeg",
   "date": "2026-12-23",
-  "title": "মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বুকের ওপর বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo",
-  "short": "PB5dI_b1IbA",
+  "replaced": [
+   "iwyb9i54ONg"
+  ],
+  "title": "মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বালিশের পাশে বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo",
+  "short": "qJRbTxz99Q8",
   "extra_shorts": [
-   "-d7UKK1yDj0",
-   "yk-k78DKe98"
+   "9sh4s23ukQM",
+   "HTSywzzaDdc"
   ],
   "pending_comments": [
    [
-    "iwyb9i54ONg",
+    "9B4Sg6vykeg",
     "আপনাকে বা আপনার বাড়ির কাউকে কি কখনও বোবায় ধরেছে? ঠাকুমা দিদিমারা তখন কী করতে বলতেন? কমেন্টে লিখে জানান 👇"
    ],
    [
-    "PB5dI_b1IbA",
-    "পুরো গল্প এখানে 👉 https://youtu.be/iwyb9i54ONg"
+    "qJRbTxz99Q8",
+    "পুরো গল্প এখানে 👉 https://youtu.be/9B4Sg6vykeg"
    ],
    [
-    "-d7UKK1yDj0",
-    "পুরো গল্প এখানে 👉 https://youtu.be/iwyb9i54ONg"
+    "9sh4s23ukQM",
+    "পুরো গল্প এখানে 👉 https://youtu.be/9B4Sg6vykeg"
    ],
    [
-    "yk-k78DKe98",
-    "পুরো গল্প এখানে 👉 https://youtu.be/iwyb9i54ONg"
+    "HTSywzzaDdc",
+    "পুরো গল্প এখানে 👉 https://youtu.be/9B4Sg6vykeg"
    ]
+  ],
+  "deleted": [
+   "-d7UKK1yDj0",
+   "PB5dI_b1IbA",
+   "iwyb9i54ONg",
+   "yk-k78DKe98"
   ],
   "held": true
  }
