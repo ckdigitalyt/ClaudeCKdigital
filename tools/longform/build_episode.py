@@ -271,6 +271,13 @@ def plan(ep, phrases, scenes, total, out: Path):
             card_t = [st["speech_end"] + 0.15, st["t1"] - 0.05]
         if s.get("chapter"):
             chapters.append((st["t0"] if chapters else 0.0, s["chapter"]))
+    if card_t is None:  # no scene asked for the title card: the first real pause in the first minute takes it
+        for st in scenes:
+            if st["t0"] > 60:
+                break
+            if st["t1"] - st["speech_end"] >= 1.6:
+                card_t = [round(st["speech_end"] + 0.15, 2), round(st["t1"] - 0.05, 2)]
+                break
     if not ep.get("slow_open"):
         shots = quicken(shots, total)
     beds, rest = {}, []

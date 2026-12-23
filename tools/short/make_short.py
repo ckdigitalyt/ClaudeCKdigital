@@ -525,7 +525,8 @@ def main(spec_path, out_path):
     rng = np.random.default_rng(1)
     grain = [rng.normal(0, float(spec.get("grain", 2.2)), (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     title = title_img(spec["title"]) if spec.get("title") and spec.get("title_style") != "card" else None
-    card = titlecard_img(spec["title"], spec.get("title_sub", "")) if spec.get("title_style") == "card" else None
+    card = (titlecard_img(spec["title"], spec.get("title_sub", ""))
+            if spec.get("title_style") == "card" and spec.get("card_t") else None)  # no pause for it: no card
     subs = spec.get("caption_style") == "subtitle"
     L.setdefault("sub_size", 50)
     flashes = spec.get("flash", [])
