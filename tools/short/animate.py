@@ -109,7 +109,8 @@ def blink(fr: np.ndarray, lm: np.ndarray, amt: float) -> None:
 class Living:
     """One painting brought to life. frame(t) -> RGB uint8 array of the same size, t in seconds."""
 
-    def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7):
+    def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7, lights: bool = True,
+                 birds: bool = False):
         cv2 = _cv2()
         self.img = np.asarray(img.convert("RGB")).copy()
         self.rng = np.random.default_rng(seed)
@@ -147,10 +148,12 @@ class Living:
                 self.lms = faces(self.img)
             except Exception as e:  # noqa: BLE001
                 print("  animate: no faces:", str(e)[:120], flush=True)
-        try:
-            self.flames = flames(self.img)
-        except Exception:  # noqa: BLE001
-            self.flames = []
+        self.flames = []
+        if lights:  # only where the picture shows a lamp: a sunset sky or a bright wall must not flicker (owner, 23 Dec)
+            try:
+                self.flames = flames(self.img)
+            except Exception:  # noqa: BLE001
+                self.flames = []
         self.blinks = []
         for _ in self.lms:  # every 2.4-4.4 s, a little out of step per face
             t, b = float(self.rng.uniform(0.3, 1.8)), []
@@ -158,14 +161,37 @@ class Living:
                 b.append(t)
                 t += float(self.rng.uniform(2.4, 4.4))
             self.blinks.append(np.array(b))
+        # outdoor daylight or dusk skies: a few distant crows crossing slowly, flapping, high in the frame. Things move
+        # only where they would in life (owner, 23 Dec: no flicker in the open air; moving things instead)
+        self.birds = []
+        if birds:
+            for g in range(2):  # two loose flocks, a few seconds apart
+                t0, y, d = g * 6.5 + float(self.rng.uniform(0, 2)), float(self.rng.uniform(0.06, 0.22)) * h, 1 if g % 2 == 0 else -1
+                for b in range(int(self.rng.integers(2, 5))):
+                    self.birds.append((t0 + b * 0.35, y + float(self.rng.normal(0, h * 0.02)), d,
+                                       float(self.rng.uniform(0.8, 1.2)) * h * 0.009, float(self.rng.uniform(0, 6))))
         self.dust = self.rng.uniform([0, 0], [w, h], (46, 2))
         self.dvel = self.rng.normal(0, 7, (46, 2)) + [4, -5]
-        self.still = not (self.layers or self.lms or self.flames or self.tremble)
+        self.still = not (self.layers or self.lms or self.flames or self.tremble or self.birds)
 
     def frame(self, t: float) -> np.ndarray:
         cv2 = _cv2()
         h, w = self.img.shape[:2]
         fr = self.bg.copy() if self.layers else self.img.copy()
+        for t0, y, d, sz, ph in self.birds:  # drawn first, so a person in front hides them
+            span = 11.0  # seconds to cross the frame, then the flock comes round again
+            u = ((t - t0) % (span * 2.2)) / span
+            if 0 <= u <= 1:
+                x = (u if d > 0 else 1 - u) * (w + 8 * sz) - 4 * sz
+                yy = y + sz * 0.8 * math.sin(t * 1.3 + ph)  # a slight rise and fall in flight
+                f = math.sin(t * 9 + ph)  # wingbeat
+                tip = sz * (0.2 + 0.9 * f)
+                pts = np.array([[x - 2.2 * sz, yy - tip], [x - 0.9 * sz, yy - tip * 0.35], [x, yy + 0.3 * sz],
+                                [x + 0.9 * sz, yy - tip * 0.35], [x + 2.2 * sz, yy - tip]], np.int32)
+                xi, yi = int(min(max(x, 0), w - 1)), int(min(max(yy, 0), h - 1))
+                lum = float(self.img[max(0, yi - 20):yi + 20, max(0, xi - 20):xi + 20].mean())
+                col = (232, 230, 222) if lum < 115 else (28, 26, 32)  # white egrets under storm cloud, crows in light
+                cv2.polylines(fr, [pts], False, col, max(2, int(sz * 0.45)), cv2.LINE_AA)
         offsets = []
         for (x0, y0, x1, y1), fg, cm, pv, ph in self.layers:
             s = 1 + 0.006 * math.sin(2 * math.pi * t / 3.6 + ph)  # breathing: a slight stretch from the base
@@ -190,8 +216,8 @@ class Living:
                             break
                     blink(fr, lm.astype(np.float32), min(1.0, amt))
         for k, (cx, cy) in enumerate(self.flames):  # a warm glow breathing around each flame
-            g = 1 + 0.09 * math.sin(t * 21 + k * 2.1) + 0.05 * math.sin(t * 37 + k)
-            r = int(h * 0.26)
+            g = 1 + 0.045 * math.sin(t * 7.3 + k * 2.1) + 0.025 * math.sin(t * 12.9 + k)  # a slow, soft lamp breath
+            r = int(h * 0.16)
             y0, y1, x0, x1 = max(0, int(cy) - r), min(h, int(cy) + r), max(0, int(cx) - r), min(w, int(cx) + r)
             yy, xx = np.mgrid[y0:y1, x0:x1]
             fall = (np.clip(1 - np.hypot(yy - cy, xx - cx) / r, 0, 1) ** 1.5)[..., None].astype(np.float32)

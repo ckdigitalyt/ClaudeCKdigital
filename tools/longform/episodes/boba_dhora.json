@@ -874,7 +874,7 @@
    "shots": [
     {
      "id": "s40",
-     "p": "close-up inside Bappa's small bedroom at night in warm lantern light, plain wall behind: Thamma sitting beside Bappa, Thamma's own right hand (exactly one hand, connected to her own arm and shoulder) resting gently on top of Bappa's head, Bappa's tearful face looking up at her, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
+     "p": "medium shot inside Bappa's small bedroom at night in warm lantern light, plain wall behind, both seen from the side: Thamma sits on the left edge of the bed facing right, Bappa sits beside her facing left and looks up at her with tears on his face; Thamma's right arm reaches out from her shoulder and her palm rests on top of Bappa's hair, her left hand lies hidden under the loose end of her sari in her lap; each person has exactly two arms, Bappa's own two hands rest on his knees; only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun, no bangles, bare wrists; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, a normal round head of neat short hair, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -902,7 +902,7 @@
    "shots": [
     {
      "id": "s41",
-     "p": "Bappa sitting on the bed with his head bowed, talking with tears on his face, Thamma sitting close beside him with one hand on his back, listening patiently, warm hurricane lantern light at night, only these two people in the room; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "inside Bappa's small bedroom at night in warm hurricane lantern light, plain wall behind: Bappa sitting on the edge of the bed with his head bowed, talking with tears on his face, his own two hands clasped together on his knees; Thamma sitting close beside him, turned towards him, listening patiently, her own two hands folded together in her lap; nobody touches anybody, each person has exactly two arms, only these two people in the room; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, a normal round head of neat short hair, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun, no bangles, bare wrists",
      "move": "push",
      "focus": [
       0.5,
@@ -1061,7 +1061,7 @@
     },
     {
      "id": "s49",
-     "p": "close-up of one teenage boy's hand (exactly one hand and one forearm) on a white bedsheet at night slowly moving its fingers, a black thread on the wrist, faint moonlight on the sheet, dark wall behind, no window, no text, no letters, no numbers",
+     "p": "close-up from above of a teenage boy's right hand lying relaxed on a white bedsheet at night, seen from the back of the hand, the fingers slightly lifted and curled, a simple cleanly drawn hand with exactly four fingers and one thumb of normal length, the forearm entering from the right edge of the picture, a black thread on the wrist, faint moonlight on the sheet, the picture shows only the sheet, the hand and the forearm, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1302,16 +1302,17 @@
    "shots": [
     {
      "id": "s59",
-     "p": "bright daylight on the veranda: Thamma standing upright and smiling, Bappa bending low in front of her and touching her feet with both his hands in respect (pranam), Thamma resting exactly one hand gently on top of Bappa's head in blessing, only these two people; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun, no bangles, bare wrists",
+     "p": "bright daylight on a house veranda, a wide shot seen from the side with both people shown full-length: Thamma standing upright on the right, smiling down; Bappa on the left bending forward from the waist in front of her, his head bowed low, his two hands touching her feet in respect (pranam); Thamma's right arm reaches down from her shoulder and her palm rests on top of Bappa's bowed head in blessing, her left hand holds the end of her sari against her chest; each person has exactly two arms, only these two people; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, a normal round head of neat short hair, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun, no bangles, bare wrists",
      "move": "push",
      "focus": [
       0.5,
-      0.42
+      0.5
      ],
      "chars": [
       "BAPPA",
       "THAMMA"
-     ]
+     ],
+     "zoom": 1.0
     }
    ]
   },

@@ -299,6 +299,11 @@ def core(desc: str) -> str:
     return desc.split(", wearing")[0].split(" wearing ")[0]
 
 
+# a third arm, a hand growing from a shoulder and a misshapen head got past review in boba_dhora (owner, 23 Dec 2026)
+ANATOMY = ("Anatomy: every person has exactly two arms and two hands, each arm joined to that person's own shoulder, "
+           "five fingers on each hand, a normal round head; no extra or floating hands")
+
+
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     style, chars, props = spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
@@ -308,7 +313,7 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     setting = spec.get("paint_setting", spec.get("setting"))
     where = f" Setting: {setting}." if setting else ""
     people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
-    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}." if people else f" {CULTURE}. {SINGLE}.")
+    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}. {ANATOMY}." if people else f" {CULTURE}. {SINGLE}.")
     if names or pnames:
         who = " ".join(f"Image {i + 1} shows {core(chars[n])}." for i, n in enumerate(names))
         who += "".join(f" Image {len(names) + i + 1} shows {props[k]['desc']}." for i, k in enumerate(pnames))
