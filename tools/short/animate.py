@@ -194,11 +194,22 @@ class Living:
             try:
                 mask = person_mask(self.img)
                 if mask.mean() / 255 < 0.6:  # not the whole frame (a misread empty room)
-                    hole = cv2.dilate(mask, np.ones((17, 17), np.uint8))
+                    # the cut-out often has gaps inside a figure (a hand on a quilt): fill them, so the figure moves
+                    # whole; and repaint the background only in a thin ring round the edge, where a breathing
+                    # figure can uncover it. Inside the figure the painting itself stays (pithe_bhoot 0:50: a
+                    # smeared fill showed through the gaps of a sleeping girl's arm, 23 Dec 2026).
+                    mask = (cv2.morphologyEx(mask, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)) > 0).astype(np.uint8)
+                    inv = (1 - mask).copy()
+                    ff = np.zeros((h + 2, w + 2), np.uint8)
+                    for sx, sy in ((0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1)):
+                        if inv[sy, sx]:
+                            cv2.floodFill(inv, ff, (sx, sy), 2)
+                    mask = ((mask > 0) | (inv == 1)).astype(np.uint8) * 255  # enclosed holes become figure
+                    ring = cv2.dilate(mask, np.ones((5, 5), np.uint8)) & ~cv2.erode(mask, np.ones((25, 25), np.uint8))
                     small = cv2.resize(self.img, (w // 2, h // 2), interpolation=cv2.INTER_AREA)
-                    fill = cv2.inpaint(small, cv2.resize(hole, (w // 2, h // 2)), 7, cv2.INPAINT_TELEA)
+                    fill = cv2.inpaint(small, cv2.resize(ring, (w // 2, h // 2)), 7, cv2.INPAINT_TELEA)
                     fill = cv2.resize(fill, (w, h), interpolation=cv2.INTER_CUBIC)
-                    hm = (hole > 0)[..., None]
+                    hm = (ring > 0)[..., None]
                     self.bg = np.where(hm, fill, self.img)
                     n, lab, st, _ = cv2.connectedComponentsWithStats((mask > 0).astype(np.uint8))
                     comps = sorted(range(1, n), key=lambda i: -st[i, cv2.CC_STAT_AREA])[:3]

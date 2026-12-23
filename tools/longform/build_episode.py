@@ -155,6 +155,7 @@ def quicken(shots: list, total: float, until: float = 75.0, max_len: float = 4.5
             x["t0"] = round(d["t0"] + L * k / n, 2)
             if k:
                 x.pop("fade", None)
+                x["cut"] = True  # a new framing of the same picture: a clean cut (a dissolve shows a double image)
                 x["zoom"] = list(RECUTS[(k - 1) % len(RECUTS)])
                 x["move"] = "punch" if k % 2 else "push"
                 x["focus"] = [min(0.8, max(0.2, fx + (0.08 if k % 2 else -0.08))), fy]
