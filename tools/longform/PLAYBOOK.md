@@ -173,3 +173,9 @@ telling the owner it is ready.
   Do not add more daily uploads without removing some.
 - The YouTube API cannot read thumbnail CTR or impressions, set end screens, pin comments or start Test & Compare.
 - Instagram is not connected yet (owner will do it later).
+
+## Moving light at the picture review (owner, 23 Dec 2026)
+While checking each picture at full size, mark every night window that should let in moonlight on its shot:
+`"light": {"window": [left, top, width, height]}` as fractions of the picture (this does not repaint it).
+Unmarked indoor night shots whose description mentions a window or moonlight fall back to automatic detection.
+A carried lantern's light swings and a dusk picture darkens on their own, from the picture's description.

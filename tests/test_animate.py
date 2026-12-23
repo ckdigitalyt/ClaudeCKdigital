@@ -56,3 +56,24 @@ def test_new_loops_move_but_keep_size():
                         fireflies=True)
     f0, f1 = lv.frame(0.0), lv.frame(0.8)
     assert f0.shape == a.shape and np.abs(f0.astype(int) - f1.astype(int)).sum() > 0
+
+
+def test_moving_light_changes_only_light():
+    a = np.full((360, 640, 3), 60, np.uint8)
+    a[150:160, 300:308] = (255, 200, 60)
+    lv = animate.Living(Image.fromarray(a), people=False, parallax=0, sway=True, window=[0.1, 0.1, 0.15, 0.25],
+                        dusk=True)
+    assert lv.sway and lv.beam is not None and lv.dusk and not lv.still
+    f0, f1 = lv.frame(0.0), lv.frame(1.3)
+    assert f0.shape == a.shape and np.abs(f0.astype(int) - f1.astype(int)).sum() > 0
+    assert lv.frame(14.0).mean() < lv.frame(0.0).mean()  # dusk darkens
+
+
+def test_light_flags_from_description():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/longform"))
+    import build_episode as b
+    ep = {"voice_cast": {}, "series": "bhoot"}
+    x = b.live_extras("grandmother holding up a hurricane lantern inside a bedroom at night by the window", ep, {})
+    assert x["sway"] and x["window"] == "auto"
+    assert b.live_extras("a room", ep, {"light": {"window": [0.1, 0.1, 0.2, 0.2]}})["window"] == [0.1, 0.1, 0.2, 0.2]
+    assert b.live_extras("a village lane at sunset, outside", ep, {})["dusk"]

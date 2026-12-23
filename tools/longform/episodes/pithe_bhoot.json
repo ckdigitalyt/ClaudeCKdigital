@@ -738,7 +738,15 @@
      "chars": [
       "THAMMA",
       "GHOTON"
-     ]
+     ],
+     "light": {
+      "window": [
+       0.4,
+       0.13,
+       0.15,
+       0.22
+      ]
+     }
     }
    ],
    "lines": [

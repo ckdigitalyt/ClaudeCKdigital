@@ -137,12 +137,51 @@ def blink(fr: np.ndarray, lm: np.ndarray, amt: float) -> None:
             cv2.polylines(fr, [pts.astype(np.int32)], False, (26, 18, 22), max(2, int(eh * 0.16)), cv2.LINE_AA)
 
 
+def find_window(rgb: np.ndarray):
+    """A night window in an indoor picture: a cool blue, roughly rectangular patch in the upper three quarters,
+    0.5-12% of the picture. Returns (x, y, w, h) or None (then nothing is drawn)."""
+    cv2 = _cv2()
+    h, w = rgb.shape[:2]
+    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
+    m = ((hsv[..., 0] > 95) & (hsv[..., 0] < 130) & (hsv[..., 1] > 35) & (hsv[..., 2] > 45)).astype(np.uint8)
+    m[int(h * 0.75):] = 0
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((15, 15), np.uint8))
+    n, _, st, _ = cv2.connectedComponentsWithStats(m)
+    best = None
+    for i in range(1, n):
+        x, y, bw, bh, a = st[i]
+        if not (h * w * 0.005 < a < h * w * 0.12) or not (0.35 < bw / bh < 2.8) or a / (bw * bh) < 0.6:
+            continue
+        if x <= 2 and y <= 2:  # the sky of an outdoor picture, not a window
+            continue
+        if best is None or a > best[4]:
+            best = (x, y, bw, bh, a)
+    return best[:4] if best else None
+
+
+def beam_mask(box, w: int, h: int) -> np.ndarray:
+    """A soft slanted shaft from the window down to the floor, leaning towards the middle of the room."""
+    cv2 = _cv2()
+    x, y, bw, bh = box
+    lean = 0.22 * w * (1 if x + bw / 2 < w / 2 else -1)
+    drop = h * 0.62
+    poly = np.array([[x, y + bh * 0.15], [x + bw, y + bh * 0.15], [x + bw + lean, y + bh + drop],
+                     [x + lean, y + bh + drop]], np.int32)
+    m = np.zeros((h, w), np.float32)
+    cv2.fillPoly(m, [poly], 1.0)
+    m *= np.clip(1 - (np.arange(h, dtype=np.float32)[:, None] - y) / (bh + drop * 1.1), 0, 1)  # fades with distance
+    win = np.zeros((h, w), np.float32)
+    win[y:y + bh, x:x + bw] = 0.6  # the window itself glows a little
+    return cv2.GaussianBlur(np.maximum(m * 0.5, win), (0, 0), max(4.0, w * 0.02))
+
+
 class Living:
     """One painting brought to life. frame(t) -> RGB uint8 array of the same size, t in seconds."""
 
     def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7, lights: bool = True,
                  birds: bool = False, parallax: float = 1.0, water: bool = False, wind: bool = False,
-                 stars: bool = False, fog: bool = False, fireflies: bool = False, ghost: bool = False):
+                 stars: bool = False, fog: bool = False, fireflies: bool = False, ghost: bool = False,
+                 sway: bool = False, window=None, dusk: bool = False):
         cv2 = _cv2()
         self.img = np.asarray(img.convert("RGB")).copy()
         self.rng = np.random.default_rng(seed)
@@ -251,6 +290,23 @@ class Living:
             for _ in range(14):
                 self.flies.append((float(self.rng.uniform(0.05, 0.95)) * w, float(self.rng.uniform(0.45, 0.92)) * h,
                                    float(self.rng.uniform(0, 6.28)), float(self.rng.uniform(0.5, 1.1))))
+        # moving light (owner, 23 Dec 2026, full version): a carried lantern's pool of light swings; moonlight falls
+        # through a window as a soft beam that brightens and dims as clouds pass; a dusk scene darkens and cools.
+        self.sway = bool(sway) and bool(self.flames)
+        self.dusk = bool(dusk)
+        self.beam = None
+        if window is not None:
+            try:
+                if window == "auto":
+                    box = find_window(self.img)
+                elif len(window) == 4:  # [left, top, width, height] as fractions, marked at the picture review
+                    box = (int(window[0] * w), int(window[1] * h), int(window[2] * w), int(window[3] * h))
+                else:  # [centre x, centre y]
+                    box = (int(window[0] * w) - w // 14, int(window[1] * h) - h // 10, w // 7, h // 5)
+                if box:
+                    self.beam = beam_mask(box, w, h)
+            except Exception as e:  # noqa: BLE001
+                print("  animate: no window:", str(e)[:120], flush=True)
         self.depth = None
         if parallax > 0:
             try:
@@ -267,7 +323,36 @@ class Living:
         self.dvel = self.rng.normal(0, 7, (46, 2)) + [4, -5]
         self.still = not (self.layers or self.lms or self.flames or self.tremble or self.birds
                           or self.depth is not None or self.water is not None or self.wind is not None
-                          or self.stars or self.fog is not None or self.flies)
+                          or self.stars or self.fog is not None or self.flies or self.sway or self.dusk
+                          or self.beam is not None)
+
+    def light(self, fr: np.ndarray, t: float) -> np.ndarray:
+        cv2 = _cv2()
+        h, w = fr.shape[:2]
+        sw, sh = w // 4, h // 4  # light maps are smooth: work at a quarter size
+        gain = np.ones((sh, sw, 3), np.float32)
+        add = np.zeros((sh, sw, 3), np.float32)
+        if self.sway:  # the pool of light swings with the hand that carries the lantern
+            yy, xx = np.mgrid[0:sh, 0:sw].astype(np.float32)
+            r = sh * 0.55
+            for k, (cx, cy) in enumerate(self.flames[:2]):
+                cx, cy = cx / 4, cy / 4
+                dx = sw * 0.035 * math.sin(2 * math.pi * t / 2.6 + k)
+                dy = sh * 0.012 * math.sin(2 * math.pi * t / 1.3 + k)
+                base = np.clip(1 - np.hypot(xx - cx, yy - cy) / r, 0, 1) ** 2
+                moved = np.clip(1 - np.hypot(xx - cx - dx, yy - cy - dy) / r, 0, 1) ** 2
+                gain += ((moved - base) * 0.35)[..., None] * np.array([1.0, 0.85, 0.6], np.float32)
+        if self.beam is not None:  # moonlight: clouds pass, the beam breathes and drifts a little
+            cloud = 0.65 + 0.35 * (0.5 + 0.5 * math.sin(2 * math.pi * t / 11.0)) * (0.8 + 0.2 * math.sin(t * 1.7))
+            b = cv2.resize(self.beam, (sw, sh), interpolation=cv2.INTER_AREA)
+            b = np.roll(b, int(sw * 0.01 * math.sin(2 * math.pi * t / 9.0)), axis=1)
+            add += b[..., None] * np.array([120, 140, 190], np.float32) * 0.42 * cloud
+        if self.dusk:  # the light goes over about fifteen seconds: darker and cooler
+            g = min(1.0, t / 15.0)
+            gain *= np.array([1 - 0.20 * g, 1 - 0.14 * g, 1 - 0.05 * g], np.float32)
+        gain = cv2.resize(gain, (w, h), interpolation=cv2.INTER_LINEAR)
+        add = cv2.resize(add, (w, h), interpolation=cv2.INTER_LINEAR)
+        return np.clip(fr.astype(np.float32) * gain + add, 0, 255).astype(np.uint8)
 
     def frame(self, t: float) -> np.ndarray:
         cv2 = _cv2()
@@ -347,6 +432,8 @@ class Living:
             fall = (np.clip(1 - np.hypot(yy - cy, xx - cx) / r, 0, 1) ** 1.5)[..., None].astype(np.float32)
             sub = fr[y0:y1, x0:x1].astype(np.float32)
             fr[y0:y1, x0:x1] = np.clip(sub * (1 + (g - 1) * fall * 1.6), 0, 255).astype(np.uint8)
+        if self.sway or self.beam is not None or self.dusk:
+            fr = self.light(fr, t)
         if self.depth is not None:  # a slow figure-of-eight camera drift: near things move more than far ones
             ox = self.amp * math.sin(2 * math.pi * t / 9.0 + self.phase)
             oy = self.amp * 0.35 * math.sin(2 * math.pi * t / 13.0 + self.phase)
