@@ -330,6 +330,35 @@ def overlay_img(text, style):
     return im
 
 
+def story_events(frame, events, t):
+    """Moments the eye should feel, on the exact sound (owner, 23 Dec 2026): a jolt on a knock or a fright, a
+    lightning double-flicker on thunder, a slow pulse with a heartbeat. Small: a few pixels, a few tenths of a second."""
+    act = [e for e in events if e["t"] <= t < e["t"] + e.get("dur", 0.6)]
+    if not act:
+        return frame
+    import math
+    a = np.asarray(frame, np.float32)
+    for e in act:
+        u = t - e["t"]
+        if e["kind"] == "jolt":
+            k = math.exp(-u * 9) * math.sin(u * 55)
+            frame = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+            frame = frame.transform((W, H), Image.AFFINE, (1, 0, -k * 7 * e.get("gain", 1), 0, 1, k * 4 * e.get("gain", 1)),
+                                    resample=Image.BILINEAR)
+            a = np.asarray(frame, np.float32)
+        elif e["kind"] == "lightning":
+            f = max(0.0, 1 - u / 0.12) + 0.7 * max(0.0, 1 - abs(u - 0.32) / 0.1)
+            a = a + (np.array([225, 235, 255], np.float32) - a) * min(1.0, f) * 0.55
+        elif e["kind"] == "pulse":
+            beat = math.exp(-((u % 0.85) / 0.09) ** 2)
+            z = 1 + 0.012 * beat
+            frame = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+            frame = frame.transform((W, H), Image.AFFINE, (1 / z, 0, W * (1 - 1 / z) / 2, 0, 1 / z, H * (1 - 1 / z) / 2),
+                                    resample=Image.BILINEAR)
+            a = np.asarray(frame, np.float32)
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+
+
 def vignette():
     y, x = np.mgrid[0:H, 0:W]
     r = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - H / 2) / (H / 2)) ** 2)
@@ -470,14 +499,16 @@ def main(spec_path, out_path):
             made = {}
             for k, s in enumerate(shots):
                 lv = s.get("live", {})
-                key = (s["img"], s.get("grade"), s.get("crop_fx"), s.get("crop_fy"), float(lv.get("tremble", 0)))
+                key = (s["img"], s.get("grade"), s.get("crop_fx"), s.get("crop_fy"), json.dumps(lv, sort_keys=True))
                 if key not in made:
                     made[key] = animate.Living(bases[k], people=bool(lv.get("people", True)) and
                                                s.get("grade", "none") not in ("bw_photo",),
                                                tremble=float(lv.get("tremble", 0)), seed=k + 7,
                                                lights=bool(lv.get("lights", True)),
                                                birds=bool(lv.get("birds", False)),
-                                               parallax=float(lv.get("parallax", spec.get("parallax", 1.0))))
+                                               parallax=float(lv.get("parallax", spec.get("parallax", 1.0))),
+                                               **{k: bool(lv.get(k, False)) for k in
+                                                  ("water", "wind", "stars", "fog", "fireflies", "ghost")})
                     print("animated", s["img"], "layers", len(made[key].layers), "faces", len(made[key].lms),
                           "flames", len(made[key].flames), flush=True)
                 lives[k] = None if made[key].still else made[key]
@@ -510,6 +541,7 @@ def main(spec_path, out_path):
         i = max(k for k, s in enumerate(shots) if s["t0"] <= t) if t >= shots[0]["t0"] else 0
         s = shots[i]
         frame = render_shot(s, live_base(i, t), (t - s["t0"]) / (s["t1"] - s["t0"]))
+        frame = story_events(frame, spec.get("events", []), t)
         if i > 0 and t - s["t0"] < XFADE and not s.get("cut"):  # short dissolve from the previous shot
             pv = shots[i - 1]
             prev = render_shot(pv, live_base(i - 1, t), (t - pv["t0"]) / (pv["t1"] - pv["t0"]))

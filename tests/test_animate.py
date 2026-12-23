@@ -27,3 +27,32 @@ def test_blink_only_touches_the_eye_region():
     before = fr.copy()
     animate.blink(fr, lm, 1.0)
     assert (fr[0:40] == before[0:40]).all() and (fr[78:82, 65:85] != 255).any()
+
+
+def test_story_events_follow_sounds_and_stay_rare():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/longform"))
+    import build_episode as b
+    ev = b.story_events([{"kind": "knock", "t": 10.0}, {"kind": "knock", "t": 12.0}, {"kind": "thunder", "t": 30.0},
+                         {"kind": "crickets", "t": 0.0, "bed": True, "dur": 60}, {"kind": "heartbeat", "t": 50.0}])
+    assert [e["kind"] for e in ev] == ["jolt", "lightning", "pulse"]
+
+
+def test_ghost_floats_only_when_alone():
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools/longform"))
+    import build_episode as b
+    ep = {"voice_cast": {"GHOTON": "GHOST", "THAMMA": "ELDER_WOMAN"}, "series": "bhoot"}
+    assert b.live_extras("ghost in a room", ep, {"chars": ["GHOTON"]})["ghost"]
+    assert not b.live_extras("ghost and grandmother", ep, {"chars": ["GHOTON", "THAMMA"]})["ghost"]
+    x = b.live_extras("a bamboo grove by a pond at night under the stars, outside", ep, {})
+    assert x["water"] and x["wind"] and x["stars"] and x["fog"]
+    assert not any(b.live_extras("inside a bedroom at night", ep, {})[k] for k in ("water", "wind", "stars", "fog"))
+
+
+def test_new_loops_move_but_keep_size():
+    a = np.full((360, 640, 3), 40, np.uint8)
+    a[250:, :] = (40, 90, 170)  # water
+    a[30, 100] = a[50, 300] = (255, 255, 255)  # stars
+    lv = animate.Living(Image.fromarray(a), people=False, parallax=0, water=True, wind=True, stars=True, fog=True,
+                        fireflies=True)
+    f0, f1 = lv.frame(0.0), lv.frame(0.8)
+    assert f0.shape == a.shape and np.abs(f0.astype(int) - f1.astype(int)).sum() > 0

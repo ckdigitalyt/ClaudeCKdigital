@@ -174,6 +174,45 @@ LIVE_WORDS = ("man", "men", "woman", "women", "boy", "girl", "people", "child", 
               "groom", "villager", "villagers", "person", "family")
 
 
+WATER_WORDS = ("pond", "river", "lake", "canal", "ghat", "water's edge", "marsh", "rice field flooded")
+TREE_WORDS = ("tree", "bamboo", "palm", "banyan", "peepal", "bel tree", "banana", "grove", "orchard", "branches")
+OUTDOOR_WORDS = ("outside", "outdoors", "courtyard", "field", "lane", "village path", "pond", "river", "garden",
+                 "grove", "sky", "bank", "yard")
+GHOST_WORDS = ("ghost", "spirit", "shakchunni", "skondhokata", "petni", "bhoot")
+
+
+def live_extras(pp: str, ep: dict, o: dict) -> dict:
+    """Looping motion that the picture's own description calls for (23 Dec 2026)."""
+    outdoor = _has(pp, OUTDOOR_WORDS) and not _has(pp, ("inside", "indoors", "bedroom", "kitchen", "room"))
+    night = _has(pp, ("night", "moonlight", "moonlit", "midnight", "dark", "stars", "starry"))
+    ghosts = {n for n, v in ep.get("voice_cast", {}).items() if v == "GHOST"}
+    return {"water": _has(pp, WATER_WORDS) and outdoor,
+            "wind": _has(pp, TREE_WORDS) and outdoor,
+            "stars": outdoor and night and _has(pp, ("stars", "starry", "night sky", "sky")),
+            "fog": outdoor and night and ep.get("series") == "bhoot" and ep.get("format") != "cartoon",
+            "fireflies": _has(pp, ("firefly", "fireflies", "jonaki")),
+            # float only when the ghost is the only figure (a cut-out of a person would float with it)
+            "ghost": (bool(o.get("chars")) and set(o["chars"]) <= ghosts) or
+                     (not o.get("chars") and _has(pp, GHOST_WORDS) and not _has(pp, LIVE_WORDS))}
+
+
+EVENT_OF = {"knock": ("jolt", 0.6, 0.8), "thunder": ("lightning", 0.5, 1.0), "heartbeat": ("pulse", 4.0, 1.0),
+            "footsteps": None, "drum_roll": None}
+
+
+def story_events(sfx: list) -> list:
+    """The picture answers the loudest story sounds: a jolt on a knock, lightning on thunder, a pulse on a
+    heartbeat. Never two within 6 s, so they stay a surprise."""
+    out, last = [], -1e9
+    for f in sorted(sfx, key=lambda f: f["t"]):
+        e = EVENT_OF.get(f["kind"]) if not f.get("bed") else None
+        if e and f["t"] - last >= 6:
+            out.append({"kind": e[0], "t": round(f["t"] + 0.05, 2), "dur": float(f.get("dur", e[1]) if e[0] == "pulse" else e[1]),
+                        "gain": e[2]})
+            last = f["t"]
+    return out
+
+
 def plan(ep, phrases, scenes, total, out: Path):
     shots, cues, sfx, overlays, chapters, pauses = [], [], [], [], [], []
     brng = random.Random(int(ep.get("seed", 3)) * 7919 + 1)
@@ -196,7 +235,8 @@ def plan(ep, phrases, scenes, total, out: Path):
                          "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0,
                          "lights": _has(pp, LIGHT_WORDS),
                          "birds": _has(pp, SKY_WORDS) and not _has(pp, NIGHT_WORDS)
-                         and not o.get("bw_photo")}
+                         and not o.get("bw_photo"),
+                         **live_extras(pp, ep, o)}
             d["t0"] = round(t, 2)
             shots.append(d)
             t += span * x.get("w", 1.0) / tot_w
@@ -263,6 +303,7 @@ def plan(ep, phrases, scenes, total, out: Path):
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
     spec = {"format": "landscape", "score": "cues", "animate": ep.get("animate", True), "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
+            "events": story_events(sfx),
             "rotation": rotation(ep), **({"sting": {"t0": round(total + 0.5, 2)}} if sig else {}),
             "audio": str((out / "narration.mp3").resolve()),
             "title": ep["title"], "title_style": "card", "title_sub": ep.get("title_sub", ""), "card_t": card_t,
