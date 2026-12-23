@@ -1,0 +1,1860 @@
+{
+ "title": "বর্গী এলো দেশে",
+ "title_sub": "কাটোয়ার কাছে · ১৭৪২",
+ "series": "sekal",
+ "lane": "history",
+ "keyword": "বর্গী হানা",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "a small mud-and-thatch farming village on the flat west bank of the Bhagirathi (Ganga) river near Katwa, Burdwan district, Bengal, India, 1742",
+ "characters": {
+  "KUSUM": "Kusum, a slim twelve-year-old Bengali village girl, small like a real twelve-year-old, with a round face, smooth even brown skin, big dark watchful eyes and black hair in one loose plait, wearing a coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot",
+  "THAKUMA": "Thakuma, a small thin Bengali widow of sixty-five with a lightly lined, sharp, kind face and short cropped grey-white hair, wearing a plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot",
+  "BABA": "Haran, a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, wearing a knee-length coarse off-white cotton dhoti and a faded red-checked cotton gamchha over one shoulder, bare-chested, barefoot"
+ },
+ "voice_cast": {
+  "KUSUM": "TEEN_GIRL",
+  "THAKUMA": "ELDER_WOMAN",
+  "BABA": "FATHER",
+  "SYAKRA": "GRANDFATHER",
+  "BORGI": "YOUNG_MAN",
+  "MAJHI": "GRANDFATHER",
+  "GOMOSTA": "GRANDFATHER"
+ },
+ "img_dir": "tools/longform/borgi",
+ "seed": 174,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "scenes": [
+  {
+   "id": 0,
+   "chapter": "নলখাগড়ার বনে",
+   "narration_bn": "কোমরজলে, নলখাগড়ার বনে, দম বন্ধ করে দাঁড়িয়ে আছে পাঁচজন। দশ হাত দূরে ঘোড়ার খুর। বর্গী! ঠিক তখনই মায়ের কোলে খোকা ঠোঁট ফোলালো। একবার কাঁদলেই সবাই ধরা পড়বে। সে রাতে ঘর ছেড়েছিলো পাঁচজন। নদী পেরোলো চারজন। এপারে রয়ে গেলো কে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 6,
+     "gain": 0.16
+    }
+   ],
+   "texts": [
+    {
+     "text": "পাঁচজন… চারজন!",
+     "say": "নদী পেরোলো চারজন",
+     "at": 15.2,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Exactly five people in the whole picture and nobody else: night at the edge of a wide calm river in rural Bengal in 1742, flat Bengal river plain, no hills: a frightened village family hides standing close together among very tall dense reeds in waist-deep water, only their upper bodies above the water, all perfectly still, seen from the front; left to right: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot), Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) in the middle, Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) holding the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) against her shoulder; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; wide frightened eyes, closed mouths; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "Exactly three people in the whole picture and nobody else: night on a low grassy river bank in rural Bengal in 1742, seen from below through tall dark reeds in the foreground: three horsemen sit on three brown country horses side by side on the bank, not looking at the viewer, long thin spears held upright pointing at the sky; left a lean bearded Maratha horseman in a dark red turban, a knee-length off-white cotton tunic tied at the side, tight cotton trousers and a green waist sash; middle a broad man of forty with a big black moustache in a grey-blue turban and a brown cotton tunic, one hand cupped at his open mouth as he shouts across the water; right a thin young clean-shaven man in an off-white turban and a faded yellow tunic; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, flat Bengal river plain, no hills; tense, no fighting, no blood; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "chars": []
+    },
+    {
+     "id": "s03",
+     "p": "Exactly two people in the whole picture and nobody else: night among tall river reeds, close-up from the front: the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) holds the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) high against her chest; the baby has just woken, his lower lip pushed out and his eyes wet, about to cry; the mother looks down at him with wide terrified eyes, her lips pressed shut; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    },
+    {
+     "id": "s04",
+     "reuse": "s01",
+     "focus": [
+      0.45,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "যে ছড়া শুনে আপনি ছোটবেলায় ঘুমোতেন, তার ভেতরে একটা গোটা গ্রাম পালাচ্ছে।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "card": true,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.8,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "night on a raised earthen path between flat harvested fields in rural Bengal in 1742, seen from behind: a long thin line of village people of different ages walking away from the viewer into the dark, barefoot, in plain dhotis and coarse saris, bundles on their heads, a cow on a rope, small mud huts with thatched roofs dark and empty beside the path; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "ঢেঁকির শব্দটা হঠাৎ থেমে গেলো। বারো বছরের কুসুম দেখলো, পশ্চিমের আকাশ লাল।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "place": "কাটোয়ার কাছে · ১৭৪২",
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "আকাশ লাল!",
+     "say": "আকাশ লাল",
+     "at": 4.8,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Exactly one person in the whole picture and nobody else: dusk in the mud courtyard of a small thatched farm hut in rural Bengal in 1742: Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) stands on the left beside a long wooden foot-worked rice pounder (dheki, one heavy horizontal wooden beam), holding a round flat bamboo winnowing tray of rice in both hands, her face turned up in alarm at the sky on the right behind the bamboo grove, which glows a deep unnatural red low on the horizon; dark blue dusk above, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.4
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "অথচ সূর্য ডুবেছে অনেকক্ষণ।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "crickets",
+   "mood_gain": 0.4,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 0.6,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s07",
+     "reuse": "s06",
+     "focus": [
+      0.78,
+      0.3
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "ওটা আগুন। আর মেঠো পথে ছুটছে মানুষ। পুরুতমশাইয়ের মাথায় পুঁথির বোঝা, স্যাকরার বুকে সোনা মাপার দাঁড়িপাল্লা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Exactly two people in the whole picture and nobody else: dusk on a village earthen path in rural Bengal in 1742, two men hurrying towards the viewer: left a thin old Brahmin priest of sixty-five with a shaved head and a small grey tuft of hair, bare-chested with a white sacred thread, in a white dhoti, balancing on his head a big bundle of old palm-leaf manuscripts tied in red cloth, held with one hand; right the goldsmith (a stout bald clean-shaven Bengali man of fifty, bare-chested, in a white dhoti with a green cotton chador round his waist, barefoot), clutching a small brass balance scale with two hanging pans against his chest; dust, red glowing sky behind them, frightened faces, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "কুসুমের বাবা চেঁচিয়ে উঠলেন, কী দেখে পালাচ্ছো? স্যাকরা ছুটতে ছুটতে বললো, কিছু দেখিনি ভাই! সবাই পালাচ্ছে, তাই পালাচ্ছি! বর্গী আসছে!",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "কী দেখে পালাচ্ছো?",
+     "tone": "shouting"
+    },
+    {
+     "who": "SYAKRA",
+     "say": "কিছু দেখিনি ভাই! সবাই পালাচ্ছে, তাই পালাচ্ছি! বর্গী আসছে!",
+     "tone": "scared"
+    }
+   ],
+   "texts": [
+    {
+     "text": "বর্গী আসছে!",
+     "say": "বর্গী আসছে!",
+     "at": 8.6,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Exactly two people in the whole picture and nobody else: dusk on a village earthen path beside a mud hut in rural Bengal in 1742: left Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) stands at the edge of the path with one hand raised, his mouth open, calling out a question; right the goldsmith (a stout bald clean-shaven Bengali man of fifty, bare-chested, in a white dhoti with a green cotton chador round his waist, barefoot) hurries past, looking back over his shoulder at him with his mouth open, a small brass balance scale with two hanging pans in one hand; red glowing sky, dust, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.36
+     ],
+     "chars": [
+      "BABA"
+     ]
+    },
+    {
+     "id": "s10",
+     "reuse": "s09",
+     "focus": [
+      0.7,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "chapter": "কারা এই বর্গী?",
+   "narration_bn": "ওরা আসে ধুলোর ঝড় তুলে। চলে গেলে পড়ে থাকে ছাই।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "sfx": [
+    {
+     "kind": "drum_roll",
+     "at": 0.2,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s11",
+     "p": "hazy hot morning on the flat dry fields of rural Bengal in 1742: a band of about ten Maratha horsemen in turbans of different colours, off-white and brown cotton tunics, long thin spears held upright, gallop across the picture from left to right on brown and grey country horses in a great cloud of pale dust; a thin column of dark smoke far behind them; no fighting, no blood, full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মারাঠা ঘোড়সওয়ার। বারগির, মানে যে সেপাইকে ঘোড়া দেয় তার রাজা। বাংলার মুখে মুখে সেটাই হলো বর্গী। এসেছে নাগপুর থেকে, সেনাপতির নাম ভাস্কর পণ্ডিত।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "wind",
+   "texts": [
+    {
+     "text": "বারগির থেকে বর্গী",
+     "say": "সেটাই হলো বর্গী",
+     "at": 6.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "reuse": "s11",
+     "focus": [
+      0.3,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s13",
+     "reuse": "s11",
+     "focus": [
+      0.72,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "দাবি একটাই। চৌথ, মানে রাজস্বের চার ভাগের এক ভাগ। নবাব আলিবর্দি খাঁ দেবেন না। আর দুই পক্ষের মাঝখানে পুড়ছে গ্রাম।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Exactly one person in the whole picture and nobody else: daytime in a pillared audience hall of an eighteenth-century Bengal palace, closed carved stone walls behind, nothing outside visible: an old nawab of about seventy with a stern lined face and a neat white beard, in a white muslin court robe and a white turban with a small jewel, sits on a low cushioned throne of dark wood, one hand raised with the palm outward in refusal, the other hand resting on his knee; warm daylight from the side; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.36
+     ],
+     "chars": []
+    },
+    {
+     "id": "s15",
+     "reuse": "s05",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.2,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "কুসুমের বাবা বললেন, আজ রাতেই গঙ্গা পেরোতে হবে। ওপারে ওদের ঘোড়া সহজে যায় না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "আজ রাতেই গঙ্গা পেরোতে হবে। ওপারে ওদের ঘোড়া সহজে যায় না।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s16",
+     "reuse": "s09",
+     "focus": [
+      0.3,
+      0.34
+     ],
+     "zoom": 1.55,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "মা তুলে নিলেন ঘুমন্ত খোকাকে, বাবা চালের পুঁটলি। আর ঠাকুমা? কুসুম দেখলো, প্রদীপের আলোয় একা বসে তিনি মেঝে খুঁড়ছেন!",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Exactly one person in the whole picture and nobody else: night inside a small poor mud-walled hut in rural Bengal in 1742, solid mud walls all round, no window, lit by one small open earthen saucer oil lamp on the floor: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) kneels on the mud floor beside a small round hole she has dug, both hands lowering into it a small round red-brown earthen pot whose mouth is covered with a cloth tied with string; a short iron digging tool and loose earth beside the hole; her face secretive and determined; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "একটা মুখবাঁধা হাঁড়ি গর্তে নামিয়ে মাটি চাপা দিলেন। তারপর চোখ তুলে বললেন, কুসুম, কাউকে বলবি না।",
+   "mood": "hush",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 4.5,
+     "gain": 0.12
+    }
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "কুসুম, কাউকে বলবি না।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.68
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s19",
+     "p": "Exactly two people in the whole picture and nobody else: night inside a small poor mud-walled hut in rural Bengal in 1742, solid mud walls all round, no window, lit by one small open earthen saucer oil lamp: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) kneels on the mud floor on a patch of freshly pressed earth, looking up sternly, one finger held to her lips, her other hand flat on her knee; Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) stands in the low doorway on the left, startled, both hands at her sides; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA",
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "হাঁড়িতে কী? মোহর? এমন গরিবের ঘরে?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "হাঁড়িতে কী?",
+     "say": "হাঁড়িতে কী?",
+     "at": 0.0,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "reuse": "s19",
+     "focus": [
+      0.25,
+      0.38
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "chapter": "অন্ধকারে হাঁটা",
+   "narration_bn": "বেরোনোর আগে কুসুম আঙুল তুলে গুনে নিলো। বাবা, মা, খোকা, ঠাকুমা, আর সে নিজে। পাঁচজন। ভিড়ের মধ্যে গেলেই সে এমনি করে গোনে, যাতে কেউ হারিয়ে না যায়।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "পাঁচজন",
+     "say": "পাঁচজন",
+     "at": 6.7,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Exactly five people in the whole picture and nobody else: night in the mud courtyard of a small thatched hut in rural Bengal in 1742, a family ready to flee, standing in a row: left to right: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) with a cloth bundle of rice on his head held with one hand, the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) holding the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) on her hip, Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), and at the far right Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) turned towards the others, one hand raised, pointing a finger at them as she counts, the other hand at her side; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s22",
+     "reuse": "s21",
+     "focus": [
+      0.3,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "মশাল জ্বালানো বারণ। সামনের মানুষটার পিঠ দেখে দেখে হাঁটা। গোটা তল্লাট যেন চলেছে গঙ্গার দিকে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.4,
+     "gain": 0.16
+    }
+   ],
+   "shots": [
+    {
+     "id": "s23",
+     "reuse": "s05",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "কুসুম ফিসফিস করে বললো, ঠাকুমা, ওরা আমাদের ধরলে কী করবে? ঠাকুমা ওর হাতটা চেপে ধরলেন। ওরা চায় টাকা। আমাদের আছে শুধু দুটো পা। পা চালা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "KUSUM",
+     "say": "ঠাকুমা, ওরা আমাদের ধরলে কী করবে?",
+     "tone": "scared"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "ওরা চায় টাকা। আমাদের আছে শুধু দুটো পা। পা চালা।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Exactly two people in the whole picture and nobody else: night on a narrow earthen path between flat dark fields in rural Bengal in 1742, seen from the front: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) walks quickly on the right, looking straight ahead, her near hand holding the near hand of Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot), who walks beside her on the left looking up at her with a frightened face; each one's other hand hangs at her own side; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "THAKUMA",
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s25",
+     "reuse": "s24",
+     "focus": [
+      0.68,
+      0.32
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "পেছনের গ্রামে কুকুরগুলো একসঙ্গে ডেকে উঠলো। তারপর একসঙ্গে চুপ।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 0.8,
+     "gain": 0.2
+    }
+   ],
+   "mood_gain": 0.4,
+   "shots": [
+    {
+     "id": "s26",
+     "reuse": "s05",
+     "focus": [
+      0.2,
+      0.5
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "পায়ের তলায় মাটি কাঁপছে। বাবা চাপা গলায় বললেন, ঘোড়া! জলে নেমে পড়ো! সবাই!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "drum_roll",
+     "at": 0.2,
+     "gain": 0.16
+    }
+   ],
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "ঘোড়া! জলে নেমে পড়ো! সবাই!",
+     "tone": "scared"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Exactly two people in the whole picture and nobody else: night at the edge of a wide river lined with tall reeds in rural Bengal in 1742: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) crouches low, his head turned back over his shoulder towards the dark path, mouth slightly open in a whisper, one arm stretched out pointing at the reeds and the water, the other hand on his knee; Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) crouches beside him with wide frightened eyes, both hands on her knees; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "BABA",
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "chapter": "খোকা ঘুমোলো",
+   "narration_bn": "পাঁচজন ঢুকে গেলো নলখাগড়ার বনে। কোমরজল। পায়ের নিচে পাঁক।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": [
+    "water",
+    "crickets"
+   ],
+   "shots": [
+    {
+     "id": "s28",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.0,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "পাড়ে এসে দাঁড়ালো তিন ঘোড়সওয়ার। একজন অন্ধকারে হাঁক দিলো, রুপি দাও! রুপি!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "water",
+   "lines": [
+    {
+     "who": "BORGI",
+     "say": "রুপি দাও! রুপি!",
+     "tone": "shouting"
+    }
+   ],
+   "texts": [
+    {
+     "text": "রুপি দাও!",
+     "say": "রুপি দাও!",
+     "at": 4.3,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s29",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.0,
+     "move": "push"
+    },
+    {
+     "id": "s30",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.8,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "কাকে বলছে? দেখে ফেলেছে? কুসুমের হাঁটু ছুঁয়ে জলের নিচে কী একটা সরে গেলো। সে নড়লো না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "water",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ],
+   "mood_gain": 0.4,
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s01",
+     "focus": [
+      0.4,
+      0.36
+     ],
+     "zoom": 1.9,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "তখনই খোকা জেগে উঠলো। ঠোঁট ফুললো। মুখ হাঁ হলো।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "amb": "water",
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "মা ওর মুখ চাপতে গেলেন। ঠাকুমা মাথা নেড়ে বারণ করলেন। তারপর ঠোঁট নিয়ে গেলেন খোকার কানের কাছে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "water",
+   "mood_gain": 0.4,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Exactly three people in the whole picture and nobody else: night among tall river reeds, close-up seen from the side: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) on the right leans in and whispers, her lips close to the ear of the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth), who is held in the arms of the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) on the left; the baby looks up calmly at the old woman's face with big round eyes; the old woman's face is gentle and steady, her hands out of sight below; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "প্রায় নিঃশব্দে বললেন, খোকা ঘুমোলো, পাড়া জুড়োলো, বর্গী এলো দেশে।",
+   "mood": "hush",
+   "gap": 2.2,
+   "amb": "water",
+   "mood_gain": 0.3,
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "খোকা ঘুমোলো, পাড়া জুড়োলো, বর্গী এলো দেশে।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s33",
+     "focus": [
+      0.62,
+      0.36
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "খোকা হাঁ করে চেয়ে রইলো ঠাকুমার মুখের দিকে। তারপর আস্তে আস্তে চোখ বুজলো।",
+   "mood": "hush",
+   "gap": 1.2,
+   "amb": "water",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 6,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s35",
+     "reuse": "s33",
+     "focus": [
+      0.42,
+      0.45
+     ],
+     "zoom": 1.7,
+     "move": "push"
+    },
+    {
+     "id": "s36",
+     "p": "Exactly two people in the whole picture and nobody else: night among tall river reeds, close-up: the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) fast asleep with closed eyes and a relaxed mouth, his cheek on the shoulder of the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles), whose own eyes are closed with relief, a tear on her cheek; soft warm orange light, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "পাড়া জুড়োলো। মানে, পাড়া শান্ত হলো। কুসুমের গায়ে কাঁটা দিলো। পাড়া সত্যিই শান্ত। কারণ সেখানে যে একটা মানুষও নেই আর।",
+   "mood": "reveal",
+   "gap": 1.5,
+   "amb": "wind",
+   "texts": [
+    {
+     "text": "পাড়ায় কেউ নেই!",
+     "say": "একটা মানুষও নেই",
+     "at": 7.6,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37",
+     "p": "night in a deserted village lane in rural Bengal in 1742: small mud huts with thatched roofs on both sides, every wooden door standing open on darkness, an overturned earthen water pot, a cloth baby cradle hanging empty from a veranda beam, one small open earthen saucer lamp still burning on a step; completely still, no people, no animals, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, faint orange glow on the horizon, flat Bengal river plain, no hills, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "খুরের শব্দ একটু একটু করে মিলিয়ে গেলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "water",
+   "shots": [
+    {
+     "id": "s38",
+     "reuse": "s02",
+     "focus": [
+      0.3,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "chapter": "পাঁচ থেকে চার",
+   "narration_bn": "ঘাটে একটাই নৌকো। ওরা পাঁচজন উঠে বসতেই জল উঠে এলো কানায় কানায়। বুড়ো মাঝি বললো, এটাই শেষ খেপ, আর ফিরবো না! একজন না নামলে সবাই ডুববে!",
+   "mood": "mystery",
+   "gap": 1.2,
+   "amb": "water",
+   "lines": [
+    {
+     "who": "MAJHI",
+     "say": "এটাই শেষ খেপ, আর ফিরবো না! একজন না নামলে সবাই ডুববে!",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s39",
+     "p": "Exactly six people in the whole picture and nobody else: night on a wide calm river in rural Bengal in 1742, a small old wooden country rowing boat close to the bank, dangerously low, dark water right up to its rim: at the far right end of the boat stands the old boatman (a wiry Bengali man of sixty with a short white beard and white hair, bare-chested, in a short faded blue cotton dhoti and a white head-cloth), gripping one long bamboo pole, his mouth open in warning; sitting in the boat to the left of him, left to right Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot), the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) holding the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth), Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) and Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), all looking at the water with alarm; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s40",
+     "reuse": "s39",
+     "focus": [
+      0.82,
+      0.3
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "কেউ কারও মুখের দিকে তাকাতে পারছে না। বাবা আস্তে আস্তে উঠে দাঁড়ালেন।",
+   "mood": "hush",
+   "gap": 1.0,
+   "amb": "water",
+   "shots": [
+    {
+     "id": "s41",
+     "p": "Exactly one person in the whole picture and nobody else: night, close view in a small wooden country boat on a wide dark river in rural Bengal in 1742: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) has just stood up from his seat in the boat, his face sad and resolved, one hand on his own chest, the other hand at his side; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.34
+     ],
+     "chars": [
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "কিন্তু তার আগেই জলে ঝপ করে একটা শব্দ।",
+   "mood": "reveal",
+   "gap": 1.3,
+   "amb": "water",
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s39",
+     "focus": [
+      0.5,
+      0.9
+     ],
+     "zoom": 2.0,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "ঠাকুমা নেমে পড়েছেন জলে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "amb": "water",
+   "shots": [
+    {
+     "id": "s43",
+     "p": "Exactly one person in the whole picture and nobody else: night at the edge of a wide river in rural Bengal in 1742: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) stands in the dark water up to her waist beside the empty wooden side of a small country boat, one hand resting on the boat's rim, the other hand at her side, looking up towards someone out of the picture with a calm brave little smile, ripples spreading around her; tall reeds behind; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "বললেন, তোর ঘাড়ে গোটা সংসার, হারান। আমি বুড়ো মানুষ। আমার কাছে ওরা পাবেটা কী?",
+   "mood": "hush",
+   "gap": 1.0,
+   "amb": "water",
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "তোর ঘাড়ে গোটা সংসার, হারান। আমি বুড়ো মানুষ। আমার কাছে ওরা পাবেটা কী?",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s44",
+     "reuse": "s43",
+     "focus": [
+      0.5,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "মাঝি লগি ঠেললো। কুসুম চিৎকার করে উঠলো, ঠাকুমা!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "water",
+   "lines": [
+    {
+     "who": "KUSUM",
+     "say": "ঠাকুমা!",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s45",
+     "p": "Exactly one person in the whole picture and nobody else: night, close view at the rim of a small wooden country boat drifting out on a wide dark river in rural Bengal in 1742: Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) leans over the rim towards the viewer, one arm stretched out, the other hand gripping the rim, her mouth open in a cry, tears on her cheeks; black water between her and the viewer; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "অন্ধকার পাড় থেকে ভেসে এলো, হাঁড়িটার কথা মনে রাখিস!",
+   "mood": "farewell",
+   "gap": 1.5,
+   "amb": [
+    "water",
+    "wind"
+   ],
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "হাঁড়িটার কথা মনে রাখিস!",
+     "tone": "shouting"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s46",
+     "p": "Exactly one person in the whole picture and nobody else: night on a wide empty muddy river bank in rural Bengal in 1742, seen from out on the water: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) stands all alone and small at the water's edge, one hand cupped beside her open mouth as she calls out, the other arm at her side, tall dark reeds behind her, a broad stretch of dark water in front; warm orange glow of far-off fires on the horizon lighting the faces, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ওপারে নেমে কুসুম আবার গুনলো। বাবা, মা, খোকা, সে নিজে। চারজন। আবার গুনলো। চারজন।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "amb": "water",
+   "texts": [
+    {
+     "text": "চারজন!",
+     "say": "আবার গুনলো। চারজন",
+     "at": 5.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s47",
+     "p": "Exactly one person in the whole picture and nobody else: first grey light before dawn on a sandy river bank in rural Bengal in 1742, close-up from the front: Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) holds up one hand in front of her with exactly four fingers raised and the thumb folded in, staring at it with wet shocked eyes, her other hand hanging at her side; the wide empty misty river behind her, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s48",
+     "reuse": "s47",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "chapter": "গঙ্গার ওপারে",
+   "narration_bn": "গঙ্গার পুব পাড়ে তখন মানুষের ঢল। গাছতলায় সংসার, এক হাঁড়িতে তিন বাড়ির ভাত। আর রোজ নতুন খবর।",
+   "mood": "hush",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.3,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s49",
+     "p": "Exactly six people in the whole picture and nobody else: daytime under a huge old banyan tree on the flat east bank of a wide river in rural Bengal in 1742, a refugee camp: six people of different ages around one big black earthen rice pot on a small clay stove: left an old man of seventy with a white beard and a brown chador, next a plump woman of forty in a faded green sari stirring the pot with a wooden ladle, next a thin young man of twenty with a moustache in a white dhoti, next a girl of eight in a faded red cloth, next Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) sitting with both hands on her knees, far right Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) sitting upright, his face thoughtful, both hands on his knees; bundles and reed mats around them; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "বর্গী গঙ্গাও পেরিয়েছে! খোদ রাজধানী মুর্শিদাবাদে ঢুকে লুঠ করেছে জগৎশেঠের কুঠি! দেশের সবচেয়ে ধনী মানুষেরই যদি এই দশা হয়!",
+   "mood": "reveal",
+   "gap": 0.7,
+   "texts": [
+    {
+     "text": "জগৎশেঠের কুঠি লুঠ!",
+     "say": "জগৎশেঠের কুঠি",
+     "at": 4.3,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s50",
+     "p": "daytime inside the ransacked treasury room of a rich eighteenth-century banker's mansion in Bengal, solid thick brick walls all round, no window: three big iron-bound wooden chests standing open and empty, a few silver coins scattered on the stone floor, torn silk cloth, a fallen brass lamp stand, a heavy wooden door hanging broken; dusty light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "কিছুদিনের মধ্যে ভয়ে কলকাতাও শহর ঘিরে খাল কাটতে শুরু করলো। নাম, মারাঠা খাল। সে খাল কোনওদিন শেষ হয়নি। আর বর্গীরাও কলকাতায় আসেনি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "Exactly four people in the whole picture and nobody else: daytime at the edge of a small riverside town in Bengal in 1743: a long wide raw earthen ditch being dug across flat green land; four Bengali labourers at work in it, left to right: an old man of sixty with white hair in a white dhoti with a spade, a stout man of forty with a black beard in a brown dhoti lifting a basket of earth, a thin young man of twenty in a red checked gamchha carrying a basket on his head, a tall bald man of fifty in a grey dhoti with a spade; low thatched huts and one old white brick house beyond; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": []
+    },
+    {
+     "id": "s52",
+     "reuse": "s51",
+     "focus": [
+      0.72,
+      0.4
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "কুসুম রোজ বিকেলে ঘাটে গিয়ে বসে। নৌকো এলেই গোনে, কে কে নামলো। ঠাকুমা নেই।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "amb": "water",
+   "shots": [
+    {
+     "id": "s53",
+     "p": "Exactly one person in the whole picture and nobody else: late afternoon in the rains on the earthen landing place of a wide full brown river in rural Bengal in 1742: Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) sits alone on the lowest step cut in the mud bank, arms round her knees, watching one small far-off empty country boat on the water; heavy grey monsoon clouds, soft light, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "বর্ষা গেলো, এলো শরৎ। শোনা যায়, কাটোয়ার কাছে ভাস্কর পণ্ডিত নিজেই সেবার ধুমধাম করে দুর্গাপুজোর আয়োজন করেছিলেন!",
+   "mood": "festive",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.4,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s54",
+     "p": "early autumn evening in an army camp on the flat bank of a river in Bengal in 1742: inside a large open cloth pavilion hung with marigold garlands stands a traditional Bengali clay image of the goddess Durga with ten arms and her lion, in one single arched backdrop, lit by dozens of small open earthen saucer oil lamps; rows of plain cloth army tents and tethered brown horses beyond; dark blue dusk, no moon, the whole place deserted, flat Bengal river plain, no hills, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "সে পুজো নাকি শেষ হয়নি। রাতের অন্ধকারে নদী পেরিয়ে ঝাঁপিয়ে পড়লো নবাবের সৈন্য। বর্গীরা পিছু হটলো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "amb": "water",
+   "sfx": [
+    {
+     "kind": "drum_roll",
+     "at": 2.5,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s55",
+     "p": "night on a wide calm river in Bengal in 1742: a low floating bridge made of country boats tied side by side; a long line of soldiers of the Nawab in white and dull green cotton tunics and turbans, seen from behind and at a distance, walks silently across it towards a dark far bank where small lamps and tents glimmer; mist on the water, spears upright, no fighting, no blood, moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "খবরটা শুনে বাবা শুধু বললেন, চল। বাড়ি যাই।",
+   "mood": "dawn",
+   "gap": 1.0,
+   "lines": [
+    {
+     "who": "BABA",
+     "say": "চল। বাড়ি যাই।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s49",
+     "focus": [
+      0.8,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "chapter": "পোড়া গ্রাম",
+   "narration_bn": "পৌঁছতে পৌঁছতে কার্তিক শেষ। কিন্তু কোথায় বাড়ি? দাঁড়িয়ে আছে শুধু চারটে পোড়া খুঁটি। গোলা নেই। গোয়াল নেই। একটা পাখিও ডাকছে না।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "amb": "wind",
+   "shots": [
+    {
+     "id": "s57",
+     "p": "Exactly two people in the whole picture and nobody else: pale cool autumn morning in a burnt-out village in rural Bengal in 1742: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) and Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) stand side by side with their backs half turned, looking at what is left of their hut: four charred black wooden posts standing in a square of grey ash, broken earthen pots, no roof, no walls; weeds growing in the lane; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pull",
+     "focus": [
+      0.4,
+      0.42
+     ],
+     "chars": [
+      "BABA",
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "মেঝের জায়গায় একটা খালি গর্ত। হাঁড়িটা কেউ খুঁড়ে নিয়ে গেছে। আর ঠাকুমা কোথাও নেই।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "amb": "wind",
+   "texts": [
+    {
+     "text": "হাঁড়ি নেই!",
+     "say": "হাঁড়িটা কেউ খুঁড়ে",
+     "at": 2.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s58",
+     "p": "Exactly one person in the whole picture and nobody else: pale autumn morning among the ashes of a burnt hut in rural Bengal in 1742: Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) kneels on the ash-grey earth in front of a small round empty hole dug in the ground, both hands on her knees, staring down into it with a stricken face; one charred post behind; full daylight, plain pale daytime sky, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "তারপর হাওয়ায় ভেসে এলো কার যেন গুনগুন। ভাঙা গলা। কিন্তু সুরটা খুব চেনা।",
+   "mood": "hush",
+   "gap": 1.2,
+   "amb": "wind",
+   "mood_gain": 0.3,
+   "shots": [
+    {
+     "id": "s59",
+     "reuse": "s58",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "কুসুম দৌড়োলো। ছাইয়ের মাঝখানে একফালি সবুজ। আর তার পাশে উবু হয়ে বসে, ঠাকুমা!",
+   "mood": "reveal",
+   "gap": 2.2,
+   "shots": [
+    {
+     "id": "s60",
+     "p": "Exactly one person in the whole picture and nobody else: pale golden autumn morning behind a burnt-out hut in rural Bengal in 1742: on the left, in the middle of grey ash and burnt ground, a small neat rectangular bed of fresh bright green young garlic plants, thin upright flat grass-like leaves in straight rows; on the right, beside it, Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), much thinner now, squats on the ground with one hand resting on the soil and the other hand on her knee, looking up with sudden joy and wet shining eyes; the green bed bright and large; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "শুকিয়ে অর্ধেক হয়ে গেছেন। জঙ্গলে, ভাঙা মন্দিরে, আরও ক'জন বুড়োবুড়ির সঙ্গে লুকিয়ে, কচু আর শাক খেয়ে কাটিয়েছেন ছ'মাস।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s60",
+     "focus": [
+      0.62,
+      0.38
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "চোখ মুছে কুসুম বললো, হাঁড়িতে কী ছিলো ঠাকুমা? মোহর? ঠাকুমা ফোকলা দাঁতে হেসে ফেললেন। ওরাও তাই ভেবেছিলো রে!",
+   "mood": "festive",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "KUSUM",
+     "say": "হাঁড়িতে কী ছিলো ঠাকুমা? মোহর?",
+     "tone": "excited"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "ওরাও তাই ভেবেছিলো রে!",
+     "tone": "laughing"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s62",
+     "p": "Exactly two people in the whole picture and nobody else: golden autumn morning beside a small bed of bright green young garlic plants in rural Bengal in 1742: left Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) sits close beside the old woman, looking at her with wet eyes and a curious half-smile, both hands on her own knees; right Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), thinner than before, sits on the ground with a warm gap-toothed smile, both hands in her lap; grey ash and charred posts behind; full daylight, plain pale daytime sky, no moon; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": [
+      "THAKUMA",
+      "KUSUM"
+     ]
+    },
+    {
+     "id": "s63",
+     "reuse": "s62",
+     "focus": [
+      0.66,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "মেঝে খুঁড়ে হাঁড়ি তুলে, মুখের কাপড় ছিঁড়ে, বর্গীরা দেখলো, রসুন! রাগে সব ছুঁড়ে ফেলে চলে গেলো।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "texts": [
+    {
+     "text": "মোহর নয়, রসুন!",
+     "say": "রসুন!",
+     "at": 4.3,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s64",
+     "p": "Exactly one person in the whole picture and nobody else: daytime inside a small mud-walled hut in rural Bengal in 1742: a lean bearded Maratha horseman in a dark red turban, a knee-length off-white cotton tunic tied at the side, tight cotton trousers and a green waist sash squats beside a hole in the mud floor with an open round red-brown earthen pot in front of him, holding up one whole white garlic bulb in one hand and staring at it with a comic, baffled, annoyed face, his other hand on the rim of the pot, which is full of white garlic bulbs, no coins, no gold; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "chars": []
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "chapter": "রসুন বুনেছি",
+   "narration_bn": "বীজের রসুন। বিধবা মানুষ, নিজে রসুন মুখেও তোলেন না। তবু একটা একটা করে কুড়িয়ে আঁচলে বেঁধে রেখেছিলেন। কার্তিক পড়তেই পুঁতে দিয়েছেন পোড়া মাটিতে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s65",
+     "reuse": "s60",
+     "focus": [
+      0.35,
+      0.68
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s66",
+     "reuse": "s62",
+     "focus": [
+      0.66,
+      0.36
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "ঠাকুমা বললেন, ধান পোড়ে, ঘর পোড়ে। রসুন থাকে মাটির তলায়। আগুনও পায় না, ঘোড়াও পায় না।",
+   "mood": "hush",
+   "gap": 1.2,
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "ধান পোড়ে, ঘর পোড়ে। রসুন থাকে মাটির তলায়। আগুনও পায় না, ঘোড়াও পায় না।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s67",
+     "reuse": "s62",
+     "focus": [
+      0.66,
+      0.33
+     ],
+     "zoom": 1.9,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "কিন্তু বর্গী যেতেই এলো আর এক ভয়। খাজনা। যুদ্ধের খরচ তুলতে হবে, তাই পোড়া গ্রামেও এসে দাঁড়ালো জমিদারের গোমস্তা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "texts": [
+    {
+     "text": "এবার খাজনা!",
+     "say": "খাজনা।",
+     "at": 3.3,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s68",
+     "p": "Exactly two people in the whole picture and nobody else: late autumn morning in the ash-grey courtyard of a burnt hut in rural Bengal in 1742: left the rent collector (a thin Bengali man of fifty with a narrow face, a grey moustache and a small white turban, in a long plain cream cotton tunic, a white dhoti and a brown chador over one shoulder, carrying a long red cloth-bound ledger under one arm) stands stiffly, his free hand held out palm up, demanding; right Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot) stands before him with his head bowed, both hands joined in front of him; one charred post and a half-built new thatched shelter behind; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.36
+     ],
+     "chars": [
+      "BABA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "গোমস্তা বললো, ধান কই? বাবা মাথা নিচু করে রইলেন। ঝরা ধান থেকে নিজে নিজেই যে ক'টা শিষ ধরেছিলো, তাও খেয়ে গেছে পাখিতে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "GOMOSTA",
+     "say": "ধান কই?",
+     "tone": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s69",
+     "reuse": "s68",
+     "focus": [
+      0.3,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s70",
+     "reuse": "s68",
+     "focus": [
+      0.7,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "ঠাকুমা উঠে দাঁড়ালেন। বললেন, বুলবুলিতে ধান খেয়েছে, খাজনা দেবো কিসে? আর ক'টা দিন সবুর করো, রসুন বুনেছি।",
+   "mood": "reveal",
+   "gap": 2.2,
+   "mood_gain": 0.4,
+   "lines": [
+    {
+     "who": "THAKUMA",
+     "say": "বুলবুলিতে ধান খেয়েছে, খাজনা দেবো কিসে? আর ক'টা দিন সবুর করো, রসুন বুনেছি।"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s71",
+     "p": "Exactly two people in the whole picture and nobody else: late autumn morning in rural Bengal in 1742, beside a small bright green bed of young garlic plants on burnt ground: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) stands very upright in the middle, chin raised, her face fearless, one hand pointing down at the green rows, the other hand at her side, her mouth open as she speaks; left the rent collector (a thin Bengali man of fifty with a narrow face, a grey moustache and a small white turban, in a long plain cream cotton tunic, a white dhoti and a brown chador over one shoulder, carrying a long red cloth-bound ledger under one arm) looks down at the green rows, taken aback; full daylight, plain pale daytime sky, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.58,
+      0.36
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s72",
+     "reuse": "s71",
+     "focus": [
+      0.6,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "গোমস্তা অনেকক্ষণ তাকিয়ে রইলো ওই একফালি সবুজের দিকে। তারপর খাতা বগলে নিয়ে চলে গেলো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s73",
+     "reuse": "s71",
+     "focus": [
+      0.28,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "সেদিন বিকেলে কুসুম আবার গুনলো। বাবা, মা, খোকা, ঠাকুমা, সে নিজে। পাঁচজন।",
+   "mood": "dawn",
+   "gap": 1.8,
+   "texts": [
+    {
+     "text": "পাঁচজন!",
+     "say": "পাঁচজন",
+     "at": 5.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s74",
+     "p": "Exactly five people in the whole picture and nobody else: warm golden late afternoon in rural Bengal in 1742, a village family sitting in a row on a reed mat in front of a small new thatched mud hut beside a bright green bed of garlic plants, all facing the viewer and quietly smiling; left to right: Haran (a lean sun-browned Bengali farmer of thirty-five with a thick black moustache and short black hair, bare-chested, in a knee-length coarse off-white cotton dhoti with a faded red-checked cotton gamchha over one shoulder, barefoot), the mother (a young Bengali village woman of about thirty with a gentle oval face and black hair in a low bun, sindoor in her parting, in a coarse off-white handloom sari with a broad red border, wrapped over both shoulders like a shawl with the end over her head, arms bare, no stitched blouse, white shankha and red pola bangles) with the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) on her lap, Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot) holding up one hand with all five fingers spread; low warm sun, no moon, flat Bengal river plain, no hills; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.42
+     ],
+     "chars": [
+      "KUSUM"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "বর্গীরা আবার এসেছিলো। প্রায় দশ বছর ধরে, বারবার। শেষে সন্ধি হলো। নবাব বছরে বারো লক্ষ টাকা দিতে রাজি হলেন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "drum_roll",
+     "at": 0.3,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s75",
+     "reuse": "s11",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.0,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "ছড়াটা কে বেঁধেছিলো, কেউ জানে না। শুধু সুরটা রয়ে গেছে, ঠাকুমাদের গলায় গলায়।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s76",
+     "p": "Exactly two people in the whole picture and nobody else: quiet night on the mud veranda of a small thatched hut in rural Bengal in 1742, lit by one small open earthen saucer oil lamp: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot) sits cross-legged, humming, with the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth) asleep across her lap, one hand under his head and the other hand resting on his chest; her eyes are open and awake, looking out into the dark; moonless night, dark blue starless sky, no moon, the scene still clearly lit and readable; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "narration_bn": "আমাদের ঘুমপাড়ানি ছড়া আসলে জেগে থাকা মানুষের ছড়া। সেই মানুষের, যারা সব হারিয়েও মাটিতে একমুঠো রসুন পুঁতে বলেছিলো, আর ক'টা দিন সবুর করো।",
+   "mood": "farewell",
+   "gap": 1.8,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s77",
+     "reuse": "s76",
+     "focus": [
+      0.5,
+      0.34
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    },
+    {
+     "id": "s78",
+     "reuse": "s60",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "zoom": 1.35,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "narration_bn": "ছোটবেলায় এই ছড়াটা আপনাকে কে শোনাতেন? বাকি লাইনগুলো মনে আছে? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s79",
+     "reuse": "s74",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.0,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "KUSUM"
+   ],
+   "p": "Only one girl in the foreground and one tiny far-off rider, nobody else: extreme close-up at night among tall river reeds in rural Bengal in 1742: the big frightened face of Kusum (a slim twelve-year-old Bengali village girl, small like a real child of twelve, round face, big dark eyes, black hair in one loose plait, in her coarse rust-orange handloom cotton sari wrapped over both shoulders like a shawl and tucked at the waist, arms bare from the shoulder, no stitched blouse, thin plain brass bangles, barefoot), wide eyes glancing back over her shoulder, lips parted, warm orange firelight bright on her face; far behind her, just left of her face near the centre of the picture, small but clear against a glowing orange sky, one dark shape of a horse with a turbaned rider holding an upright spear on the river bank; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty deep-blue painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "Exactly two people in the whole picture and nobody else: extreme close-up at night among tall river reeds in rural Bengal in 1742, seen from the side: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), her tense face lit bright by warm orange firelight, leans close and whispers into the ear of the one-year-old baby boy (a plump small baby with a little black hair, wrapped in a mustard-yellow cotton cloth), who is cradled in her own two arms on the right, his lip pushed out and eyes wet, about to cry; the old woman's eyes are wide, looking sideways in fear; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty deep-blue painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters, no numbers"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "Exactly one person in the whole picture and nobody else: close-up by lamplight inside a small mud-walled hut in rural Bengal in 1742: Thakuma (a small thin Bengali widow looking about sixty-five, lightly lined sharp kind face, short cropped grey-white hair, in her plain white borderless coarse cotton widow's sari wrapped over both shoulders like a shawl with the end over her head, arms bare from the shoulder, no stitched blouse, bare wrists, no bangles, no sindoor, a string of tulsi beads at her neck, barefoot), eyes wide and one finger on her lips, her other hand resting on a large round red-brown earthen pot in the foreground, its mouth covered with a cloth tied with string, the pot big and brightly lit by a small open earthen saucer oil lamp; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head; whole heads in the picture with room above them, no text, no letters; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft misty warm-brown painterly background; bright, warm and readable at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters, no numbers"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "title": "খোকা একবার কাঁদলেই ধরা পড়বে পাঁচজন… সে রাতে পার হলো চারজন 😨"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "title": "পালানোর আগে মেঝে খুঁড়ে ঠাকুমা কী পুঁতলেন? কাউকে বলা বারণ 😲"
+  },
+  {
+   "scenes": [
+    25,
+    26,
+    27,
+    28
+   ],
+   "title": "নৌকোয় পাঁচজন, একজন না নামলে ডুববে সবাই… নামলো কে? 😢"
+  }
+ ],
+ "youtube": {
+  "description": "বর্গী হানা · বাংলার ইতিহাস · গল্পজানলা\n\nকাটোয়ার কাছে এক গ্রাম, ১৭৪২। সূর্য ডুবে গেছে, তবু পশ্চিমের আকাশ লাল। বারো বছরের কুসুম পালাচ্ছে বাবা, মা, ঠাকুমা আর কোলের ভাইকে নিয়ে। নলখাগড়ার বনে কোমরজলে লুকিয়ে পাঁচজন, দশ হাত দূরে বর্গীর ঘোড়া, আর তখনই খোকার ঠোঁট ফুলে উঠলো। সে রাতে ঘর ছেড়েছিলো পাঁচজন, নদী পেরোলো চারজন। এপারে রয়ে গেলো কে?\n\nখোকা ঘুমোলো, পাড়া জুড়োলো, বর্গী এলো দেশে: বাঙালির সবচেয়ে চেনা ঘুমপাড়ানি ছড়ার পেছনের ইতিহাস, একটা চাষি পরিবারের চোখে।\n\nএই ভিডিওতে:\n• বর্গী কারা: নাগপুরের মারাঠা ঘোড়সওয়ার, সেনাপতি ভাস্কর পণ্ডিত, আর বারগির থেকে বর্গী\n• চৌথ কী, আর নবাব আলিবর্দি খাঁ কেন দিতে চাননি\n• গ্রাম ছেড়ে গঙ্গার পুব পাড়ে পালানো মানুষ\n• মুর্শিদাবাদে হানা, জগৎশেঠের কুঠি লুঠ, কলকাতার মারাঠা খাল\n• কাটোয়ার কাছে ভাস্কর পণ্ডিতের দুর্গাপুজোর কথা\n• বুলবুলিতে ধান খেয়েছে, খাজনা দেবো কিসে: ছড়ার লাইনগুলোর মানে\n\nCHAPTERS\n\nRELATED\n\nছোটবেলায় এই ছড়াটা আপনাকে কে শোনাতেন? বাকি লাইনগুলো মনে আছে? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nBengal, 1742. A farming family near Katwa flees the Bargi (Maratha) raids by night: five leave home, but only four cross the river. The history behind the famous Bengali lullaby Khoka ghumalo para juralo borgi elo deshe: Bhaskar Pandit, Nawab Alivardi Khan, chauth, the raid on Murshidabad, the Maratha Ditch of Calcutta, and the refugees who fled east of the Ganga. Borgi hana, bargi attack in Bengal, bangla itihas, Bengali history story, sekaler golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্পটি ইতিহাসের পটভূমিতে লেখা একটি কাল্পনিক পরিবারের।\n\nদ্রষ্টব্য: কুসুম, তার পরিবার ও গ্রামের ঘটনা কাল্পনিক; ঠাকুমার মুখে ছড়াটা বসানো গল্পের কল্পনা, আসলে কে কবে বেঁধেছিলেন জানা যায় না। ভাস্কর পণ্ডিত, আলিবর্দি খাঁ, মুর্শিদাবাদে হানা, মারাঠা খাল আর ১৭৫১ সালের সন্ধি ইতিহাসের কথা; পুঁথি আর দাঁড়িপাল্লা নিয়ে মানুষের পালানোর ছবিটা সেকালের কবি গঙ্গারামের মহারাষ্ট্র পুরাণ থেকে নেওয়া। দুর্গাপুজোর কাহিনি শোনা কথা হিসেবেই বলা হয়েছে। এ গল্প যুদ্ধে পড়া সাধারণ মানুষের, কোনও জাতি বা রাজ্যের মানুষের বিরুদ্ধে নয়।\n\n#বর্গীহানা #বাংলারইতিহাস #banglaritihas #বর্গীএলোদেশে #সেকালেরগল্প #গল্পজানলা",
+  "tags": [
+   "বর্গী হানা",
+   "বর্গী এলো দেশে",
+   "বাংলার ইতিহাস",
+   "খোকা ঘুমোলো পাড়া জুড়োলো",
+   "বর্গী কারা",
+   "বর্গীর ইতিহাস",
+   "ভাস্কর পণ্ডিত",
+   "আলিবর্দি খাঁ",
+   "মারাঠা খাল",
+   "সেকালের গল্প",
+   "বাংলা গল্প",
+   "borgi elo deshe",
+   "khoka ghumalo para juralo",
+   "bargi attack bengal",
+   "maratha raids bengal",
+   "bengali history",
+   "bangla itihas",
+   "bangla golpo",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "ছোটবেলায় 'খোকা ঘুমোলো, পাড়া জুড়োলো' আপনাকে কে শোনাতেন? আপনাদের বাড়িতে ছড়াটার আর কোন লাইন বলা হতো? কমেন্টে লিখে জানান 🌾",
+  "title": "'বর্গী এলো দেশে'… সে রাতে ঘর ছাড়লো পাঁচজন, নদী পেরোলো চারজন 😢 | বর্গী হানা | সেকালের গল্প"
+ }
+}
