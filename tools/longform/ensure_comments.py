@@ -6,7 +6,8 @@
 Long video: its episode's youtube.comment (a warm question), or a general one. Short: "পুরো গল্প এখানে 👉" with the
 link to its long video (from published.json). A Short whose long video is unknown gets the general question, never a
 wrong link. Private and scheduled uploads are skipped: a comment cannot be posted before a video is public.
-Quota: 1 unit to read a video's comments, 50 to post one.
+It replaces the old waiting-comments step: one job posts, so no video gets the same comment twice (on 23 Dec two
+jobs in a row did, because a fresh comment takes a while to show in the API). Quota: 1 unit to read a video's comments, 50 to post one.
 """
 from __future__ import annotations
 
@@ -21,16 +22,22 @@ sys.path.insert(0, str(ROOT))
 GENERAL = "গল্পটা কেমন লাগলো? আপনার বাড়িতেও কি এমন কোনো গল্প শোনা যায়? কমেন্টে লিখে জানান 🙏"
 
 
-def has_own_comment(yt, vid: str, chan: str) -> bool:
-    req = yt.commentThreads().list(part="snippet", videoId=vid, maxResults=100, order="time")
+def own_comments(yt, vid: str, chan: str) -> list[tuple[str, str, str]]:
+    """The channel's own top-level comments on a video: (comment id, published time, text), oldest first."""
+    out, req = [], yt.commentThreads().list(part="snippet", videoId=vid, maxResults=100, order="time")
     while req is not None:
         res = req.execute()
         for it in res.get("items", []):
-            top = it["snippet"]["topLevelComment"]["snippet"]
-            if top.get("authorChannelId", {}).get("value") == chan:
-                return True
+            top = it["snippet"]["topLevelComment"]
+            sn = top["snippet"]
+            if sn.get("authorChannelId", {}).get("value") == chan:
+                out.append((top["id"], sn.get("publishedAt", ""), sn.get("textOriginal") or sn.get("textDisplay", "")))
         req = yt.commentThreads().list_next(req, res)
-    return False
+    return sorted(out, key=lambda c: c[1])
+
+
+def has_own_comment(yt, vid: str, chan: str) -> bool:
+    return bool(own_comments(yt, vid, chan))
 
 
 def wanted_texts() -> dict:
@@ -70,13 +77,23 @@ def main(post: bool) -> int:
     yt = _service()
     chan, vids = uploads(yt)
     want = wanted_texts()
-    missing = posted = 0
+    missing = posted = removed = 0
+    done = set()
     for v in vids:
         vid, st, title = v["id"], v["status"]["privacyStatus"], v["snippet"]["title"][:60]
         if st != "public":
             print(f"{vid}  {st:8}  skipped (not public)  {title}")
             continue
-        if has_own_comment(yt, vid, chan):
+        mine = own_comments(yt, vid, chan)
+        if mine:
+            seen = set()
+            for cid, _, text in mine:  # the same comment twice (two jobs posted it): keep the oldest
+                if text in seen and post:
+                    yt.comments().delete(id=cid).execute()
+                    removed += 1
+                    print(f"{vid}  public    removed a duplicate comment  {title}")
+                seen.add(text)
+            done.add(vid)
             print(f"{vid}  public    ok                    {title}")
             continue
         missing += 1
@@ -85,10 +102,22 @@ def main(post: bool) -> int:
             yt.commentThreads().insert(part="snippet", body={"snippet": {
                 "videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}}).execute()
             posted += 1
+            done.add(vid)
             print(f"{vid}  public    POSTED: {text[:50]}  {title}")
         else:
             print(f"{vid}  public    MISSING               {title}")
-    print(f"{len(vids)} uploads, {missing} public without the channel's comment, {posted} posted")
+    if post:  # what is now on a video no longer waits in published.json
+        f = LF / "published.json"
+        pub = json.loads(f.read_text())
+        for v in pub.values():
+            left = [c for c in v.get("pending_comments", []) if c[0] not in done]
+            if left:
+                v["pending_comments"] = left
+            else:
+                v.pop("pending_comments", None)
+        f.write_text(json.dumps(pub, ensure_ascii=False, indent=2) + "\n")
+    print(f"{len(vids)} uploads, {missing} public without the channel's comment, {posted} posted, "
+          f"{removed} duplicates removed")
     return 0
 
 
