@@ -1,0 +1,2024 @@
+{
+ "title": "গানের ঘরে তিনটে তালা",
+ "title_sub": "বীরভূম · ১৯৬৬",
+ "series": "bhoot",
+ "lane": "bhoot",
+ "keyword": "জমিদার বাড়ির ভূত",
+ "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
+ "setting": "an old zamindar mansion in a village in Birbhum district, West Bengal, India, late autumn (November) 1966",
+ "paint_setting": "an old brick zamindar mansion in a village in Birbhum district, West Bengal, India, flat land, no hills; each picture shows only the period its scene describes (1966 unless it says 1916)",
+ "characters": {
+  "MINU": "Minu, a slim fifteen-year-old Bengali village girl with a serious oval face, large dark eyes and a long black plait tied with a red ribbon, wearing a yellow cotton sari with a thin green border, a maroon woollen shawl over her shoulders and red glass bangles",
+  "BULU": "Bulu, her brother, a skinny ten-year-old Bengali village boy with a round face, big dark eyes and short black hair, wearing a cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, a dark green woollen muffler round his neck and black rubber sandals",
+  "DIDA": "Dida, their grandmother, a small Bengali widow of sixty-five with a lightly lined, sharp-eyed face and grey-streaked white hair in a bun, wearing a plain borderless white widow's sari with the end over her head and a grey woollen shawl, a string of tulsi beads at her neck, no bangles, bare wrists",
+  "NITAI": "Nitai, the old house servant, a thin stooped Bengali man of sixty-two with a long lined dark-brown face, sunken sad eyes, close-cropped white hair and short white stubble, wearing a coarse off-white cotton dhoti, a faded brown half-sleeved cotton fatua and a red-checked gamchha over his left shoulder, barefoot",
+  "NITAI_BOY": "Nitai as a boy, a small thin twelve-year-old Bengali servant boy with a long dark-brown face, big frightened eyes and close-cropped black hair, wearing a short coarse off-white cotton dhoti and a grey cotton chador wrapped round his shoulders, barefoot",
+  "BIBHA": "Bibha, a slender eighteen-year-old Bengali woman with a gentle oval face, large bright eyes and long loose black hair parted in the middle, wearing a cream cotton sari with a broad deep-blue border over a full-sleeved cream blouse and one thin gold bangle on each wrist, no sindoor",
+  "BIBHA_GHOST": "the ghost of Bibha, a slender eighteen-year-old Bengali woman with a gentle oval face, ash-pale grey smooth skin, large sunken dark eyes that catch the light, dry pale cracked lips and long loose black hair parted in the middle, wearing a faded cream cotton sari with a broad deep-blue border over a full-sleeved cream blouse, no sindoor, eerie but never gory",
+  "KARTA": "the old zamindar, a stout stern Bengali man of fifty-five with a heavy square face, a thick grey handlebar moustache and grey hair combed back, wearing a finely pleated white dhoti, a cream silk panjabi and a maroon shawl with a gold border over one shoulder"
+ },
+ "char_base": {
+  "BIBHA_GHOST": "BIBHA"
+ },
+ "voice_cast": {
+  "MINU": "TEEN_GIRL",
+  "BULU": "BOY",
+  "DIDA": "ELDER_WOMAN",
+  "NITAI": "GRANDFATHER",
+  "BIBHA": "YOUNG_WOMAN",
+  "BIBHA_GHOST": "GHOST",
+  "KARTA": "FATHER"
+ },
+ "img_dir": "tools/longform/nishi_bari",
+ "seed": 613,
+ "tail": 6.0,
+ "score_gain": 0.36,
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "BIBHA_GHOST"
+   ],
+   "p": "extreme close-up at night of the ghost of Bibha looking straight at the viewer through the half-open gap between two old dark-green wooden door leaves, her whole ash-pale grey face large and brightly lit from the front by warm lantern light, sunken dark eyes wide and glinting, dry cracked lips slightly parted as if whispering, long loose black hair falling on both sides of her face, one big old iron padlock hanging open from the hasp beside her chin; frightening but never gory; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; only one person in the picture, no hands visible; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, empty; bright readable colours, clear at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t2",
+   "chars": [
+    "BULU",
+    "BIBHA_GHOST"
+   ],
+   "p": "close-up at night of Bulu, a ten-year-old boy, facing the viewer and frozen in terror, eyes wide and mouth open, his face lit bright by warm lantern light from below; a long step behind him, not touching him, an old dark-green wooden door stands a little open and the ash-pale grey face of the ghost of Bibha looks out of the gap at him, her sunken eyes glinting; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; each person has exactly two arms and two hands, a normal round head, no hands visible; only two people in the picture; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, empty; bright readable colours, clear at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "NITAI",
+    "BIBHA_GHOST"
+   ],
+   "p": "close-up at night of Nitai, an old servant, his long lined face large and bright in warm lantern light, tears running down it, pleading, holding out one large shining brass glass of water with both hands towards an old dark-green wooden door at the right edge of the picture, and in the narrow dark crack of the door one pale glinting eye of the ghost of Bibha looking at him; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory, only her eye and a strip of her face visible, no hands of hers visible; each person has exactly two arms and two hands, a normal round head; only two people in the picture; the main subject fills the right 55-60 percent of the picture, the left 40 percent of the picture is plain and calm, a soft misty deep-blue background, empty; bright readable colours, clear at a glance; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no inset, no text, no letters"
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   2,
+   3
+  ],
+  "title": "দরজায় তিনটে তালা, তবু ভেতর থেকে টোকা… চাবিটা কার কাছে? 😨"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "title": "বন্ধ ঘরের গানটা গুনগুন করে শেষ করলো বুলু… তারপর ওপরে খট! 😱"
+  },
+  {
+   "scenes": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "title": "দরজার ওপার থেকে শুকনো গলা, একটু জল দিবি?… ফাঁকে একটা চোখ 😨"
+  }
+ ],
+ "youtube": {
+  "title": "ছুটিতে ভাড়া নেওয়া জমিদার বাড়ি… গানের ঘরে তিনটে তালা, রোজ রাতে একটা করে খুলে যায় 😨 | ভূতের গল্প",
+  "description": "বীরভূমের এক পুরনো জমিদার বাড়ি, কার্তিকের হিম-পড়া রাত, ১৯৬৬। ছুটিতে বাড়িটা ভাড়া নেওয়া হয়েছে, সঙ্গে এসেছে দশ বছরের বুলু, দিদি মিনু আর দিদা। দোতলার গানের ঘরের দরজায় তিনটে তালা। তবু রোজ রাত এগারোটায় ভেতরে হারমোনিয়াম বাজে, আর একটা করে তালা খুলে যায়। বুড়ো চাকর নিতাই রোজ রাতে দরজার সামনে রেখে আসে এক গেলাস জল। কার জন্য? আর শেষ তালার চাবিটা কোথায়?\n\nদিদার পুরনো কথা: কার্তিক মাসে আকাশপ্রদীপের আলো দেখে চলে যাওয়া মানুষ পথ চেনে।\n\nএই ভিডিওতে:\n• পুরনো জমিদার বাড়ি: তিরিশখানা ঘর, থামওয়ালা বারান্দা, তালাবন্ধ গানের ঘর\n• হারমোনিয়াম আর মাঝপথে থেমে যাওয়া একটা ঘুমপাড়ানি গান\n• কার্তিক মাসের আকাশপ্রদীপ\n• কলের গানের যুগ, আর যে মেয়েকে গান গাইতে দেওয়া হয়নি\n• কাঁসা-পিতলের গেলাস, হ্যারিকেন, লোহার তালা-চাবি\n• দিদা, মিনু আর বুলুর আরেকটা গল্প\n\nCHAPTERS\n\nRELATED\n\nআপনার চেনা কোনও পুরনো বাড়িতে এমন ঘর ছিলো, যেটা খোলা বারণ? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nZamindar Barir Bhoot (the ghost of the zamindar's mansion): in the autumn of 1966, ten-year-old Bulu, his sister Minu and their grandmother spend the holidays in a rented old zamindar house in Birbhum. The upstairs music room is shut with three padlocks, yet every night at eleven a harmonium plays inside and one lock falls open by itself, while the old servant leaves a glass of water at the door. A Bengali horror story, bhuter golpo, jomidar barir bhuter golpo, bangla bhuter golpo, purono barir bhoot, didar golpo.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি; গল্প ও চরিত্রগুলো কাল্পনিক, বাংলার লোকবিশ্বাসের ছায়ায় লেখা।\n\n#জমিদারবাড়িরভূত #ভূতেরগল্প #bhutergolpo #জমিদারবাড়ি #হারমোনিয়াম #গল্পজানলা",
+  "tags": [
+   "জমিদার বাড়ির ভূত",
+   "জমিদার বাড়ির ভূতের গল্প",
+   "গানের ঘরে তিনটে তালা",
+   "জমিদার বাড়ি",
+   "হারমোনিয়াম",
+   "ভূতের গল্প",
+   "গ্রামবাংলার ভূতের গল্প",
+   "ভৌতিক গল্প",
+   "পুরনো বাড়ির ভূত",
+   "বাংলা ভূতের গল্প",
+   "দিদার গল্প",
+   "আকাশপ্রদীপ",
+   "বন্ধ ঘরের রহস্য",
+   "jomidar barir bhoot",
+   "jomidar bari",
+   "bhuter golpo",
+   "bangla bhuter golpo",
+   "bengali horror story",
+   "bengali ghost story",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "ছোটবেলায় কোনও পুরনো বাড়ির বন্ধ ঘর দেখে ভয় পেয়েছেন? বড়রা কী বলতেন সে ঘর নিয়ে? কমেন্টে লিখে জানান 🙏"
+ },
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "গানের ঘরের দরজায় তিনটে তালা ছিলো। দুটো নিজে থেকেই খুলে পড়ে গেছে। ও ঘরে কেউ থাকে না। তবু ভেতর থেকে তিনটে টোকা। কে যেন ফিসফিস করে বললো, চাবিটা তো এই বারান্দাতেই আছে, খোকা। বারান্দায় ওরা চারজন। চাবি কার কাছে?",
+   "mood": "mystery",
+   "gap": 1.3,
+   "chapter": "শুরু",
+   "amb_gain": 0.14,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 9.5,
+     "gain": 0.2
+    }
+   ],
+   "texts": [
+    {
+     "text": "চাবি কার কাছে?",
+     "say": "চাবি কার কাছে",
+     "at": 17.1,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BIBHA_GHOST",
+     "say": "চাবিটা তো এই বারান্দাতেই আছে, খোকা।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "night on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, close view of a tall old double-leaf dark-green wooden door with iron hasps, only one big old black iron padlock still locked on it at chest height, and two more old iron padlocks lying open on the red cement floor in front of it, warm lantern light from the left, faint moonlight on the wall; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.55,
+      0.5
+     ]
+    },
+    {
+     "id": "s02",
+     "p": "close-up of Bulu at night on the veranda of an old mansion, holding up a lit hurricane lantern by its wire handle in his right hand, his left arm hanging at his side, staring in terror straight ahead past the viewer, eyes wide, mouth open, a pillar and dark blue night behind him; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU"
+     ]
+    },
+    {
+     "id": "s03",
+     "p": "extreme close-up at night of the narrow gap, one finger wide, between the two leaves of an old dark-green wooden door, and in the black gap a strip of the ash-pale grey face of the ghost of Bibha, one large sunken dark eye glinting in lantern light and part of her dry cracked lips; no hands visible; eerie but never gory; only one person in the picture; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    },
+    {
+     "id": "s04",
+     "p": "wide night view along the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, four people standing in a loose group in front of a tall old double-leaf dark-green wooden door with iron hasps, seen from the side at a distance, their faces tense in the light of one hurricane lantern standing on the floor, from left: Bulu, a small ten-year-old boy, Minu, a fifteen-year-old girl, Dida, an old widow in white, and Nitai, the thin old servant, standing nearest the door holding a brass glass of water in both hands; only one big old black iron padlock still locked on the door, two more lying open on the floor in front of it; fog and moonlight between the pillars; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only four people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "DIDA",
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "রোজ রাতে এক গেলাস জল। এমন এক দরজার সামনে, যে দরজা পঞ্চাশ বছর খোলেনি।",
+   "mood": "mystery",
+   "gap": 3.6,
+   "card": true,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "night on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, one plain round brass drinking glass full to the brim with water standing on the red cement floor in front of a tall old double-leaf dark-green wooden door with iron hasps, three big old black iron padlocks hanging one above another on it, all three locked, moonlight falling across the floor and shining on the water; no people, no hands, no text, no letters, no numbers",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "নিতাই বুড়ো সব ঘরের চাবি বুঝিয়ে দিলো। একটা বাদে। বললো, রাত এগারোটার পর দোতলায় উঠবেন না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "place": "বীরভূম · ১৯৬৬",
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "রাত এগারোটার পর দোতলায় উঠবেন না।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s06",
+     "p": "late afternoon in the pillared courtyard of an old brick zamindar mansion, Nitai standing and holding out a big iron ring of old keys in his right hand, his left arm at his side, his face worried and warning, Dida standing a step in front of him to receive them, and Bulu a step behind Dida looking up at Nitai's face; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; only three people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "NITAI",
+      "DIDA",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "দশ বছরের বুলু মুখ তুলে দেখলো। দোতলার শেষ দরজায় একটা নয়, তিনটে তালা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "তিনটে তালা!",
+     "say": "তিনটে তালা",
+     "at": 5.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s07",
+     "p": "late afternoon, low close view looking up at a tall old double-leaf dark-green wooden door with iron hasps at the end of an upstairs veranda of an old mansion, three big old black iron padlocks hanging one above another on it, all three locked, rust and cobwebs on the iron, warm slanting light, the peeling lime-washed wall around it; no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "সেই রাতে হারমোনিয়াম বেজে উঠলো। বন্ধ ঘরটার ভেতরে। ঠিক এগারোটায়।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.6,
+     "gain": 0.14
+    }
+   ],
+   "texts": [
+    {
+     "text": "রাত ১১টা",
+     "say": "ঠিক এগারোটায়",
+     "at": 3.8,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s08",
+     "p": "night, an old two-storey brick zamindar mansion with a long pillared upstairs veranda, seen from its overgrown front yard, all windows dark except a faint cold bluish glow behind one shuttered upstairs window at the far end, starry night sky with a full moon, thin fog over the yard, palms, flat land, no hills; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.62,
+      0.38
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "বুলু কাঠ হয়ে শুয়ে রইলো। দোতলায় তো কেউ থাকে না।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "প্রথম রাত",
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s09",
+     "p": "night inside a ground-floor bedroom of an old mansion, Bulu lying awake alone in a big old wooden four-poster bed under a thick cotton quilt drawn up to his chest, eyes wide open, looking up at the high beamed ceiling, moonlight falling through a barred window onto the bed; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, small like a real ten-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "পুরনো একটা সুর। এগোয়, এগোয়, তারপর মাঝপথে থেমে যায়। যেন কারও দম ফুরিয়ে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb_gain": 0.12,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s10",
+     "p": "night inside a locked old music room, an old wooden box harmonium standing on a low wooden platform, everything covered in thick grey dust and cobwebs, but three of its white keys are sunk down as if invisible fingers are pressing them, cold moonlight through one barred window, nobody in the room; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.52
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "আবার শুরু থেকে। আবার সেই একই জায়গায় থেমে গেলো। বুলুর হঠাৎ মনে পড়লো। সুরটা তো ও চেনে! এ তো সেই ঘুমপাড়ানি গান, দিদা যেটা রোজ গাইতেন।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "ঘুমপাড়ানি গান!",
+     "say": "ঘুমপাড়ানি গান",
+     "at": 9.5,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s11",
+     "reuse": "s10",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "pan_right"
+    },
+    {
+     "id": "s12",
+     "reuse": "s09",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "শেষটুকু ওর মুখস্থ। নিজের অজান্তেই, গুনগুন করে, ও সুরটা শেষ করে দিলো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "mood_gain": 0.4,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s09",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pull",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "ওপরে সব চুপ। তারপর, খট! মেঝেতে ভারী কী একটা পড়লো।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 1.9,
+     "gain": 0.26
+    }
+   ],
+   "shots": [
+    {
+     "id": "s14",
+     "p": "night, close view of one big old black iron padlock lying open on a red cement veranda floor where it has just fallen, a little puff of dust round it, the foot of an old dark-green wooden door behind it, cold moonlight; no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.55
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "সকালে বুলু দৌড়ে দোতলায় গেলো। দরজায় এখন দুটো তালা। আর একটা খোলা, পড়ে আছে মেঝেতে। পাশে এক গেলাস জল। কানায় কানায় ভরা।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "chapter": "দুটো তালা",
+   "texts": [
+    {
+     "text": "একটা খুলে গেছে!",
+     "say": "আর একটা খোলা",
+     "at": 4.3,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s15",
+     "p": "bright early morning on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, no moon, Bulu standing still in front of a tall old double-leaf dark-green wooden door with iron hasps, two big old black iron padlocks still locked on it, one above the other, staring down at a third padlock lying open on the floor beside a brass glass full to the brim with water, both his arms at his sides; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "BULU"
+     ],
+     "fade": true
+    },
+    {
+     "id": "s16",
+     "reuse": "s15",
+     "focus": [
+      0.58,
+      0.78
+     ],
+     "zoom": 1.8,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "পেছনে ঝনঝন শব্দ। নিতাইয়ের হাত থেকে চাবির গোছা পড়ে গেছে। তালাটার দিকে চেয়ে ওর মুখ ছাইয়ের মতো।",
+   "mood": "reveal",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "morning daylight on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, no moon, Nitai standing frozen in shock and staring down at the floor ahead of him, his face drained, mouth open, both hands empty and half raised, a big iron ring of old keys lying dropped on the floor at his bare feet; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "নিতাই ফিসফিস করে বললো, কাল রাতে গানটা কে শেষ করলো? তুমি, ছোটবাবু? পঞ্চাশ বছরে ও গান কেউ শেষ করেনি।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "কাল রাতে গানটা কে শেষ করলো? তুমি, ছোটবাবু? পঞ্চাশ বছরে ও গান কেউ শেষ করেনি।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "reuse": "s17",
+     "focus": [
+      0.5,
+      0.27
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "রায়চৌধুরীদের জমিদার বাড়ি। তিরিশখানা ঘর, থাকে একা নিতাই। পুজোর ছুটিতে ভাড়া নিয়েছেন কলকাতার মেসোমশাই। তিনি আসবেন ক'দিন পরে। আগে এসেছে মিনু, বুলু আর দিদা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "daytime, no moon, the wide pillared inner courtyard of a decaying old brick zamindar mansion, weeds in the cracks, long empty upstairs verandas on all sides; in the foreground Minu with an amused smile, Bulu beside her sulking and pointing up with his right hand at the far end of the upstairs veranda, and Dida a few steps behind them; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; only three people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "pull",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "chars": [
+      "MINU",
+      "BULU",
+      "DIDA"
+     ]
+    },
+    {
+     "id": "s20",
+     "reuse": "s19",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "zoom": 1.5,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "মিনু সব শুনে হেসে ফেললো, হারমোনিয়ামে ইঁদুর ঢুকেছে রে! বুলু বললো, ইঁদুরে ঘুমপাড়ানি গান জানে?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "MINU",
+     "say": "হারমোনিয়ামে ইঁদুর ঢুকেছে রে!",
+     "tone": "laughing"
+    },
+    {
+     "who": "BULU",
+     "say": "ইঁদুরে ঘুমপাড়ানি গান জানে?",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "reuse": "s19",
+     "focus": [
+      0.38,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "সন্ধেবেলা দিদা ছাদে আকাশপ্রদীপ তুললেন। বললেন, কার্তিক মাসে এই আলো দেখে চলে যাওয়া মানুষ পথ চেনে।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "কার্তিক মাসে এই আলো দেখে চলে যাওয়া মানুষ পথ চেনে।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s22",
+     "p": "dusk on the flat roof of an old brick mansion with a low parapet, a small box-shaped lantern of coloured paper with an oil lamp glowing inside, tied to the tip of a tall bamboo pole fixed to the parapet, Dida standing beside the pole looking up at it with both hands joined in prayer, and Nitai standing several steps behind her holding a brass water pot against his side, looking at the ground, deep blue and orange sky, flat fields beyond, no hills; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "DIDA",
+      "NITAI"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "পেছন থেকে নিতাই খুব আস্তে বললো, আর যার দরজায় তালা, সে? দিদা চমকে ফিরে তাকালেন। নিতাই ততক্ষণে সিঁড়িতে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 7.5,
+     "gain": 0.1
+    }
+   ],
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "আর যার দরজায় তালা, সে?",
+     "tone": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s23",
+     "reuse": "s22",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "রাত এগারোটা। হারমোনিয়াম। এবার মিনুও শুনলো। ওর মুখের হাসি মুছে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "দ্বিতীয় রাত",
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s24",
+     "p": "night inside a ground-floor bedroom of an old mansion, Minu and Bulu sitting up side by side under a thick cotton quilt on a big old wooden four-poster bed with a small gap between them, both staring up at the ceiling in fear, moonlight through a barred window; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, small like a real ten-year-old; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "মিনু আর বুলু পা টিপে টিপে উঠে এলো সিঁড়ির মাথায়। বন্ধ দরজার সামনে হাঁটু গেড়ে বসে নিতাই। পাশে জলের গেলাস।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.8,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "night at the top of a dark old staircase of a mansion, Minu and Bulu crouching behind a thick round pillar and peeping round it, Minu on the left and Bulu on the right, with frightened wide eyes, faint lantern light from the veranda ahead on their faces; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    },
+    {
+     "id": "s26",
+     "p": "night on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, Nitai kneeling in front of a tall old double-leaf dark-green wooden door with iron hasps, two big old black iron padlocks still locked on it, one above the other, his palms joined in prayer before his chest, a brass glass full of water on the floor before the door, a third old padlock lying open on the floor near the door, and a lit hurricane lantern standing on the floor beside him, moonlight between the pillars; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.45
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "নিতাই হাতজোড় করে আছে। ভেতরে সুরটা সেই একই জায়গায় এসে থেমে গেলো।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "mood_gain": 0.35,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s27",
+     "reuse": "s26",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "তারপর দরজার ওপার থেকে একটা শুকনো গলা। খোকা, একটু জল দিবি? বুলুর গায়ে কাঁটা দিলো। ওকেই ডাকছে!",
+   "mood": "reveal",
+   "gap": 1.2,
+   "amb_gain": 0.1,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 5.8,
+     "gain": 0.16
+    }
+   ],
+   "texts": [
+    {
+     "text": "একটু জল দিবি?",
+     "say": "একটু জল দিবি",
+     "at": 3.8,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BIBHA_GHOST",
+     "say": "খোকা, একটু জল দিবি?",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s28",
+     "p": "night inside a dark locked music room, seen from the side, the ghost of Bibha standing close behind the closed inner side of an old wooden double door, her face almost at the planks as if whispering through it, her arms hanging at her sides, a thin line of warm lantern light coming in under the door, cold moonlight on her hair; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.52,
+      0.38
+     ],
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    },
+    {
+     "id": "s29",
+     "reuse": "s25",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.7,
+     "move": "punch",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "নিতাই কেঁদে উঠলো, জল তো রোজ রাখি, দিদিমণি! তুমি খাও না কেন?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "জল তো রোজ রাখি, দিদিমণি! তুমি খাও না কেন?",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s30",
+     "reuse": "s26",
+     "focus": [
+      0.42,
+      0.35
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "উত্তর এলো না। শুধু খট করে দ্বিতীয় তালাটা নিজে থেকেই খুলে মেঝেতে পড়লো।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 1.9,
+     "gain": 0.26
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুটো খুলে গেলো!",
+     "say": "দ্বিতীয় তালাটা",
+     "at": 2.9,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.72
+     ],
+     "zoom": 1.4,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "দরজার দুই পাল্লার মাঝে এক আঙুল ফাঁক হলো। সেই ফাঁকে একটা চোখ। সোজা ওদের দিকে তাকিয়ে।",
+   "mood": "reveal",
+   "gap": 1.8,
+   "amb_gain": 0.1,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 4.5,
+     "gain": 0.18
+    }
+   ],
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "punch",
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "কীভাবে নিচে নেমেছিলো, দু'জনের কারও মনে নেই। সারারাত কেউ চোখের পাতা এক করলো না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 4,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s33",
+     "reuse": "s24",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ভোর হতেই ওরা দিদাকে সব বললো। দিদা হাসলেন না। শুধু বললেন, সকালে গেলাসে জল থাকে? মিনু বললো, বুলু দেখেছে, দিদা। কানায় কানায় ভরা।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "বন্ধ দরজা",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "সকালে গেলাসে জল থাকে?"
+    },
+    {
+     "who": "MINU",
+     "say": "বুলু দেখেছে, দিদা। কানায় কানায় ভরা।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "p": "soft misty early morning, no moon, on the ground-floor veranda of an old mansion, Dida sitting on a low wooden stool with her hands in her lap, listening gravely, and Minu sitting on the floor facing her a step away, talking earnestly, her hands in her lap; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "MINU"
+     ],
+     "fade": true
+    },
+    {
+     "id": "s35",
+     "reuse": "s34",
+     "focus": [
+      0.68,
+      0.45
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "MINU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "আর তখন বুলু বলে ফেললো, কমবে কী করে? জল তো বাইরে। দরজা তো বন্ধ!",
+   "mood": "reveal",
+   "gap": 1.6,
+   "texts": [
+    {
+     "text": "জল তো বাইরে!",
+     "say": "জল তো বাইরে",
+     "at": 3.8,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "lines": [
+    {
+     "who": "BULU",
+     "say": "কমবে কী করে? জল তো বাইরে। দরজা তো বন্ধ!",
+     "tone": "excited"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s36",
+     "p": "morning daylight, no moon, close-up of Bulu on the veranda of an old mansion, speaking up with sudden puzzled certainty, eyebrows raised, looking up to the left at someone outside the picture, both arms at his sides, no hands visible; Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "দিদা স্থির হয়ে গেলেন। পঞ্চাশ বছর ধরে একটা মানুষ জল দিয়ে আসছে। অথচ এই সোজা কথাটা তাকে কেউ বলেনি।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s37",
+     "reuse": "s34",
+     "focus": [
+      0.36,
+      0.35
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    },
+    {
+     "id": "s38",
+     "reuse": "s26",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "নিতাইকে ডেকে সামনে বসালেন দিদা। বললেন, তেষ্টা নিয়ে যে গেছে, বন্ধ দরজার বাইরে জল রাখলে সে পায় না। ভেতরে কে, নিতাই?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "তেষ্টা নিয়ে যে গেছে, বন্ধ দরজার বাইরে জল রাখলে সে পায় না। ভেতরে কে, নিতাই?"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s39",
+     "p": "morning, no moon, inside a bare room of an old mansion with a lime-washed wall, Dida sitting on a low wooden cot on the left, looking hard at Nitai, and Nitai sitting on the floor on the right a good step away from her, head bent, eyes down, his hands on his knees; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.35,
+      0.4
+     ],
+     "chars": [
+      "DIDA",
+      "NITAI"
+     ]
+    },
+    {
+     "id": "s40",
+     "reuse": "s39",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "নিতাই অনেকক্ষণ চুপ। তারপর বললো, বিভা দিদিমণি। কর্তামশাইয়ের ছোট মেয়ে। সারাদিন গান নিয়ে থাকতো।",
+   "mood": "farewell",
+   "gap": 0.7,
+   "chapter": "বিভা",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "বিভা দিদিমণি। কর্তামশাইয়ের ছোট মেয়ে। সারাদিন গান নিয়ে থাকতো।",
+     "tone": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s41",
+     "p": "the year 1916, a sunny day, no moon, inside the music room of a rich zamindar mansion, clean and bright, Bibha sitting on a white-sheeted low platform behind a wooden box harmonium, playing it and singing with a radiant face, her right hand on the keys and her left hand on the bellows at the back, a tanpura leaning against the wall; Bibha in her cream cotton sari with a broad deep-blue border and full-sleeved cream blouse, one thin gold bangle on each wrist, long loose black hair, no sindoor; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BIBHA"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "কলকাতা থেকে কলের গানের লোক এলো, দিদিমণির গলা রেকর্ডে ধরে রাখবে বলে। কর্তা রাগে কেঁপে উঠলেন। বললেন, আমার মেয়ে বাজারে গান বেচবে?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "KARTA",
+     "say": "আমার মেয়ে বাজারে গান বেচবে?",
+     "tone": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s42",
+     "reuse": "s41",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "BIBHA"
+     ]
+    },
+    {
+     "id": "s43",
+     "p": "the year 1916, an upstairs veranda of a rich zamindar mansion at dusk, the old zamindar standing in front of a closed dark-green wooden double door with one big iron padlock on it, his face furious, shouting, his right hand holding a large iron key, his left arm at his side; the old zamindar in his pleated white dhoti, cream silk panjabi and maroon shawl with a gold border; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.38
+     ],
+     "chars": [
+      "KARTA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "মেয়েকে গানের ঘরে ঢুকিয়ে বাইরে থেকে তালা দিলেন। এক রাতের জন্য। দিদিমণির গায়ে তখন ধুম জ্বর। ভয়ে কর্তাকে কেউ বললো না।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb_gain": 0.12,
+   "amb": "wind",
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 7,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s44",
+     "p": "the year 1916, night inside a closed music room, Bibha sitting on the floor platform behind a wooden box harmonium, ill with fever, her face flushed and damp, eyes tired but kind, looking towards the closed wooden door on the left, her right hand on the harmonium keys and her left hand on its bellows, one small earthen oil lamp burning beside her; Bibha in her cream cotton sari with a broad deep-blue border and full-sleeved cream blouse, one thin gold bangle on each wrist, long loose black hair, no sindoor; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "chars": [
+      "BIBHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "দরজার বাইরে পাহারায় বসলো বাড়ির সবচেয়ে ছোট চাকর। বারো বছরের নিতাই। অন্ধকারে ছেলেটা ভয়ে কাঁদছিলো।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb_gain": 0.14,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s45",
+     "p": "the year 1916, night on the upper-floor veranda of an old zamindar mansion, a red cement floor, peeling lime-washed walls, thick round pillars, the boy Nitai sitting alone on the floor with his back against a closed dark-green wooden double door with one iron padlock, knees drawn up, crying from fear of the dark, his arms round his knees, faint moonlight between the pillars; the boy Nitai in his short coarse off-white dhoti and grey cotton chador round his shoulders, barefoot, small like a real twelve-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.48
+     ],
+     "chars": [
+      "NITAI_BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "ভেতর থেকে দিদিমণি বললো, কাঁদিস না, খোকা। আমি গান গাইছি, তুই ঘুমো।",
+   "mood": "hush",
+   "gap": 1.0,
+   "amb_gain": 0.12,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BIBHA",
+     "say": "কাঁদিস না, খোকা। আমি গান গাইছি, তুই ঘুমো।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s46",
+     "reuse": "s44",
+     "focus": [
+      0.58,
+      0.35
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "BIBHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "খোকা! পাশে বসে শুনছিলো বুলু। চমকে উঠলো। কাল রাতে তাহলে ওকে ডাকেনি। ডেকেছিলো নিতাইকে।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "texts": [
+    {
+     "text": "খোকা মানে নিতাই!",
+     "say": "নিতাইকে",
+     "at": 6.2,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s47",
+     "reuse": "s36",
+     "focus": [
+      0.5,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "punch",
+     "chars": [
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "এগারোটা নাগাদ ঘুমপাড়ানি গানটা মাঝপথে থেমে গেলো। দিদিমণি বললো, খোকা, একটু জল দিবি? বড় তেষ্টা।",
+   "mood": "hush",
+   "gap": 1.4,
+   "amb_gain": 0.1,
+   "mood_gain": 0.35,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BIBHA",
+     "say": "খোকা, একটু জল দিবি? বড় তেষ্টা।",
+     "tone": "tired"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s48",
+     "reuse": "s44",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "zoom": 1.9,
+     "move": "push",
+     "chars": [
+      "BIBHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "সকালে যখন দরজা খুললো, হারমোনিয়ামের ওপর মাথা রেখে দিদিমণি ঘুমিয়ে আছে। সে ঘুম আর ভাঙেনি।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "the year 1916, pale quiet dawn light, no moon, inside a music room, Bibha seated behind a wooden box harmonium with her head resting sideways on top of it as if peacefully asleep, eyes closed, face calm, long loose black hair spread over the wood, her arms folded under her cheek, a burnt-out earthen lamp beside her; Bibha in her cream cotton sari with a broad deep-blue border and full-sleeved cream blouse, one thin gold bangle on each wrist, long loose black hair, no sindoor; gentle and sad, never gory; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "BIBHA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "দরজায় আবার তালা পড়লো। তবু পরের রাতে বাজলো হারমোনিয়াম। ভয়ে কর্তা আরও দুটো তালা লাগালেন। প্রথম তালাটা ছিলো মানুষ আটকাতে। পরের দুটো ভূত আটকাতে।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 5.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s50",
+     "reuse": "s43",
+     "focus": [
+      0.6,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s51",
+     "reuse": "s07",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.7,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "দিদা বললেন, যে দুটো নিজে থেকে খুলেছে, সে দুটো ভূত আটকানোর তালা। শেষটা দেওয়া হয়েছিলো জ্যান্ত মানুষকে আটকাতে। জ্যান্ত মানুষকেই সেটা খুলতে হবে। চাবি কোথায়?",
+   "mood": "mystery",
+   "gap": 0.7,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "যে দুটো নিজে থেকে খুলেছে, সে দুটো ভূত আটকানোর তালা। শেষটা দেওয়া হয়েছিলো জ্যান্ত মানুষকে আটকাতে। জ্যান্ত মানুষকেই সেটা খুলতে হবে। চাবি কোথায়?"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52",
+     "reuse": "s01",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s53",
+     "reuse": "s39",
+     "focus": [
+      0.32,
+      0.36
+     ],
+     "zoom": 1.5,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "নিতাই চোখ নামিয়ে বললো, হারিয়ে গেছে, মা।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "হারিয়ে গেছে, মা।",
+     "tone": "nervous"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s54",
+     "reuse": "s39",
+     "focus": [
+      0.7,
+      0.38
+     ],
+     "zoom": 2.0,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "তৃতীয় রাত। চারজনে সেই দরজার সামনে। বুলুকেও এনেছেন দিদা। গানটা তো ও-ই শেষ করেছিলো। বাইরে কুয়াশা, দূরে শেয়াল ডাকছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "তৃতীয় রাত",
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 7,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s55",
+     "reuse": "s04",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pan_right",
+     "chars": [
+      "DIDA",
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "এগারোটা। হারমোনিয়াম বাজলো। এবার এত জোরে, যে গেলাসের জল কাঁপছে।",
+   "mood": "mystery",
+   "gap": 0.7,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s56",
+     "reuse": "s05",
+     "focus": [
+      0.5,
+      0.72
+     ],
+     "zoom": 1.8,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "মাঝপথে সুর থামলো। আর ভেতর থেকে টোকা। এক। দুই। তিন।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "mood_gain": 0.3,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 3.4,
+     "gain": 0.28
+    }
+   ],
+   "shots": [
+    {
+     "id": "s57",
+     "reuse": "s01",
+     "focus": [
+      0.52,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "punch"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "তারপর সেই গলা, একেবারে দরজার গায়ে। চাবিটা তো এই বারান্দাতেই আছে, খোকা।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb_gain": 0.1,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BIBHA_GHOST",
+     "say": "চাবিটা তো এই বারান্দাতেই আছে, খোকা।",
+     "tone": "whispers"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s58",
+     "reuse": "s28",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "বুলু তাকালো দিদার দিকে। দিদা মিনুর দিকে। তারপর তিনজনেই, আস্তে আস্তে, নিতাইয়ের দিকে।",
+   "mood": "mystery",
+   "gap": 1.2,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s59",
+     "p": "night on the veranda of an old mansion, Bulu, Minu and Dida standing apart from one another in a row, all three slowly turning to look at the same person outside the right edge of the picture, faces shocked and questioning, warm lantern light from below, arms at their sides; from left: Bulu in his cream hand-knitted woollen sweater over a white half-sleeve shirt, brown cotton shorts, dark green woollen muffler and black rubber sandals, small like a real ten-year-old; Minu in her yellow cotton sari with a thin green border, maroon woollen shawl and red glass bangles, long black plait with a red ribbon; Dida in her plain borderless white widow's sari with the end over her head, grey woollen shawl and tulsi beads, looking about sixty-five, no bangles; only three people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BULU",
+      "MINU",
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "নিতাই থরথর করে কাঁপছে। কোমরের সুতো থেকে বের করলো একটা চাবি। কালো হয়ে যাওয়া, পুরনো।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "chapter": "শেষ চাবি",
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.2,
+     "gain": 0.16
+    }
+   ],
+   "texts": [
+    {
+     "text": "চাবি নিতাইয়ের কাছে!",
+     "say": "একটা চাবি",
+     "at": 4.3,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s60",
+     "p": "night on the veranda of an old mansion, Nitai standing in warm lantern light, trembling, tears in his eyes, holding up one large blackened old iron key on a black cord in his right hand before his chest, his left arm at his side; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "নিতাই ডুকরে উঠলো, হারায়নি, মা। সেদিনও আমার কাছেই ছিলো। কর্তা বলেছিলেন, সকালের আগে খুললে আমায় মেরে ফেলবেন।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "হারায়নি, মা। সেদিনও আমার কাছেই ছিলো। কর্তা বলেছিলেন, সকালের আগে খুললে আমায় মেরে ফেলবেন।",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s60",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "দিদিমণি জল চাইলো। আর আমি দু'হাতে কান চাপা দিলাম।",
+   "mood": "hush",
+   "gap": 2.4,
+   "amb_gain": 0.1,
+   "mood_gain": 0.4,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "দিদিমণি জল চাইলো। আর আমি দু'হাতে কান চাপা দিলাম।",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s62",
+     "p": "the year 1916, night, close-up of the boy Nitai sitting against a closed dark-green wooden door, eyes squeezed shut, tears on his cheeks, pressing his two hands flat over his own two ears, a large iron key on a black cord hanging round his neck, dim moonlight; the boy Nitai in his short coarse off-white dhoti and grey cotton chador round his shoulders, barefoot, small like a real twelve-year-old; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "chars": [
+      "NITAI_BOY"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "দিদা শুধু বললেন, এখন আর কেউ মারবে না, নিতাই। দরজাটা খোল।",
+   "mood": "hush",
+   "gap": 0.7,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "এখন আর কেউ মারবে না, নিতাই। দরজাটা খোল।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s63",
+     "reuse": "s59",
+     "focus": [
+      0.8,
+      0.35
+     ],
+     "zoom": 1.7,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "চাবি ঘুরলো। শেষ তালাটা খুলে গেলো। পঞ্চাশ বছর পরে হাট করে খুললো সেই দরজা।",
+   "mood": "reveal",
+   "gap": 1.2,
+   "mood_gain": 0.3,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 5.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s64",
+     "reuse": "s60",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 2.0,
+     "move": "push"
+    },
+    {
+     "id": "s65",
+     "p": "night on the upper-floor veranda of an old zamindar mansion, a tall old double-leaf dark-green wooden door with iron hasps standing wide open on a pitch-black room, no lock on the door, three big old black iron padlocks lying open on the red cement floor in front of it, dust drifting in warm lantern light; no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "ধুলো আর মাকড়সার জাল। মাঝখানে হারমোনিয়াম। আর তার পেছনে বসে বিভা দিদিমণি। ছাইরঙা মুখ, শুকনো ফাটা ঠোঁট।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "amb_gain": 0.08,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 4.0,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s66",
+     "p": "night, view into a dusty old music room hung with cobwebs, the ghost of Bibha sitting upright on a low platform behind an old wooden box harmonium, staring straight at the viewer, both her hands resting on top of the harmonium, cold moonlight through a barred window behind her and faint warm lantern light on her face; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "সে উঠে দাঁড়ালো। পা মাটি ছুঁলো না। ভেসে এগিয়ে এলো সোজা দরজার দিকে। মিনু আর বুলু ছিটকে গেলো থামের আড়ালে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "amb_gain": 0.08,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s67",
+     "p": "night inside a dusty old music room, full figure of the ghost of Bibha floating towards the viewer, her bare feet hanging a hand's width above the dusty floor, arms hanging at her sides, hair drifting as if under water, sunken eyes glinting, cold moonlight from a barred window behind her; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    },
+    {
+     "id": "s68",
+     "reuse": "s25",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "zoom": 1.35,
+     "move": "punch",
+     "chars": [
+      "MINU",
+      "BULU"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "নিতাই নড়লো না। গেলাস হাতে, এই প্রথম, চৌকাঠ পেরিয়ে ভেতরে পা রাখলো। বললো, জল এনেছি, দিদিমণি। বড্ড দেরি করে ফেলেছি।",
+   "mood": "farewell",
+   "gap": 1.4,
+   "amb_gain": 0.1,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "NITAI",
+     "say": "জল এনেছি, দিদিমণি। বড্ড দেরি করে ফেলেছি।",
+     "tone": "crying"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s69",
+     "p": "night inside a dusty old music room seen from the side, on the left Nitai standing just inside the open doorway holding out a brass glass of water in front of him with both hands, his face wet with tears, and on the right, two steps away from him, the ghost of Bibha floating still and looking at the glass, her arms at her sides; warm lantern light from the doorway, cold moonlight behind her; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; the ghost of Bibha in her faded cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, ash-pale grey smooth skin, sunken dark eyes, dry cracked lips, eerie but never gory; only two people in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.42
+     ],
+     "chars": [
+      "NITAI",
+      "BIBHA_GHOST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "গেলাসে কেউ ঠোঁট ছোঁয়ায়নি। তবু জল কমতে লাগলো। একটু একটু করে।",
+   "mood": "reveal",
+   "gap": 1.6,
+   "amb_gain": 0.08,
+   "mood_gain": 0.35,
+   "amb": "crickets",
+   "texts": [
+    {
+     "text": "জল কমছে!",
+     "say": "জল কমতে লাগলো",
+     "at": 2.4,
+     "pos": "top_right",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s70",
+     "p": "night, close view from above of one round brass drinking glass held in an old man's two thin dark hands, the water inside only half way up, a wet line on the inner brass above it showing where the water stood before, warm lantern light, dark background; exactly two hands in the whole picture, nobody's face visible; no text, no letters; no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "বিভা ফিরে গিয়ে বসলো হারমোনিয়ামে। ফাটা ঠোঁটে হাসি ফুটলো। বললো, তুই তো তখন বারো বছরের ছেলে রে, খোকা। আমি রাগ করিনি। এবার ঘুমো।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "amb_gain": 0.1,
+   "amb": "crickets",
+   "lines": [
+    {
+     "who": "BIBHA_GHOST",
+     "say": "তুই তো তখন বারো বছরের ছেলে রে, খোকা। আমি রাগ করিনি। এবার ঘুমো।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s71",
+     "reuse": "s66",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull",
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    },
+    {
+     "id": "s72",
+     "p": "night inside an old music room, the ghost of Bibha seated behind a wooden box harmonium in soft golden light, her face now gentle and peaceful with a small tender smile and soft bright eyes, her right hand on the keys and her left hand on the bellows; the ghost of Bibha in her cream sari with a broad deep-blue border and full-sleeved cream blouse, long loose black hair, pale smooth skin; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "BIBHA_GHOST"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "আবার সেই গান। মাঝপথে এসে এবার আর থামলো না। পঞ্চাশ বছরের আধখানা গান, এতদিনে শেষ হলো।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "amb_gain": 0.1,
+   "chapter": "শেষ সুর",
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s73",
+     "reuse": "s72",
+     "focus": [
+      0.5,
+      0.65
+     ],
+     "zoom": 1.6,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "শেষ সুরের সঙ্গে সঙ্গে ঘর ফাঁকা। মেঝেতে খালি গেলাস। আর চৌকাঠে বসে এক বুড়ো মানুষ কাঁদছে, ঠিক বারো বছরের ছেলের মতো।",
+   "mood": "farewell",
+   "gap": 1.6,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s74",
+     "p": "night, inside an old dusty music room, moonlight pouring through a barred window over a wooden box harmonium with nobody behind it, an empty brass glass standing on the floor, and in the open doorway Nitai sitting on the threshold, weeping with relief, his hands in his lap; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "NITAI"
+     ]
+    },
+    {
+     "id": "s75",
+     "reuse": "s74",
+     "focus": [
+      0.68,
+      0.42
+     ],
+     "zoom": 1.6,
+     "move": "push",
+     "chars": [
+      "NITAI"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "পরের সন্ধেয় আকাশপ্রদীপ তুললো নিতাই নিজে, বিভার নামে। সে রাতে এগারোটা বাজলো। ওপরে কোনও শব্দ হলো না।",
+   "mood": "hush",
+   "gap": 1.2,
+   "amb": "crickets",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 7.5,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s76",
+     "p": "dusk turning to night on the flat roof of an old brick mansion, first stars in a deep blue sky, Nitai standing beside the pole and looking up with a peaceful face at a small box-shaped lantern of coloured paper with an oil lamp glowing inside, tied to the tip of a tall bamboo pole, his palms joined before his chest, flat misty fields beyond, no hills, no moon; Nitai in his coarse off-white dhoti, faded brown half-sleeved fatua and red-checked gamchha over his left shoulder, barefoot, a thin stooped man of sixty-two with cropped white hair and white stubble; only one person in the picture; each person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, a normal round head, whole heads in the picture with room above them, nobody touching anyone; realistic painted faces, not cartoon, not chibi; no text, no letters",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.42
+     ],
+     "chars": [
+      "NITAI"
+     ],
+     "fade": true
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "narration_bn": "ফেরার দিন দিদা বললেন, জল রেখে আসা সহজ রে। দরজাটা খোলাই কঠিন।",
+   "mood": "farewell",
+   "gap": 2.2,
+   "lines": [
+    {
+     "who": "DIDA",
+     "say": "জল রেখে আসা সহজ রে। দরজাটা খোলাই কঠিন।",
+     "tone": "softly"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s77",
+     "reuse": "s34",
+     "focus": [
+      0.36,
+      0.38
+     ],
+     "zoom": 1.4,
+     "move": "push",
+     "chars": [
+      "DIDA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "narration_bn": "আপনার চেনা কোনও পুরনো বাড়িতে এমন ঘর ছিলো, যেটা খোলা বারণ? কমেন্টে লিখে জানান। আর এমন গল্প শুনতে গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "amb": "crickets",
+   "shots": [
+    {
+     "id": "s78",
+     "reuse": "s76",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  }
+ ]
+}
