@@ -5,7 +5,7 @@
  "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
  "setting": "a small town in Bardhaman district, West Bengal, India, summer 1991",
  "characters": {
-  "BAPPA": "Bappa, a slim fifteen-year-old Bengali boy with a round face, big tired dark eyes and short thick black hair parted on the side, the faint shadow of a first moustache, realistic teenage proportions, not cartoon, not chibi, wearing a pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, a black thread on his wrist",
+  "BAPPA": "Bappa, a slim fifteen-year-old Bengali schoolboy in class nine, a smooth clean-shaven boyish face with no moustache and no beard, a round face, big tired dark eyes and short thick black hair parted on the side, lean teenage build, taller than a child but clearly not a man, realistic proportions, not cartoon, not chibi, wearing a pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, a black thread on his wrist",
   "THAMMA": "Thamma, his grandmother, a small calm Bengali widow of sixty-five with a soft, lightly lined face, knowing eyes and grey-streaked white hair in a bun, wearing a plain white borderless widow's sari with the end over her shoulder and a string of tulsi beads",
   "BABA": "Baba, Bappa's father, a stern Bengali man of forty-five with a square face, thick black-rimmed glasses, a moustache and receding hair, wearing a white cotton vest and a blue checked lungi at home",
   "MA": "Ma, Bappa's mother, a Bengali woman of forty with a gentle round face and black hair in a loose bun, sindoor in her hair parting, wearing a maroon printed cotton sari, thin white and red bangles on her wrists"
@@ -38,7 +38,7 @@
     },
     {
      "id": "s02",
-     "p": "extreme close-up of Bappa lying on his back in bed at night, eyes wide open with terror, mouth slightly open but unable to scream, sweat on his forehead, faint blue moonlight on his face; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "extreme close-up of Bappa lying on his back in bed at night, eyes wide open with terror, mouth slightly open but unable to scream, sweat on his forehead, faint blue moonlight on his face; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -110,7 +110,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "Baba standing in the doorway of a small study room, pointing sternly at a pile of school books on a table, Bappa sitting at the table with his head down; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Baba standing in the doorway of a small study room, pointing sternly at a pile of school books on a table, Bappa sitting at the table with his head down; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -141,7 +141,7 @@
     },
     {
      "id": "s09",
-     "p": "Bappa lighting a hurricane lantern on his study table in the dark, a round palm-leaf hand fan in his other hand, sweat on his face, warm orange light; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa lighting a hurricane lantern on his study table in the dark, a round flat palm-leaf hand fan (one flat disc woven from dried palm leaf with exactly one short straight stick handle, a traditional Bengali taal-pata fan, not folding, not paper) in his other hand, sweat on his face, warm orange light; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -153,7 +153,7 @@
     },
     {
      "id": "s11",
-     "p": "Bappa asleep on his back on his bed under the mosquito net at night, a round palm-leaf hand fan resting on his chest under his own hand, the hurricane lantern turned low on the table; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa asleep on his back on his bed under the mosquito net at night, a round flat palm-leaf hand fan (one flat disc woven from dried palm leaf with exactly one short straight stick handle, a traditional Bengali taal-pata fan, not folding, not paper) resting on his chest under his own hand, the hurricane lantern turned low on the table; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -316,11 +316,11 @@
       0.4
      ],
      "move": "push",
-     "p": "morning in the small kitchen of a 1991 Bengal town house, Ma at a clay oven turning with a gentle amused smile to Bappa, who stands beside her pale and anxious, only these two people; Ma in her maroon printed cotton sari, sindoor in her hair parting, thin white and red bangles on her wrists; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side"
+     "p": "morning in the small kitchen of a 1991 Bengal town house, Ma at a clay oven turning with a gentle amused smile to Bappa, who stands beside her pale and anxious, only these two people; Ma in her maroon printed cotton sari, sindoor in her hair parting, thin white and red bangles on her wrists; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache"
     },
     {
      "id": "s18",
-     "p": "morning at a small dining table in a 1991 Bengal town house, exactly two people: Baba seated holding a steel tea cup, his eyes down on a folded newspaper lying flat on the table (seen edge-on, no readable letters), not looking up, and Bappa standing beside him pale and anxious; no other people; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "morning at a small dining table in a 1991 Bengal town house, exactly two people: Baba seated holding a steel tea cup, his eyes down on a folded newspaper lying flat on the table (seen edge-on, no readable letters), not looking up, and Bappa standing beside him pale and anxious; no other people; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -353,7 +353,7 @@
    "shots": [
     {
      "id": "s06",
-     "p": "Bappa behind the iron window grille of his upstairs room looking down sadly into a small West Bengal town lane in the afternoon, below a smiling sixteen-year-old boy in a white shirt and grey trousers holds an open box of white sweets while two neighbour women in cotton saris congratulate him; flat-roofed two-storey concrete and brick houses with iron grilles and electric wires, no church, no tower, no spire, no European buildings; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa behind the iron window grille of his upstairs room looking down sadly into a small West Bengal town lane in the afternoon, below a smiling sixteen-year-old boy in a white shirt and grey trousers holds an open box of white sweets while two neighbour women in cotton saris congratulate him; flat-roofed two-storey concrete and brick houses with iron grilles and electric wires, no church, no tower, no spire, no European buildings; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -373,7 +373,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "Bappa sitting alone on the flat rooftop of his house in the late afternoon, hugging his knees, looking at the storm clouds, laundry lines and TV antennas around him; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa sitting alone on the flat rooftop of his house in the late afternoon, hugging his knees, looking at the storm clouds, laundry lines and TV antennas around him, only flat rooftops and coconut palms to the horizon, the land is flat, no hills, no mountains; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -412,7 +412,7 @@
    "shots": [
     {
      "id": "s20",
-     "p": "afternoon on the flat concrete rooftop of a 1991 Bengal town house, Thamma kneeling beside glass jars of mango pickle set out in the sun, pausing to look thoughtfully at Bappa standing next to her; only neighbouring flat rooftops, water tanks and coconut palms behind, flat land outside, no hills, no mountains anywhere; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "afternoon on the flat concrete rooftop of a 1991 Bengal town house, Thamma kneeling beside glass jars of mango pickle set out in the sun, pausing to look thoughtfully at Bappa standing next to her; only neighbouring flat rooftops, water tanks and coconut palms behind, flat land outside, no hills, no mountains anywhere; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -486,7 +486,7 @@
    "shots": [
     {
      "id": "s23",
-     "p": "a dark small bedroom at night seen from the side of the bed: Bappa lies stiff on his back under a white mosquito net with wide frightened eyes, and on the floor beside the bed, level with his knees, a black faceless crouching shadow sits, outside the net and not touching him or the bed; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; cold moonlight falling in the stripes of iron window bars, the window itself out of the picture, plain dark wall behind, no landscape, no hills, no text, no letters, no numbers",
+     "p": "a dark small bedroom at night seen from the side of the bed: Bappa lies stiff on his back under a white mosquito net with wide frightened eyes, and on the floor beside the bed, level with his knees, a black faceless crouching shadow sits, outside the net and not touching him or the bed; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; cold moonlight falling in the stripes of iron window bars, the window itself out of the picture, plain dark wall behind, no landscape, no hills, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -551,7 +551,7 @@
    "shots": [
     {
      "id": "s26",
-     "p": "Bappa at his study table in the afternoon with dark circles under his eyes, staring blankly at an open textbook, head propped on his hand, exhausted; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa at his study table in the afternoon with dark circles under his eyes, staring blankly at an open textbook, head propped on his hand, exhausted; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -572,7 +572,7 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Bappa splashing water on his face from a steel mug by the window at night, the hurricane lantern on the table behind him; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa splashing water on his face from a steel mug by the window at night, the hurricane lantern on the table behind him; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -621,7 +621,7 @@
    "shots": [
     {
      "id": "s30",
-     "p": "a dark bedroom at night, Bappa lying paralysed on his back in bed with his eyes wide open in terror, and a black faceless shadow-figure crouching on the floor right beside his pillow, its head bent down near his face but not touching him, the mosquito net pushed aside, faint moonlight; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "a dark bedroom at night, Bappa lying paralysed on his back in bed with his eyes wide open in terror, and a black faceless shadow-figure crouching on the floor right beside his pillow, its head bent down near his face but not touching him, the mosquito net pushed aside, faint moonlight; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -686,7 +686,7 @@
    "shots": [
     {
      "id": "s33",
-     "p": "Thamma sitting up suddenly in her own bed in a dark room at night, eyes open and alert, as if she heard something, moonlight on her face; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "Thamma sitting up suddenly in her own bed in a dark room at night, eyes open and alert, as if she heard something, moonlight on her face; Thamma in her plain white borderless widow's sari and tulsi beads, no bangles, bare wrists, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -706,7 +706,7 @@
    "shots": [
     {
      "id": "s34",
-     "p": "Thamma entering the dark bedroom through the door with a raised hurricane lantern, warm light flooding in, Bappa sitting up in bed gasping, tears on his face; the window shows only darkness and a neighbouring house wall, no hills, no fields; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Thamma entering the dark bedroom through the door with a raised hurricane lantern, warm light flooding in, Bappa sitting up in bed gasping, tears on his face; the window shows only darkness and a neighbouring house wall, no hills, no fields; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -727,7 +727,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "inside Bappa's small bedroom at night, Thamma sitting on the edge of the bed holding Bappa's hand in hurricane lantern light, her calm face knowing, Bappa sitting up staring at her in surprise; plain walls, mosquito net pushed aside; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "inside Bappa's small bedroom at night, Thamma sitting on the edge of the bed holding Bappa's hand in hurricane lantern light, her calm face knowing, her white sari draped down to her ankles covering her legs, Bappa sitting up staring at her in surprise; plain walls, mosquito net pushed aside; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -874,7 +874,7 @@
    "shots": [
     {
      "id": "s40",
-     "p": "close-up at night in warm lantern light: Thamma sitting beside Bappa, Thamma's own right hand (exactly one hand, connected to her own arm and shoulder) resting gently on top of Bappa's head, Bappa's tearful face looking up at her, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "close-up inside Bappa's small bedroom at night in warm lantern light, plain wall behind: Thamma sitting beside Bappa, Thamma's own right hand (exactly one hand, connected to her own arm and shoulder) resting gently on top of Bappa's head, Bappa's tearful face looking up at her, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -902,7 +902,7 @@
    "shots": [
     {
      "id": "s41",
-     "p": "Bappa sitting on the bed with his head bowed, talking with tears on his face, Thamma sitting close beside him with one hand on his back, listening patiently, warm hurricane lantern light at night, only these two people in the room; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "Bappa sitting on the bed with his head bowed, talking with tears on his face, Thamma sitting close beside him with one hand on his back, listening patiently, warm hurricane lantern light at night, only these two people in the room; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -943,7 +943,7 @@
    "shots": [
     {
      "id": "s43",
-     "p": "night in Bappa's small bedroom: a thin mattress with a pillow spread on the floor beside the bed, Thamma kneeling at the bed and slipping a small old iron knife under Bappa's pillow, Bappa sitting on the bed watching her, a low hurricane lantern on the floor, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "night in Bappa's small bedroom: a thin mattress with a pillow spread on the floor beside the bed, Thamma kneeling at the bed and slipping a small old iron knife under Bappa's pillow, Bappa sitting on the bed watching her, a low hurricane lantern on the floor, only these two people; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1009,7 +1009,7 @@
    "shots": [
     {
      "id": "s46",
-     "p": "dark power-cut bedroom at night, Thamma sitting on her thin floor mattress waving a round flat palm-leaf hand fan towards the bed, where Bappa lies asleep, a low lantern glow, only these two people in the room, no bunk bed, no one else; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "dark power-cut bedroom at night, Thamma sitting on her thin floor mattress waving a round flat palm-leaf hand fan (one flat disc woven from dried palm leaf with exactly one short straight stick handle, a traditional Bengali taal-pata fan, not folding, not paper) towards the bed, where Bappa lies asleep, a low lantern glow, only these two people in the room, no bunk bed, no one else; Thamma in her plain white borderless widow's sari and tulsi beads, no bangles, bare wrists, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1030,7 +1030,7 @@
    "shots": [
     {
      "id": "s47",
-     "p": "close-up of Thamma's calm face humming softly in the dim glow of a low lantern at night, eyes half closed, a palm-leaf fan in her hand; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "close-up of Thamma's calm face humming softly in the dim glow of a low lantern at night, eyes half closed, a round flat palm-leaf hand fan (one flat disc woven from dried palm leaf with exactly one short straight stick handle, a traditional Bengali taal-pata fan, not folding, not paper) in her hand; Thamma in her plain white borderless widow's sari and tulsi beads, no bangles, bare wrists, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -1078,7 +1078,7 @@
    "shots": [
     {
      "id": "s50",
-     "p": "Bappa slowly raising his head from his pillow in the dark room at night, eyes wide, looking down towards the floor; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "Bappa slowly raising his head from his pillow in the dark room at night, eyes wide, looking down towards the floor; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1098,7 +1098,7 @@
    "shots": [
     {
      "id": "s51",
-     "p": "night in the dark bedroom, Thamma sitting upright and calm on her floor bed, looking steadily at a black faceless crouching shadow sitting on the floor at her feet, faint moonlight through window bars; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "night in the dark bedroom, Thamma sitting upright and calm on her floor bed, looking steadily at a black faceless crouching shadow sitting on the floor at her feet, faint moonlight through window bars; Thamma in her plain white borderless widow's sari and tulsi beads, no bangles, bare wrists, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -1188,7 +1188,7 @@
    "shots": [
     {
      "id": "s55",
-     "p": "bright morning sunlight streaming into the small bedroom through window bars, Bappa waking up rested and smiling, a round palm-leaf fan lying beside his pillow; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "bright morning sunlight streaming into the small bedroom through window bars, Bappa waking up rested and smiling, a round flat palm-leaf hand fan (one flat disc woven from dried palm leaf with exactly one short straight stick handle, a traditional Bengali taal-pata fan, not folding, not paper) lying beside his pillow; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1216,7 +1216,7 @@
    "shots": [
     {
      "id": "s56",
-     "p": "morning on a small courtyard, Thamma pouring water from a brass pot onto a tulsi plant on its altar, smiling over her shoulder at Bappa who stands questioning her; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "morning in the small paved courtyard of a two-storey brick town house, no thatch, no huts, Thamma pouring water from a brass pot onto a tulsi plant on its altar, smiling over her shoulder at Bappa who stands questioning her; Thamma in her plain white borderless widow's sari and tulsi beads, no bangles, bare wrists, looking sixty-five, grey-streaked white hair in a bun; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1274,7 +1274,7 @@
    "shots": [
     {
      "id": "s58",
-     "p": "evening on the veranda, Baba putting his hand gently on Bappa's shoulder, his stern face softened, Bappa looking up at him with relief; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side",
+     "p": "evening on the veranda, Baba putting his hand gently on Bappa's shoulder, his stern face softened, Bappa looking up at him with relief; Baba in his white cotton vest, blue checked lungi and thick black-rimmed glasses; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache",
      "move": "push",
      "focus": [
       0.5,
@@ -1302,7 +1302,7 @@
    "shots": [
     {
      "id": "s59",
-     "p": "Bappa bending to touch Thamma's feet in respect on the veranda in bright daylight, Thamma blessing him with a hand on his head, smiling; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
+     "p": "Bappa bending to touch Thamma's feet in respect on the veranda in bright daylight, Thamma blessing him with a hand on his head, smiling; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun",
      "move": "push",
      "focus": [
       0.5,
@@ -1360,21 +1360,21 @@
    "chars": [
     "BAPPA"
    ],
-   "p": "a black faceless shadow demon with a hunched body and long thin arms crouching on the floor right beside the bed of Bappa, who lies paralysed on his back at night with terrified wide-open eyes, its head bent towards his face but not touching him, faint blue moonlight through window bars, a mosquito net pushed aside, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "a black faceless shadow demon with a hunched body and long thin arms standing on the floor right beside the bed of Bappa, no part of it on the bed, its hands at its sides not touching him or the bed, who lies paralysed on his back at night with terrified wide-open eyes, its head bent towards his face, a hand's width away, faint blue moonlight through window bars, a mosquito net pushed aside, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache, no ponytail; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   },
   {
    "id": "t2",
    "chars": [
     "BAPPA"
    ],
-   "p": "extreme close-up of Bappa's terrified face lying on a pillow at night, a tear running, mouth unable to scream, and a black featureless head bending towards his face from beside the bed, a hand's width away, not touching him, faint moonlight, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "extreme close-up of Bappa's terrified face lying on a pillow at night, a tear running, mouth unable to scream, and a black featureless head bending towards his face from beside the bed, a hand's width away, not touching him, faint moonlight, frightening but not gory; Bappa in his pale blue half-sleeve cotton shirt with thin white checks and white cotton pyjama trousers, his short black hair parted on the side, smooth clean-shaven boyish face of fifteen, no moustache; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   },
   {
    "id": "t3",
    "chars": [
     "THAMMA"
    ],
-   "p": "Thamma sitting upright on a floor bed in a dark room at night, her calm fearless face lit by a low hurricane lantern, staring straight at a black faceless shadow crouching on the floor at her feet; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "Thamma sitting upright on a floor bed in a dark room at night, her calm fearless face lit by a low hurricane lantern, staring straight at a tall black faceless human-shaped shadow, not an animal, crouching on the floor at her feet; Thamma in her plain white borderless widow's sari and tulsi beads, looking sixty-five, grey-streaked white hair in a bun; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   }
  ],
  "short": {
@@ -1435,6 +1435,7 @@
   }
  ],
  "char_version": {
-  "THAMMA": 2
+  "THAMMA": 2,
+  "BAPPA": 2
  }
 }
