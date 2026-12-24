@@ -50,6 +50,12 @@ def night_spots(sfx: list, pauses: list, rng: random.Random) -> list:
     return out
 
 
+def greenlit() -> set[str]:
+    f = Path(__file__).resolve().parent / "greenlit.txt"
+    return {ln.split("|")[0].strip() for ln in f.read_text().splitlines() if ln.strip() and not ln.startswith("#")} \
+        if f.exists() else set()
+
+
 def voice(ep, out: Path):
     from bvg.config import load_config
     from bvg.tts import synthesize
@@ -444,6 +450,9 @@ def main():
         print(f"  cached narration was voiced with {voiced.get('tts_engine')}: re-voicing with ElevenLabs", flush=True)
         voiced = None  # a saved Maya voicing must never ship again (owner, 24 Dec 2026)
     if voiced is None:
+        if ep_path.stem not in greenlit() and not os.environ.get("TTS_ENGINES"):  # a voice test sets TTS_ENGINES
+            raise SystemExit(f"{ep_path.stem} is not in tools/longform/greenlit.txt: no ElevenLabs credits are spent "
+                             "on an episode before its deep topic and script review (owner, 24 Dec 2026)")
         voiced = voice(ep, out)
     if "--voice-only" in sys.argv:
         return

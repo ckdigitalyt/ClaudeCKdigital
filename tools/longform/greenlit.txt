@@ -1,0 +1,6 @@
+# Episodes whose topic and script passed the deep review (owner, 24 Dec 2026: no ElevenLabs credits are spent on
+# an episode unless we are very sure the topic will work). One name per line, with the reason after a "|".
+# The review: tools/longform/reviews/NAME.md (proof the theme works with this audience, title and thumbnail
+# promise, first-minute hook, retention risks, verdict). build_episode.py refuses to voice anything not listed here.
+pithe_bhoot | owner reviewed the private build and asked to publish (24 Dec 2026)
+zamindar_heshel | proven theme (zamindar-house kitchen 1.26M); owner asked to publish (24 Dec 2026)

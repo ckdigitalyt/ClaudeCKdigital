@@ -22,6 +22,8 @@ this page wins if they disagree.
 
 ## Voice and sound
 - **ElevenLabs only** (24 Dec). No local voice ever ships; out of credits = the build stops. West Bengal voices.
+- No ElevenLabs credits on an episode until its topic and script pass the deep review (24 Dec): the review goes in
+  `tools/longform/reviews/NAME.md` and the name in `tools/longform/greenlit.txt`; the build refuses to voice anything else.
 - No burned-in subtitles on long videos.
 
 ## Pictures (look at every one at full size before approving: PLAYBOOK "Picture review gate")
