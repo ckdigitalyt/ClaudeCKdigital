@@ -53,3 +53,13 @@ def test_video_checks(tmp_path):
     fails = preflight.check_video({"format": "cartoon"}, tmp_path)
     assert any("1920x1080" in f for f in fails) and any("shorter" in f for f in fails)
     assert not any("audio" in f for f in fails)
+
+
+def test_missing_pictures(tmp_path):
+    import images_cf
+    spec = {"scenes": [{"shots": [{"id": "s1", "p": "a pot"}, {"id": "s2", "p": "a new boat"}, {"id": "s3", "reuse": "s1"}]}],
+            "thumb_art": [{"id": "t1", "p": "ice"}]}
+    for i, txt in (("s1", "Scene: a pot. Style"), ("s2", "Scene: an old boat. Style")):
+        (tmp_path / f"{i}.jpg").write_bytes(b"x")
+        (tmp_path / f"{i}.txt").write_text(txt)
+    assert images_cf.missing(spec, tmp_path) == ["s2", "t1"]
