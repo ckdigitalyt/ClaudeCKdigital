@@ -20,3 +20,11 @@ Small samples; videos under 5 days old left out of `peers`.
 ## Applied to borofer_jahaj
 - Thumbnail: কলকাতায় আমেরিকার বরফ! + strip ১৮৩৩ সাল, জাহাজে চার মাস (was the vaguer বরফ ছুঁয়ে হাত পুড়লো?).
 - Title: the missing thing, the year, the place, then two real questions the video answers. It does not repeat the thumbnail's words.
+
+## Old kitchens and lost dishes (lane `kitchen`, 24 Dec 2026)
+- Hindi: "100 साल पहले लोग खाना कैसे बनाते थे" 3.32M (19x its channel's average); "100 साल पहले की रसोई, बिना गैस और फ्रिज के" 413k in 13 days.
+- Bengali: "বাঙালির পাত থেকে হারিয়ে গেল যেসব খাবার" 1.43M and 1.37M, 319k for the 1990s version; but 15k and 10k for copies.
+  Zamindar feast 596k. "Kitchen 200 years ago" 64k. A video on ধোঁকা itself: about 27k, so it is a scene, never the title.
+- Thumbnails: a woman or grandmother at a clay oven with a real flame, a loaded banana leaf along the bottom, "১০০ বছর" + one noun,
+  yellow and white on dark, sometimes one red label. Full colour and sepia both win; Bengali food hits are all full colour.
+- Applied to jomidar_rannaghar (replaces the story zamindar_heshel).
