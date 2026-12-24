@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/tools/longform/build_episode.py", line 462, in <module>
+    main()
+  File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/tools/longform/build_episode.py", line 442, in main
+    voiced = json.loads(vj.read_text()) if vj.exists() else voice(ep, out)
+                                                            ^^^^^^^^^^^^^^
+  File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/tools/longform/build_episode.py", line 63, in voice
+    synthesize(script, cfg, out / "clips")
+  File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/bvg/tts.py", line 565, in synthesize
+    raise RuntimeError("no TTS engine could voice the script")
+RuntimeError: no TTS engine could voice the script
+subscription 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission user_read to execute this operation.","status":"missing_permissions","request_id":"0e2acc6613ac51f9816a44e7015a1ee5"}}
