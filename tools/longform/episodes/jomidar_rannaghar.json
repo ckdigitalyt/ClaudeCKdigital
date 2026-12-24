@@ -1,0 +1,33 @@
+{
+ "title": "জমিদারবাড়ির রান্নাঘর",
+ "title_sub": "বাংলা · একশো বছর আগে",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "food",
+ "keyword": "১০০ বছর আগের রান্নাঘর",
+ "style": "realistic classical oil painting in the manner of a historical documentary illustration, rich warm reds, deep browns and glowing gold, soft oil-lamp and daylight as the scene says, fine visible brushwork, detailed textures of food, cloth and brass, true-to-life Bengali faces and proportions, cinematic composition, no text",
+ "setting": "a zamindar house in a flat village of West Bengal, India, winter 1926: a walled inner courtyard, a wood-fired kitchen with clay ovens, a bathing pond",
+ "paint_setting": "each picture shows only the one moment, period and place its scene describes",
+ "characters": {
+  "PISHIMA": "one kind laughing Bengali grandmother of sixty-five, silver hair in a small bun, warm wrinkled face with bright eyes, wearing a plain white handloom cotton sari wrapped over both shoulders with the end over her hair"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/jomidar_rannaghar",
+ "seed": 151,
+ "scenes": [],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "a zamindar house kitchen in rural Bengal in 1926: one kind laughing Bengali grandmother of sixty-five, silver hair in a small bun, warm wrinkled face with bright eyes, wearing a plain white handloom cotton sari wrapped over both shoulders with the end over her hair, sitting on a low wooden stool beside a glowing clay wood-fire oven with big orange flames, stirring a huge round-bellied blackened brass pot of steaming golden curry with a long iron ladle, thick white steam rising; along the whole bottom foreground a big fresh green banana leaf loaded with a mound of white rice with melting ghee, small clay bowls of golden dal, dark green leafy vegetables, round fried lentil cakes and white sandesh sweets; she and the oven fill the right half of the picture, large and close; the left half behind the food is a plain dark-brown smoky mud wall, calm and empty; bright rich warm colours, readable at a glance, one single continuous picture edge to edge"
+  },
+  {
+   "id": "t2",
+   "p": "a zamindar house kitchen in rural Bengal in 1926: a row of three glowing clay wood-fire ovens with tall orange flames, huge blackened brass pots steaming; beside them one kind laughing Bengali grandmother of sixty-five, silver hair in a small bun, warm wrinkled face with bright eyes, wearing a plain white handloom cotton sari wrapped over both shoulders with the end over her hair, smiling and lifting a ladle of golden curry; next to her one happy small Bengali boy of eight, short black hair, bare-chested in a white dhoti, leaning in to smell the steam with closed eyes; along the bottom foreground brass and clay bowls full of colourful Bengali dishes on a green banana leaf; she and the oven fill the right half of the picture, large and close; the left half behind the food is a plain dark-brown smoky mud wall, calm and empty; bright rich warm colours, readable at a glance, one single continuous picture edge to edge"
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": []
+ }
+}
