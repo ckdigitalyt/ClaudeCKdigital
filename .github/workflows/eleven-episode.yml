@@ -42,6 +42,12 @@ jobs:
           import os, requests
           r = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
           print("subscription", r.status_code, r.text[:600])
+          import json
+          vid = list(json.load(open("tools/longform/cast.json")).values())[0]
+          vid = vid if isinstance(vid, str) else vid.get("id", "")
+          r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
+                            json={"text": "নমস্কার", "model_id": "eleven_v4"}, params={"output_format": "pcm_24000"})
+          print("tts probe", r.status_code, r.text[:400] if r.status_code != 200 else "ok")
           P
       - name: Publish
         run: |
