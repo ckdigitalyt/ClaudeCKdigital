@@ -1,0 +1,22 @@
+# Titles and thumbnails for "how they lived without X" documentaries (24 Dec 2026)
+
+**Sources.** YouTube Data API on 24 Dec: lane `ice` (12 searches in Bengali, Hindi and English) and lane `peers` (best against worst
+uploads inside eight channels), thumbnail sheets looked at. Run again: packaging-research.yml, inputs `ice` and `peers`.
+
+**Limits.** Views only: no other channel's click-through is public, so nothing here proves that a thumbnail caused the views.
+Small samples; videos under 5 days old left out of `peers`.
+
+## Findings
+1. **The strongest format is date + missing thing + "so what did they do?".** 1920 की ठंड / रजाई नहीं थी / तो क्या करते थे?:
+   16.5M in 32 days (36k subscribers, channel median 3,975), 6.65M and 4.2M on two other channels.
+2. **It does not carry by itself.** The same quilt idea in Bengali got 6,880; "Life in India 1876" got 5.55M on one channel and 3,881
+   on another with the same title. Topic, timing and channel matter at least as much.
+3. **Style does not separate best from worst.** সেকালনামা uses one drawing style and layout for 1.26M and for 1,829 views.
+4. **What the winners share: one impossible or concrete fact stated outright.** কথার শিকড় (3,300 subscribers): "মাঠে বরফ চাষ হতো!"
+   239k, "ঘণ্টা শুনেই ডাকাত পালাত!" 232k. Its worst are vague: "মিথ্যে গল্প!" 5k, "ছানার আগে কী ছিল?" 5k.
+5. **Whole-history titles lose** (complete history of X, Plassey, Netaji: 86-2,000), except on channels already large in them.
+6. Text on the winners is 3-9 words, yellow or white on dark, often a red strip; the object is large and understood without reading.
+
+## Applied to borofer_jahaj
+- Thumbnail: কলকাতায় আমেরিকার বরফ! + strip ১৮৩৩ সাল, জাহাজে চার মাস (was the vaguer বরফ ছুঁয়ে হাত পুড়লো?).
+- Title: the missing thing, the year, the place, then two real questions the video answers. It does not repeat the thumbnail's words.

@@ -82,6 +82,17 @@ def shadowed_text(canvas, xy, text, f, fill, stroke):
                                 language="bn")
 
 
+def draw_strip(canvas, strip):
+    sw = int(W * 0.80)  # stops short of the bottom-right corner where YouTube prints the duration
+    f, b = fit(strip, sw - 70, 92, 96)
+    sx, sy, sh_ = 30, H - 40 - 118, 118
+    d = ImageDraw.Draw(canvas)
+    tw = b[2] - b[0]
+    d.rounded_rectangle((sx, sy, sx + tw + 64, sy + sh_), radius=18, fill=(200, 18, 28))
+    d.text((sx + 32 - b[0], sy + (sh_ - (b[3] - b[1])) // 2 - b[1]), strip, font=f, fill=(255, 255, 255),
+           stroke_width=0, language="bn")
+
+
 def render(v, badge, out):
     art = Image.open(ROOT / v["art"]).convert("RGB")
     canvas = grade(cover(art, W, H, *v.get("focus", [0.5, 0.4]))).convert("RGBA")
@@ -96,6 +107,8 @@ def render(v, badge, out):
                                   stroke_width=f.size // 6, stroke_fill=(0, 0, 0, 230))
         canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(10)))
         shadowed_text(canvas, (x, y), lines[0][0], f, COL.get(lines[0][1], lines[0][1]), max(10, f.size // 11))
+        if v.get("strip"):
+            draw_strip(canvas, v["strip"])
         canvas.convert("RGB").save(out, quality=93)
         feed_px = (b[3] - b[1]) * FEED_W / W
         if feed_px < MIN_FEED_PX:
@@ -127,14 +140,7 @@ def render(v, badge, out):
         canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(22)))
         shadowed_text(canvas, pos, v["mark"], f, COL["yellow"], 12)
     if strip:
-        sw = int(W * 0.80)  # stops short of the bottom-right corner where YouTube prints the duration
-        f, b = fit(strip, sw - 70, 92, 96)
-        sx, sy, sh_ = 30, H - 40 - 118, 118
-        d = ImageDraw.Draw(canvas)
-        tw = b[2] - b[0]
-        d.rounded_rectangle((sx, sy, sx + tw + 64, sy + sh_), radius=18, fill=(200, 18, 28))
-        d.text((sx + 32 - b[0], sy + (sh_ - (b[3] - b[1])) // 2 - b[1]), strip, font=f, fill=(255, 255, 255),
-               stroke_width=0, language="bn")
+        draw_strip(canvas, strip)
     if badge:
         f = font(54)
         d = ImageDraw.Draw(canvas)
