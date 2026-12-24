@@ -329,8 +329,10 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     setting = spec.get("paint_setting", spec.get("setting"))
     where = f" Setting: {setting}." if setting else ""
     people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
-    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}. {ANATOMY}. {ONCE}." if people else f" {CULTURE}. {SINGLE}.")
-    if _old_year(setting or ""):
+    # a scene set outside Bengal ("abroad": a frozen Boston lake) must not be told "Bengali faces, never snow"
+    culture = "" if sh.get("abroad") else f" {CULTURE}."
+    extra = (f" {HEADROOM}.{culture} {SINGLE}. {ANATOMY}. {ONCE}." if people else f"{culture} {SINGLE}.")
+    if sh.get("period") or _old_year(setting or ""):  # "period": an old shot in an episode that spans several eras
         extra += f" {PERIOD}."
     if "moon" not in sh["p"].lower():
         extra += f" {NO_MOON}."

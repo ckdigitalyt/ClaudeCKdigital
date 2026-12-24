@@ -17,7 +17,7 @@ in its first 3 public days (biyer_bhoj made 214 in about 29 hours).
 
 | Verdict | Episodes |
 |---|---|
-| GO | harano_khabar, alu_lonka_age (after fixes) |
+| GO | borofer_jahaj (first, documentary), harano_khabar, alu_lonka_age (after fixes) |
 | HOLD, first when the gate opens | mamar_bari_sheet (ghost gate), zamindar_din (history gate) |
 | HOLD, later | ekanore_1 + ekanore_2, borgi, nishi_bari, mishti_itihas, patri_dekha |
 | HOLD, not proven or needs a rewrite | dak_harkara, goalondo_steamer, dai_ma, prothom_maine |
