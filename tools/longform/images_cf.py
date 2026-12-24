@@ -306,6 +306,20 @@ ANATOMY = ("Anatomy: every person has exactly two arms and two hands, each arm j
            "five fingers on each hand, a normal round head; no extra or floating hands")
 
 
+# Found at review in pithe_bhoot and zamindar_heshel (23-24 Dec 2026): taps and glass panes in 1890s kitchens, shirts on
+# villagers, the moon or hills seen through windows (the shared style says "dramatic moonlight"), a cook painted twice.
+PERIOD = ("Nothing out of period for the stated year: no taps, sinks, pipes, door knobs, glass window panes (windows are "
+          "open wooden shutters or bars), no shirts or buttons on villagers, no plastic")
+NO_MOON = ("No moon, no crescent moon and no hills or mountains anywhere in the picture, not even seen through a "
+           "window or door")
+ONCE = ("Each person appears exactly once: no duplicated, twin or mirrored figures, no extra bystanders")
+
+
+def _old_year(setting: str) -> bool:
+    import re
+    return any(int(y) < 1950 for y in re.findall(r"\b(1[0-9]{3})\b", setting or ""))
+
+
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     style, chars, props = spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
@@ -315,7 +329,11 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     setting = spec.get("paint_setting", spec.get("setting"))
     where = f" Setting: {setting}." if setting else ""
     people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
-    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}. {ANATOMY}." if people else f" {CULTURE}. {SINGLE}.")
+    extra = (f" {HEADROOM}. {CULTURE}. {SINGLE}. {ANATOMY}. {ONCE}." if people else f" {CULTURE}. {SINGLE}.")
+    if _old_year(setting or ""):
+        extra += f" {PERIOD}."
+    if "moon" not in sh["p"].lower():
+        extra += f" {NO_MOON}."
     if names or pnames:
         who = " ".join(f"Image {i + 1} shows {core(chars[n])}." for i, n in enumerate(names))
         who += "".join(f" Image {len(names) + i + 1} shows {props[k]['desc']}." for i, k in enumerate(pnames))
