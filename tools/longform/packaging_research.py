@@ -40,8 +40,64 @@ def get(H, path, **params):
     return r.json()
 
 
+# one video each from channels that make "how they lived without X" documentaries: Hindi, then Bengali
+PEERS = ["t7PObl9PSg8", "6wlZ2moZUoE", "uVxNPSrhjFM", "NQ4gcoUUkRo", "q8e3We3Xzrk", "rOrQkj2zrk4", "iTFAAYGJbmA"]
+
+
+def peers(out: Path) -> None:
+    """Best against worst uploads inside the same channel (older than 5 days, over 3 minutes): packaging and topic,
+    with the size of the channel taken out."""
+    from PIL import Image, ImageDraw
+    H, now = {"Authorization": f"Bearer {token()}"}, dt.datetime.now(dt.timezone.utc)
+    seeds = get(H, "videos", part="snippet", id=",".join(PEERS))["items"]
+    chans = get(H, "channels", part="snippet,statistics,contentDetails",
+                id=",".join({v["snippet"]["channelId"] for v in seeds}))["items"]
+    lines, tiles = ["# Best and worst inside the same channel", ""], []
+    for c in chans:
+        ids, page = [], {}
+        for _ in range(4):
+            r = get(H, "playlistItems", part="contentDetails", maxResults=50,
+                    playlistId=c["contentDetails"]["relatedPlaylists"]["uploads"], **page)
+            ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+            if "nextPageToken" not in r:
+                break
+            page = {"pageToken": r["nextPageToken"]}
+        vs = []
+        for k in range(0, len(ids), 50):
+            vs += get(H, "videos", part="snippet,statistics,contentDetails", id=",".join(ids[k:k + 50]))["items"]
+        rows = []
+        for v in vs:
+            age = (now - dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))).days
+            if age >= 5 and iso_secs(v["contentDetails"]["duration"]) > 180:
+                rows.append((int(v["statistics"].get("viewCount", 0)), age, v))
+        rows.sort(key=lambda r: -r[0])
+        if not rows:
+            continue
+        lines += [f"## {c['snippet']['title']}: {int(c['statistics'].get('subscriberCount', 0)):,} subscribers, "
+                  f"{len(rows)} long videos, median {rows[len(rows) // 2][0]:,}", ""]
+        k = min(8, len(rows) // 2)
+        for head, part in (("BEST", rows[:k]), ("WORST", rows[-k:] if k else [])):
+            lines.append(head)
+            for n, age, v in part:
+                lines.append(f"- {n:,} ({age}d) {v['snippet']['title']} https://youtu.be/{v['id']}")
+            tiles.append([(n, v["snippet"]["thumbnails"].get("medium", {}).get("url")) for n, _, v in part[:6]])
+        lines.append("")
+    sheet = Image.new("RGB", (320 * 6, 180 * len(tiles)), "black")
+    for y, row in enumerate(tiles):
+        for x, (n, url) in enumerate(row):
+            im = Image.open(io.BytesIO(requests.get(url, timeout=20).content)).convert("RGB").resize((320, 180))
+            d = ImageDraw.Draw(im)
+            d.rectangle((0, 166, 120, 180), fill="black")
+            d.text((3, 167), f"{'WORST' if y % 2 else 'BEST'} {n:,}", fill="yellow")
+            sheet.paste(im, (x * 320, y * 180))
+    sheet.save(out / "thumbs.jpg", quality=88)
+    (out / "report.md").write_text("\n".join(lines))
+
+
 def main(lane: str, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
+    if lane == "peers":
+        return peers(out)
     H = {"Authorization": f"Bearer {token()}"}
     now = dt.datetime.now(dt.timezone.utc)
     since = (now - dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
