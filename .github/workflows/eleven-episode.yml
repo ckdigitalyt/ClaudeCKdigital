@@ -48,6 +48,19 @@ jobs:
           r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]},
                             json={"text": "নমস্কার", "model_id": "eleven_v4"}, params={"output_format": "pcm_24000"})
           print("tts probe", r.status_code, r.text[:400] if r.status_code != 200 else "ok")
+          import sys, logging, traceback
+          from pathlib import Path
+          sys.path.insert(0, "."); logging.basicConfig(level=logging.INFO)
+          from bvg.config import load_config
+          from bvg import tts
+          cfg = load_config(None)
+          ep = json.load(open("tools/longform/episodes/${{ inputs.episode }}.json"))
+          sc = ep["scenes"][0]
+          try:
+              tts.e_eleven(sc["narration_bn"][:200], cfg, Path("/tmp/probe.wav"), role="NARRATOR")
+              print("scene probe ok")
+          except Exception as e:
+              print("scene probe FAILED", type(e).__name__, str(e)[:500]); traceback.print_exc()
           P
       - name: Publish
         run: |
