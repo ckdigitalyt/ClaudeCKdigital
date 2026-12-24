@@ -353,3 +353,12 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - The four oldest sekal scripts (dak_harkara, goalondo_steamer, dai_ma, prothom_maine) fail the first-minute rule: calm
   setup, no event before 0:50. Rewrite before use.
 - Never let a ghost undo a knot on a child or give a wife's age in passing: both slipped through (fixed).
+
+## 2026-12-24 — Documentary research and borofer_jahaj (reviews/research_documentary_2026-12-24.md)
+- "How they managed without X" is the most repeatable winning type, but the winner always has one physical fact that sounds
+  impossible (ice in Bengal, tea refused when free, an eating-house with no plates). A topic alone (heat, sweets, a safe) flops.
+- **Check a script's central twist in a source from the time itself.** Many modern articles say the American ice came packed in sawdust;
+  the 1833 journal says tanners' bark. The reviewer caught it before any credits were spent.
+- **The pictures can leak the answer.** The first ten seconds showed the packing on the ice before the narration asked what it was.
+- images_cf: mark a shot `"abroad": true` when it is outside Bengal (drops the "Bengali faces, never snow" rule), and `"period": true` when an
+  old scene sits in an episode whose paint_setting has no year (adds the no-taps, no-glass-panes rule).

@@ -19,3 +19,11 @@ def test_modern_setting_has_no_period_rule_and_named_moon_is_allowed():
     p = images_cf.shot_prompt({"id": "s1", "chars": [], "p": "the full moon over the roof"}, spec, Path("."))
     assert images_cf.PERIOD not in p
     assert images_cf.NO_MOON not in p
+
+
+def test_a_shot_abroad_drops_the_bengal_rule_and_an_old_shot_can_ask_for_the_period_rule():
+    spec = dict(SPEC, setting="Bengal and Boston, each picture in its own period")
+    lake = images_cf.shot_prompt({"id": "s1", "abroad": True, "p": "a man cuts ice on a snowy lake"}, spec, Path("."))
+    assert images_cf.CULTURE not in lake and images_cf.ANATOMY in lake
+    ghat = images_cf.shot_prompt({"id": "s2", "period": True, "p": "a porter on the ghat in 1833"}, spec, Path("."))
+    assert images_cf.CULTURE in ghat and images_cf.PERIOD in ghat

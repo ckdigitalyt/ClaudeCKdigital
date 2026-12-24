@@ -1,0 +1,1478 @@
+{
+ "title": "ফ্রিজের আগের বরফ",
+ "title_sub": "কলকাতা · দুশো বছর",
+ "series": "sekal",
+ "format": "documentary",
+ "style": "realistic classical oil painting in the manner of a historical documentary illustration, rich warm reds, deep browns and glowing gold, soft oil-lamp and daylight as the scene says, fine visible brushwork, detailed textures of food, cloth and brass, true-to-life Bengali faces and proportions, cinematic composition, no text",
+ "setting": "Bengal, India, a documentary about ice before refrigerators: the winter ice fields of Chinsurah in Hooghly about 1800, Mughal Lahore in the 1580s, Boston in North America in 1833, the river ghats and Ice House of Kolkata from 1833 to the 1850s, Jorasanko in the 1860s, a Kolkata ice factory in 1878, and Kolkata neighbourhoods in the 1960s and 1970s; each picture shows only the clothes and objects of its own period",
+ "paint_setting": "each picture shows only the one moment, period and place its scene describes",
+ "characters": {
+  "KHANSAMA": "an Indian house steward of fifty-five from 1833, thin and dark, with a short white beard and a gentle honest face, wearing a plain white cotton tunic, white trousers, a white sash and a small white turban",
+  "FERIWALA": "a Bengali street seller of forty-five from the 1860s, lean and sun-darkened, with short greying hair and a thick black moustache, wearing a knee-length white dhoti and a faded red gamcha over one shoulder, bare-chested",
+  "MASHIMA": "a kind Bengali housewife of fifty from the 1970s, round-faced, with black hair greying at the temples in a bun, sindoor in her parting, wearing a white cotton sari with a broad red border, a red blouse, white shankha and red pola bangles"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/borofer_jahaj",
+ "seed": 133,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "কলকাতার ঘাটে থিকথিকে ভিড়। জাহাজের খোল থেকে নামছে কাচের মতো স্বচ্ছ এক একটা চাঁই। গা থেকে ধোঁয়া উঠছে। শোনা যায়, একজন সাহস করে হাত ছোঁয়ালেন। আর ছিটকে এসে চেঁচিয়ে উঠলেন, পুড়ে গেলো!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "chapter": "শুরু",
+   "place": "কলকাতার ঘাট · আঠারোশো তেত্রিশ",
+   "amb": "water",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 2.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Kolkata riverside ghat in 1833, hot hazy golden morning, seen from the crowd: a tall wooden three-masted sailing ship moored at the broad stone steps of the wide flat Hooghly river, a dense crowd of Bengali men in white dhotis and bare chests looking up at it, a few with cotton shawls and turbans, flat green far bank, no hills, no bridge, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s02",
+     "p": "close view on a Kolkata river ghat in 1833, bright hot sun: a big clear glass-like rectangular block of ice, pale blue-white, wet and shining, clean bare ice with nothing stuck to it, as tall as a man's waist, standing on the wet stone steps with thin white cold mist rolling off it, the wooden hull of a sailing ship behind, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    },
+    {
+     "id": "s03",
+     "p": "Kolkata ghat in 1833: a thin Bengali porter of thirty with short black hair and a small moustache, bare-chested in a white dhoti, seen from the side, leaning back in shock with wide eyes and open mouth, one hand held up in front of him just pulled away from a big clear glass-like rectangular block of ice, pale blue-white, wet and shining, clean bare ice with nothing stuck to it in front of him, his other arm hanging at his side, two onlookers behind him, one old with a white beard and one young and clean-shaven, both staring, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "period": true
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "পোড়েনি। ওটা বরফ। এসেছে আমেরিকা থেকে, পালতোলা জাহাজে, প্রায় চার মাসের পথ পেরিয়ে। ফ্রিজ আসতে তখনও বহু দেরি। কারেন্টও নেই।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s04",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s05",
+     "p": "a wooden three-masted sailing ship of 1833 under full white sails alone on a vast deep-blue tropical ocean, blazing sun, heat shimmer, white foam at the bow, no land, no flags, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "abroad": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "আমেরিকার বরফ!",
+     "say": "আমেরিকা থেকে",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 1.9
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "জাহাজে উঠেছিল একশো আশি টন বরফ। কলকাতায় নামলো প্রায় একশো টন। এত বরফ বাঁচালো কে? এমন একটা জিনিস, যা কারখানা থেকে আবর্জনা বলে ফেলে দেওয়া হতো।",
+   "mood": "mystery",
+   "gap": 3.4,
+   "card": true,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "inside the dark wooden hold of a sailing ship in 1833, lit by a shaft of daylight from the open hatch above: huge clear square blocks of ice stacked tight like a glowing pale-blue wall, cold mist, wet planks, no people, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "abroad": true
+    },
+    {
+     "id": "s07",
+     "reuse": "s06",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "আর এই বরফের পথ ধরেই আমরা পৌঁছবো জোড়াসাঁকোর এক অন্ধকার গলিতে। এক কুলফিওয়ালার হাঁড়ির কাছে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "close-up in old Kolkata at dusk: a round-bellied unglazed clay pot packed with crushed ice, five narrow cone-shaped tin moulds with lids standing upright in the ice, beads of cold water on the metal, warm light of a small oil lamp beside it, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s09",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "কিন্তু আমেরিকার জাহাজ আসার আগেও বাংলায় বরফ জমতো। এই বাংলারই খোলা মাঠে। অথচ পাশের পুকুরও জমতো না! কী করে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "chapter": "চুঁচুড়ার বরফ-মাঠ",
+   "place": "চুঁচুড়া, হুগলি · প্রায় দুশো বছর আগে",
+   "amb": "crickets",
+   "amb_gain": 0.16,
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 3.0,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s10",
+     "p": "winter night in rural Hooghly, Bengal, about 1800: a wide flat open field under a clear sky full of stars, no moon, hundreds of small shallow round clay saucers of water laid out in neat rows on beds of pale straw, glinting faintly, one small clay oil lamp at the edge, a low mist, a dark line of trees far away, no people, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "fade": true,
+     "period": true
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "পৌষের রাত। মাঠে চওড়া, অগভীর গর্ত। তাতে পুরু খড়। আর খড়ের ওপর মাটির সরা। একেকটা গর্তে সাড়ে চার হাজারেরও বেশি!",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "dusk on a flat open winter field in Hooghly, Bengal, about 1800: a wide shallow square pit lined with thick golden straw, two Bengali labourers working at its edge, on the left a lean man of fifty with grey hair and a brown cotton shawl over his shoulders and a white dhoti laying shallow clay saucers on the straw, on the right a young man of twenty with black hair and a white dhoti and a faded red gamcha round his neck holding a stack of clay saucers, thatched mud huts far behind, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s12",
+     "p": "top-down close-up: shallow round unglazed reddish clay saucers set in neat rows on thick golden straw, each holding a little clear still water that reflects the evening sky, no people, no hands, no text, no letters, no numbers",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "সাড়ে চার হাজার সরা!",
+     "say": "সাড়ে চার হাজারেরও বেশি",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 7.6
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "সন্ধেয় তাতে ঢালা হতো অল্প অল্প জল। তারপর শুধু অপেক্ষা। আকাশ পরিষ্কার চাই। মেঘ এলেই সব মাটি।",
+   "mood": "hush",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.16,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 7.0,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s13",
+     "reuse": "s11",
+     "focus": [
+      0.7,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s14",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মাঝরাত পেরোলো। পুকুরের জল যেমন ছিল, তেমনই। অথচ সরার বুকে কাচের মতো পাতলা, ঝকঝকে বরফ!",
+   "mood": "reveal",
+   "gap": 1.2,
+   "mood_gain": 0.5,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "winter night in rural Bengal: a still village pond with dark open water, no ice, reeds at the edge, a clay oil lamp on the mud bank, stars, no moon, no people, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    },
+    {
+     "id": "s16",
+     "p": "extreme close-up at night by lamplight: one shallow round reddish clay saucer on golden straw, a thin clear sheet of ice like window glass covering the water in it, fine frost needles at the rim, sparkling, no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "পুকুর জমেনি!",
+     "say": "তেমনই",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 2.9
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ম্যাজিক নয়। নিচের মাটির তাপ আটকে রাখতো খড়। সরার গা চুঁইয়ে জল উবে গিয়ে একটু ঠান্ডা হতো। কিন্তু আসল কাজটা করতো খোলা আকাশ। সারা রাত তাপ ছাড়তে ছাড়তে সরার জল হয়ে যেতো চারপাশের হাওয়ার চেয়েও ঠান্ডা।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 9.0,
+     "gain": 0.06
+    }
+   ],
+   "shots": [
+    {
+     "id": "s17",
+     "reuse": "s12",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pan_right"
+    },
+    {
+     "id": "s18",
+     "reuse": "s16",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "সতেরোশো পঁচাত্তর সালে এই কৌশলের কথা লন্ডনের রয়্যাল সোসাইটিকে চিঠিতে জানান রবার্ট বার্কার সাহেব। লিখলেন, পুকুরে বা রাস্তার জমা জলে তিনি কোনোদিন বরফ দেখেননি। অথচ সরায় বরফ জমতো প্রায় রোজই!",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "a candlelit study in 1775: an English gentleman of about forty-five in a powdered grey wig and a dark blue coat seated at a wooden desk, seen from the side, writing a letter with a quill in his right hand, his left hand resting on the paper, one shallow reddish clay saucer on the desk beside the candle, dark curtains, the paper showing only faint blurred lines, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "abroad": true
+    },
+    {
+     "id": "s20",
+     "reuse": "s16",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "সকালে মেয়েরা ভোঁতা ছুরি দিয়ে সেই বরফ চেঁছে তুলতেন। সবচেয়ে পাতলা যেটা, তার নাম ছিল ফুল বরফ। সব বরফ জমানো হতো খড়ে ঢাকা গভীর গর্তে। তারপর রাতের নৌকোয় কলকাতা। তবে সে বরফ ছিল কাদাটে, ঝুরঝুরে। গেলাসে দেওয়া চলতো না। বাইরে থেকে বোতল ঠান্ডা করতে লাগতো।",
+   "mood": "dawn",
+   "gap": 1.0,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "early winter morning on a flat open field in Hooghly, Bengal, about 1800: two Bengali women kneeling beside a straw-lined shallow pit, on the left a woman of forty in a plain off-white cotton sari with a red border, on the right a woman of twenty-five in a faded indigo cotton sari, each holding one shallow clay saucer in her left hand and scraping thin ice from it with a small blunt curved knife in her right hand, one round clay pot between them, pale mist, flat land, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "period": true
+    },
+    {
+     "id": "s22",
+     "p": "night on a misty winter river in Bengal about 1800, one small clay oil lamp glowing on the boat, no moon: a long narrow wooden country boat with a curved bamboo-mat roof carrying rough jute sacks heaped with greyish slushy ice and straw, one Bengali boatman of forty in a brown shawl and white dhoti standing at the stern with a single long oar held in both hands, flat banks, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s23",
+     "p": "still life on a wooden table about 1800: a wide clay tub full of grey, grainy, muddy slush ice with bits of straw in it, two dark green glass wine bottles pushed into the slush up to their necks, candlelight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "বরফ ছাড়াও জল ঠান্ডা হতো। তারও ঢের আগে, বাদশা আকবরের দরবারে। কী দিয়ে জানেন? সোরা। যে সোরা দিয়ে বারুদ হয়!",
+   "mood": "festive",
+   "gap": 0.8,
+   "place": "আকবরের দরবার · ষোলো শতক",
+   "shots": [
+    {
+     "id": "s24",
+     "p": "close-up in a Mughal palace, 1580s: a heap of white saltpetre crystals on a copper tray beside a wide copper basin of water in which a slim long-necked silver water flask stands, cold droplets on the silver, oil lamp light, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "abroad": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "বারুদের সোরা!",
+     "say": "যে সোরা দিয়ে বারুদ হয়",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 7.1
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "জলে সোরা গুলে, তার মধ্যে জলের পাত্রটা নাড়তে হতো মিনিট পনেরো। ব্যস, ঠান্ডা।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s25",
+     "reuse": "s24",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আর বরফে সোরা আর নুন মেশালে? ঠান্ডা নেমে যায় আরও নিচে। বার্কার সাহেব লিখেছেন, তাতে ডোবানো হতো রুপোর চোঙ, ভেতরে শরবত কিংবা মালাই। একটু পরেই জমে শক্ত। এই চোঙ আবার ফিরবে, কলকাতার গলিতে।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "close-up in an old Indian mansion: three tall cone-shaped polished silver cups with lids standing upright in a wide brass vessel packed with crushed white ice and coarse salt, frost on the silver, one more cone lying open on a brass plate with a creamy pale-gold frozen kulfi sliding out of it, saffron strands and pistachio slivers, warm lamplight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s27",
+     "reuse": "s26",
+     "focus": [
+      0.65,
+      0.6
+     ],
+     "zoom": 1.4,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "এবার সেই জাহাজ। শুরু আমেরিকার বস্টনে। শীতে সেখানে হ্রদের জল জমে পাথর। ঘোড়ায় টানা যন্ত্রে সেই বরফ কাটা হতো চৌকো চৌকো টুকরোয়।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "chapter": "বস্টন থেকে কলকাতা",
+   "place": "বস্টন, আমেরিকা · আঠারোশো তেত্রিশ",
+   "amb": "wind",
+   "amb_gain": 0.14,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 6.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Massachusetts, North America, not India, 1830s winter: a wide frozen lake covered with thin snow, bare trees around the shore, one brown horse pulling an iron-toothed ice cutter that scores straight lines into the ice, one bearded American man in a brown wool coat and a black hat walking behind it holding its two wooden handles, cold pale sunlight, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true,
+     "abroad": true
+    },
+    {
+     "id": "s29",
+     "reuse": "s28",
+     "focus": [
+      0.65,
+      0.6
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "ব্যবসায়ী ফ্রেডরিক টিউডরের মাথায় তখন বিরাট দেনা। কফির কারবারে ডুবেছেন, প্রায় দু'লাখ ডলার। সেই অবস্থাতেই তিনি বরফ তুললেন কলকাতার জাহাজে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Boston, North America, 1833, evening in a merchant's office: an American man of fifty with receding grey-brown hair, side whiskers and a sharp thin face, in a black tailcoat and white neckcloth, sitting at a desk covered with papers, chin resting on one hand, the other hand flat on the desk, worried but determined, a single oil lamp, papers showing only faint blurred lines, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "abroad": true
+    },
+    {
+     "id": "s31",
+     "reuse": "s30",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "বারোই মে বস্টন ছাড়লো টাস্কানি। সামনে আটলান্টিক। তারপর আফ্রিকার তলা ঘুরে ভারত মহাসাগর। পেরোতে হবে বিষুবরেখার আগুনে গরম। একবার নয়, দু'বার।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s32",
+     "reuse": "s05",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    },
+    {
+     "id": "s33",
+     "reuse": "s05",
+     "focus": [
+      0.6,
+      0.35
+     ],
+     "zoom": 1.7,
+     "move": "pull"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দু'বার!",
+     "say": "দু'বার",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 9.5
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "খোলের ভেতর বরফ ঠাসা, চাঁইয়ের গায়ে চাঁই। তবু রোজ একটু একটু করে গলছে। আর রোজ সেই জল পাম্প করে ফেলা হচ্ছে সমুদ্রে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s34",
+     "reuse": "s06",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "zoom": 1.35,
+     "move": "pan_right"
+    },
+    {
+     "id": "s35",
+     "reuse": "s05",
+     "focus": [
+      0.4,
+      0.65
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "কিন্তু পুরোটা গললো না। কারণ বরফের চারপাশে এক ফুট পুরু করে ঠাসা ছিল সেই আবর্জনা। গাছের ছাল!",
+   "mood": "reveal",
+   "gap": 1.6,
+   "mood_gain": 0.4,
+   "shots": [
+    {
+     "id": "s36",
+     "reuse": "s06",
+     "focus": [
+      0.35,
+      0.55
+     ],
+     "zoom": 1.6,
+     "move": "push"
+    },
+    {
+     "id": "s37",
+     "p": "extreme close-up in warm lamplight: a thick layer of dry, crumbly, reddish-brown shredded tree bark packed against the side of a clear shining block of ice, a clean edge where bark meets ice, a little golden hay on top, no people, no hands, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "abroad": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "গাছের ছাল!",
+     "say": "গাছের ছাল",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 7.1
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "চামড়ার কারখানায় কাজ ফুরোলে ফেলে দেওয়া ছাল, শুকিয়ে ঝুরঝুরে। তার ফাঁকে ফাঁকে আটকে থাকে হাওয়া। বাইরের গরম সহজে ভেতরে ঢুকতে পারে না। সেপ্টেম্বরে কলকাতার ঘাটে যখন বরফ নামলো, অর্ধেকের বেশি তখনও আস্ত।",
+   "mood": "dawn",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "Massachusetts, North America, 1830s: a tannery yard with a tall heap of dried reddish-brown shredded oak bark beside a plain wooden shed, sunbeams full of fine dust, no people, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "abroad": true
+    },
+    {
+     "id": "s39",
+     "reuse": "s01",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "শহরে সেদিন হুলস্থূল। কাগজের সম্পাদক স্টকলার সাহেব পরে স্মৃতিকথায় লিখেছেন, দুপুর পর্যন্ত নাকি কাজকর্মই বন্ধ। এ ওর বাড়ি ছুটছে অভিনন্দন জানাতে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "chapter": "শহর যেদিন বরফ ছুঁলো",
+   "place": "কলকাতা · আঠারোশো তেত্রিশ",
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.5,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s40",
+     "p": "Kolkata in 1833, bright morning: a wide dusty street of white-pillared colonial mansions, two horse carriages passing each other, an English gentleman in a black tall hat and a cream coat leaning out of the nearer carriage and waving one hand, Bengali palanquin bearers in white dhotis standing at the roadside, flat city, no hills, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true,
+     "period": true
+    },
+    {
+     "id": "s41",
+     "reuse": "s40",
+     "focus": [
+      0.7,
+      0.45
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "স্টকলার এক টাকা দিয়ে খানসামাকে পাঠালেন আধ সের বরফ আনতে। ফিরলো অর্ধেক। বাকিটা পথেই জল। কাপড়ে জড়াওনি কেন? উত্তর এলো, কাপড়ে জড়ালে বরফের যে গরম লাগবে!",
+   "mood": "festive",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "Kolkata in 1833, the pillared veranda of a colonial house in strong sun: KHANSAMA stands holding one open wicker basket with both hands in front of him, inside it one small melting lump of clear ice in a puddle, water dripping from the basket onto the stone floor, his face honest and puzzled; nobody else in the picture, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "chars": [
+      "KHANSAMA"
+     ],
+     "period": true
+    },
+    {
+     "id": "s43",
+     "reuse": "s42",
+     "focus": [
+      0.5,
+      0.68
+     ],
+     "zoom": 1.5,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "গরম লাগবে যে!",
+     "say": "বরফের যে গরম লাগবে",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 10.5
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "হাসবেন না। শীতে কাপড় জড়ালে গা গরম থাকে। তাহলে বরফ কাপড়ে জড়ালে গরম হবে, এ তো সোজা হিসেব! মানুষটি জীবনে প্রথম অমন বরফ দেখছেন।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "an old Kolkata lane on a cold misty winter morning in the 1830s: a Bengali man of fifty with a grey moustache wrapped snugly in one thick brown woollen shawl from shoulders to knees, both arms hidden inside the shawl, a white dhoti below, a contented warm smile, nobody else in the picture, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "period": true
+    },
+    {
+     "id": "s45",
+     "reuse": "s42",
+     "focus": [
+      0.5,
+      0.27
+     ],
+     "zoom": 1.45,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "আর কিপলিঙের একটা গল্পে আছে কলকাতার এক হাড়গিলে পাখি। জাহাজঘাটায় সে গিলে ফেলেছিল বরফের আস্ত একটা টুকরো। তারপর ঠান্ডার চোটে তার সে কী নাচ!",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "comic scene on a Kolkata river ghat in the nineteenth century: exactly one greater adjutant stork, a very tall bird with a bald pinkish-yellow head, a huge thick wedge-shaped bill, a hanging throat pouch, slate-grey wings and long pale legs, leaping with wings spread wide and bill open in surprise, a few chips of clear ice on the wet stone steps, a sailing ship's hull behind, no people, no text, no letters, no numbers",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "period": true
+    },
+    {
+     "id": "s47",
+     "reuse": "s46",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "হাড়গিলের নাচ!",
+     "say": "সে কী নাচ",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 10.0
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "সাহেবরা চাঁদা তুলে ফেললেন তিন দিনে। বছর দুয়েকের মধ্যেই তৈরি হলো কলকাতার বরফঘর, গঙ্গার কাছেই। মোটা, জোড়া দেওয়াল। যাতে গরম না ঢোকে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "chapter": "কলকাতার বরফঘর",
+   "place": "কলকাতা · উনিশ শতক",
+   "shots": [
+    {
+     "id": "s48",
+     "p": "Kolkata in the 1840s, hot afternoon: a massive plain cream-coloured windowless masonry building with very thick walls and one heavy arched wooden door, four bare-chested Bengali porters in white dhotis in a line hauling one big clear block of ice on a low wooden sledge towards the door with a single thick rope, each man different: one old with white hair, one bald, one with a black beard, one young and clean-shaven, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true,
+     "period": true
+    },
+    {
+     "id": "s49",
+     "reuse": "s48",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "আর মজার কথা কী জানেন? সাত সমুদ্র পেরোনো এই বরফ গোড়ায় বিকোতো হুগলির বরফের প্রায় অর্ধেক দামে। আর কাচের মতো পরিষ্কার। চুঁচুড়ার বরফ-মাঠ আস্তে আস্তে অন্ধকার হয়ে গেলো।",
+   "mood": "hush",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "still life on a white tablecloth in a rich Kolkata house in the 1840s: two tall cut-glass goblets of pale rose sherbet with clear chunks of ice floating in them, cold mist and droplets on the glass, a silver butter dish with butter on crushed ice beside them, soft candlelight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s51",
+     "reuse": "s10",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ],
+   "texts": [
+    {
+     "text": "অর্ধেক দাম!",
+     "say": "অর্ধেক দামে",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 7.1
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "তবে এ সুখ সবার ছিল না। বরফ যেতো মূলত সাহেবপাড়ায়, আর গুটিকয় ধনী বাড়িতে। সাধারণ মানুষের ভরসা তখনও সেই মাটির কুঁজো।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s52",
+     "p": "simple Bengali village home in the nineteenth century, hot noon, cool shade inside a mud-walled room with a thatched roof: a round-bellied long-necked unglazed clay water pitcher standing on a bed of wet sand in the corner, dark damp patches on the clay, a small upturned bell-metal tumbler on its mouth, a palm-leaf hand fan leaning beside it, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "period": true
+    },
+    {
+     "id": "s53",
+     "reuse": "s52",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "সাহেববাড়িতে এলো নতুন আসবাব। সেগুন কাঠের বরফের সিন্দুক। মাঝখানে বরফ, চারপাশে মাখন, মাংস, বোতল। বলতে পারেন, ফ্রিজের দিদিমা।",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "a colonial Kolkata dining room about 1850: a square polished teak wooden chest with brass corners standing on short legs, its heavy lid open, a zinc-lined inside with a clear block of ice in the middle compartment and around it a dish of butter, a covered dish of meat and two dark glass bottles, soft daylight through half-open green wooden shutters, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "period": true
+    },
+    {
+     "id": "s55",
+     "reuse": "s54",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "কিন্তু জাহাজ দেরি করলেই হাহাকার। তখন বরফ মিলতো মেপে। আর কিনতে গেলে দেখাতে হতো ডাক্তারের সার্টিফিকেট! কারণ জ্বরের রোগীর তখন বড় ভরসা ওই বরফ।",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "Kolkata about 1850, before the thick arched wooden door of a windowless masonry ice store: a tired Bengali man of thirty-five with a neat black moustache, in a white dhoti and a white cotton chador over his shoulders, holding out one small folded blank paper with his right hand to a stern English storekeeper of fifty with grey side whiskers and a dark coat who stands with his arms at his sides, evening light, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "period": true
+    },
+    {
+     "id": "s57",
+     "reuse": "s56",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "ডাক্তারের সার্টিফিকেট!",
+     "say": "ডাক্তারের সার্টিফিকেট",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 6.7
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "ভাবুন একবার। চল্লিশ বছরেরও বেশি সময় কলকাতার গরম তাকিয়ে থাকতো আমেরিকার শীতের দিকে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s58",
+     "reuse": "s28",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    },
+    {
+     "id": "s59",
+     "reuse": "s48",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "এবার সেই কুলফি। আঠারোশো ষাটের দশকের শেষ দিক। জোড়াসাঁকো। চৈত্র-বৈশাখের সন্ধে। আলো নেভানো গলিতে হাঁক উঠলো। বরীফ!",
+   "mood": "hush",
+   "gap": 1.1,
+   "chapter": "জোড়াসাঁকোর বারান্দা",
+   "place": "জোড়াসাঁকো · আঠারোশো ষাটের দশক",
+   "shots": [
+    {
+     "id": "s60",
+     "p": "a narrow north Kolkata lane at dusk in the 1860s between tall old houses with green wooden shutters: FERIWALA walks towards the viewer balancing one round clay pot wrapped in wet red cloth on his head, steadying it with his right hand, a small oil lantern hanging from his left hand, warm lamplight on the brick walls, deep blue evening sky, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "FERIWALA"
+     ],
+     "fade": true,
+     "period": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "বরীফ!",
+     "say": "বরীফ",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 7.6
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "ফেরিওয়ালার হাঁড়িতে বরফ আর নোনা জল। তার ভেতর ছোট ছোট টিনের চোঙ। রুপো থেকে টিন। রাজবাড়ি থেকে গলি।",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s61",
+     "reuse": "s08",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s62",
+     "reuse": "s26",
+     "focus": [
+      0.4,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "রাস্তার দিকের বারান্দায় কান পেতে দাঁড়িয়ে একটি ছেলে। বড় হয়ে সে লিখবে, ওই ডাকে মন কী রকম করতো, তা মনই জানে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "mood_gain": 0.5,
+   "shots": [
+    {
+     "id": "s63",
+     "p": "dusk in the 1860s on the long upper veranda of a grand old north Kolkata mansion: a slim eight-year-old Bengali boy with short black hair in a plain white cotton kurta and white dhoti, seen from behind, standing at the iron railing and looking down at the dark lane below where one small lantern glows, tall green shutters, face not visible, nobody else in the picture, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "period": true
+    },
+    {
+     "id": "s64",
+     "reuse": "s60",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.4,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "ছেলেটির নাম রবীন্দ্রনাথ ঠাকুর। বইয়ের নাম ছেলেবেলা।",
+   "mood": "reveal",
+   "gap": 1.8,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.4,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s65",
+     "reuse": "s63",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.45,
+     "move": "pull"
+    }
+   ],
+   "texts": [
+    {
+     "text": "রবীন্দ্রনাথ!",
+     "say": "রবীন্দ্রনাথ ঠাকুর",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "কিন্তু সে কুলফির বরফ আসতো কোথা থেকে? কলকাতায় বড় বরফকল তখনও বসেনি। শহরের বরফের সবচেয়ে বড় জোগান তখন আমেরিকার জাহাজ। তাহলে জোড়াসাঁকোর গলির কুলফিতে কি মিশে ছিল বস্টনের কোনো হ্রদ?",
+   "mood": "mystery",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s66",
+     "reuse": "s60",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    },
+    {
+     "id": "s67",
+     "reuse": "s28",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pan_right"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "প্রমাণ নেই। এ আমাদের অনুমান। তবে অসম্ভব নয়। আর তাঁর ঠাকুরদা দ্বারকানাথ নিজেও এই বরফের কারবারে আগ্রহ দেখিয়েছিলেন।",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s68",
+     "p": "a grand Kolkata drawing room about 1840: a dignified Bengali merchant prince of forty-five with a thin black moustache, in a richly embroidered shawl, a long cream robe and a small flat turban, seated in a carved wooden armchair, seen from the side, looking thoughtfully at one clear block of ice on a silver tray on the table before him, both hands resting on the arms of the chair, oil lamps, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "period": true
+    },
+    {
+     "id": "s69",
+     "reuse": "s68",
+     "focus": [
+      0.65,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "আঠারোশো আটাত্তরে এলো বেঙ্গল আইস কোম্পানি। কলের বরফ, এই শহরেই তৈরি। জাহাজের দিন ফুরোলো। কয়েক বছর পরে ভাঙা পড়লো সেই বরফঘর।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "chapter": "পাড়ার বরফ",
+   "place": "কলকাতা · আঠারোশো আটাত্তর",
+   "shots": [
+    {
+     "id": "s70",
+     "p": "Kolkata about 1880: inside a brick factory hall with a great black iron steam engine, a big flywheel and white steam, a row of long clear ice blocks sliding down a wooden ramp, one Bengali workman of thirty-five in a white dhoti and a sleeveless cotton vest guiding a block with an iron hook held in both hands, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "fade": true
+    },
+    {
+     "id": "s71",
+     "reuse": "s70",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "তারপর বরফ নামলো পাড়ায়। ঠেলাগাড়িতে বিরাট চাঁই। বিয়েবাড়ির মাছ, দোকানের শরবত, স্কুলের গেটে রঙিন কাঠি বরফ।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 1.0,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s72",
+     "p": "a north Kolkata lane in the 1960s, hot bright afternoon: a flat wooden handcart with two long ice slabs half covered with jute sacks and brown sawdust, one lean man of forty in a checked lungi and white vest pushing it from behind with both hands, old houses with green shutters, no text, no letters, no numbers",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s73",
+     "p": "close-up in 1960s Kolkata: seven bright ice lollies on thin sticks, red, orange, green and yellow, standing in the crushed ice of an open wooden box, droplets shining, sunlight, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "আর পাড়ায় প্রথম যে বাড়িতে ফ্রিজ এলো? অনেকেরই মনে আছে। গরমের দুপুরে বাটি হাতে কড়া নাড়া। মাসিমা, দুটো বরফ হবে?",
+   "mood": "festive",
+   "gap": 1.0,
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 7.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s74",
+     "p": "a middle-class Kolkata home in the 1970s, summer noon: MASHIMA stands beside a small rounded cream-coloured old refrigerator with its door open, placing ice cubes with her right hand into a small steel bowl held up by a smiling ten-year-old boy in a striped half-sleeved shirt and brown shorts, red oxide floor, green shutters, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "MASHIMA"
+     ]
+    },
+    {
+     "id": "s75",
+     "reuse": "s74",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "zoom": 1.45,
+     "move": "push"
+    }
+   ],
+   "texts": [
+    {
+     "text": "দুটো বরফ হবে?",
+     "say": "দুটো বরফ হবে",
+     "pos": "top_left",
+     "dur": 2.8,
+     "at": 8.1
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "এত কিছু বদলালো। শুধু একটা জিনিস বদলায়নি। পাড়ার সেই বরফের চাঁই কীসে ঢাকা থাকতো, মনে আছে? কাঠের গুঁড়োয়। আবার সেই ফেলে দেওয়া জিনিস। সেই টাস্কানি জাহাজের বুদ্ধি।",
+   "mood": "reveal",
+   "gap": 1.4,
+   "mood_gain": 0.6,
+   "shots": [
+    {
+     "id": "s76",
+     "reuse": "s72",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    },
+    {
+     "id": "s77",
+     "p": "extreme close-up in 1960s Kolkata, bright daylight: a long clear slab of ice lying on a rough jute sack, half covered in a thick layer of golden-brown sawdust, small wet drops, no people, no hands, no text, no letters, no numbers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "text": "কাঠের গুঁড়ো!",
+     "say": "কাঠের গুঁড়োয়",
+     "pos": "top_right",
+     "dur": 2.8,
+     "at": 7.6
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "যে বরফ একদিন চার মাস সমুদ্র পেরিয়ে আসতো, আজ তা রান্নাঘরে হাত বাড়ালেই। শুধু সন্ধের গলিতে একটা হাঁক শুনে মন কেমন করা, সেটা আর ফ্রিজে মেলে না।",
+   "mood": "farewell",
+   "gap": 1.7,
+   "mood_gain": 0.5,
+   "shots": [
+    {
+     "id": "s78",
+     "reuse": "s74",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    },
+    {
+     "id": "s79",
+     "reuse": "s63",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "আপনাদের পাড়ায় প্রথম ফ্রিজ এসেছিল কাদের বাড়িতে? বরফ চাইতে গিয়েছিলেন কখনও? কমেন্টে লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s80",
+     "reuse": "s73",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    },
+    {
+     "id": "s81",
+     "reuse": "s74",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
+ "short": {
+  "scenes": [
+   0,
+   1,
+   2
+  ],
+  "title": "কলকাতার ঘাটে কাচের পাথর… হাত ছোঁয়াতেই চমকে উঠলেন কেন? 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    6,
+    7,
+    8
+   ],
+   "title": "পুকুরে বরফ নেই, অথচ মাটির সরায় বরফ! চুঁচুড়ার মাঠে কী হতো? 😲"
+  },
+  {
+   "scenes": [
+    20,
+    21,
+    22
+   ],
+   "title": "এক টাকার বরফ আনতে গিয়ে অর্ধেক জল! খানসামার উত্তর শুনুন 😂"
+  }
+ ],
+ "youtube": {
+  "title": "কলকাতার বরফ আসতো আমেরিকা থেকে! দুশো বছর আগে, জাহাজে চার মাস… সব গললো না কেন? 😮 | Bengali History",
+  "description": "আঠারোশো তেত্রিশ সালের সেপ্টেম্বর। কলকাতার ঘাটে ভিড় ভেঙে পড়েছে। জাহাজের খোল থেকে নামছে কাচের মতো স্বচ্ছ বরফের চাঁই, এসেছে আমেরিকার বস্টন থেকে, প্রায় চার মাস সমুদ্র পেরিয়ে। ফ্রিজ নেই, কারেন্ট নেই। তাহলে মাঝপথে সবটা গলে গেলো না কেন? আর জোড়াসাঁকোর গলির কুলফিওয়ালার হাঁড়িতে কোন দেশের বরফ?\n\nফ্রিজ আসার আগে বাংলায় বরফ জমানো, আনা আর বাঁচিয়ে রাখার আশ্চর্য ইতিহাস।\n\nএই ভিডিওতে:\n• হুগলির চুঁচুড়ার মাঠে মাটির সরায় বরফ জমানো\n• আকবরের আমলে সোরা দিয়ে জল ঠান্ডা\n• টাস্কানি জাহাজ আর বস্টনের বরফ\n• কলকাতার বরফঘর\n• রবীন্দ্রনাথের ছেলেবেলার কুলফির বরফ\n• পাড়ার বরফ আর প্রথম ফ্রিজ\n\nCHAPTERS\n\n📚 তথ্যসূত্র ও সহায়ক গ্রন্থ:\n• Robert Barker, The Process of Making Ice in the East Indies (Philosophical Transactions, 1775)\n• Journal of the Asiatic Society of Bengal, 1833 (T. A. Wise: হুগলির বরফ তৈরি; টাস্কানি জাহাজের বরফের বিবরণ)\n• আইন-ই-আকবরি, আবুল ফজল (আবদারখানা অধ্যায়)\n• Cold Mine, American Heritage, 1991 (টিউডরের ডায়েরি, কাপ্তেন লিটলফিল্ডের খাতা, স্টকলারের স্মৃতি)\n• David G. Dickason, The Nineteenth-Century Indo-American Ice Trade, 1991 (Scroll-এ উদ্ধৃত)\n• America's Frozen Aid, Down To Earth; Crystal Currents, SEQUITUR (Boston University), 2026\n• ছেলেবেলা, রবীন্দ্রনাথ ঠাকুর\n• The Undertakers, রুডইয়ার্ড কিপলিং (গল্প)\n\nRELATED\n\nআপনাদের পাড়ায় প্রথম ফ্রিজ এসেছিল কাদের বাড়িতে? বরফ চাইতে গিয়েছিলেন কখনও? কমেন্টে লিখে জানান।\nSUBSCRIBE\n\nHow did Kolkata get ice before the fridge? A Bengali documentary on the history of ice in Bengal (borofer itihas): the ice fields of Chinsurah, Hooghly, where water froze in clay saucers on winter nights; saltpetre cooling in Akbar's time; the ship Tuscany that carried Boston ice to Calcutta in 1833, packed in a waste material; the Calcutta Ice House; and the kulfi seller of Rabindranath Tagore's childhood in Jorasanko. Old Kolkata history, Bengali food history.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো শিল্পীর কল্পনায় আঁকা।\nদ্রষ্টব্য: বরফ ছুঁয়ে 'পুড়ে গেলো' বলার ঘটনা প্রচলিত গল্প, সমসাময়িক দলিলে আমরা পাইনি। টাস্কানির বরফ কী দিয়ে মোড়া ছিল, তা নিয়ে সূত্রে অমিল আছে। আমরা ১৮৩৩ সালের এশিয়াটিক সোসাইটির জার্নাল মেনেছি: চামড়ার কারখানার শুকনো গাছের ছাল আর খড়। পরের অনেক লেখায় কাঠের গুঁড়োর কথা আছে। হাড়গিলের কাণ্ড কিপলিঙের কল্পনা। টাস্কানি পৌঁছনোর তারিখ সূত্রভেদে ৫ থেকে ১৩ সেপ্টেম্বর। রবীন্দ্রনাথের কুলফিতে আমেরিকার বরফ থাকার কথা আমাদের অনুমান, প্রমাণ নেই। ডাক্তারের সার্টিফিকেটের নিয়ম ছিল জোগান কম পড়লে।\n#বরফেরইতিহাস #পুরোনোকলকাতা #বাংলারইতিহাস #খাবারেরইতিহাস #কুলফি #গল্পজানলা",
+  "tags": [
+   "বরফের ইতিহাস",
+   "কলকাতার বরফ",
+   "ফ্রিজের আগে",
+   "পুরোনো কলকাতা",
+   "সেকালের কলকাতা",
+   "কলকাতার ইতিহাস",
+   "বাংলার ইতিহাস",
+   "কুলফির ইতিহাস",
+   "রবীন্দ্রনাথের ছেলেবেলা",
+   "জোড়াসাঁকো",
+   "চুঁচুড়া হুগলি",
+   "খাবারের ইতিহাস",
+   "দুশো বছর আগে",
+   "history of ice in india",
+   "calcutta ice house",
+   "ice trade boston calcutta",
+   "old kolkata history",
+   "bengali food history",
+   "bengali history documentary",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "comment": "আপনাদের পাড়ায় প্রথম ফ্রিজ এসেছিল কাদের বাড়িতে? বাটি হাতে বরফ চাইতে গিয়েছিলেন কখনও? কমেন্টে লিখুন 🧊"
+ },
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "Kolkata river ghat in 1833 in golden sun: one gigantic crystal-clear glowing pale-blue block of ice, taller than a man, thick cold white mist rolling off it, clean bare ice with nothing stuck to it, beside it one astonished Bengali porter of thirty, bare-chested in a white dhoti, eyes wide, one open palm stretched towards the ice without touching it, his other arm hanging at his side, a tall wooden sailing ship behind; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
+  },
+  {
+   "id": "t2",
+   "p": "a rich close-up at dusk in an old Kolkata lane: a wide clay pot heaped with sparkling crushed ice, tin cone moulds standing in it, and in front on a green sal-leaf plate three creamy pale-gold kulfis with pistachio slivers, cold mist, warm lantern glow, blurred old houses behind, no people, no hands; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
+  },
+  {
+   "id": "t3",
+   "p": "a rich close-up in a colonial Kolkata room about 1850: a tall cut-glass goblet of rose-red sherbet full of big clear shining chunks of ice, cold mist and droplets, beside it a large block of ice on a silver tray, a teak ice chest with its lid open glowing behind, warm lamplight, no people, no hands; the main subject fills the right side of the picture, the left 40 percent of the picture is plain, calm and empty with a soft warm dark-red and brown painterly background; rich, glowing and readable at a glance; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters",
+   "chars": []
+  }
+ ],
+ "lane": "food",
+ "keyword": "বরফের ইতিহাস"
+}

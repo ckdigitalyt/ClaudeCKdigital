@@ -1,0 +1,71 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/borofer_jahaj/t1.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.56,
+   "badge": "",
+   "lines": [
+    [
+     "বরফ ছুঁয়ে",
+     "yellow"
+    ],
+    [
+     "হাত পুড়লো?",
+     "white"
+    ]
+   ],
+   "strip": "কলকাতার ঘাট, ১৮৩৩",
+   "title": "কলকাতার বরফ আসতো আমেরিকা থেকে! দুশো বছর আগে, জাহাজে চার মাস… সব গললো না কেন? 😮 | Bengali History"
+  },
+  {
+   "art": "tools/longform/borofer_jahaj/t2.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.54,
+   "badge": "",
+   "lines": [
+    [
+     "কুলফির বরফ",
+     "yellow"
+    ],
+    [
+     "এলো কোথা থেকে?",
+     "white"
+    ]
+   ],
+   "strip": "জোড়াসাঁকোর গলি",
+   "title": "রবি ঠাকুরের ছেলেবেলার কুলফিতে কি আমেরিকার বরফ ছিল? ফ্রিজের আগের কলকাতা | Bengali Food History"
+  },
+  {
+   "art": "tools/longform/borofer_jahaj/t3.jpg",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "text_side": "left",
+   "text_w": 0.5,
+   "badge": "",
+   "lines": [
+    [
+     "বরফ চাই?",
+     "yellow"
+    ],
+    [
+     "চিঠি আনুন!",
+     "white"
+    ]
+   ],
+   "strip": "জাহাজ আসেনি!",
+   "title": "বরফ কিনতে ডাক্তারের সার্টিফিকেট! জাহাজ দেরি করলেই হাহাকার… ফ্রিজের আগের কলকাতা | Bengali History"
+  }
+ ]
+}
