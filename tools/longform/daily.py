@@ -285,6 +285,11 @@ def main():
     if "--no-upload" in sys.argv:
         prepaint(name)
         return
+    from preflight import check  # voice, reviewed pictures, cards, video: any failure stops the upload
+    fails = check(name, ep, out, ROOT / ep["img_dir"])
+    if fails:
+        sys.exit("upload check failed, nothing uploaded:\n  " + "\n  ".join(fails))
+    log.info("upload check passed")
     from bvg.config import load_config
     from bvg.upload import credentials_available, upload
     if not credentials_available():
