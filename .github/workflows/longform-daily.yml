@@ -43,17 +43,8 @@ jobs:
           pip install mediapipe rembg onnxruntime || echo "animation libraries missing: pictures stay still"
           python -c "from PIL import features; assert features.check('raqm'), 'Pillow lacks raqm'"
 
-      - name: Maya 2 voice on CPU (own venv)
-        run: |
-          free -g; nproc
-          if [ "$(free -g | awk '/Mem:/{print $2}')" -lt 14 ]; then
-            echo "::error::runner has under 14 GB RAM (the repo must be public for 16 GB runners)"; exit 1; fi
-          python -m venv /opt/maya
-          /opt/maya/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-          /opt/maya/bin/pip install -q "transformers==5.6.2" "tokenizers>=0.22,<0.23" numpy scipy soundfile \
-            speechbrain==1.1.2 "huggingface_hub>=1.0" safetensors pyyaml
-          /opt/maya/bin/pip install -q --no-deps "maya3 @ git+https://github.com/MayaResearch/maya2-native@c6b376868e268551d065c4206193e96257bef4a1"
-          echo "MAYA_PYTHON=/opt/maya/bin/python" >> "$GITHUB_ENV"
+      - name: Runner size
+        run: free -g; nproc  # no local voice: ElevenLabs only (owner, 24 Dec 2026), so no Maya install (about 50 s a run)
 
       - name: Cache the voice models
         uses: actions/cache@v4

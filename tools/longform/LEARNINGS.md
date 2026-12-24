@@ -310,3 +310,34 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
   একানড়ে painted with two legs, noon pictures with a moon (the shared style string says "dramatic moonlight"),
   the few shots where one hand rests on another person.
 - The two-part story is the binge test (PLAYBOOK lesson 6): compare part 2 views with part 1 after 7 days.
+
+## 2026-12-24 — Weekly pipeline review #1 (16-24 Dec; scheduled task, Sonnet)
+- **Repaints**: pithe_bhoot 4 rounds (#172, #174, #175, #196; 10 + 3-hand + extra-boys + a 4-handed girl), zamindar_heshel
+  5 rounds (#182, #191, #192, #193, #194; 15 + 5 + 2 + 1 pictures). About 45 paint-episode runs since 21 Dec, all green.
+  Repeating causes: taps and glass panes in 1890s kitchens, shirts on villagers, moon/hills seen through windows (the
+  shared style string says "dramatic moonlight"), a person painted twice, a character drawn wrong (Pishima young,
+  Nitai bearded), extra hands. **Shared fix**: `images_cf.shot_prompt` now adds PERIOD (for settings dated before 1950),
+  NO_MOON (unless the shot text names the moon) and ONCE (each person once, no twins) to every people shot; test in
+  tests/test_prompt_rules.py. Still open: the style string's "dramatic moonlight" lives in each episode file (script
+  work, not touched here); a "one cook" shot is still safest with exactly one person in the prompt.
+- **Builds**: daily build 40-115 min, almost all in "Make and upload the episode" (14-65 min and growing with the
+  parallax and animation work); paint runs 40 s-5 min. Only failure in the window: 23 Dec 17:35 (dak_harkara/pithe_bhoot
+  title-card `card_t` None in make_short), already fixed by #179. Two daily runs on 24 Dec 00:55/00:57 were cancelled by
+  hand. No failed upload check yet (preflight is only a few hours old). **Change**: removed the Maya venv install
+  (~47 s) from longform-daily.yml; the voice chain is ElevenLabs only, so it was dead weight on every run, including
+  runs with nothing to build. Kept the Hugging Face cache step (the depth model uses it).
+- **Cloudflare** (cf_usage.json, period from 19 Dec): 21,913 / 37,736 / 29,585 / 8,370 / 38,387 / 23,880 neurons a day.
+  Overage over the free 10k/day = 101.5k neurons = about $1.12 of the $2 usage allowance; the code cap is 160k, so 58k
+  remain (about two more heavy repaint days). At this pace the cap is reached about 27 Dec and painting stops until the
+  period resets on 19 Jan. Repaints are the cost: one fresh episode (~40 shots) fits inside the free 10k, a repaint
+  round of 15 pictures does not. 22 Dec's 8,370 may be an undercount (the counter was wiped once before).
+- **ElevenLabs** (estimate, ~1 credit per character): a script is 5.0-6.0k characters (cartoon pithe_bhoot 2.6k).
+  Ten videos voiced since 16 Dec = about 45k fresh characters, but every rebuild voices the changed scenes again, which
+  is how the 40k ran out on 23 Dec. 14 scripts wait unpublished = about 76k credits for one voicing each; with the two
+  Maya-voiced videos redone (~8k, owner's call) and normal rebuilds the 121k Creator month still holds if rebuilds stay
+  under about 1 in 3. Warning sign: more than 20 rebuilds a month.
+- **Queue**: 22 episodes in queue.txt, 4 approved (3 already published), so only zamindar_heshel is built-and-ready;
+  13 scripts (patri_dekha ... dai_ma) have no reviewed pictures. The weekly writer is ahead of the painter/reviewer:
+  the bottleneck is the picture review, not scripts. Do not write more scripts until the review catches up.
+- **Needs the owner**: re-voice the two Maya-voiced public videos? (rule: published videos stay untouched unless the
+  owner asks); whether to raise the Cloudflare cap if painting stops before 19 Jan.
