@@ -290,7 +290,7 @@
   },
   {
    "id": 5,
-   "narration_bn": "টুকাই হাঁ। সত্যিই তাই। পাঁচশো বছর আগেও এ দেশে কেউ লঙ্কা চোখে দেখেনি। সে এসেছে সমুদ্র পেরিয়ে, পর্তুগিজদের জাহাজে। আর তার আদি বাড়ি আরও দূরে, আমেরিকায়।",
+   "narration_bn": "টুকাই হাঁ। সত্যিই তাই। সাড়ে পাঁচশো বছর আগেও এ দেশে কেউ লঙ্কা চোখে দেখেনি। সে এসেছে সমুদ্র পেরিয়ে, পর্তুগিজদের জাহাজে। আর তার আদি বাড়ি আরও দূরে, আমেরিকায়।",
    "mood": "reveal",
    "gap": 0.8,
    "shots": [
@@ -522,13 +522,13 @@
   },
   {
    "id": 13,
-   "narration_bn": "ঠাকুমা বললেন, এটা গোলমরিচ। আর এটা পিপুল। সেকালে ঝাল দিতো এরাই। আর দিতো আদা, আর ঝাঁঝালো সরষে।",
+   "narration_bn": "ঠাকুমা বললেন, এটা গোলমরিচ। আর ওই সরু কালচে জিনিসটা? ঠাকুমা বাটিটা চট করে আঁচলের আড়ালে সরিয়ে নিলেন। ওটা কী, সেটা দুপুরে তোর জিভই বলবে।",
    "mood": "hush",
    "gap": 0.8,
    "shots": [
     {
      "id": "s18",
-     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Thakuma sits on a low wooden plank and holds up between her fingers one thin dark-grey long-pepper catkin to show it, a small bowl of black peppercorns in her lap; Tukai squats beside her, staring at it with a frown of suspicion; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
+     "p": "inside a mud-walled village kitchen with a low thatched roof and solid walls all round, no window, nothing outside visible, a clay oven with a wood fire, brass and bell-metal pots on a low shelf: Thakuma sits on a low wooden plank and smiles slyly, one hand resting on a small open bell-metal bowl of black peppercorns in her lap, her other hand drawing a second small bell-metal bowl behind the loose end of her sari so that its contents are hidden; Tukai squats beside her, staring at it with a frown of suspicion; Thakuma, looking about sixty-five, in her white cotton sari with a broad red border, the end tucked at the waist, white shell and red bangles, sindoor in her parting and a brown woollen shawl over her shoulders; Tukai in his hand-knitted mustard-yellow woollen sweater over a white half-sleeve shirt, navy-blue half-trousers and a green woollen muffler round his neck, a ten-year-old boy drawn small as a real child; every person has exactly two arms and two hands, each arm joined to its own shoulder, five fingers on each hand, normal round heads, smooth even skin with no marks or spots, whole heads in the picture with room above; realistic painted faces, not cartoon, not chibi",
      "move": "push",
      "focus": [
       0.5,
@@ -543,16 +543,21 @@
    "lines": [
     {
      "who": "THAKUMA",
-     "say": "এটা গোলমরিচ। আর এটা পিপুল। সেকালে ঝাল দিতো এরাই। আর দিতো আদা, আর ঝাঁঝালো সরষে।"
+     "say": "এটা গোলমরিচ।"
+    },
+    {
+     "who": "THAKUMA",
+     "say": "ওটা কী, সেটা দুপুরে তোর জিভই বলবে।",
+     "tone": "laughing"
     }
    ],
    "texts": [
     {
-     "text": "গোলমরিচ আর পিপুল",
-     "say": "আর এটা পিপুল",
+     "text": "ওটা কী?",
+     "say": "ওই সরু কালচে জিনিসটা",
      "pos": "top_left",
      "dur": 2.8,
-     "at": 1.9
+     "at": 2.4
     }
    ],
    "mood_gain": 0.3
@@ -986,18 +991,18 @@
   },
   {
    "id": 29,
-   "narration_bn": "আর মাছ-ভাত? সে তো বাঙালির বহু শতকের সঙ্গী। পুকুর, খাল, বিল, নদী, মাছ সবখানে।",
-   "mood": "dawn",
+   "narration_bn": "টুকাই আড়চোখে তাকালো। সেই সরু কালচে জিনিসের বাটিটা তখনও ঠাকুমার আঁচলের আড়ালে।",
+   "mood": "mystery",
    "gap": 0.8,
    "shots": [
     {
      "id": "s39",
-     "reuse": "s37",
+     "reuse": "s17",
      "focus": [
-      0.45,
-      0.45
+      0.68,
+      0.5
      ],
-     "zoom": 1.35,
+     "zoom": 1.6,
      "move": "push"
     }
    ]
@@ -1067,7 +1072,7 @@
   },
   {
    "id": 33,
-   "narration_bn": "শেষে আসল খেলা। শিলে বাটা হলো সরষে, আদা, গোলমরিচ আর পিপুল। সেই বাটায় ফুটলো মৌরলা মাছ।",
+   "narration_bn": "শেষে আসল খেলা। শিলে বাটা হলো সরষে, আদা, গোলমরিচ। আর সেই সরু কালচে জিনিসটা। ওই বাটায় ফুটলো মৌরলা মাছ।",
    "mood": "mystery",
    "gap": 0.8,
    "shots": [
@@ -1363,7 +1368,7 @@
   },
   {
    "id": 43,
-   "narration_bn": "ঠাকুমা হেসে কৌটোটা উপুড় করে দেখালেন। খালি। এ ঝাল পিপুলের, দাদুভাই। গোলমরিচের, আদার, সরষের। এই ঝালেই বাঙালি খেয়েছে হাজার বছর।",
+   "narration_bn": "ঠাকুমা হেসে কৌটোটা উপুড় করে দেখালেন। খালি। এ ঝাল পিপুলের, দাদুভাই। সেই সরু কালচে জিনিসটা। সঙ্গে গোলমরিচ, আদা, সরষে। লঙ্কা আসার আগে এই ঝালেই খেতো বাঙালি।",
    "mood": "reveal",
    "gap": 0.8,
    "shots": [
@@ -1394,7 +1399,7 @@
    "lines": [
     {
      "who": "THAKUMA",
-     "say": "এ ঝাল পিপুলের, দাদুভাই। গোলমরিচের, আদার, সরষের। এই ঝালেই বাঙালি খেয়েছে হাজার বছর।",
+     "say": "এ ঝাল পিপুলের, দাদুভাই। সেই সরু কালচে জিনিসটা। সঙ্গে গোলমরিচ, আদা, সরষে। লঙ্কা আসার আগে এই ঝালেই খেতো বাঙালি।",
      "tone": "laughing"
     }
    ],
