@@ -94,8 +94,36 @@ def peers(out: Path) -> None:
     (out / "report.md").write_text("\n".join(lines))
 
 
+# kitchen, household and "how they lived" videos: hits first, then weak ones on the same subjects
+BUILD = ("rOrQkj2zrk4 vv0rQAnFJJ8 wo4Stnz8LnY 5g7esKVsdmo A-Hyp1iWf2U q8e3We3Xzrk NQ4gcoUUkRo iTFAAYGJbmA 1xKdXdFq4Ng "
+         "s1hODcjthMk t7PObl9PSg8 cPCBRW8SLzQ nmU0p2CGpTI ks5aI3yy0yQ ghiYwBvaySo 5kKezXaSp8I ns-NPPJhumc").split()
+
+
+def built(out: Path) -> None:
+    """How hits are built: length, likes and comments per 1,000 views, description with chapters, best-liked comments."""
+    H, now = {"Authorization": f"Bearer {token()}"}, dt.datetime.now(dt.timezone.utc)
+    lines = []
+    for v in get(H, "videos", part="snippet,statistics,contentDetails", id=",".join(BUILD))["items"]:
+        st, sn = v["statistics"], v["snippet"]
+        n, s = int(st.get("viewCount", 0)), iso_secs(v["contentDetails"]["duration"])
+        age = (now - dt.datetime.fromisoformat(sn["publishedAt"].replace("Z", "+00:00"))).days
+        per = [1000 * int(st.get(k, 0)) / max(1, n) for k in ("likeCount", "commentCount")]
+        lines += [f"## {sn['title']}", f"{v['id']} | {n:,} views, {age}d | {s // 60}:{s % 60:02d} | "
+                  f"likes/1k {per[0]:.1f} | comments/1k {per[1]:.2f} | {sn['channelTitle']}", "", sn["description"][:1500], ""]
+        try:
+            top = get(H, "commentThreads", part="snippet", videoId=v["id"], order="relevance", maxResults=50,
+                      textFormat="plainText")["items"]
+        except Exception as e:  # noqa: BLE001
+            top, _ = [], lines.append(f"(comments: {e})")
+        top = sorted((t["snippet"]["topLevelComment"]["snippet"] for t in top), key=lambda c: -c["likeCount"])[:14]
+        lines += [f"- [{c['likeCount']}] {' '.join(c['textDisplay'].split())[:330]}" for c in top] + [""]
+    (out / "report.md").write_text("\n".join(lines))
+
+
 def main(lane: str, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
+    if lane == "built":
+        return built(out)
     if lane == "peers":
         return peers(out)
     H = {"Authorization": f"Bearer {token()}"}
