@@ -439,7 +439,12 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     ep = json.loads(ep_path.read_text())
     vj = out / "voiced.json"
-    voiced = json.loads(vj.read_text()) if vj.exists() else voice(ep, out)
+    voiced = json.loads(vj.read_text()) if vj.exists() else None
+    if voiced and voiced.get("tts_engine") != "eleven" and not os.environ.get("TTS_ENGINES"):
+        print(f"  cached narration was voiced with {voiced.get('tts_engine')}: re-voicing with ElevenLabs", flush=True)
+        voiced = None  # a saved Maya voicing must never ship again (owner, 24 Dec 2026)
+    if voiced is None:
+        voiced = voice(ep, out)
     if "--voice-only" in sys.argv:
         return
     phrases, scenes, total = assemble(ep, voiced, out)

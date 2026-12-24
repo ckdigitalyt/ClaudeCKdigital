@@ -562,4 +562,4 @@ def synthesize(script, cfg, outdir: Path, only_ids: set[int] | None = None):
             log.info("TTS engine %s unavailable: %s", engine, e)
         except Exception as e:  # noqa: BLE001
             log.warning("TTS engine %s failed (%s) – re-voicing the whole video with the next engine", engine, e)
-    raise RuntimeError("no TTS engine could voice the script")
+    raise RuntimeError("no TTS engine could voice the script (ElevenLabs only: check the ElevenLabs credits)")
