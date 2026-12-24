@@ -261,16 +261,21 @@
   "held": true
  },
  "borofer_jahaj": {
-  "video": "4UNisON9Fsw",
+  "video": "zmFiq53p0rc",
   "date": "2026-12-24",
+  "replaced": [
+   "4UNisON9Fsw"
+  ],
   "title": "ফ্রিজ ছিল না, তবু ১৮৩৩ সালে কলকাতায় বরফ এলো কীভাবে? পথে সব গললো না কেন? | Bengali History",
   "pending_comments": [
    [
-    "4UNisON9Fsw",
+    "zmFiq53p0rc",
     "আপনাদের পাড়ায় প্রথম ফ্রিজ এসেছিল কাদের বাড়িতে? বাটি হাতে বরফ চাইতে গিয়েছিলেন কখনও? কমেন্টে লিখুন 🧊"
    ]
   ],
-  "held": true,
-  "thumbnail": "a"
+  "deleted": [
+   "4UNisON9Fsw"
+  ],
+  "held": true
  }
 }
