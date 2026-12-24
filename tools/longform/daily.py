@@ -274,14 +274,18 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     log.info("episode %s: %s", name, ep["title"])
     # 1. images (skips any that exist; retried shots that failed stay missing -> fail loudly below)
-    subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
+    if not ep.get("film"):  # a code-drawn film (film.py) has no paintings
+        subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
     shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse")]
     missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]
     if missing:
         sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
     # 2-4. voice, render, captions, metadata
     subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
-    make_thumbnails(name, out)
+    if ep.get("film"):  # its thumbnail is drawn and reviewed beforehand
+        shutil.copy(LF / "thumbs" / name / "thumb_a.jpg", out / "thumbnail.jpg")
+    else:
+        make_thumbnails(name, out)
     if "--no-upload" in sys.argv:
         prepaint(name)
         return

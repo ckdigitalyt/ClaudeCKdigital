@@ -21,6 +21,7 @@ import sys
 from pathlib import Path
 
 LF = Path(__file__).resolve().parent
+sys.path.insert(0, str(LF))
 MIN_SECONDS = {"cartoon": 150, "default": 360}
 
 
@@ -44,6 +45,9 @@ def check_voice(out: Path) -> list[str]:
 def check_pictures(name: str, ep: dict, img_dir: Path) -> list[str]:
     rf = LF / "reviewed" / f"{name}.json"
     seen = json.loads(rf.read_text()) if rf.exists() else {}
+    if ep.get("film"):
+        from film import film_sha
+        return [] if seen.get("film") == film_sha(ep) else ["film: the drawings changed since the review, or were never reviewed"]
     bad = []
     for i in picture_ids(ep):
         f = img_dir / f"{i}.jpg"

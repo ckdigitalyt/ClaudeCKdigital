@@ -527,6 +527,14 @@ def main():
     srt(phrases, out / "captions.srt")
     metadata(ep, chapters, out)
     print(f"narration {total:.1f}s, {len(spec['shots'])} shots, chapters: {chapters}", flush=True)
+    if ep.get("film"):  # drawn by code (film.py), not painted
+        sys.path.insert(0, str(ROOT / "tools/longform"))
+        import film
+        if "--no-render" not in sys.argv:
+            film.render(ep, spec, scenes, out)
+        else:
+            film.prepare(ep, scenes, spec["phrases"][-1]["t1"] + spec["tail"], out)
+        return
     if "--no-render" not in sys.argv:
         sys.path.insert(0, str(ROOT / "tools/short"))
         import make_short

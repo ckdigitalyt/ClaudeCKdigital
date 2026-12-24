@@ -31,6 +31,9 @@ def main() -> None:
     rf = LF / "reviewed" / f"{name}.json"
     rf.parent.mkdir(exist_ok=True)
     seen = json.loads(rf.read_text()) if rf.exists() else {}
+    if ep.get("film"):  # code-drawn: one fingerprint for all the drawings
+        from film import film_sha
+        seen["film"] = film_sha(ep)
     for pid in picture_ids(ep):
         if only and pid not in only:
             continue
