@@ -1,0 +1,73 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "text_side": "left",
+   "text_w": 0.58,
+   "badge": null,
+   "lines": [
+    [
+     "১০০ বছর আগের",
+     "yellow"
+    ],
+    [
+     "রান্নাঘর",
+     "white"
+    ]
+   ],
+   "title": "১০০ বছর আগে গ্যাস-ফ্রিজ ছাড়া বাঙালির রান্নাঘর চলতো কীভাবে? | হারিয়ে যাওয়া রান্নার গল্প",
+   "text_top": 34,
+   "pill": "গ্যাস-ফ্রিজ নেই!",
+   "pill_w": 290
+  },
+  {
+   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "text_side": "left",
+   "text_w": 0.5,
+   "badge": null,
+   "lines": [
+    [
+     "হারিয়ে গেল",
+     "yellow"
+    ],
+    [
+     "যেসব রান্না",
+     "white"
+    ]
+   ],
+   "title": "বাঙালির পাত থেকে হারিয়ে গেল যেসব রান্না | ১০০ বছর আগের রান্নাঘর",
+   "text_top": 34
+  },
+  {
+   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "text_side": "left",
+   "text_w": 0.58,
+   "badge": null,
+   "lines": [
+    [
+     "গ্যাস নেই, ফ্রিজ নেই!",
+     "yellow"
+    ],
+    [
+     "৩৫ জনের রান্না!",
+     "white"
+    ]
+   ],
+   "title": "না গ্যাস, না ফ্রিজ, না মিক্সি! ১০০ বছর আগে বাঙালির ঘরে রান্না হতো কীভাবে?",
+   "text_top": 34
+  }
+ ]
+}
