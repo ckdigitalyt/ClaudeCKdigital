@@ -363,9 +363,11 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - images_cf: mark a shot `"abroad": true` when it is outside Bengal (drops the "Bengali faces, never snow" rule), and `"period": true` when an
   old scene sits in an episode whose paint_setting has no year (adds the no-taps, no-glass-panes rule).
 
-## 2026-12-24 — Free pictures without a quota, and real archive pictures
-- `paint-free.yml` paints the missing pictures with the same model (FLUX.2 klein 4B, Apache 2.0) on GitHub's runners, one
-  job a picture. Use it when Cloudflare's day is spent; Pollinations' balance is empty.
+## 2026-12-24 — Online painting only, and real archive pictures
+- **Pictures are painted online only** (owner, 24 Dec): the same model run on GitHub's CPUs followed prompts far worse
+  (invented onlookers, bulbs in 1850, a third hand), took 30-60 minutes a picture, and was removed. A small extra
+  Cloudflare spend inside the $7 month is fine: paint-episode.yml `extra_neurons` (max 10,000 a day, ~11 cents).
+- "no people" counted as people, so close-ups of things got every rule about faces and saris. `shows_people()` fixes it.
 - A documentary shot may show a real out-of-copyright picture: `archive_frame.py` frames and labels it, `"archive"` on
   the shot shows it with a camera move only. Never animate the content of a real picture. Credit it in the description.
 - Painted documentary pictures get drifting cold mist where their text has mist, plus ripples on sea and ocean.

@@ -6,7 +6,7 @@ on:
         description: "episode name (default: next in the queue)"
         default: ""
       extra_neurons:
-        description: "owner-approved one-off extra Cloudflare neurons for today (max 2000, ~2 cents)"
+        description: "owner-approved one-off extra Cloudflare neurons for today (max 10000, ~11 cents)"
         default: "0"
       only:
         description: "repaint just these picture ids, comma separated, even if already painted (rejected at review)"
