@@ -72,12 +72,3 @@ def test_object_pictures_get_no_people_rules(tmp_path):
     assert I.EMPTY in q and "sindoor" not in q and "faces" not in q and "Anatomy" not in q
     q = I.shot_prompt({"id": "b", "p": "one workman guiding a block, nobody else"}, spec, tmp_path)
     assert I.ANATOMY in q and "sindoor" in q and I.EMPTY not in q
-
-
-def test_short_prompt_puts_the_scene_first():
-    import images_cf as I
-    spec = {"style": "oil painting, true-to-life Bengali faces, no text", "characters": {"RAM": "Ram, a thin cook, wearing a dhoti"}}
-    q = I.short_prompt({"id": "a", "p": "a slab of ice in 1830, no people"}, spec)
-    assert q.startswith("a slab of ice") and "Bengali" not in q and "people" not in q and "electric" not in q
-    q = I.short_prompt({"id": "b", "p": "RAM stands holding a basket", "chars": ["RAM"]}, spec)
-    assert q.startswith("Ram, a thin cook") and "RAM" not in q and "nobody" not in q

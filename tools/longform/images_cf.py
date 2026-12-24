@@ -128,35 +128,8 @@ def run_poll(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
-_LOCAL = None
-
-
-def run_local(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
-    """The same FLUX.2 [klein] 4B (Apache 2.0 weights), run on this machine's CPU: free, no quota, but slow.
-    KLEIN_DIR holds dit.gguf, llm.gguf and vae.safetensors (paint-free.yml downloads them)."""
-    global _LOCAL
-    d = Path(os.environ["KLEIN_DIR"])
-    if _LOCAL is None:
-        from stable_diffusion_cpp import StableDiffusion
-        _LOCAL = StableDiffusion(diffusion_model_path=str(d / "dit.gguf"), llm_path=str(d / "llm.gguf"),
-                                 vae_path=str(d / "vae.safetensors"), vae_decode_only=not refs,
-                                 diffusion_flash_attn=True, n_threads=os.cpu_count() or 4, verbose=False)
-    ims = []
-    for r in refs[:4]:
-        im = Image.open(r).convert("RGB")
-        im.thumbnail((512, 512))
-        ims.append(im)
-    t = time.time()
-    img = _LOCAL.generate_image(prompt=prompt, width=w, height=h, sample_steps=4, cfg_scale=1.0, vae_tiling=True,
-                                seed=int(os.environ.get("KLEIN_SEED", "7")), **({"ref_images": ims} if ims else {}))[0]
-    print(f"  painted here in {time.time() - t:.0f} s", flush=True)
-    return img.convert("RGB")
-
-
 def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     """Cloudflare first; once its allowance is gone, Pollinations, then the HF Space; then NVIDIA for shots without references."""
-    if os.environ.get("IMAGES_PROVIDER") == "local":
-        return run_local(prompt, refs, w, h)
     errs = []
     if os.environ.get("IMAGES_PROVIDER") == "pollinations":
         DEAD.add("cf")
@@ -221,8 +194,9 @@ def allowed(days: dict, today, cost: int) -> bool:
     over = sum(max(0, n - FREE_PER_DAY) for d, n in days.items() if start <= d < today.isoformat())
     t = int(days.get(today.isoformat(), 0)) + cost
     t_over = max(0, t - FREE_PER_DAY)
-    # a one-off extra the owner approves for a few fix-up pictures (owner, 23 Dec 2026), never more than 2,000
-    extra = min(max(int(os.environ.get("CF_DAY_EXTRA", "0") or 0), 0), 2000)
+    # a one-off extra the owner approves (24 Dec 2026: "if little extra money is required, so be it"), never more than
+    # 10,000 (~$0.11) a day and always inside the month's limit below
+    extra = min(max(int(os.environ.get("CF_DAY_EXTRA", "0") or 0), 0), 10000)
     return t_over == 0 or (t_over <= CF_DAY_OVERAGE + extra and over + t_over <= CF_PERIOD_OVERAGE)
 
 
@@ -402,32 +376,6 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
 
 
-def re_outdoor(p: str) -> bool:
-    return any(w in p.lower() for w in ("field", "river", "ghat", "street", "pond"))
-
-
-def short_prompt(sh: dict, spec: dict) -> str:
-    """The scene first and only the rules it needs. Run locally, the model gives every sentence of the full prompt
-    weight: saris, onlookers and a wristwatch turned up in scenes that never asked for them (borofer_jahaj, 24 Dec 2026)."""
-    chars, people = spec.get("characters", {}), shows_people(sh)
-    style = spec["style"] if people and not sh.get("abroad") else ", ".join(c for c in spec["style"].split(", ") if "face" not in c.lower())
-    scene = sh["p"]
-    for n in sh.get("chars", []):
-        scene = scene.replace(n, core(chars[n]) + ", dressed as in the reference image,", 1).replace(n, "the same person")
-    rules = [] if sh.get("abroad") else ["flat open horizon"] if re_outdoor(sh["p"]) else []
-    # say what IS there: this model has no negative prompt, and "no electric light" painted light bulbs (s56, s70)
-    import re
-    style = style.replace("Bengali faces", "Bengali features")  # "faces" in every prompt adds a second person
-    scene = re.sub(r",? *(nobody else in the picture|no (people|hands|hills|text|letters|numbers|moon))\b", "", scene)
-    if people:
-        rules += ["natural bodies and hands", *([] if sh.get("abroad") else ["Bengali clothing and features"])]
-    if sh.get("period") or _old_year(sh["p"]):
-        rules.append("authentic pre-industrial setting and clothing, lit only by sun, candle or oil lamp")
-    end = "" if not sh.get("thumb") else THUMB_DOC if people and spec.get("format") == "documentary" else \
-        THUMB_STYLE if people else THUMB_THINGS
-    return f"{scene}. {'; '.join(rules)}. {style}; one single painting, not a photograph{end}"
-
-
 def contact_sheet(spec: dict, out: Path) -> None:
     """OUTDIR/_sheet.jpg: every picture of the episode, labelled, for the review before release."""
     from PIL import ImageDraw
@@ -515,8 +463,7 @@ def main():
         f = out / f"{sh['id']}.jpg"
         if only is not None and sh["id"] not in only:
             continue
-        local = os.environ.get("IMAGES_PROVIDER") == "local"
-        prompt = short_prompt(sh, spec) if local else shot_prompt(sh, spec, out)
+        prompt = shot_prompt(sh, spec, out)
         side = f.with_suffix(".txt")  # the prompt each picture was made from: an edited prompt repaints the shot
         # repaint only when the shot's own text changed, not when a rule shared by every shot was edited
         if f.exists() and not force and (not side.exists() or sh["p"] in side.read_text()):
