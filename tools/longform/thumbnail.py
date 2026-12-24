@@ -134,10 +134,10 @@ def render(v, badge, out):
         y += (b[3] - b[1]) + 24
         end = (x + b[2], y - 24 - (b[3] - b[1]), b[3] - b[1])
     if v.get("pill"):  # one short fact in red, on the same row as the last line
-        f = fit(v["pill"], v.get("pill_w", 400), 78, 80)[0]
+        f = fit(v["pill"], v.get("pill_w", 400), 200, 72)[0]
         d = ImageDraw.Draw(canvas)
         b = d.textbbox((0, 0), v["pill"], font=f, language="bn")
-        px, ph = end[0] + 34, b[3] - b[1] + 40
+        px, ph = end[0] + 26, b[3] - b[1] + 40
         py = end[1] + (end[2] - ph) // 2
         d.rounded_rectangle((px, py, px + b[2] - b[0] + 44, py + ph), radius=16, fill=(200, 18, 28))
         d.text((px + 22 - b[0], py + 20 - b[1]), v["pill"], font=f, fill=(255, 255, 255), language="bn")
