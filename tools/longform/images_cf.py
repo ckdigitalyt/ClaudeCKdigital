@@ -197,8 +197,8 @@ def allowed(days: dict, today, cost: int) -> bool:
     # a one-off extra the owner approves (24 Dec 2026: "if little extra money is required, so be it"), never more than
     # 10,000 (~$0.11) a day and always inside the month's limit below
     extra = min(max(int(os.environ.get("CF_DAY_EXTRA", "0") or 0), 0), 10000)
-    # owner, 24 Dec 2026, "Some more pictures is fine today" (fixes to the ice video): this one date, ~4 cents
-    extra += {"2026-12-24": 4000}.get(today.isoformat(), 0)
+    # owner, 24 Dec 2026, "Some more pictures is fine today", then "Do now" (inked runner thumbnails): this one date, ~6 cents
+    extra += {"2026-12-24": 5500}.get(today.isoformat(), 0)
     return t_over == 0 or (t_over <= CF_DAY_OVERAGE + extra and over + t_over <= CF_PERIOD_OVERAGE)
 
 
