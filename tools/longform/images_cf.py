@@ -286,8 +286,8 @@ CULTURE = ("Authentic West Bengal (India), not generic India: Bengali faces, clo
            "a Hindu widow wears a plain borderless white sari, no bangles, no sindoor and no jewellery except tulsi beads; a married "
            "woman wears sindoor in her hair parting and white shankha with red pola bangles; village men wear a dhoti "
            "with a fatua, panjabi or bare chest and a chador or gamchha; nothing newer than the stated year (in old "
-           "stories no wristwatches, plastic, zips, printed T-shirts or electric lights) unless the scene names them; "
-           "the Bengal plains are flat: no hills or mountains unless the setting names them; village houses are mud, "
+           "stories bare wrists, hand-woven unstitched cloth, clay, brass and wood, oil lamps) unless the scene names them; "
+           "Bengal is one flat plain to a level horizon with low trees; village houses are mud, "
            "thatch, tin or old brick, never Western; Bengal never has snow, even in winter")
 HEADROOM = ("Frame everyone with their whole head and hair inside the picture and clear space above the heads; "
             "nobody cut off at the top edge")
@@ -311,8 +311,8 @@ ANATOMY = ("Anatomy: every person has exactly two arms and two hands, each arm j
 # villagers, the moon or hills seen through windows (the shared style says "dramatic moonlight"), a cook painted twice.
 PERIOD = ("Nothing out of period for the stated year: no taps, sinks, pipes, door knobs, glass window panes (windows are "
           "open wooden shutters or bars), no shirts or buttons on villagers, no plastic")
-NO_MOON = ("No moon, no crescent moon and no hills or mountains anywhere in the picture, not even seen through a "
-           "window or door")
+# hills are not named here: a "no hills" rule put them into three windows of borofer_jahaj (24 Dec 2026)
+NO_MOON = "No moon and no crescent moon in the sky; the land is level and flat to the horizon"
 ONCE = ("Each person appears exactly once: no duplicated, twin or mirrored figures, no extra bystanders")
 
 
