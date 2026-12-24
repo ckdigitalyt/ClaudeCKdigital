@@ -138,7 +138,7 @@
    "shots": [
     {
      "id": "s08",
-     "p": "close-up in a narrow lane of old Kolkata at dusk, tall old brick houses with wooden shutters close behind: a round-bellied unglazed clay pot packed with crushed ice, five small plain narrow cone-shaped tin moulds with flat round lids standing upright in the ice, beads of cold water on the metal, one small open clay oil lamp with a tiny flame beside it, no people, no hands, no text, no letters, no numbers",
+     "p": "close-up in a narrow lane of old Kolkata at dusk, tall old brick houses with wooden shutters close behind: a round-bellied unglazed clay pot packed with crushed ice, five slim pointed cone-shaped dull tin kulfi moulds, pointed end down and pushed deep into the ice, only their wide tops with flat round tin lids showing, beads of cold water on the metal, one small shallow clay oil lamp with a tiny flame on the ground beside it, no people, no hands, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -943,7 +943,8 @@
    "shots": [
     {
      "id": "s56",
-     "p": "Kolkata about 1850, before the thick arched wooden door of a windowless masonry ice store: a tired Bengali man of thirty-five with a neat black moustache, in a white dhoti and a white cotton chador over his shoulders, holding out one small folded blank paper with his right hand to a stern English storekeeper of fifty with grey side whiskers and a dark coat who stands with his arms at his sides, evening light, no text, no letters, no numbers",
+     "abroad": true,
+     "p": "Kolkata about 1850, before the thick arched wooden door of a windowless masonry ice store: a tired Bengali man of thirty-five with a neat black moustache, in a white dhoti and a white cotton chador over his shoulders, holding out one small folded blank paper with his right hand to a stern pale-skinned British storekeeper of fifty with ginger-grey side whiskers and a dark tailcoat who stands with his arms at his sides, outdoors in warm evening sunlight, a plain white outer wall, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1070,7 +1071,7 @@
    "shots": [
     {
      "id": "s63",
-     "p": "dusk in the 1860s on the long upper veranda of a grand old north Kolkata mansion: a slim eight-year-old Bengali boy with short black hair in a plain white cotton kurta and white dhoti, seen from behind, standing at the iron railing and looking down at the dark lane below where one small lantern glows, tall green shutters, face not visible, nobody else in the picture, no text, no letters, no numbers",
+     "p": "dusk in the 1860s on the long upper veranda of a grand old north Kolkata mansion, long and empty: a solitary slim eight-year-old Bengali boy, a lone small figure in the middle of the picture, with short black hair, in a plain white cotton kurta and white dhoti, seen from behind, standing at the straight iron railing and looking down at the dark lane below where one small lantern glows, tall green shutters, face not visible, nobody else in the picture, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1160,7 +1161,7 @@
    "shots": [
     {
      "id": "s68",
-     "p": "a grand Kolkata drawing room about 1840: a dignified Bengali merchant prince of forty-five with a thin black moustache, in a richly embroidered shawl, a long cream robe and a small flat turban, seated in a carved wooden armchair, seen from the side, looking thoughtfully at one clear block of ice on a silver tray on the table before him, both hands resting on the arms of the chair, oil lamps, no text, no letters, no numbers",
+     "p": "a grand Kolkata drawing room about 1840: a portrait of one man sitting alone, a dignified Bengali merchant prince of forty-five with a thin black moustache, in a richly embroidered shawl, a long cream robe and a small flat turban, seated in a carved wooden armchair, seen from the side, looking thoughtfully at one clear block of ice on a silver tray on the table before him, both hands resting on the arms of the chair, oil lamps, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,

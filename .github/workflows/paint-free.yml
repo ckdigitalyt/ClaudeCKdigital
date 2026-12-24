@@ -9,7 +9,7 @@ on:
       seed: {description: "another seed gives another picture from the same text", default: "7"}
 permissions:
   contents: write
-concurrency: {group: "paint-free-${{ inputs.episode }}"}
+concurrency: {group: "paint-free-${{ inputs.episode }}-${{ inputs.only }}"}
 jobs:
   plan:
     runs-on: ubuntu-latest
