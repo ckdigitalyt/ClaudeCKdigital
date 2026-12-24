@@ -372,3 +372,10 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
   the shot shows it with a camera move only. Never animate the content of a real picture. Credit it in the description.
 - Painted documentary pictures get drifting cold mist where their text has mist, plus ripples on sea and ocean.
 - Wikimedia refuses full-size originals to this machine: ask for its standard thumbnail widths, slowly.
+
+## 2026-12-24 · Ice video: wrong hands and legs got past review (owner)
+- The owner found a loose forearm (1:58) and wrong horse legs (3:11); a recheck found a man with three hands (6:08). The
+  first review looked at small frames. Before every build count each person's hands and each animal's legs at 900 px or more.
+- What paints cleanly: arms folded, hands out of the picture or behind an object, animals in full side profile at a distance.
+- One picture stood in for four scenes, so its fault showed four times: use a picture with people or animals at most twice.
+- `inputs[only]` on paint-episode.yml repaints every id named: to look at a picture, fetch it, never list it there.
