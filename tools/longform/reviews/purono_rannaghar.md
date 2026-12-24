@@ -1,13 +1,13 @@
 # Deep review: purono_rannaghar (24 Dec 2026, Opus, two rounds)
 
-**Verdict: GO after fixes; all fixes from both rounds are in the script below. NOT greenlit: waits for the owner's approval.**
+**Verdict: GO (Opus, 24 Dec, third read of the final text). Owner approved the title and the script on that GO.**
 
 - Round 1 (zamindar version): answer the title with quantities, ovens, order and serving; name the lost dishes; cut the Rassundari section.
 - Owner: one clear topic. Now food history of an ordinary joint family; no zamindar.
 - Round 2: a widow would not serve fish, so she admits it is dal; modest daily food; shared pond; two ovens in separate corners;
   words the voice could misread replaced (পলায়, কুনকেয়, ক'টা).
 
-# ১০০ বছর আগের বাঙালি রান্নাঘর: final script for approval
+# ১০০ বছর আগের বাঙালি রান্নাঘর: final script
 
 **Title:** ১০০ বছর আগে গ্যাস-ফ্রিজ ছাড়া বাঙালির রান্নাঘর চলতো কীভাবে? | হারিয়ে যাওয়া রান্নার গল্প
 
@@ -117,7 +117,7 @@
 
 *Picture: A quiet, spotless oven in its own corner, Thakuma in a ray of light. Movement: Dust motes, soft light.*
 
-**22.** সেদিন সকালে দরজায় উঁকি দিলেন জ্যাঠামশাই। গোঁফে তা দিয়ে বললেন, মাছ ছাড়া আবার খাওয়া হয় নাকি, মা? ঠাকুমা মুখ তুললেন না। শুধু বললেন, দুপুরে খেতে বোস। তারপর বলিস।
+**22.** সেদিন সকালে দরজায় উঁকি দিলেন জ্যাঠামশাই। গোঁফে তা দিয়ে বললেন, মাছ ছাড়া আবার খাওয়া হয় নাকি, মা? ঠাকুমা মুখ তুললেন না। শুধু বললেন, দুপুরে খেতে বসিস। তারপর বলিস।
 
 *Picture: Jyathamoshai leans in at the kitchen door, one hand on his moustache; Thakuma keeps cooking. Movement: Dust motes, soft light.*
 

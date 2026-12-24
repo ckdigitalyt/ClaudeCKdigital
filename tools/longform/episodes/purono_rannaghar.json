@@ -7,24 +7,1103 @@
  "keyword": "১০০ বছর আগের রান্নাঘর",
  "style": "realistic classical oil painting in the manner of a historical documentary illustration, rich warm reds, deep browns and glowing gold, soft oil-lamp and daylight as the scene says, fine visible brushwork, detailed textures of food, cloth and brass, true-to-life Bengali faces and proportions, cinematic composition, no text",
  "setting": "an ordinary farming joint family home in a flat village of West Bengal, India, winter 1926: thatched mud-walled houses around a swept earth courtyard, a mud kitchen with low clay ovens, a pond",
- "paint_setting": "each picture shows only the one moment, period and place its scene describes",
+ "paint_setting": "a village home of an ordinary joint family in flat rural West Bengal, winter 1926; the picture shows only the one moment described",
  "characters": {
-  "THAKUMA": "one warm smiling Bengali grandmother of sixty-five, dark brown skin, silver hair covered by the end of her plain white handloom cotton sari, the sari wrapped around both shoulders like a shawl, bare neck, bare ears, bare wrists",
-  "JETHU": "one cheerful Bengali farmer-householder of forty-five, medium brown skin, short oiled black hair, a thick black moustache, bare-chested with a plain cream cotton shawl over his shoulders, a simple white cotton dhoti"
+  "THAKUMA": "Thakuma, a gentle Bengali grandmother of sixty-five, dark brown skin, fine wrinkles, silver hair tied in a small bun, kind calm eyes, slim, wearing a plain white borderless handloom cotton sari wrapped around both shoulders with its end over the back of her head, bare wrists, bare ears and bare neck",
+  "JETHU": "Jethu, a cheerful Bengali village householder of forty-five, medium brown skin, short oiled black hair, a thick black moustache, a little plump, wearing a plain white cotton dhoti and a plain cream cotton shawl over his bare chest"
  },
  "voice_cast": {},
  "img_dir": "tools/longform/purono_rannaghar",
  "seed": 151,
- "scenes": [],
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "গ্যাস নেই। ফ্রিজ নেই। মিক্সি নেই। কল খুললে জলও নেই। অথচ দুপুরের মধ্যে পাত পড়বে পঁয়ত্রিশ জনের! একশো বছর আগে, বাঙালির যৌথ পরিবারের রান্নাঘরে এ ছিল চেনা দৃশ্য। কী করে হতো?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "a village mud kitchen in Bengal, 1926, early morning: at the left a low knee-high clay oven of smooth grey-brown mud built on the floor, split firewood burning with orange flames inside its open front mouth, a round-bottomed soot-black pot sitting on top of it, white steam rising; in the middle one woman of thirty in a red-bordered white cotton sari slices pumpkin on a curved iron floor-blade; at the right one woman of forty in a plain red-bordered cotton sari sits stirring a wide iron pan on a second low clay oven; brass water pots by the wall, open doorway with misty light, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "শুরু"
+  },
+  {
+   "id": 1,
+   "narration_bn": "ওই যে কাঁসার থালার সামনে জ্যাঠামশাই। চোখ বুজে বলছেন, আহা, কী মাছ! অথচ তাতে মাছই নেই। পেছনে মুখ টিপে হাসছেন তাঁর মা। বাড়ির ছোটদের ঠাকুমা।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Jethu sits cross-legged on a woven mat before a round bell-metal plate of rice and small bowls, eyes closed in delight, his right hand near his mouth with a small bite, his left hand on his knee; behind his shoulder Thakuma sits by the doorway, lips pressed in a hidden smile; through the dark doorway a clay oven glows orange, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JETHU",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "কী খাওয়ালেন ঠাকুমা? এত লোকের চালই বা কতটা? মাছ টাটকা থাকতো কীভাবে? চলুন, একটা গোটা দিন কাটিয়ে আসি সেই রান্নাঘরে। হারাতে বসা কত পদের গন্ধ সেখানে!",
+   "mood": "mystery",
+   "gap": 3.4,
+   "card": true,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "close view of the open front mouth of a low grey-brown clay oven in the dark: split logs burning with orange flames, glowing red embers, a few sparks, soot on the mud, empty kitchen floor in shadow, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s03b",
+     "reuse": "s01",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "উনিশশো ছাব্বিশ সাল। বাংলার এক গ্রাম, পৌষের ভোর। কুয়াশায় ডুবে আছে উঠোন, খড়ের চাল, তুলসীতলা। পরিবারটা আমাদের কল্পনার। কিন্তু এমন রান্নাঘর তখন ছিল বাংলার গ্রামে গ্রামে।",
+   "mood": "dawn",
+   "gap": 0.9,
+   "place": "বাংলার গ্রাম · উনিশশো ছাব্বিশ",
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "before sunrise in a flat Bengal village, winter 1926: a homestead of three thatched mud-walled houses around a swept earth courtyard, a small square mud platform with a green holy basil plant, bamboo grove behind, thick white mist lying low, one warm lamp glowing in a doorway, nobody about, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "ভোরের উনুন"
+  },
+  {
+   "id": 4,
+   "narration_bn": "সবার আগে ওঠেন ঠাকুমা। এ রান্নাঘরের প্রাণ। পুকুরে ডুব দিয়ে, কাচা শাড়ি পরে তবে উনুনের সামনে। রান্নাঘর তখন ঠাকুরঘরের মতোই পবিত্র।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "a misty village pond before sunrise, winter: Thakuma stands on the lowest wooden step at the water, holding a small brass pot in both hands, a small clay oil lamp burning on the step beside her, still dark water with mist, palm trees far behind, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "শুকনো পাতা, কাঠ, আর বাঁশের চোঙে একটা ফুঁ। দপ করে জ্বলে উঠলো আগুন। সেই ধোঁয়া-ধোঁয়া গন্ধটা মনে পড়ে? ঠাকুমার আঁচলে লেগে থাকতো।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 3.0,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s06",
+     "p": "inside a dim mud kitchen before sunrise: Thakuma sits on the floor before a low grey-brown clay oven, holding one hollow bamboo pipe to her lips with both hands and blowing into the open mouth of the oven, where dry leaves and split wood burst into bright orange flame, thin smoke, her face lit warm, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s06b",
+     "reuse": "s03",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "ঠিক তখনই উঠোনে হাঁক। রস! খেজুরগাছ থেকে নামলো ঠান্ডা রস। এক গেলাস খেলেই দাঁত কনকন! বাকিটা উনুনে বসবে। জ্বাল হতে হতে ঘন, লালচে, সুগন্ধি নলেন গুড়।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "misty winter dawn in a village courtyard: a lean date-palm sap gatherer of forty, bare-chested with a brown cotton wrap over his shoulders and a white dhoti, carries a bamboo pole on one shoulder with two round clay pots hanging from its ends; two children of eight wrapped in cotton shawls look up at him, each holding a clay cup, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s07b",
+     "p": "a wide shallow iron pan on a low outdoor clay oven with orange flames, full of bubbling thick amber-brown date-palm syrup, white steam curling up, round clay pots standing beside it, misty morning courtyard, nobody about, no text, no letters",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "এদিকে ঝনঝন শব্দ। ঠাকুমার আঁচলে বাঁধা ভাঁড়ারঘরের চাবি! চাল, ডাল, তেল, গুড়, সব তাঁর হাতে মাপা। কুনকে দিয়ে চাল, পলা দিয়ে তেল।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "close view: the knotted end of a plain white cotton sari with a heavy bunch of old iron keys tied in it, lying on a dark wooden chest; behind it a small mud-walled store room with large clay jars, a cane measuring bowl heaped with rice and a small brass oil ladle, one beam of morning light with dust, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "ভাঁড়ারের চাবি"
+  },
+  {
+   "id": 8,
+   "narration_bn": "পঁয়ত্রিশ জনের এক বেলার ভাত মানে প্রায় সাত সের চাল! কোমর বেঁধে নামতেন বাড়ির মেয়ে-বউরা। পুকুর থেকে ঘড়া ঘড়া জল, উঠোনে কাঠ চেরা, বঁটিতে আনাজের পাহাড়। হাতে হাতে কাজ, মুখে মুখে গল্প।",
+   "mood": "festive",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "সাত সের চাল!",
+     "say": "সাত সের চাল",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s09",
+     "p": "busy village courtyard on a winter morning, 1926: at the left one woman of thirty in a red-bordered cotton sari carries a round brass water pot on her hip; in the middle one bare-chested man of thirty-five in a dhoti splits a log with an iron axe; at the right one woman of forty in a red-bordered cotton sari sits cutting vegetables on a curved iron floor-blade beside a big heap of gourds, pumpkins and leafy greens, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s09b",
+     "p": "a large round cane basket heaped with white rice grains on a mud floor, a small wooden measuring bowl resting in the rice, a tall brass water pot beside it, warm side light, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "আর আসল বুদ্ধিটা ছিল কাজ সাজানোয়। উনুন মোটে দুটো। যেটা সময় নেয়, সেটা আগে। ভোরে ডাল। বেলা বাড়লে তরকারি, তারপর মাছ। ভাত নামতো একেবারে শেষে, যাতে পাতে পড়ে ধোঁয়া-ওঠা গরম।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "a mud kitchen seen from the front with two low clay ovens far apart in the two corners: on the left oven a round soot-black pot of bubbling yellow dal, on the right oven a very large round brass rice pot with a lid, orange flames in both oven mouths, steam from both pots, clean mud floor between them, nobody about, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s10b",
+     "reuse": "s01",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "ভাঁড়ারের তাকে একটা পেতলের কৌটো। তাতে নারকেল নাড়ু। রোজ কয়েকটা কমে যেতো। ঠাকুমা রোজ অবাক হওয়ার ভান করতেন! বেড়াল ঢুকেছিল বুঝি? সবচেয়ে বড় বেড়ালটির অবশ্য গোঁফ ছিল। স্বয়ং জ্যাঠামশাই!",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "a small village store room with a high wooden shelf: Jethu stands on tiptoe behind the shelf, one hand holding a round white coconut ladoo, eyebrows raised like a boy caught stealing, an open round brass tin on the shelf in front of him; in the doorway Thakuma looks away with a small knowing smile, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JETHU",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "শুনতে পাচ্ছেন? ঘষ, ঘষ, ঘষ। শিলনোড়া! আদা, জিরে, ধনে, সর্ষে। রোজকার মশলা রোজ বাটা। কৌটোর গুঁড়ো নয়।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "শিলনোড়া",
+     "say": "শিলনোড়া",
+     "pos": "top_right",
+     "dur": 2.4
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "p": "close view on a mud floor: a flat dark grey grinding stone slab, slightly tilted, with a heavy stone roller lying across it, wet yellow mustard paste on the slab, and beside it four small separate heaps of paste on a green banana leaf, pale ginger, brown cumin, green coriander seed and yellow mustard, water drops shining, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "শিলনোড়া"
+  },
+  {
+   "id": 12,
+   "narration_bn": "আর সর্ষে বাটার ঝাঁঝে গোটা রান্নাঘরের চোখে জল! তবু কেউ উঠে যেতেন না। ওখানেই তো যত গল্প, যত হাসি।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "in a village kitchen two women sit side by side on the mud floor, one of thirty and one of forty, both in red-bordered cotton saris, laughing with watering eyes, one wipes her eye with the end of her sari while the other rolls a stone roller on a grinding slab of yellow mustard paste, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s13b",
+     "reuse": "s12",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আর মশলার হিসেব? কোথাও লেখা থাকতো না। এত লোকের ডালে কতটা নুন? ঠাকুমা মুঠোয় তুলতেন, হাঁড়িতে ছড়াতেন, ব্যস। চাখতেনও না। গন্ধ শুঁকেই বলে দিতেন, আর একটু জিরে!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Thakuma sits beside a low clay oven with orange flames, her eyes half closed, face over the thick white steam of a big round pot of yellow dal, smelling it, her right hand open above the pot dropping a pinch of white salt, her left hand on her knee, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "এবার আসল প্রশ্ন। ফ্রিজ ছাড়া মাছ টাটকা থাকবে কী করে? সোজা! জ্যান্ত রাখো। কই, শিঙি, মাগুর জিইয়ে রাখা হতো বড় হাঁড়ির জলে। রান্নার আগে পর্যন্ত খলবল, খলবল!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "a big wide-mouthed round clay pot full of clear water on a mud floor, several dark live climbing perch and slender catfish swimming in it seen from above, ripples; a curious boy of seven, bare-chested in a small dhoti, leans over the rim and looks in with wide eyes, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s15b",
+     "reuse": "s10",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "chapter": "ফ্রিজ ছাড়া"
+  },
+  {
+   "id": 15,
+   "narration_bn": "বড় মাছ চাই? পাড়ার পুকুর তো আছেই! মাঝে মাঝে ভোরে জাল পড়তো। পাড়ে দাঁড়িয়ে একদল ছেলেপুলে। জাল উঠতেই রুপোলি রুই লাফ দিতো, আর সে কী চিৎকার!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "misty early morning at a village pond, 1926: two bare-chested fishermen standing knee-deep pull a wet cotton fishing net towards the bank, one big silver rohu fish in the net; on the grassy bank four village children in dhotis and cotton wraps cheer with raised arms, no text, no letters",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "রাতের বাড়তি ভাত? জল ঢেলে রাখো। সকালে পান্তা। গরমের কাঁচা আম, শীতের কুল? তেল-নুন মাখিয়ে রোদ খাওয়াও। বছরভর আচার।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "a sunny village courtyard in winter: a row of six old clay and stone jars with cloth tied over their mouths standing in the sun on a low mud ledge, one open jar showing green mango pickle in golden oil, and in front a bell-metal bowl of soaked rice in water with a green chilli and an onion, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "আর শীতের উঠোন মানেই বড়ি! ভেজানো ডাল বেটে, সাদা কাপড়ে ছোট ছোট নাক-উঁচু বড়ি। কচিকাঁচাদের একটাই কাজ। কাক তাড়ানো।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "a bright winter courtyard: a wide clean white cotton cloth spread flat on a bamboo mat, covered with hundreds of small pointed white lentil dumplings drying in neat rows; a girl of eight in a small cotton sari sits beside it holding a long thin stick, guarding it; two black crows watch from a thatched roof, no text, no letters",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "কাক যত না খেতো, পাহারাদারেরা খেতো তার বেশি। কাঁচা ডালবাটা চুরি করে খেয়েছেন কখনও? সত্যি করে বলুন!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "a boy of seven, bare-chested in a small dhoti, caught in a sunny courtyard with white lentil paste smeared around his lips and on one finger, big guilty eyes; Thakuma stands behind him with one hand on her hip, pretending to be cross, a smile in her eyes, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "কিন্তু সেই মাছ-ছাড়া মাছের রহস্য? তার জন্য তাকাতে হবে রান্নাঘরের অন্য কোণে। বহু বাড়িতেই আমিষ আর নিরামিষের উনুন ছিল আলাদা। এদিকে মাছ ভাজার ছ্যাঁকছ্যাঁক, হইচই।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 8.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "p": "a woman of thirty in a red-bordered white cotton sari sits at a low clay oven and fries thick pieces of rohu fish in a wide iron pan of hot mustard oil, bubbling and smoking, orange flames below, a clay plate of raw turmeric-yellow fish pieces beside her, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ],
+   "chapter": "দুই উনুন"
+  },
+  {
+   "id": 20,
+   "narration_bn": "আর ওদিকে নিকোনো, শান্ত একটা উনুন। নিরামিষের। ঠাকুমার রাজত্ব। ডাল, শুক্তো, ঘণ্ট, সব এখানে। সেকালে বিধবাদের মাছ-মাংস, পেঁয়াজ-রসুন, এমনকি মসুর ডালও বারণ ছিল। একাদশীতে উপোস। বড় কঠিন নিয়ম।",
+   "mood": "hush",
+   "gap": 1.0,
+   "mood_gain": 0.7,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "a quiet, freshly mud-washed corner of a village kitchen: one small low clean clay oven with a gentle flame and one bell-metal pot on it, Thakuma sits before it with folded hands in a single ray of soft morning light, vegetables in a cane basket beside her, calm and dignified, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s21b",
+     "reuse": "s14",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "সেদিন সকালে দরজায় উঁকি দিলেন জ্যাঠামশাই। গোঁফে তা দিয়ে বললেন, মাছ ছাড়া আবার খাওয়া হয় নাকি, মা? ঠাকুমা মুখ তুললেন না। শুধু বললেন, দুপুরে খেতে বসিস। তারপর বলিস।",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "at the open wooden doorway of a mud kitchen Jethu leans in, twisting the tip of his moustache with his right hand, a teasing smile; in front, Thakuma sits by the low clay oven and keeps stirring a pot with a long iron ladle, eyes on the pot, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JETHU",
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "পেঁয়াজ-রসুন নেই? আদা আছে, হিং আছে, জিরে আছে। আর শেষে এক চামচ ঘি। কড়াইয়ে ফোড়ন পড়লো, আর গন্ধ ছুটলো পাশের বাড়ি পর্যন্ত!",
+   "mood": "reveal",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 5.0,
+     "gain": 0.16
+    }
+   ],
+   "shots": [
+    {
+     "id": "s23",
+     "p": "extreme close view of a black iron pan on orange flames: cumin seeds, bay leaves, dried red chillies and grated ginger sizzling in shining golden mustard oil, tiny bubbles, a burst of white steam, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
+     "id": "s23b",
+     "reuse": "s21",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ],
+   "chapter": "ঠাকুমার রান্না"
+  },
+  {
+   "id": 23,
+   "narration_bn": "লাউয়ের খোসা? ঝিরিঝিরি কেটে ভাজা। কুমড়োর বিচি? শিলে বাটা। মোচা? ঘণ্ট। কিচ্ছু ফেলা হতো না। আজ যাকে বলে জিরো ওয়েস্ট, ঠাকুমার কাছে সেটাই ছিল রোজকার সংসার।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "a round cane tray on a mud floor with three separate heaps: long thin green strips of bottle-gourd peel, flat cream-white pumpkin seeds, and one big dark-purple banana flower partly opened to show its pale yellow florets, side light, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "আর সেই হারাতে বসা পদ? নারকেল কোরা দিয়ে চালকুমড়োর ঘণ্ট, মুখে দিলেই মিলিয়ে যায়। কলাপাতায় মোড়া শিমের পাতুরি, খুলতেই সর্ষের ঝাঁঝ। চাটুতে সেঁকা নারকেলের রুটি, কিনারাটা মুচমুচে।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "three old Bengali dishes in a row on a green banana leaf, close and appetising: a grey stone bowl of pale soft ash-gourd cooked with white grated coconut; an opened scorched banana-leaf parcel showing yellow mustard-coated flat green beans, steaming; and a stack of three round thin coconut flatbreads with crisp brown edges on a black iron griddle, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "chapter": "হারাতে বসা পদ"
+  },
+  {
+   "id": 25,
+   "narration_bn": "আর শীতের সকালে সরু চাকলি! চালগুঁড়ি আর ডালবাটার ফিনফিনে রুটি, নলেন গুড়ে ডুবিয়ে। এর মধ্যে কোনগুলো আপনি নিজে খেয়েছেন? আর কোনগুলোর শুধু নাম শুনেছেন?",
+   "mood": "dawn",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "close view in winter morning sun: two paper-thin soft white rice-and-lentil crepes folded in quarters on a bell-metal plate, and beside them a small clay bowl of shining liquid amber-brown date-palm jaggery, a little steam, a misty courtyard blurred behind, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "ওদিকে ঠাকুমার হাত চলছে। ছোলার ডাল ভিজিয়ে, শিলে বেটে, কড়াইয়ে নেড়ে শক্ত করা। তারপর বরফির মতো কেটে ভাজা। শেষে আদা-জিরের ঝোলে ডুব। দেখতে যেন মাছের টুকরো!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Thakuma sits on the kitchen floor and cuts a flat golden slab of cooked lentil paste on a bell-metal plate into neat diamond shapes with a small iron knife in her right hand, her left hand steadying the plate; beside her a black iron pan on a low clay oven with golden diamond cakes frying in oil, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "এবার পাত পড়ুক! প্রথমে তেতো, শুক্তো। তারপর শাক, বড়ি ভাজা, ঘন মুগের ডাল, মাছের ঝোল। শেষে কুলের চাটনি। রোজ এত পদ হতো না। তবে সেদিন ঘরে নতুন গুড়, তাই একটু পায়েসও!",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "seen from above at an angle: one green banana leaf on a clean mud floor with a neat mound of steaming white rice in the middle and separate small servings around it, pale vegetable stew, dark green spinach, fried white lentil dumplings, a clay bowl of thick yellow dal, a clay bowl of rohu fish in thin golden curry, a dark red plum chutney and a small clay bowl of creamy light-brown rice pudding, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s28b",
+     "reuse": "s26",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pan_left"
+    }
+   ],
+   "chapter": "পাত পড়লো"
+  },
+  {
+   "id": 28,
+   "narration_bn": "দাওয়ায় সারি দিয়ে পাত। আগে ছোটরা, তারপর বাড়ির পুরুষেরা। পেতলের হাতা নিয়ে ঘুরছেন কাকিমা। মুখে একটাই কথা। আর একটু দিই? না বললেও আর এক হাতা!",
+   "mood": "festive",
+   "gap": 0.9,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 2.0,
+     "gain": 0.05
+    }
+   ],
+   "shots": [
+    {
+     "id": "s29",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: five village children of different ages sit cross-legged in one row on mats, each before a green banana leaf with rice, eating happily with their right hands; one aunt of thirty in a red-bordered cotton sari bends down and serves rice from a brass pot with a brass ladle, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "আর জ্যাঠামশাইয়ের সামনে কাঁসার থালা। ঠাকুমা নিজের হাতে বসিয়ে দিলেন একটা বাটি। এক টুকরো মুখে দিয়েই জ্যাঠামশাইয়ের চোখ বুজে এলো। আহা, কী মাছ! কোন পুকুরের, মা?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Thakuma, bending down, has just placed a small bell-metal bowl of brown gravy with diamond-shaped golden cakes beside the round plate of Jethu, who sits cross-legged on a mat, eyes closed in bliss, right hand at his mouth, left hand on his knee; through the dark doorway a clay oven glows, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA",
+      "JETHU"
+     ]
+    },
+    {
+     "id": "s30b",
+     "reuse": "s02",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ],
+   "chapter": "মাছ, না ধোঁকা?"
+  },
+  {
+   "id": 30,
+   "narration_bn": "ঠাকুমা বললেন, দূর বোকা! আমি আবার মাছ ছুঁই নাকি? ও তো ছোলার ডাল! জ্যাঠামশাই প্রথমে হাঁ। তারপর গোঁফ কাঁপিয়ে হো হো হাসি। চিনতে পারলেন তো? ধোঁকার ডালনা! নামেই লেখা আছে, আপনি ধোঁকা খাবেন!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "texts": [
+    {
+     "text": "ধোঁকার ডালনা!",
+     "say": "ধোঁকার ডালনা",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Jethu, sitting on a mat before his plate, throws his head back in a big laugh, moustache lifted, one hand on his belly; Thakuma sits beside him laughing softly with the end of her sari at her lips; between them a bell-metal bowl of diamond-shaped golden lentil cakes in brown gravy, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JETHU",
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s31b",
+     "p": "close view of a bell-metal bowl of diamond-shaped golden-brown fried lentil cakes in a rich red-brown ginger-cumin gravy with a little ghee shining on top, one cake broken open to show its soft yellow grainy inside, white steam, a ray of sun, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "ধোঁকা প্রথম কে রেঁধেছিলেন, কেউ জানে না। লোকে বলে, এমনই কোনো ঠাকুমা, কোনো পিসিমা। নাম হারিয়ে গেছে। স্বাদটা হারায়নি। জ্যাঠামশাই তো বাটি বাড়িয়েই আছেন। আর এক হাতা দাও দেখি!",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Jethu, sitting on a mat, holds out an empty bell-metal bowl with both hands and a hopeful boyish smile; Thakuma stands in front of him with a brass ladle over a small pot, smiling kindly, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "JETHU",
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s32b",
+     "reuse": "s31b",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.3,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "ঠাকুমার একটা নিয়ম ছিল সবার ওপরে। এ বাড়ি থেকে খালি পেটে কেউ ফিরবে না। অতিথি হোক, মাঝি হোক, কি অচেনা পথিক। আর কিছু না হোক, ডাল-ভাত জুটবেই।",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: a tired thin traveller of fifty with a cloth bundle beside him, dusty dhoti and a cotton wrap, sits down before a fresh banana leaf at the end of a row; Thakuma puts a ladle of rice on his leaf, his face full of relief, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ],
+   "chapter": "সবার জন্য"
+  },
+  {
+   "id": 33,
+   "narration_bn": "আর ওই যে পাতের কোণে এক চিমটে নুন, এক টুকরো পাতিলেবু? ওটুকুর গন্ধেই খিদে দ্বিগুণ। কলাপাতায় গরম ভাত পড়লে যে গন্ধটা ওঠে, সেটা কোনো দামি থালায় পাবেন না।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "extreme close view: steaming hot white rice falling from a brass ladle onto a fresh shining green banana leaf, a pinch of white salt and one cut wedge of green-yellow lemon at the corner of the leaf, a few golden drops of ghee, thick white steam, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s34b",
+     "reuse": "s28",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.35,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "সবাই উঠলে তবে বসতেন বাড়ির মেয়েরা। জিজ্ঞেস করলে হাসিমুখে বলতেন, আমার খিদে নেই রে, তোরা খা। কথাটা চেনা লাগছে? আপনার মা-ও বলেছেন কখনও?",
+   "mood": "hush",
+   "gap": 1.0,
+   "mood_gain": 0.7,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light, late afternoon golden light: four women of the family sit in a small circle on the floor with banana leaves of rice before them, talking and smiling; one mother of thirty in a red-bordered cotton sari feeds a small boy of four from her right hand, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "তারপর দুপুর গড়াতো। পানের বাটা, শীতের মিঠে রোদ, আর ঠাকুমার কোলের কাছে গোল হয়ে বসা একদল ছেলেমেয়ে। গল্প বলো না, ঠাকুমা!",
+   "mood": "hush",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light, warm late sun: Thakuma sits on a mat telling a story with one hand raised, six children sit in a half circle close around her listening with open faces, a small brass betel box beside her, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "আর পৌষ সংক্রান্তি এলে? তখন রান্নাঘর মানেই উৎসব। নতুন চাল, নতুন গুড়। পাটিসাপটা, পুলি, দুধে ভাসা চুষির পায়েস। যত পিঠে থালায় উঠতো, তার অর্ধেক উনুনের ধারেই শেষ!",
+   "mood": "festive",
+   "gap": 0.9,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.0,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37",
+     "p": "a village kitchen at night in winter: by the light of a low clay oven and one clay oil lamp, three women in red-bordered cotton saris sit on the floor shaping white rice-flour dumplings and rolling thin white crepes filled with coconut, big plates of finished white sweets before them, two children reach for one, no text, no letters",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "সেই মাটির উনুন আজ অনেক বাড়িতেই নিভে গেছে। রান্নার বই তখনও ছিল। কিন্তু ঠাকুমারা বই দেখে রাঁধতেন না। শিখিয়ে গেছেন হাত থেকে হাতে।",
+   "mood": "farewell",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "an old low clay oven, cold and unlit, cracked grey mud with a little ash in its mouth, in an empty old mud kitchen, golden evening light through an open doorway, two dry leaves on the floor, nobody about, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "id": "s38b",
+     "reuse": "s14",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "move": "push"
+    }
+   ],
+   "chapter": "হাত থেকে হাতে"
+  },
+  {
+   "id": 38,
+   "narration_bn": "ঠাকুমা থেকে মা। মা থেকে মেয়ে। আন্দাজে নুন, আন্দাজে হলুদ। কতটা দেবো জিজ্ঞেস করলেই এক উত্তর। হাতই বলে দেবে!",
+   "mood": "farewell",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "in a mud kitchen Thakuma sits by a low clay oven and guides the hand of her granddaughter, a girl of ten in a small red-bordered cotton sari, as the girl drops a pinch of yellow turmeric into a steaming pot; the girl looks up at her face, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s39b",
+     "reuse": "s13",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "তাই কোনো এক রবিবারে, রান্নাঘর থেকে আদা-জিরে-হিংয়ের গন্ধ এলে একটু দাঁড়াবেন। ওটা শুধু ফোড়নের গন্ধ নয়। ওটা কারও ভালোবাসা, একশো বছর পেরিয়ে আপনার পাতে এসে পড়েছে।",
+   "mood": "farewell",
+   "gap": 1.2,
+   "mood_gain": 0.6,
+   "shots": [
+    {
+     "id": "s40",
+     "reuse": "s23",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.25,
+     "move": "pull"
+    },
+    {
+     "id": "s40b",
+     "reuse": "s39",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "move": "push"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "আপনার ঠাকুমা, দিদিমা বা পিসিমার হাতের কোন রান্নাটা আজও ভুলতে পারেননি? কমেন্টে রান্নার নামের সঙ্গে তাঁর নামটাও লিখবেন। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.7,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "evening in a mud kitchen: Thakuma sits beside a low clay oven of glowing red embers, looking straight at us with a gentle warm closed-lip smile, both hands resting in her lap, soft firelight on her face, dark calm wall behind, no text, no letters",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "chars": [
+      "THAKUMA"
+     ]
+    },
+    {
+     "id": "s41b",
+     "reuse": "s31b",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "zoom": 1.2,
+     "move": "pull"
+    }
+   ]
+  }
+ ],
  "thumb_art": [
   {
-   "id": "t5",
-   "p": "rural Bengal mud kitchen in 1926. On the right, large, from the knees up, one Bengali grandmother of sixty-five, dark brown skin, silver hair covered by the end of her plain white handloom cotton sari, the sari wrapped around both shoulders like a shawl, bare neck, bare ears, bare wrists, sitting on the floor, her face calm and kind with a soft gentle closed-lip smile, tender eyes looking down at the pot, her right hand stirring it with a long iron ladle. Beside her at the centre a low knee-high grey-brown mud oven with bright orange flames in its open mouth, and on it a wide round-bottomed soot-black brass pot of golden curry with white steam rising. Along the whole bottom foreground, close and sharp, one long green banana leaf with seven clearly different foods in a row, each a different colour and shape, spaced apart: first a tall mound of snow-white rice with melting ghee; second a brass bowl of smooth bright yellow dal; third a heap of dark green cooked spinach; fourth three large round purple-edged fried brinjal slices; fifth a clay bowl of deep red-brown gravy with golden diamond-shaped lentil cakes; sixth a small stone bowl of glossy dark red plum chutney; seventh a clay bowl of creamy pale beige rice pudding. The upper left is a plain dark smoky mud wall, calm and empty. Exactly one person, her whole head in the picture with room above; warm firelight, rich colours, readable at a glance, one single continuous picture edge to edge"
+   "id": "t6",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "in an old Bengal village mud kitchen, 1926: on the right, large, Thakuma sits on the floor, looking at us with a soft gentle closed-lip smile and kind eyes, her bare right hand resting on her knee and her left hand in her lap, bare wrists; in the centre a low knee-high clay oven of grey-brown mud, split firewood burning with bright orange flames only inside its open front mouth, and on its top a wide round soot-black cooking pot full of golden curry with white steam rising; along the bottom, very close and large, filling the bottom third, a long green banana leaf with six clearly different foods side by side: a tall mound of snow-white rice with ghee, a brass bowl of bright yellow dal, a heap of dark green spinach, three round fried brinjal slices with purple skin, a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes, a stone bowl of glossy dark-red plum chutney; the upper left is a plain dark mud wall, calm and empty"
+  },
+  {
+   "id": "t7",
+   "chars": [
+    "THAKUMA"
+   ],
+   "p": "in an old Bengal village mud kitchen, 1926: on the right, large, Thakuma sits on the floor, looking down at the food with a soft gentle closed-lip smile and lowered kind eyes, her bare right hand resting on her knee and her left hand in her lap, bare wrists; in the centre a low knee-high clay oven of grey-brown mud, split firewood burning with bright orange flames only inside its open front mouth, and on its top a wide round soot-black cooking pot full of golden curry with white steam rising; along the bottom, very close and large, filling the bottom third, a long green banana leaf with six clearly different foods side by side: a tall mound of snow-white rice with ghee, a brass bowl of bright yellow dal, a heap of dark green spinach, three round fried brinjal slices with purple skin, a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes, a stone bowl of glossy dark-red plum chutney; warm firelight on her face; the upper left is a plain dark mud wall, calm and empty"
   }
  ],
  "youtube": {
-  "title": "",
-  "description": "",
-  "tags": []
- }
+  "title": "১০০ বছর আগে গ্যাস-ফ্রিজ ছাড়া বাঙালির রান্নাঘর চলতো কীভাবে? | হারিয়ে যাওয়া রান্নার গল্প",
+  "comment": "আপনার ঠাকুমা, দিদিমা বা পিসিমার হাতের কোন রান্নাটা আজও ভুলতে পারেননি? রান্নার নামের সঙ্গে তাঁর নামটাও লিখুন 🍃",
+  "tags": [
+   "১০০ বছর আগের রান্নাঘর",
+   "হারিয়ে যাওয়া রান্না",
+   "বাঙালির খাবারের ইতিহাস",
+   "ধোঁকার ডালনা",
+   "সেকালের রান্না",
+   "পুরোনো দিনের রান্না",
+   "মাটির উনুন",
+   "শিলনোড়া",
+   "ঠাকুমার রান্না",
+   "নলেন গুড়",
+   "সরু চাকলি",
+   "নিরামিষ রান্না",
+   "বাংলার ইতিহাস",
+   "গ্রাম বাংলার রান্না",
+   "bengali food history",
+   "bengali kitchen 100 years ago",
+   "old bengali recipes",
+   "dhokar dalna history",
+   "bangla itihas",
+   "bengali history documentary",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "গ্যাস নেই, ফ্রিজ নেই, মিক্সি নেই। তবু ১০০ বছর আগে বাঙালির রান্নাঘরে দুপুরের মধ্যে পাত পড়তো পঁয়ত্রিশ জনের। কীভাবে?\n\nউনিশশো ছাব্বিশের এক পৌষে, গ্রামের এক যৌথ পরিবারের রান্নাঘরে কাটিয়ে আসুন একটা গোটা দিন। আর জানুন, মাছ ছাড়াই কোন পদ খেয়ে জ্যাঠামশাই বলেছিলেন, আহা, কী মাছ!\n\nএই ভিডিওতে:\n• মাটির উনুনে পঁয়ত্রিশ জনের রান্নার হিসেব\n• ফ্রিজ ছাড়া মাছ, ভাত আর আচার রাখার বুদ্ধি\n• শিলনোড়া, বড়ি আর নলেন গুড়\n• হারাতে বসা পদ: চালকুমড়োর ঘণ্ট, শিমের পাতুরি, নারকেলের রুটি, সরু চাকলি\n• ধোঁকার ডালনার গল্প\n\nCHAPTERS\n\n📚 তথ্যসূত্র:\n• Food Habits of Bengali Women, Sahapedia\n• The unsung architects of Bengali cuisine, Quartz India\n• ধোঁকার ডালনা: Slurrp\n\nRELATED\n\nআপনার ঠাকুমা, দিদিমা বা পিসিমার হাতের কোন রান্নাটা আজও ভুলতে পারেননি? কমেন্টে লিখুন।\nSUBSCRIBE\n\nHow did a Bengali kitchen run 100 years ago without gas, a fridge or a mixer? A Bengali food history documentary set in a village joint family in the winter of 1926: clay ovens, the grinding stone, keeping fish alive without a fridge, sun-dried bori, nolen gur, lost Bengali recipes and the story of dhokar dalna.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। পরিবারটি কাল্পনিক, সেকালের রান্নাঘরের তথ্যের ওপর ভিত্তি করে সাজানো।\nদ্রষ্টব্য: সাত সের চালের হিসেব আমাদের আনুমানিক। ধোঁকার ডালনা কে প্রথম রেঁধেছিলেন তার প্রমাণ নেই, বিধবাদের হাতে এর জন্ম প্রচলিত ধারণা।\n\n#১০০বছরআগে #বাঙালিরখাবারেরইতিহাস #হারিয়েযাওয়ারান্না #ধোঁকারডালনা #বাংলারইতিহাস #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1,
+   2
+  ],
+  "title": "মাছ নেই, অথচ সবাই বলছে আহা কী মাছ! ১০০ বছর আগের রান্নাঘর 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    14,
+    15
+   ],
+   "title": "ফ্রিজ ছাড়া মাছ টাটকা থাকতো কীভাবে? ১০০ বছর আগের বুদ্ধি 😲"
+  },
+  {
+   "scenes": [
+    24,
+    25
+   ],
+   "title": "হারিয়ে যাচ্ছে এই চারটে বাঙালি পদ! আপনি ক'টা খেয়েছেন? 😋"
+  }
+ ]
 }
