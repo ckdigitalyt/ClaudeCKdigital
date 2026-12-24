@@ -344,7 +344,7 @@ def _old_year(setting: str) -> bool:
 
 
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
-    style, chars, props = spec["style"], spec.get("characters", {}), spec.get("props", {})
+    style, chars, props = sh.get("style") or spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
     pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
     # an episode that jumps between eras lists them all in "setting"; sent with every picture, that list makes the
@@ -370,9 +370,9 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
                   f"Style: {style}")
     else:
         prompt = f"Scene: {sh['p']}.{where}{extra} Style: {style}"
-    if sh.get("thumb"):
+    if sh.get("thumb"):  # a thumbnail with its own "style" (inked comic, 25 Dec 2026) must not be told "oil painting"
         prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + (
-            THUMB_THINGS if not people else THUMB_DOC if spec.get("format") == "documentary" else THUMB_STYLE)
+            "" if sh.get("style") else THUMB_THINGS if not people else THUMB_DOC if spec.get("format") == "documentary" else THUMB_STYLE)
     # the style also leads: at the end of a ~2,300-character prompt the model sometimes ignored it and painted a
     # photographic or pencil-sketch picture in the middle of a cartoon video (owner review, boba_dhora 1:52, 5:18)
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
