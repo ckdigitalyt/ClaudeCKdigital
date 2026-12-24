@@ -53,15 +53,20 @@ def get(H, path, **params):
 PEERS = ["t7PObl9PSg8", "6wlZ2moZUoE", "uVxNPSrhjFM", "NQ4gcoUUkRo", "q8e3We3Xzrk", "rOrQkj2zrk4", "iTFAAYGJbmA"]
 
 
-def peers(out: Path) -> None:
+# documentary channels rising in December 2026 (seed videos), for picking the next topics (owner, 25 Dec 2026)
+TRENDING = PEERS + ["6Wi_Gd-EPNQ", "fQezoFdDElE", "Xpmf8A5bMnk", "2LUJIhG8Tbk", "tNzqlfDLPcI", "yZnIwAKNC6M",
+                    "miD541ot4f8", "6pp74etYk8o", "D8F3Cf-ROoA", "aZ6FZ5Oa7tY", "5if9lmLJkCY"]
+
+
+def peers(out: Path, seeds: list = PEERS) -> None:
     """Best against worst uploads inside the same channel (older than 5 days, over 3 minutes): packaging and topic,
     with the size of the channel taken out."""
     from PIL import Image, ImageDraw
     H, now = {"Authorization": f"Bearer {token()}"}, dt.datetime.now(dt.timezone.utc)
-    seeds = get(H, "videos", part="snippet", id=",".join(PEERS))["items"]
+    seeds = get(H, "videos", part="snippet", id=",".join(seeds))["items"]
     chans = get(H, "channels", part="snippet,statistics,contentDetails",
                 id=",".join({v["snippet"]["channelId"] for v in seeds}))["items"]
-    lines, tiles = ["# Best and worst inside the same channel", ""], []
+    lines, tiles, hot = ["# Best and worst inside the same channel", ""], [], []
     for c in chans:
         ids, page = [], {}
         for _ in range(4):
@@ -84,6 +89,9 @@ def peers(out: Path) -> None:
             continue
         lines += [f"## {c['snippet']['title']}: {int(c['statistics'].get('subscriberCount', 0)):,} subscribers, "
                   f"{len(rows)} long videos, median {rows[len(rows) // 2][0]:,}", ""]
+        med = max(1, rows[len(rows) // 2][0])
+        hot += [(n / max(1, age), n, age, n / med, c["snippet"]["title"], v["snippet"]["title"], v["id"])
+                for n, age, v in rows if age <= 60]
         k = min(8, len(rows) // 2)
         for head, part in (("BEST", rows[:k]), ("WORST", rows[-k:] if k else [])):
             lines.append(head)
@@ -91,6 +99,9 @@ def peers(out: Path) -> None:
                 lines.append(f"- {n:,} ({age}d) {v['snippet']['title']} https://youtu.be/{v['id']}")
             tiles.append([(n, v["snippet"]["thumbnails"].get("medium", {}).get("url")) for n, _, v in part[:6]])
         lines.append("")
+    lines += ["## Last 60 days, all these channels, most views per day", ""]
+    for day, n, age, x, ch, t, vid in sorted(hot, reverse=True)[:80]:
+        lines.append(f"- {day:,.0f}/day, {n:,} ({age}d), {x:.1f}x channel median | {ch} | {t} https://youtu.be/{vid}")
     sheet = Image.new("RGB", (320 * 6, 180 * len(tiles)), "black")
     for y, row in enumerate(tiles):
         for x, (n, url) in enumerate(row):
@@ -135,6 +146,8 @@ def main(lane: str, out: Path) -> None:
         return built(out)
     if lane == "peers":
         return peers(out)
+    if lane == "trending":
+        return peers(out, TRENDING)
     H = {"Authorization": f"Bearer {token()}"}
     now = dt.datetime.now(dt.timezone.utc)
     since = (now - dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
