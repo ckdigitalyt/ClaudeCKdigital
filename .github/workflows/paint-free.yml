@@ -1,0 +1,90 @@
+name: Paint an episode's pictures for free (same model, on GitHub's own machines)
+# When Cloudflare's daily allowance is used up. FLUX.2 [klein] 4B is Apache 2.0, so each missing picture is painted on
+# a runner's CPU, one job a picture. Slow (tens of minutes each) but free and without a quota. Review as usual.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "episode name", required: true}
+      only: {description: "picture ids, comma separated (empty: every missing one)", default: ""}
+      seed: {description: "another seed gives another picture from the same text", default: "7"}
+permissions:
+  contents: write
+concurrency: {group: "paint-free-${{ inputs.episode }}"}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.list.outputs.ids }}
+      dir: ${{ steps.list.outputs.dir }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pillow
+      - id: list
+        env: {EP: "${{ inputs.episode }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          S="tools/longform/episodes/$EP.json"
+          D=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['img_dir'])" "$S")
+          bash tools/longform/fill_from_sheets.sh "$EP" "$D"
+          if [ -n "$ONLY" ]; then IDS=$(python3 -c "import json,os; print(json.dumps(os.environ['ONLY'].split(',')))"); else IDS=$(python3 tools/longform/images_cf.py "$S" "$D" --missing); fi
+          echo "$IDS"; echo "ids=$IDS" >> "$GITHUB_OUTPUT"; echo "dir=$D" >> "$GITHUB_OUTPUT"
+  paint:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: {id: "${{ fromJSON(needs.plan.outputs.ids) }}"}
+    env: {EP: "${{ inputs.episode }}", ID: "${{ matrix.id }}", DIR: "${{ needs.plan.outputs.dir }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - uses: actions/cache/restore@v4  # the character portraits
+        with:
+          path: ${{ needs.plan.outputs.dir }}
+          key: lf-img-${{ inputs.episode }}-none
+          restore-keys: lf-img-${{ inputs.episode }}-
+      - name: Model and runner
+        run: |
+          mkdir -p /tmp/klein && cd /tmp/klein; H=https://huggingface.co
+          get() { curl -fsSL --retry 5 --retry-delay 15 --retry-all-errors -o "$1" "$2"; }
+          get dit.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf & A=$!
+          get llm.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q8_0.gguf & B=$!
+          get vae.safetensors $H/black-forest-labs/FLUX.2-klein-4B/resolve/main/vae/diffusion_pytorch_model.safetensors & C=$!
+          pip install -q requests pillow stable-diffusion-cpp-python
+          wait $A; wait $B; wait $C; ls -l; lscpu | grep "Model name"
+      - name: Paint
+        env: {IMAGES_PROVIDER: local, KLEIN_DIR: /tmp/klein, KLEIN_SEED: "${{ inputs.seed }}"}
+        run: |
+          rm -f "$DIR/$ID.jpg" "$DIR/$ID.txt"
+          python tools/longform/images_cf.py "tools/longform/episodes/$EP.json" "$DIR" --only "$ID"
+          mkdir -p /tmp/out && cp "$DIR/$ID.jpg" "$DIR/$ID.txt" /tmp/out/
+      - uses: actions/upload-artifact@v4
+        with: {name: "pic-${{ matrix.id }}", path: /tmp/out, retention-days: 7}
+  collect:
+    needs: [plan, paint]
+    if: always() && needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    env: {EP: "${{ inputs.episode }}", DIR: "${{ needs.plan.outputs.dir }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests pillow
+      - uses: actions/cache@v4  # same key family as paint-episode and the daily run
+        with:
+          path: ${{ needs.plan.outputs.dir }}
+          key: lf-img-${{ inputs.episode }}-${{ github.run_id }}
+          restore-keys: lf-img-${{ inputs.episode }}-
+      - run: bash tools/longform/fill_from_sheets.sh "$EP" "$DIR"
+      - uses: actions/download-artifact@v4
+        with: {pattern: "pic-*", path: /tmp/new, merge-multiple: true}
+      - name: Publish the contact sheet and pictures (branch voice-test-results, sheets/)
+        run: |
+          mkdir -p "$DIR" && cp /tmp/new/* "$DIR"/ && python3 tools/longform/images_cf.py "tools/longform/episodes/$EP.json" "$DIR" --sheet
+          mkdir -p "/tmp/pub/$EP" && cp "$DIR"/*.jpg "$DIR"/*.txt "/tmp/pub/$EP/"
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          for k in 1 2 3 4; do
+            git fetch -q origin voice-test-results && git checkout -q -f -B voice-test-results FETCH_HEAD
+            mkdir -p "sheets/$EP" && cp "/tmp/pub/$EP"/* "sheets/$EP/" && git add -f "sheets/$EP" && git commit -qm "pictures: $EP"
+            git push -q origin voice-test-results && exit 0; sleep 6
+          done; exit 1

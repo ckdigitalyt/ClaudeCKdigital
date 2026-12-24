@@ -128,8 +128,35 @@ def run_poll(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     raise RuntimeError(last)
 
 
+_LOCAL = None
+
+
+def run_local(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
+    """The same FLUX.2 [klein] 4B (Apache 2.0 weights), run on this machine's CPU: free, no quota, but slow.
+    KLEIN_DIR holds dit.gguf, llm.gguf and vae.safetensors (paint-free.yml downloads them)."""
+    global _LOCAL
+    d = Path(os.environ["KLEIN_DIR"])
+    if _LOCAL is None:
+        from stable_diffusion_cpp import StableDiffusion
+        _LOCAL = StableDiffusion(diffusion_model_path=str(d / "dit.gguf"), llm_path=str(d / "llm.gguf"),
+                                 vae_path=str(d / "vae.safetensors"), vae_decode_only=not refs,
+                                 diffusion_flash_attn=True, n_threads=os.cpu_count() or 4, verbose=False)
+    ims = []
+    for r in refs[:4]:
+        im = Image.open(r).convert("RGB")
+        im.thumbnail((512, 512))
+        ims.append(im)
+    t = time.time()
+    img = _LOCAL.generate_image(prompt=prompt, width=w, height=h, sample_steps=4, cfg_scale=1.0, vae_tiling=True,
+                                seed=int(os.environ.get("KLEIN_SEED", "7")), **({"ref_images": ims} if ims else {}))[0]
+    print(f"  painted here in {time.time() - t:.0f} s", flush=True)
+    return img.convert("RGB")
+
+
 def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     """Cloudflare first; once its allowance is gone, Pollinations, then the HF Space; then NVIDIA for shots without references."""
+    if os.environ.get("IMAGES_PROVIDER") == "local":
+        return run_local(prompt, refs, w, h)
     errs = []
     if os.environ.get("IMAGES_PROVIDER") == "pollinations":
         DEAD.add("cf")
@@ -369,8 +396,28 @@ def contact_sheet(spec: dict, out: Path) -> None:
     sheet.save(out / "_sheet.jpg", quality=85)
 
 
+def missing(spec: dict, out: Path) -> list[str]:
+    """Pictures still to paint: absent, or painted from an older text of the shot (the same test main() makes)."""
+    shots = [sh for sc in spec["scenes"] for sh in sc.get("shots", []) if not sh.get("reuse")] + spec.get("thumb_art", [])
+    out_ids = []
+    for sh in shots:
+        f = out / f"{sh['id']}.jpg"
+        side = f.with_suffix(".txt")
+        if not f.exists() or (side.exists() and sh["p"] not in side.read_text()):
+            out_ids.append(sh["id"])
+    return out_ids
+
+
 def main():
     spec_path, out = Path(sys.argv[1]), Path(sys.argv[2])
+    if "--missing" in sys.argv:
+        print(json.dumps(missing(json.loads(spec_path.read_text()), out)))
+        return
+    if "--sheet" in sys.argv:
+        spec = json.loads(spec_path.read_text())
+        spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", []) if not sh.get("reuse")]
+        contact_sheet(spec, out)
+        return
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
     force = "--force" in sys.argv
     spec = json.loads(spec_path.read_text())
