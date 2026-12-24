@@ -398,3 +398,9 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - A film's drawings are timed to the recorded voice; review stills at three moments of every shot on the real timing before mark_reviewed.
 - Bells or any sound the story is about need their own layer over the finished mix: in the music bed they are ducked under the voice.
 - Keep the moon out of forest shots: leaves tear it into crescent shapes.
+
+## Mail-runner videos on YouTube (research run 51661187546, 24 Dec 2026)
+Thumbnail and views: runner in full sprint, robbers watching from the trees, "ঘণ্টা শুনেই ডাকাত পালাত!" 241k in 15 days (কথার শিকড়);
+postman reading a letter, "100 साल पहले चिट्ठी कैसे पहुँचती थी?" 138k (Krishna Docs); "রানারের মাইনে কত?" 41k; still runner with a tiger
+behind, "डाक पहुँची... डाकिया नहीं!" 39k (61x that channel's average); "বাঘের মুখে চিঠি!" with a leaping tiger 24k; "ডাক-রানারের এক রাত!" 20k.
+Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (Kolkata). Drawn thumbnails should match a drawn film (owner).
