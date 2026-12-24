@@ -124,12 +124,23 @@ def render(v, badge, out):
     fonts = [fit(t, box_w, max_h, size) for t, _ in lines]
     total = sum(b[3] - b[1] for _, b in fonts) + 24 * (len(lines) - 1)
     y = top + max(0, (bottom - 30 - top - total) // 3)  # upper part of the free area, clear of the duration stamp
+    if "text_top" in v:  # words high on an empty wall, so they never cover the pot or the food
+        y = v["text_top"]
     smallest = 10**9
     for (text, col), (f, b) in zip(lines, fonts):
         x = x0 - b[0] if side == "left" else x0 + box_w - (b[2] - b[0]) - b[0]
         shadowed_text(canvas, (x, y - b[1]), text, f, COL.get(col, col), max(8, f.size // 14))
         smallest = min(smallest, b[3] - b[1])
         y += (b[3] - b[1]) + 24
+        end = (x + b[2], y - 24 - (b[3] - b[1]), b[3] - b[1])
+    if v.get("pill"):  # one short fact in red, on the same row as the last line
+        f = fit(v["pill"], v.get("pill_w", 400), 78, 80)[0]
+        d = ImageDraw.Draw(canvas)
+        b = d.textbbox((0, 0), v["pill"], font=f, language="bn")
+        px, ph = end[0] + 34, b[3] - b[1] + 40
+        py = end[1] + (end[2] - ph) // 2
+        d.rounded_rectangle((px, py, px + b[2] - b[0] + 44, py + ph), radius=16, fill=(200, 18, 28))
+        d.text((px + 22 - b[0], py + 20 - b[1]), v["pill"], font=f, fill=(255, 255, 255), language="bn")
     if v.get("mark"):
         mx, my = v.get("mark_at", [0.18, 0.45])
         f = font(330)
