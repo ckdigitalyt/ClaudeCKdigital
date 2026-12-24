@@ -349,6 +349,10 @@ EMPTY = "Only the things described: there is nobody in the picture, no person, n
 THUMB_THINGS = (". Extreme close-up, bright and clear even in a night scene, strong rim light, saturated colour, high "
                 "contrast, sharp appetising detail")
 
+# a documentary's thumbnail is painted like its film, not as a cartoon still (borofer_jahaj t1, 24 Dec 2026)
+THUMB_DOC = (". Realistic oil painting, natural body proportions, bright and clear, strong rim light on the face, saturated "
+             "colour, high contrast, sharp detail on the face and eyes")
+
 
 def shows_people(sh: dict) -> bool:
     import re
@@ -392,7 +396,7 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
         prompt = f"Scene: {sh['p']}.{where}{extra} Style: {style}"
     if sh.get("thumb"):
         prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + (
-            THUMB_STYLE if people else THUMB_THINGS)
+            THUMB_THINGS if not people else THUMB_DOC if spec.get("format") == "documentary" else THUMB_STYLE)
     # the style also leads: at the end of a ~2,300-character prompt the model sometimes ignored it and painted a
     # photographic or pencil-sketch picture in the middle of a cartoon video (owner review, boba_dhora 1:52, 5:18)
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
