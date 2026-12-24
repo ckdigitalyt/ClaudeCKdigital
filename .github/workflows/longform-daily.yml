@@ -154,7 +154,7 @@ jobs:
         run: |
           git config user.name "video-bot"
           git config user.email "video-bot@users.noreply.github.com"
-          git add tools/longform/published.json tools/longform/queue.txt tools/longform/episodes tools/longform/thumbs 2>/dev/null || git add tools/longform/queue.txt tools/longform/episodes
+          git add tools/longform/published.json tools/longform/voice_locked.json tools/longform/queue.txt tools/longform/episodes tools/longform/thumbs 2>/dev/null || git add tools/longform/queue.txt tools/longform/episodes
           git diff --cached --quiet && exit 0
           git commit -m "chore: published ${{ steps.pick.outputs.episode }} $(date -u +%F)"
           # another workflow (comments, release) may have written published.json meanwhile: on a conflict keep
