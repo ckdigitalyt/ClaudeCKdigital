@@ -2,7 +2,7 @@ name: Packaging research (titles and thumbnails that win)
 on:
   workflow_dispatch:
     inputs:
-      lane: {description: "cartoon, bhoot, food, history, ice, or peers (best and worst inside similar channels)", required: true, default: cartoon}
+      lane: {description: "cartoon, bhoot, food, history, ice, built (how hits are made) or peers (best and worst inside similar channels)", required: true, default: cartoon}
 jobs:
   run:
     runs-on: ubuntu-latest
