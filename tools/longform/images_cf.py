@@ -342,6 +342,22 @@ NO_MOON = ("No moon, no crescent moon and no hills or mountains anywhere in the 
 ONCE = ("Each person appears exactly once: no duplicated, twin or mirrored figures, no extra bystanders")
 
 
+# Said to a picture of things only: the rules about faces, saris and hands made the model paint people into close-ups of
+# ice (borofer_jahaj s73, 24 Dec 2026: "no people" itself counted as a mention of people).
+PLACE = ("Authentic Bengal (India) objects, buildings and landscape of the stated year, nothing newer; flat land, no snow")
+EMPTY = "Only the things described: there is nobody in the picture, no person, no face, no hand, no statue"
+THUMB_THINGS = (". Extreme close-up, bright and clear even in a night scene, strong rim light, saturated colour, high "
+                "contrast, sharp appetising detail")
+
+
+def shows_people(sh: dict) -> bool:
+    import re
+    t = re.sub(r"\b(no|without) (other )?(people|person|persons|men|women|children|faces?|figures?|crowd)\b", " ", sh["p"].lower())
+    return bool(sh.get("chars")) or any(re.search(rf"\b{w}s?\b", t) for w in PEOPLE + (
+        "workman", "labourer", "gentleman", "merchant", "storekeeper", "seller", "bearer", "grandmother", "grandfather",
+        "clerk", "maid", "guard", "ghost", "bride", "groom", "king", "emperor", "queen", "cook", "farmer", "fisherman", "sailor", "servant"))
+
+
 def _old_year(setting: str) -> bool:
     import re
     return any(int(y) < 1950 for y in re.findall(r"\b(1[0-9]{3})\b", setting or ""))
@@ -355,10 +371,12 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     # model paint a collage of every era (paan_itihas, 20 Dec 2026), so such episodes give a one-place "paint_setting"
     setting = spec.get("paint_setting", spec.get("setting"))
     where = f" Setting: {setting}." if setting else ""
-    people = bool(names) or any(f" {w}" in f" {sh['p'].lower()}" for w in PEOPLE)
+    people = bool(names) or shows_people(sh)
+    if not people:  # the episode's style line often speaks of faces: drop that clause
+        style = ", ".join(c for c in style.split(", ") if "face" not in c.lower())
     # a scene set outside Bengal ("abroad": a frozen Boston lake) must not be told "Bengali faces, never snow"
-    culture = "" if sh.get("abroad") else f" {CULTURE}."
-    extra = (f" {HEADROOM}.{culture} {SINGLE}. {ANATOMY}. {ONCE}." if people else f"{culture} {SINGLE}.")
+    culture = "" if sh.get("abroad") else f" {CULTURE if people else PLACE}."
+    extra = (f" {HEADROOM}.{culture} {SINGLE}. {ANATOMY}. {ONCE}." if people else f"{culture} {EMPTY}. {SINGLE}.")
     if sh.get("period") or _old_year(setting or ""):  # "period": an old shot in an episode that spans several eras
         extra += f" {PERIOD}."
     if "moon" not in sh["p"].lower():
@@ -373,7 +391,8 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     else:
         prompt = f"Scene: {sh['p']}.{where}{extra} Style: {style}"
     if sh.get("thumb"):
-        prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + THUMB_STYLE
+        prompt = prompt.replace("Scene: ", "A YouTube thumbnail image. ", 1) + (
+            THUMB_STYLE if people else THUMB_THINGS)
     # the style also leads: at the end of a ~2,300-character prompt the model sometimes ignored it and painted a
     # photographic or pencil-sketch picture in the middle of a cartoon video (owner review, boba_dhora 1:52, 5:18)
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
