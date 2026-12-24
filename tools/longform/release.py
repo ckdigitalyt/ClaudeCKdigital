@@ -180,6 +180,14 @@ def main(argv: list[str]) -> None:
         for vid in [v["video"], *shorts]:
             st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
             print(f"{vid}: {st['privacyStatus']}, publishAt={st.get('publishAt')}", flush=True)
+            # what limits reach: made for kids (no bell notifications or comments), age limit, blocks, processing
+            r = yt.videos().list(part="status,contentDetails,statistics,processingDetails,snippet", id=vid).execute()["items"][0]
+            c = yt.channels().list(part="status,statistics", mine=True).execute()["items"][0]
+            print(json.dumps({"video": {k: r["status"].get(k) for k in ("uploadStatus", "madeForKids", "selfDeclaredMadeForKids", "containsSyntheticMedia", "embeddable")},
+                              "rating": r["contentDetails"].get("contentRating"), "region": r["contentDetails"].get("regionRestriction"),
+                              "definition": r["contentDetails"].get("definition"), "processing": r.get("processingDetails", {}).get("processingStatus"),
+                              "language": [r["snippet"].get("defaultLanguage"), r["snippet"].get("defaultAudioLanguage")], "category": r["snippet"].get("categoryId"),
+                              "stats": r["statistics"], "channel": c["status"], "channel_stats": c["statistics"]}), flush=True)
         return
     elif action == "delete":
         # only private uploads that no episode still uses (owner, 20 Dec 2026: delete the incorrect paan versions)
