@@ -1,0 +1,103 @@
+"""What titles and thumbnails win for one kind of video (owner, 24 Dec 2026: research packaging before choosing it).
+
+    python tools/longform/packaging_research.py LANE OUT_DIR
+
+Searches YouTube (India and Bangladesh, Bengali) for the lane's phrases, all-time and the last 60 days, most viewed
+first; writes OUT_DIR/report.md (views, views/day, length, channel, title) and OUT_DIR/thumbs.jpg, a numbered contact
+sheet of the top thumbnails, so the packaging can be judged by eye. Workflow artifact only (the repo is public).
+"""
+from __future__ import annotations
+
+import datetime as dt
+import io
+import sys
+from pathlib import Path
+
+import requests
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from report import API, iso_secs, token  # noqa: E402
+
+LANES = {
+    "cartoon": ["ভূতের কার্টুন", "bhuter cartoon", "bhoot cartoon bangla", "bangla cartoon bhoot",
+                "মজার ভূতের গল্প কার্টুন", "ghost cartoon bangla", "ঠাকুমার ঝুলি ভূতের গল্প",
+                "bangla funny ghost cartoon"],
+    "bhoot": ["ভূতের গল্প", "bhuter golpo", "bengali horror story", "গ্রামবাংলার ভূতের গল্প", "নিশির ডাক"],
+    "food": ["বাঙালির খাবারের ইতিহাস", "bengali food history", "সেকালের রান্না", "মিষ্টির ইতিহাস"],
+    "history": ["বাংলার ইতিহাস", "সেকালের কলকাতা", "জমিদার বাড়ির ইতিহাস"],
+}
+
+
+def get(H, path, **params):
+    r = requests.get(API + path, headers=H, timeout=30, params=params)
+    r.raise_for_status()
+    return r.json()
+
+
+def main(lane: str, out: Path) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    H = {"Authorization": f"Bearer {token()}"}
+    now = dt.datetime.now(dt.timezone.utc)
+    since = (now - dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    ids: dict[str, set] = {}
+    for q in LANES[lane]:
+        for region in ("IN", "BD"):
+            for extra, tag in (({}, "all"), ({"publishedAfter": since}, "60d")):
+                try:
+                    res = get(H, "search", part="snippet", q=q, type="video", order="viewCount", maxResults=50,
+                              regionCode=region, relevanceLanguage="bn", **extra)
+                except Exception as e:  # noqa: BLE001
+                    print("search failed", q, region, e)
+                    continue
+                for it in res.get("items", []):
+                    ids.setdefault(it["id"]["videoId"], set()).add(tag)
+    vs, keys = [], list(ids)
+    for k in range(0, len(keys), 50):
+        vs += get(H, "videos", part="snippet,statistics,contentDetails", id=",".join(keys[k:k + 50]))["items"]
+    rows = []
+    for v in vs:
+        s = iso_secs(v["contentDetails"]["duration"])
+        if s < 120:
+            continue
+        pub = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+        n = int(v["statistics"].get("viewCount", 0))
+        rows.append(dict(id=v["id"], n=n, day=n / max(1.0, (now - pub).days), pub=pub, s=s,
+                         ch=v["snippet"]["channelTitle"], t=v["snippet"]["title"].replace("|", "/"),
+                         likes=int(v["statistics"].get("likeCount", 0)),
+                         th=(v["snippet"]["thumbnails"].get("high") or v["snippet"]["thumbnails"]["default"])["url"]))
+    alltime = sorted(rows, key=lambda r: -r["n"])[:40]
+    recent = sorted([r for r in rows if (now - r["pub"]).days <= 60], key=lambda r: -r["day"])[:40]
+    lines = [f"# Packaging research: {lane} — {now:%Y-%m-%d}", ""]
+    num = {}
+    for head, lst in (("All time, most viewed", alltime), ("Last 60 days, most views per day", recent)):
+        lines += [f"## {head}", "", "| # | views | views/day | published | length | channel | title |",
+                  "|---|---|---|---|---|---|---|"]
+        for r in lst:
+            num.setdefault(r["id"], len(num) + 1)
+            lines.append(f"| {num[r['id']]} | {r['n']:,} | {r['day']:,.0f} | {r['pub']:%Y-%m-%d} | "
+                         f"{r['s'] // 60}:{r['s'] % 60:02d} | {r['ch'][:28]} | [{r['t'][:120]}](https://youtu.be/{r['id']}) |")
+        lines.append("")
+    (out / "report.md").write_text("\n".join(lines))
+    from PIL import Image, ImageDraw
+    order = sorted(num, key=num.get)[:48]
+    by = {r["id"]: r for r in rows}
+    W, Hh = 480, 270
+    sheet = Image.new("RGB", (W * 6, Hh * ((len(order) + 5) // 6)), "black")
+    for i, vid in enumerate(order):
+        try:
+            im = Image.open(io.BytesIO(requests.get(by[vid]["th"], timeout=20).content)).convert("RGB")
+        except Exception:  # noqa: BLE001
+            continue
+        w, h = im.size
+        c = int((h - w * 9 / 16) / 2)
+        im = im.crop((0, max(0, c), w, h - max(0, c))).resize((W, Hh))
+        d = ImageDraw.Draw(im)
+        d.rectangle((0, 0, 150, 30), fill="black")
+        d.text((6, 8), f"#{num[vid]} {by[vid]['n'] // 1000}k", fill="yellow")
+        sheet.paste(im, (W * (i % 6), Hh * (i // 6)))
+    sheet.save(out / "thumbs.jpg", quality=88)
+    print("\n".join(lines))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], Path(sys.argv[2]))
