@@ -876,5 +876,29 @@
    "গল্পজানলা"
   ],
   "description": "রাত দুটো। ঘন জঙ্গল। একা একটা মানুষ ছুটছে, হাতে বর্শা, কাঁধে মানুষের চিঠি। ঘাসের আড়াল থেকে কেউ তাকে দেখছে।\n\nএকশো বছরেরও বেশি আগের বাংলায় খবর পৌঁছত মানুষের পায়ে। সেই ডাক হরকরা, অর্থাৎ রানারের একটা রাতের সঙ্গে হাঁটুন, সন্ধে ছ'টা থেকে ভোর পাঁচটা।\n\nএই ভিডিওতে:\n• রানারের বর্শায় ঘণ্টা বাঁধা থাকত কেন\n• জঙ্গলের পথে মশালচি আর ঢাকি\n• ১৯২১ সালের বইয়ে লেখা বাঘ আর রানারের সত্যি ঘটনা\n• এগারো মাস পরে মায়ের কাছে ছেলের চিঠি\n• গগন হরকরার গান থেকে আমার সোনার বাংলা\n\nCHAPTERS\n\n📚 তথ্যসূত্র:\n• Geoffrey Clarke, The Post Office of India and its Story (1921)\n• রানার, সুকান্ত ভট্টাচার্য\n• গগন হরকরা ও আমার সোনার বাংলা: বাংলাপিডিয়া\n\nRELATED\n\nআপনার বাড়িতে কি আজও হাতে লেখা কোনো পুরনো চিঠি আছে? কার লেখা? কমেন্টে জানাবেন।\nSUBSCRIBE\n\nOne night with a dak harkara, the mail runner of old Bengal: the spear with bells, tigers on the road, a river in flood, and one letter for a waiting mother. A Bengali history documentary on the runners of the Indian post, and on Gagan Harkara, whose tune became Amar Sonar Bangla.\n\nছবি কোড দিয়ে আঁকা অ্যানিমেশন, কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। রঘু, চিঠি আর মা কাল্পনিক।\nদ্রষ্টব্য: বাঘের ঘটনাটি ক্লার্ক সাহেবের বই থেকে নেওয়া, বইয়ে জায়গার নাম নেই। ঘণ্টা শুনে সময় বোঝার কথাটি প্রচলিত, আমরা পুরোনো দলিলে পাইনি।\n\n#ডাকহরকরা #রানার #বাংলারইতিহাস #গগনহরকরা #গল্পজানলা"
- }
+ },
+ "style": "realistic classical oil painting in the manner of a historical adventure illustration, deep blue-green jungle night against warm glowing lantern gold, fine visible brushwork, true-to-life Bengali faces and proportions, cinematic composition, no text",
+ "paint_setting": "a forest path in rural Bengal around 1900, at night",
+ "thumb_art": [
+  {
+   "id": "h1",
+   "chars": [],
+   "p": "extreme close-up on the left half: a lean Bengali mail runner of about thirty-five with a weathered brown face, thick black moustache and light stubble, a white cotton turban, a plain dark red sleeveless cotton wrap across his chest, bare arms, his face large and filling the height of the picture, brightly lit from below by the warm golden light of an oil lantern, eyes wide with fear and looking sideways to the right, lips closed, sweat on his skin, a canvas mail bag strap over his shoulder; on the right half, very close behind his shoulder, the huge head of a real Royal Bengal tiger comes out of tall dark grass, glowing amber eyes fixed on him, mouth closed, brilliant orange and black fur; the lantern itself and his hands are outside the picture; bright and clear although it is night, very strong contrast, rich saturated colours; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no text, no letters"
+  },
+  {
+   "id": "h2",
+   "chars": [],
+   "p": "side view, two large profiles facing each other close together: on the left a lean Bengali mail runner of about thirty-five with a weathered brown face, thick black moustache and light stubble, a white cotton turban, a plain dark red sleeveless cotton wrap across his chest, bare arms, seen from the chest up in profile facing right, jaw set, brave and afraid, a bulging brown canvas mail sack on his back; on the right the enormous head of a real snarling Royal Bengal tiger in profile facing left, teeth bared, twice the size of the man's head; warm golden lantern light glows between the two faces; his hands are outside the picture; dark blue-green jungle behind; the upper quarter is plain dark night sky; bright and clear although it is night, very strong contrast, rich saturated colours; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no text, no letters"
+  },
+  {
+   "id": "h3",
+   "chars": [],
+   "p": "front view, very close: a lean Bengali mail runner of about thirty-five with a weathered brown face, thick black moustache and light stubble, a white cotton turban, a plain dark red sleeveless cotton wrap across his chest, bare arms, standing in a flooded black river up to his chest in heavy rain at night, both arms raised straight up, his two hands holding a bulging brown canvas mail sack on top of his head to keep it dry, face wet and straining, eyes fixed ahead with determination, lips closed; swirling dark water with bright reflections around his chest; a warm golden light on his face from the front; behind him only dark river and rain; bright and clear although it is night, very strong contrast, rich saturated colours; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no text, no letters"
+  },
+  {
+   "id": "h4",
+   "chars": [],
+   "p": "seen from inside tall dark grass, over the shoulder of a crouching tiger: in the right foreground, very large, the head and striped shoulder of a real Royal Bengal tiger seen from behind and the side, ears up, one glowing amber eye visible, brilliant orange fur rim-lit in gold; to the left, further away on a forest path but clearly lit, a lean Bengali mail runner of about thirty-five with a weathered brown face, thick black moustache and light stubble, a white cotton turban, a plain dark red sleeveless cotton wrap across his chest, bare arms, white dhoti, running alone towards us with one short spear in one hand and a glowing oil lantern in the other hand, a canvas mail sack on his back, he has not seen the tiger; bright and clear although it is night, very strong contrast, rich saturated colours; realistic classical oil painting, not cartoon; one single continuous full-bleed painting edge to edge, no border, no frame, no text, no letters"
+  }
+ ]
 }
