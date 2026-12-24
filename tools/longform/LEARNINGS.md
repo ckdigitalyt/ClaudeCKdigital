@@ -379,3 +379,22 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
 - What paints cleanly: arms folded, hands out of the picture or behind an object, animals in full side profile at a distance.
 - One picture stood in for four scenes, so its fault showed four times: use a picture with people or animals at most twice.
 - `inputs[only]` on paint-episode.yml repaints every id named: to look at a picture, fetch it, never list it there.
+
+## 2026-12-24 · Thumbnails for "how they lived without X" videos (36 real thumbnails compared by eye)
+- The biggest hits (16.5M, 6.6M, 4.2M, 1.5M; four uploads, Hindi) use one recipe: a year or "100 years ago" across the top, a red label
+  "there was no X", a black label "so what did they do?", and the odd object huge in a warm scene with 3-5 people round it.
+  An arrow points at the object in the two largest. Repeating the title's question on the thumbnail did not hurt them.
+- A side-by-side of two objects with one word each also won very big (Veritasium's iced drinks, 12.6M).
+- The weak ones (under 5k) name a topic ("a zamindar's luxury", "the cost of an elephant") and ask nothing. Copying a hit's packaging does not
+  work alone: the same wedding-feast thumbnail and title made 1.37M on one channel and 10k on another.
+- Check the direct rival's thumbnail before drawing ours: our first ice thumbnail (a surprised man holding a glowing block) was
+  the same picture idea as the Hooghly ice video (239k).
+- vidIQ, 500 breakout videos, June 2026: a face in 69% (80% of the top 50), an exaggerated face in only 5%, a median of 5 words.
+  It has no history figure, and shows what hits share, not what causes them.
+- Painting 1833 crowds: write "bare brown chest and shoulders" for each man and boy, or the model adds collared shirts. A sari on a second
+  woman came out wrong twice: use men and boys, or one woman.
+
+## 2026-12-24 · Code-drawn films (film.py, film/NAME/film.html)
+- A film's drawings are timed to the recorded voice; review stills at three moments of every shot on the real timing before mark_reviewed.
+- Bells or any sound the story is about need their own layer over the finished mix: in the music bed they are ducked under the voice.
+- Keep the moon out of forest shots: leaves tear it into crescent shapes.

@@ -358,7 +358,8 @@ def main():
                  **({} if AUTO_PUBLISH else {"held": True})}
     (LF / "published.json").write_text(json.dumps(pub, ensure_ascii=False, indent=1))
     log.info("uploaded https://youtu.be/%s (%s)", vid, "scheduled" if AUTO_PUBLISH else "private until the owner releases it")
-    prepaint(name)
+    if not ep.get("film"):  # a film spends no painting money, so it doesn't start painting the next episode either
+        prepaint(name)
 
 
 if __name__ == "__main__":
