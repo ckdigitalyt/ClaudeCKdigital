@@ -270,10 +270,11 @@ def validate(ep):
         fa, fb = a.get("focus") or [0.5, 0.45], b.get("focus") or [0.5, 0.45]
         return (abs((a.get("zoom") or 1.0) - (b.get("zoom") or 1.0)) >= 0.25
                 or abs(fa[0] - fb[0]) + abs(fa[1] - fb[1]) >= 0.2)
-    assert all((a.get("reuse") or a["id"]) != (b.get("reuse") or b["id"]) or recut(a, b)
+    assert all((a.get("archive") or a.get("reuse") or a["id"]) != (b.get("archive") or b.get("reuse") or b["id"]) or recut(a, b)
                for a, b in zip(seq, seq[1:])), "the same picture twice in a row without a real reframing"
     from collections import Counter
-    over = [k for k, n in Counter(sh["reuse"] for s in ep["scenes"] for sh in s["shots"] if sh.get("reuse")).items() if n > 3]
+    over = [k for k, n in Counter(sh["reuse"] for s in ep["scenes"] for sh in s["shots"]
+                                       if sh.get("reuse") and not sh.get("archive")).items() if n > 3]
     assert not over, f"pictures reused more than 3 times: {over}"
     variety(ep)
     pk = ep["packaging"]

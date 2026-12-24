@@ -181,10 +181,10 @@ LIVE_WORDS = ("man", "men", "woman", "women", "boy", "girl", "people", "child", 
               "groom", "villager", "villagers", "person", "family")
 
 
-WATER_WORDS = ("pond", "river", "lake", "canal", "ghat", "water's edge", "marsh", "rice field flooded")
+WATER_WORDS = ("pond", "river", "sea", "ocean", "lake", "canal", "ghat", "water's edge", "marsh", "rice field flooded")
 TREE_WORDS = ("tree", "bamboo", "palm", "banyan", "peepal", "bel tree", "banana", "grove", "orchard", "branches")
 OUTDOOR_WORDS = ("outside", "outdoors", "courtyard", "field", "lane", "village path", "pond", "river", "garden",
-                 "grove", "sky", "bank", "yard")
+                 "grove", "sky", "bank", "yard", "sea", "ocean")
 GHOST_WORDS = ("ghost", "spirit", "shakchunni", "skondhokata", "petni", "bhoot")
 
 
@@ -196,7 +196,9 @@ def live_extras(pp: str, ep: dict, o: dict) -> dict:
     return {"water": _has(pp, WATER_WORDS) and outdoor,
             "wind": _has(pp, TREE_WORDS) and outdoor,
             "stars": outdoor and night and _has(pp, ("stars", "starry", "night sky", "sky")),
-            "fog": outdoor and night and ep.get("series") == "bhoot" and ep.get("format") != "cartoon",
+            # ghost nights, and wherever the picture itself has mist (cold vapour off ice, a misty winter river)
+            "fog": (outdoor and night and ep.get("series") == "bhoot" and ep.get("format") != "cartoon") or
+                   (ep.get("format") == "documentary" and _has(pp, ("mist", "misty", "cold vapour"))),
             "fireflies": _has(pp, ("firefly", "fireflies", "jonaki")),
             # float only when the ghost is the only figure (a cut-out of a person would float with it)
             # moving light: a carried lantern swings its light; a night window lets in moonlight (a shot can place
@@ -238,7 +240,7 @@ def plan(ep, phrases, scenes, total, out: Path):
         tot_w = sum(x.get("w", 1.0) for x in sh)
         t = st["t0"]
         for x in sh:
-            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w", "reuse", "light")}
+            d = {k: v for k, v in x.items() if k not in ("p", "chars", "w", "reuse", "light", "archive")}
             if x.get("reuse"):  # a new framing of an earlier picture (saves the daily image allowance)
                 d["img"] = f'{ep["img_dir"]}/{x["reuse"]}.jpg'
             if isinstance(d.get("zoom"), (int, float)):  # a single zoom: hold it with a slow creep
@@ -251,6 +253,9 @@ def plan(ep, phrases, scenes, total, out: Path):
                          "birds": _has(pp, SKY_WORDS) and not _has(pp, NIGHT_WORDS)
                          and not o.get("bw_photo"),
                          **live_extras(pp, ep, o)}
+            if x.get("archive"):  # a real old picture, framed (archive_frame.py): only the camera moves over it
+                d["img"] = x["archive"]
+                d["live"] = {"people": False, "lights": False, "birds": False, "parallax": 0}
             d["t0"] = round(t, 2)
             shots.append(d)
             t += span * x.get("w", 1.0) / tot_w

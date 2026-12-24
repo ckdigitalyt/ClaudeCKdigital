@@ -46,6 +46,9 @@ def test_ghost_floats_only_when_alone():
     x = b.live_extras("a bamboo grove by a pond at night under the stars, outside", ep, {})
     assert x["water"] and x["wind"] and x["stars"] and x["fog"]
     assert not any(b.live_extras("inside a bedroom at night", ep, {})[k] for k in ("water", "wind", "stars", "fog"))
+    doc = {"series": "sekal", "format": "documentary"}
+    assert b.live_extras("a block of ice with cold mist rolling off it", doc, {})["fog"]
+    assert not b.live_extras("a sunny street", doc, {})["fog"]
 
 
 def test_new_loops_move_but_keep_size():
@@ -77,3 +80,18 @@ def test_light_flags_from_description():
     assert x["sway"] and x["window"] == "auto"
     assert b.live_extras("a room", ep, {"light": {"window": [0.1, 0.1, 0.2, 0.2]}})["window"] == [0.1, 0.1, 0.2, 0.2]
     assert b.live_extras("a village lane at sunset, outside", ep, {})["dusk"]
+
+
+def test_archive_pictures_are_framed_and_exist():
+    import json
+    from pathlib import Path
+    from PIL import Image
+    import archive_frame
+    im = archive_frame.frame(Image.new("RGB", (800, 573), (200, 180, 150)), "কলকাতার বরফঘর")
+    assert im.size == (1536, 1024)
+    root = Path(__file__).resolve().parents[1]
+    for f in (root / "tools/longform/episodes").glob("*.json"):
+        ep = json.loads(f.read_text())
+        for sh in (x for s in ep.get("scenes", []) for x in s.get("shots", [])):
+            if sh.get("archive"):
+                assert sh.get("reuse") and (root / sh["archive"]).exists(), (f.name, sh["id"])
