@@ -244,8 +244,9 @@
    "Uku44XC5CDs",
    "fMV0jUoQTEw"
   ],
-  "held": true,
-  "thumbnail": "a"
+  "held": false,
+  "thumbnail": "a",
+  "release_at": "2026-12-24T16:00:00+05:30"
  },
  "zamindar_heshel": {
   "video": "L4dEqrsz4Ro",
