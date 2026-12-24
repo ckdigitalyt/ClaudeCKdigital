@@ -19,6 +19,7 @@
   output of every change. Do not reopen an approved plan without new evidence; read only the files a task needs.
 
 ## Channel rules
+**Read `tools/longform/RULES.md` first**: the owner's standing rules on one page (every session and every reviewer subagent).
 The channel's playbook, standing decisions and history are in `tools/longform/PLAYBOOK.md` and
 `tools/longform/LEARNINGS.md`; read the parts a task touches before changing the pipeline.
 - Never force-push or re-create the branch `voice-test-results`: it holds the Cloudflare spend counter

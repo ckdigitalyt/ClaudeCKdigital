@@ -156,7 +156,8 @@ No episode is built until every picture passed this check. Paint with `paint-epi
 - text or letters painted in the picture.
 Also read the narration for sensitive wording (no bride's age, nothing that reads as child marriage).
 Fix the prompt (`"p"`), repaint, and look again; after two failed repaints change the composition (a wider or
-emptier shot, fewer hands) or reuse an approved picture. Then add the name to `tools/longform/approved.txt`,
+emptier shot, fewer hands) or reuse an approved picture. Then run `python tools/longform/mark_reviewed.py NAME`
+(the upload check refuses any picture not marked), add the name to `tools/longform/approved.txt`,
 build with `longform-daily.yml` (episode=NAME), and check one frame every ~5 s of the private video before
 telling the owner it is ready.
 

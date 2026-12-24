@@ -1,0 +1,55 @@
+import hashlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools" / "longform"))
+import preflight  # noqa: E402
+
+EP = {"scenes": [{"shots": [{"id": "s01"}, {"id": "s02", "reuse": "s01"}]}], "thumb_art": [{"id": "t1"}]}
+
+
+def test_voice_must_be_elevenlabs(tmp_path):
+    (tmp_path / "voiced.json").write_text(json.dumps({"tts_engine": "maya_cpu"}))
+    assert preflight.check_voice(tmp_path)
+    (tmp_path / "voiced.json").write_text(json.dumps({"tts_engine": "eleven"}))
+    assert preflight.check_voice(tmp_path) == []
+
+
+def test_pictures_must_match_the_review(tmp_path, monkeypatch):
+    lf = tmp_path / "lf"
+    (lf / "reviewed").mkdir(parents=True)
+    monkeypatch.setattr(preflight, "LF", lf)
+    img = tmp_path / "img"
+    img.mkdir()
+    (img / "s01.jpg").write_bytes(b"picture one")
+    assert "never reviewed" in preflight.check_pictures("ep", EP, img)[0]
+    (lf / "reviewed" / "ep.json").write_text(json.dumps({"s01": hashlib.sha1(b"picture one").hexdigest()}))
+    assert preflight.check_pictures("ep", EP, img) == []  # reused shot and missing thumbnail art are fine
+    (img / "s01.jpg").write_bytes(b"repainted")
+    assert "changed since review" in preflight.check_pictures("ep", EP, img)[0]
+
+
+def test_cards(tmp_path):
+    spec = {"overlays": [{"style": "endcard"}], "card_t": [3, 6]}
+    (tmp_path / "render.json").write_text(json.dumps(spec))
+    assert preflight.check_cards({}, tmp_path) == []
+    spec.update(card_t=None)
+    (tmp_path / "render.json").write_text(json.dumps(spec))
+    assert preflight.check_cards({}, tmp_path)
+    assert preflight.check_cards({"no_title_card": True}, tmp_path) == []
+    (tmp_path / "render.json").write_text(json.dumps({"overlays": [], "card_t": [3, 6]}))
+    assert preflight.check_cards({}, tmp_path) == ["cards: no end card"]
+
+
+@pytest.mark.skipif(subprocess.run(["which", "ffmpeg"], capture_output=True).returncode != 0, reason="no ffmpeg")
+def test_video_checks(tmp_path):
+    v = tmp_path / "video.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=gray:s=1280x720:d=2",
+                    "-f", "lavfi", "-i", "sine=f=440:d=2", "-shortest", str(v)], check=True)
+    fails = preflight.check_video({"format": "cartoon"}, tmp_path)
+    assert any("1920x1080" in f for f in fails) and any("shorter" in f for f in fails)
+    assert not any("audio" in f for f in fails)
