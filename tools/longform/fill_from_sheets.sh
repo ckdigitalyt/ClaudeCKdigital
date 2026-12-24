@@ -11,9 +11,12 @@ for k in 1 2 3; do git fetch -q --depth 1 origin voice-test-results && break; sl
 T=$(mktemp -d)
 git archive FETCH_HEAD "sheets/$E" 2>/dev/null | tar -x -C "$T" 2>/dev/null || { echo "no reviewed pictures for $E"; exit 0; }
 mkdir -p "$D"
+R="$(dirname "$0")/reviewed/$E.json"
 n=0
 for f in "$T/sheets/$E"/*; do
   b=$(basename "$f"); [ "$b" = "_sheet.jpg" ] && continue
-  if [ ! -e "$D/$b" ]; then cp "$f" "$D/$b"; n=$((n+1)); fi
+  # a picture approved at review (reviewed/<episode>.json holds its sha1) always wins over whatever a cache holds
+  ok=0; [ "${b##*.}" = jpg ] && grep -qs "$(sha1sum < "$f" | cut -d' ' -f1)" "$R" && ok=1
+  if [ ! -e "$D/$b" ] || { [ $ok = 1 ] && ! cmp -s "$f" "$D/$b"; }; then cp "$f" "$D/$b"; n=$((n+1)); fi
 done
 echo "filled $n reviewed files into $D"
