@@ -9,4 +9,5 @@ Traceback (most recent call last):
   File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/bvg/tts.py", line 565, in synthesize
     raise RuntimeError("no TTS engine could voice the script")
 RuntimeError: no TTS engine could voice the script
-subscription 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission user_read to execute this operation.","status":"missing_permissions","request_id":"0e2acc6613ac51f9816a44e7015a1ee5"}}
+subscription 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission user_read to execute this operation.","status":"missing_permissions","request_id":"5c6341dafbe81eab4e74404b8e8110a1"}}
+tts probe 404 {"detail":"Not Found"}
