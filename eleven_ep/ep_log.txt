@@ -9,5 +9,6 @@ Traceback (most recent call last):
   File "/home/runner/work/ClaudeCKdigital/ClaudeCKdigital/bvg/tts.py", line 565, in synthesize
     raise RuntimeError("no TTS engine could voice the script")
 RuntimeError: no TTS engine could voice the script
-subscription 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission user_read to execute this operation.","status":"missing_permissions","request_id":"ff4a068e7263d3547845c37d70db3c9f"}}
-tts probe 200 ok
+subscription 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission user_read to execute this operation.","status":"missing_permissions","request_id":"03181716111cac093976206b27f6608e"}}
+tts probe 401 {"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your quota of 40000. You have 1 credits remaining, while 3 credits are required for this request.","status":"quota_exceeded","request_id":"b5a8f9a30e0fe30534b7c6b2b2104c11"}}
+scene probe FAILED EngineUnavailable elevenlabs 401: {"detail":{"type":"invalid_request","code":"quota_exceeded","message":"This request exceeds your quota of 40000. You have 1 credits remaining, while 51 credits are required for this request.","status"
