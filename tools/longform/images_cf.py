@@ -402,6 +402,25 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
 
 
+def short_prompt(sh: dict, spec: dict) -> str:
+    """The scene first and only the rules it needs. Run locally, the model gives every sentence of the full prompt
+    weight: saris, onlookers and a wristwatch turned up in scenes that never asked for them (borofer_jahaj, 24 Dec 2026)."""
+    chars, people = spec.get("characters", {}), shows_people(sh)
+    style = spec["style"] if people and not sh.get("abroad") else ", ".join(c for c in spec["style"].split(", ") if "face" not in c.lower())
+    scene = sh["p"]
+    for n in sh.get("chars", []):
+        scene = scene.replace(n, core(chars[n]) + ", dressed as in the reference image,", 1).replace(n, "the same person")
+    rules = [] if sh.get("abroad") else ["flat land with no hills"]
+    if people:
+        rules += ["exactly the people described and nobody else", "natural bodies and hands",
+                  *([] if sh.get("abroad") else ["Bengali people unless described otherwise"])]
+    if sh.get("period") or _old_year(sh["p"]):
+        rules.append("nothing modern: no electric light, no wristwatch, no plastic")
+    end = "" if not sh.get("thumb") else THUMB_DOC if people and spec.get("format") == "documentary" else \
+        THUMB_STYLE if people else THUMB_THINGS
+    return f"{scene}. {'; '.join(rules)}. {style}; one single painting, not a photograph{end}"
+
+
 def contact_sheet(spec: dict, out: Path) -> None:
     """OUTDIR/_sheet.jpg: every picture of the episode, labelled, for the review before release."""
     from PIL import ImageDraw
@@ -489,7 +508,8 @@ def main():
         f = out / f"{sh['id']}.jpg"
         if only is not None and sh["id"] not in only:
             continue
-        prompt = shot_prompt(sh, spec, out)
+        local = os.environ.get("IMAGES_PROVIDER") == "local"
+        prompt = short_prompt(sh, spec) if local else shot_prompt(sh, spec, out)
         side = f.with_suffix(".txt")  # the prompt each picture was made from: an edited prompt repaints the shot
         # repaint only when the shot's own text changed, not when a rule shared by every shot was edited
         if f.exists() and not force and (not side.exists() or sh["p"] in side.read_text()):
@@ -500,7 +520,7 @@ def main():
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
             run(prompt, refs, *sh.get("size", [1536, 1024])).save(f, quality=94)
-            side.write_text(prompt)
+            side.write_text(prompt if sh["p"] in prompt else f"{prompt}\n[{sh['p']}]")
             made += 1
         except Exception as e:  # noqa: BLE001
             print("  FAILED", sh["id"], e, flush=True)
