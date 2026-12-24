@@ -63,3 +63,12 @@ def test_missing_pictures(tmp_path):
         (tmp_path / f"{i}.jpg").write_bytes(b"x")
         (tmp_path / f"{i}.txt").write_text(txt)
     assert images_cf.missing(spec, tmp_path) == ["s2", "t1"]
+
+
+def test_object_pictures_get_no_people_rules(tmp_path):
+    import images_cf as I
+    spec = {"style": "oil painting, true-to-life Bengali faces and proportions, no text", "setting": "Bengal"}
+    q = I.shot_prompt({"id": "a", "p": "a slab of ice on a sack, no people, no hands"}, spec, tmp_path)
+    assert I.EMPTY in q and "sindoor" not in q and "faces" not in q and "Anatomy" not in q
+    q = I.shot_prompt({"id": "b", "p": "one workman guiding a block, nobody else"}, spec, tmp_path)
+    assert I.ANATOMY in q and "sindoor" in q and I.EMPTY not in q
