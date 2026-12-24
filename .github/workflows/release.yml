@@ -2,7 +2,7 @@ name: Hold or release an episode (owner confirms every release)
 on:
   workflow_dispatch:
     inputs:
-      action: {description: "hold | release | hold_shorts | facebook | title | thumbnail | delete | status (episode 'all' for hold_shorts)", required: true, default: hold}
+      action: {description: "hold | release | hold_shorts | facebook | facebook_check | title | thumbnail | delete | status (episode 'all' for hold_shorts)", required: true, default: hold}
       episode: {description: "episode name, as in tools/longform/published.json", required: true}
       at: {description: "release time in IST, e.g. 2026-12-21T19:00 (empty: the next 19:00)", default: ""}
       shorts_at: {description: "release only: first Short at this IST time, each extra Short a day later (empty: 2 h after the video)", default: ""}
