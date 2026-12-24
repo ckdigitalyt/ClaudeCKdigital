@@ -24,6 +24,12 @@ LANES = {
                 "bangla funny ghost cartoon"],
     "bhoot": ["ভূতের গল্প", "bhuter golpo", "bengali horror story", "গ্রামবাংলার ভূতের গল্প", "নিশির ডাক"],
     "food": ["বাঙালির খাবারের ইতিহাস", "bengali food history", "সেকালের রান্না", "মিষ্টির ইতিহাস"],
+    # one video's own subject in three languages, judged by how far it beat its channel's average (ice, 24 Dec 2026)
+    "ice": [("বরফের ইতিহাস", "bn"), ("ফ্রিজের আগে বরফ কলকাতা", "bn"), ("কলকাতার অজানা ইতিহাস", "bn"),
+            ("বাঙালির খাবারের অজানা ইতিহাস", "bn"), ("পুরনো কলকাতার গল্প", "bn"), ("बर्फ का इतिहास भारत", "hi"),
+            ("फ्रिज से पहले बर्फ कैसे बनती थी", "hi"), ("पुराने जमाने में लोग कैसे रहते थे इतिहास", "hi"),
+            ("how ice was shipped from America to India", "en"), ("history of ice trade", "en"),
+            ("how people kept food cold before refrigerators", "en"), ("history of indian food documentary", "en")],
     "history": ["বাংলার ইতিহাস", "সেকালের কলকাতা", "জমিদার বাড়ির ইতিহাস"],
 }
 
@@ -41,11 +47,14 @@ def main(lane: str, out: Path) -> None:
     since = (now - dt.timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
     ids: dict[str, set] = {}
     for q in LANES[lane]:
-        for region in ("IN", "BD"):
-            for extra, tag in (({}, "all"), ({"publishedAfter": since}, "60d")):
+        q, lang = q if isinstance(q, tuple) else (q, "bn")
+        ice = lane == "ice"  # relevance keeps it on the subject; one region, to spare the API's daily allowance
+        for region in ("IN",) if ice else ("IN", "BD"):
+            for extra, tag in ((({"order": "relevance"}, "all"), ({}, "all")) if ice else
+                               (({}, "all"), ({"publishedAfter": since}, "60d"))):
                 try:
-                    res = get(H, "search", part="snippet", q=q, type="video", order="viewCount", maxResults=50,
-                              regionCode=region, relevanceLanguage="bn", **extra)
+                    res = get(H, "search", **{"part": "snippet", "q": q, "type": "video", "order": "viewCount",
+                                              "maxResults": 50, "regionCode": region, "relevanceLanguage": lang, **extra})
                 except Exception as e:  # noqa: BLE001
                     print("search failed", q, region, e)
                     continue
@@ -54,6 +63,11 @@ def main(lane: str, out: Path) -> None:
     vs, keys = [], list(ids)
     for k in range(0, len(keys), 50):
         vs += get(H, "videos", part="snippet,statistics,contentDetails", id=",".join(keys[k:k + 50]))["items"]
+    chans, avg = list({v["snippet"]["channelId"] for v in vs}), {}
+    for k in range(0, len(chans), 50):
+        for c in get(H, "channels", part="statistics", id=",".join(chans[k:k + 50])).get("items", []):
+            st = c["statistics"]
+            avg[c["id"]] = int(st.get("viewCount", 0)) / max(1, int(st.get("videoCount", 1)))
     rows = []
     for v in vs:
         s = iso_secs(v["contentDetails"]["duration"])
@@ -62,24 +76,27 @@ def main(lane: str, out: Path) -> None:
         pub = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         n = int(v["statistics"].get("viewCount", 0))
         rows.append(dict(id=v["id"], n=n, day=n / max(1.0, (now - pub).days), pub=pub, s=s,
+                         x=n / max(1.0, avg.get(v["snippet"]["channelId"], 0) or n or 1.0),
                          ch=v["snippet"]["channelTitle"], t=v["snippet"]["title"].replace("|", "/"),
                          likes=int(v["statistics"].get("likeCount", 0)),
                          th=(v["snippet"]["thumbnails"].get("high") or v["snippet"]["thumbnails"]["default"])["url"]))
     alltime = sorted(rows, key=lambda r: -r["n"])[:40]
     recent = sorted([r for r in rows if (now - r["pub"]).days <= 60], key=lambda r: -r["day"])[:40]
+    if lane == "ice":  # what beat its own channel: packaging and topic, not the size of the channel
+        recent = sorted([r for r in rows if r["n"] >= 30000], key=lambda r: -r["x"])[:40]
     lines = [f"# Packaging research: {lane} — {now:%Y-%m-%d}", ""]
     num = {}
-    for head, lst in (("All time, most viewed", alltime), ("Last 60 days, most views per day", recent)):
-        lines += [f"## {head}", "", "| # | views | views/day | published | length | channel | title |",
-                  "|---|---|---|---|---|---|---|"]
+    for head, lst in (("All time, most viewed", alltime), ("Most above its channel's average" if lane == "ice" else "Last 60 days, most views per day", recent)):
+        lines += [f"## {head}", "", "| # | views | x channel average | views/day | published | length | channel | title |",
+                  "|---|---|---|---|---|---|---|---|"]
         for r in lst:
             num.setdefault(r["id"], len(num) + 1)
-            lines.append(f"| {num[r['id']]} | {r['n']:,} | {r['day']:,.0f} | {r['pub']:%Y-%m-%d} | "
+            lines.append(f"| {num[r['id']]} | {r['n']:,} | {r['x']:.1f} | {r['day']:,.0f} | {r['pub']:%Y-%m-%d} | "
                          f"{r['s'] // 60}:{r['s'] % 60:02d} | {r['ch'][:28]} | [{r['t'][:120]}](https://youtu.be/{r['id']}) |")
         lines.append("")
     (out / "report.md").write_text("\n".join(lines))
     from PIL import Image, ImageDraw
-    order = sorted(num, key=num.get)[:48]
+    order = sorted(num, key=num.get)[:72]
     by = {r["id"]: r for r in rows}
     W, Hh = 480, 270
     sheet = Image.new("RGB", (W * 6, Hh * ((len(order) + 5) // 6)), "black")
