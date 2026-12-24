@@ -87,6 +87,20 @@ def render(v, badge, out):
     canvas = grade(cover(art, W, H, *v.get("focus", [0.5, 0.4]))).convert("RGBA")
     side = v.get("text_side", "left")
     lines = v["lines"][:2]
+    if side == "top":  # cartoon feeds: one short title across the top of a full scene (packaging research, 24 Dec)
+        bw, bh = int(W * v.get("text_w", 0.92)), int(H * 0.26)
+        f, b = fit(lines[0][0], bw, bh, 260)
+        x, y = (W - (b[2] - b[0])) // 2 - b[0], 34 - b[1]
+        glow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        ImageDraw.Draw(glow).text((x, y), lines[0][0], font=f, fill=(0, 0, 0, 230), language="bn",
+                                  stroke_width=f.size // 6, stroke_fill=(0, 0, 0, 230))
+        canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(10)))
+        shadowed_text(canvas, (x, y), lines[0][0], f, COL.get(lines[0][1], lines[0][1]), max(10, f.size // 11))
+        canvas.convert("RGB").save(out, quality=93)
+        feed_px = (b[3] - b[1]) * FEED_W / W
+        if feed_px < MIN_FEED_PX:
+            print(f"WARNING {Path(out).name}: text only {feed_px:.0f}px tall in the phone feed; use fewer words")
+        return feed_px
     box_w = int(W * v.get("text_w", 0.46))
     x0 = 44 if side == "left" else W - box_w - 44
     top = 150 if badge else 70
