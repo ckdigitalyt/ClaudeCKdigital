@@ -97,6 +97,23 @@ def render(v, badge, out):
     art = Image.open(ROOT / v["art"]).convert("RGB")
     canvas = grade(cover(art, W, H, *v.get("focus", [0.5, 0.4]))).convert("RGBA")
     side = v.get("text_side", "left")
+    if v.get("blocks"):  # words placed one by one around a full bright scene, as the 100-years-ago hits do (24 Dec 2026)
+        smallest = 10**9
+        for t in v["blocks"]:  # {"t": text, "at": [x, y], "w": width, "h": height, "c": colour, "bg": "red" for a label}
+            f, b = fit(t["t"], t["w"], t.get("h", 200), 260)
+            x, y = t["at"]
+            if t.get("bg"):
+                b = ImageDraw.Draw(canvas).textbbox((0, 0), t["t"], font=f, language="bn")
+                d = ImageDraw.Draw(canvas)
+                d.rounded_rectangle((x, y, x + b[2] - b[0] + 52, y + b[3] - b[1] + 40), radius=18, fill=(200, 18, 28))
+                d.text((x + 26 - b[0], y + 20 - b[1]), t["t"], font=f, fill=COL[t.get("c", "white")], language="bn")
+            else:
+                shadowed_text(canvas, (x - b[0], y - b[1]), t["t"], f, COL[t.get("c", "yellow")], max(9, f.size // 12))
+            smallest = min(smallest, b[3] - b[1])
+        canvas.convert("RGB").save(out, quality=93)
+        if smallest * FEED_W / W < MIN_FEED_PX:
+            print(f"WARNING {Path(out).name}: text only {smallest * FEED_W / W:.0f}px tall in the phone feed; use fewer words")
+        return smallest * FEED_W / W
     lines = v["lines"][:2]
     if side == "top":  # cartoon feeds: one short title across the top of a full scene (packaging research, 24 Dec)
         bw, bh = int(W * v.get("text_w", 0.92)), int(H * 0.26)
