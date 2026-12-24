@@ -8,6 +8,9 @@ on:
       extra_neurons:
         description: "owner-approved one-off extra Cloudflare neurons for today (max 2000, ~2 cents)"
         default: "0"
+      only:
+        description: "repaint just these picture ids, comma separated, even if already painted (rejected at review)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -42,7 +45,8 @@ jobs:
       - name: Fill in the reviewed pictures a partial cache may lack
         run: bash tools/longform/fill_from_sheets.sh "${{ steps.pick.outputs.episode }}" "${{ steps.pick.outputs.img_dir }}"
       - name: Paint
-        run: python tools/longform/images_cf.py "tools/longform/episodes/${{ steps.pick.outputs.episode }}.json" "${{ steps.pick.outputs.img_dir }}" || true
+        env: {ONLY: "${{ inputs.only }}"}
+        run: python tools/longform/images_cf.py "tools/longform/episodes/${{ steps.pick.outputs.episode }}.json" "${{ steps.pick.outputs.img_dir }}" ${ONLY:+--only "$ONLY" --force} || true
       - name: Publish the contact sheet and pictures (branch voice-test-results, sheets/)
         run: |
           D="${{ steps.pick.outputs.img_dir }}"; E="${{ steps.pick.outputs.episode }}"
