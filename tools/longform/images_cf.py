@@ -402,6 +402,10 @@ def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     return f"Art style: {style}; painted, not photographic, not a pencil sketch. " + prompt
 
 
+def re_outdoor(p: str) -> bool:
+    return any(w in p.lower() for w in ("field", "river", "ghat", "street", "pond"))
+
+
 def short_prompt(sh: dict, spec: dict) -> str:
     """The scene first and only the rules it needs. Run locally, the model gives every sentence of the full prompt
     weight: saris, onlookers and a wristwatch turned up in scenes that never asked for them (borofer_jahaj, 24 Dec 2026)."""
@@ -410,12 +414,15 @@ def short_prompt(sh: dict, spec: dict) -> str:
     scene = sh["p"]
     for n in sh.get("chars", []):
         scene = scene.replace(n, core(chars[n]) + ", dressed as in the reference image,", 1).replace(n, "the same person")
-    rules = [] if sh.get("abroad") else ["flat land with no hills"]
+    rules = [] if sh.get("abroad") else ["flat open horizon"] if re_outdoor(sh["p"]) else []
+    # say what IS there: this model has no negative prompt, and "no electric light" painted light bulbs (s56, s70)
+    import re
+    style = style.replace("Bengali faces", "Bengali features")  # "faces" in every prompt adds a second person
+    scene = re.sub(r",? *(nobody else in the picture|no (people|hands|hills|text|letters|numbers|moon))\b", "", scene)
     if people:
-        rules += ["exactly the people described and nobody else", "natural bodies and hands",
-                  *([] if sh.get("abroad") else ["Bengali people unless described otherwise"])]
+        rules += ["natural bodies and hands", *([] if sh.get("abroad") else ["Bengali clothing and features"])]
     if sh.get("period") or _old_year(sh["p"]):
-        rules.append("nothing modern: no electric light, no wristwatch, no plastic")
+        rules.append("authentic pre-industrial setting and clothing, lit only by sun, candle or oil lamp")
     end = "" if not sh.get("thumb") else THUMB_DOC if people and spec.get("format") == "documentary" else \
         THUMB_STYLE if people else THUMB_THINGS
     return f"{scene}. {'; '.join(rules)}. {style}; one single painting, not a photograph{end}"
