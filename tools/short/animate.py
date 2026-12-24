@@ -205,17 +205,19 @@ class Living:
                         if inv[sy, sx]:
                             cv2.floodFill(inv, ff, (sx, sy), 2)
                     mask = ((mask > 0) | (inv == 1)).astype(np.uint8) * 255  # enclosed holes become figure
-                    ring = cv2.dilate(mask, np.ones((5, 5), np.uint8)) & ~cv2.erode(mask, np.ones((25, 25), np.uint8))
-                    small = cv2.resize(self.img, (w // 2, h // 2), interpolation=cv2.INTER_AREA)
-                    fill = cv2.inpaint(small, cv2.resize(ring, (w // 2, h // 2)), 7, cv2.INPAINT_TELEA)
-                    fill = cv2.resize(fill, (w, h), interpolation=cv2.INTER_CUBIC)
-                    hm = (ring > 0)[..., None]
-                    self.bg = np.where(hm, fill, self.img)
                     n, lab, st, _ = cv2.connectedComponentsWithStats((mask > 0).astype(np.uint8))
-                    comps = sorted(range(1, n), key=lambda i: -st[i, cv2.CC_STAT_AREA])[:3]
+                    comps = [i for i in sorted(range(1, n), key=lambda i: -st[i, cv2.CC_STAT_AREA])[:3]
+                             if st[i, cv2.CC_STAT_AREA] >= h * w * 0.01]
+                    # only the parts that will move get their background repainted: a small stray fragment (a hand
+                    # cut off from its arm) stays exactly as painted (pithe_bhoot 0:50, second look)
+                    moving = np.isin(lab, comps).astype(np.uint8) * 255 if comps else np.zeros((h, w), np.uint8)
+                    ring = cv2.dilate(moving, np.ones((5, 5), np.uint8)) & ~cv2.erode(moving, np.ones((25, 25), np.uint8))
+                    if comps:
+                        small = cv2.resize(self.img, (w // 2, h // 2), interpolation=cv2.INTER_AREA)
+                        fill = cv2.inpaint(small, cv2.resize(ring, (w // 2, h // 2)), 7, cv2.INPAINT_TELEA)
+                        fill = cv2.resize(fill, (w, h), interpolation=cv2.INTER_CUBIC)
+                        self.bg = np.where((ring > 0)[..., None], fill, self.img)
                     for k, i in enumerate(comps):
-                        if st[i, cv2.CC_STAT_AREA] < h * w * 0.01:
-                            continue
                         x, y, bw, bh = st[i, :4]
                         pad = int(max(bw, bh) * 0.04) + 8
                         x0, y0 = max(0, x - pad), max(0, y - pad)
