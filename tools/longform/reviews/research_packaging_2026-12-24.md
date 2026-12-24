@@ -27,4 +27,4 @@ Small samples; videos under 5 days old left out of `peers`.
   Zamindar feast 596k. "Kitchen 200 years ago" 64k. A video on ধোঁকা itself: about 27k, so it is a scene, never the title.
 - Thumbnails: a woman or grandmother at a clay oven with a real flame, a loaded banana leaf along the bottom, "১০০ বছর" + one noun,
   yellow and white on dark, sometimes one red label. Full colour and sepia both win; Bengali food hits are all full colour.
-- Applied to jomidar_rannaghar (replaces the story zamindar_heshel).
+- Applied to purono_rannaghar: food history of an ordinary family, no zamindar (owner, 24 Dec: one clear topic per video).

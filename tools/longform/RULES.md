@@ -13,6 +13,8 @@ this page wins if they disagree.
 - Optimise for views, by honest means only: no bought views, bots or rule evasion.
 
 ## Stories (scripts, titles and narration are written and reviewed on Opus only: CLAUDE.md)
+- **One clear topic per video** (24 Dec): title, thumbnail and script must be about the same thing. A food-history
+  video has no zamindar in front; a zamindar video is about zamindars.
 - Proven themes only, varied, never copied. Episodes are 8–9 min; the cartoon format is a ~4-min exception.
 - Never state a bride's age; nothing that reads as child marriage.
 - A ghost never touches or sits on a child.

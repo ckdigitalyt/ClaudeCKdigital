@@ -1,0 +1,30 @@
+{
+ "title": "১০০ বছর আগের রান্নাঘর",
+ "title_sub": "বাংলার গ্রাম · ১৯২৬",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "food",
+ "keyword": "১০০ বছর আগের রান্নাঘর",
+ "style": "realistic classical oil painting in the manner of a historical documentary illustration, rich warm reds, deep browns and glowing gold, soft oil-lamp and daylight as the scene says, fine visible brushwork, detailed textures of food, cloth and brass, true-to-life Bengali faces and proportions, cinematic composition, no text",
+ "setting": "an ordinary farming joint family home in a flat village of West Bengal, India, winter 1926: thatched mud-walled houses around a swept earth courtyard, a mud kitchen with low clay ovens, a pond",
+ "paint_setting": "each picture shows only the one moment, period and place its scene describes",
+ "characters": {
+  "THAKUMA": "one warm smiling Bengali grandmother of sixty-five, dark brown skin, silver hair covered by the end of her plain white handloom cotton sari, the sari wrapped around both shoulders like a shawl, bare neck, bare ears, bare wrists",
+  "JETHU": "one cheerful Bengali farmer-householder of forty-five, medium brown skin, short oiled black hair, a thick black moustache, bare-chested with a plain cream cotton shawl over his shoulders, a simple white cotton dhoti"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/purono_rannaghar",
+ "seed": 151,
+ "scenes": [],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "approved and retouched 24 Dec 2026 (see thumbs/purono_rannaghar): laughing grandmother at a clay oven with a loaded banana leaf"
+  }
+ ],
+ "youtube": {
+  "title": "",
+  "description": "",
+  "tags": []
+ }
+}
