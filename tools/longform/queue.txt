@@ -11,6 +11,11 @@ alu_lonka_age
 mamar_bari_sheet
 ekanore_1
 ekanore_2
+harano_khabar
+nishi_bari
+mishti_itihas
+zamindar_din
+borgi
 dak_harkara
 prothom_maine
 goalondo_steamer
