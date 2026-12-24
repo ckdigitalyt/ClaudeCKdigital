@@ -341,3 +341,15 @@ Small numbers: one viewer moves a percentage, so these are signals, not proof (c
   the bottleneck is the picture review, not scripts. Do not write more scripts until the review catches up.
 - **Needs the owner**: re-voice the two Maya-voiced public videos? (rule: published videos stay untouched unless the
   owner asks); whether to raise the Cloudflare cap if painting stops before 19 Jan.
+
+## 2026-12-24 — Deep review of the 14 waiting scripts before voicing (reviews in tools/longform/reviews/)
+- GO: harano_khabar, then alu_lonka_age. The other 12 are on HOLD; reviews/README.md has the ghost gate and the history
+  gate that turn a HOLD into GO, and the order to do it in. Voice nothing on HOLD.
+- **Check the hook against the original, not only the plot.** patri_dekha and mamar_bari_sheet had their own stories, but
+  their titles and counts sat next to the exact videos the themes came from (no shadow at a bride-viewing; five
+  children in a quilt). In Suggested they would appear beside those videos. Lead with the part only our story has.
+- **Don't answer the title's question early, or on the thumbnail.** alu_lonka_age named the old "heat" at 2:04 and in the
+  thumbnail strip; it now stays hidden until 6:18.
+- The four oldest sekal scripts (dak_harkara, goalondo_steamer, dai_ma, prothom_maine) fail the first-minute rule: calm
+  setup, no event before 0:50. Rewrite before use.
+- Never let a ghost undo a knot on a child or give a wife's age in passing: both slipped through (fixed).

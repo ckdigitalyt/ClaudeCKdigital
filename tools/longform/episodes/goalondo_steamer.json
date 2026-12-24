@@ -8,13 +8,13 @@
   "TAPU": "Tapu, a lively nine-year-old Bengali boy with a round face, big bright eyes and short black hair, wearing a new white half-sleeve cotton shirt, navy-blue shorts and new brown leather sandals",
   "BABA": "Baba, Tapu's father, a slim Bengali office clerk of thirty-five with a kind tired face, round steel spectacles and a thin moustache, wearing a white dhoti, an off-white cotton panjabi and a brown cotton chador over one shoulder",
   "MA": "Ma, Tapu's mother, a Bengali woman of thirty with a gentle round face, red sindoor in her hair parting and a red bindi, wearing an indigo-blue cotton sari with a thin red border, white conch-shell and red bangles",
-  "THAKUMA": "Thakuma, Baba's mother, a small bent Bengali widow of seventy with a deeply wrinkled loving face, weak, tired, squinting eyes and thin white hair, wearing a plain borderless white widow's sari with the end over her head"
+  "THAKUMA": "Thakuma, Baba's mother, a small Bengali widow of sixty-five with a lightly lined loving face, weak, tired, squinting eyes and thin white hair, wearing a plain borderless white widow's sari with the end over her head"
  },
  "voice_cast": {
   "TAPU": "BOY",
   "BABA": "FATHER",
   "MA": "MOTHER",
-  "THAKUMA": "GRANDMOTHER",
+  "THAKUMA": "ELDER_WOMAN",
   "SARENG": "GRANDFATHER",
   "NEIGHBOUR": "YOUNG_MAN"
  },
@@ -1004,7 +1004,7 @@
    "shots": [
     {
      "id": "s41",
-     "p": "close-up of an old woman's wrinkled hand turning down the wick of a hurricane lantern to a tiny flame at night, the end of a white sari, rain behind, no text, no letters, no numbers",
+     "p": "close-up of an older woman's hand turning down the wick of a hurricane lantern to a tiny flame at night, the end of a white sari, rain behind, no text, no letters, no numbers",
      "move": "push",
      "focus": [
       0.5,
@@ -1465,7 +1465,7 @@
    "chars": [
     "THAKUMA"
    ],
-   "p": "extreme close-up of Thakuma's old wrinkled face at night lit warmly by the hurricane lantern she holds up beside her face, rain on her white sari over her head, squinting eyes full of hope and tears, dark stormy river behind; Thakuma in her plain borderless white widow's sari with the end over her head; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
+   "p": "extreme close-up of Thakuma's lightly lined sixty-five-year-old face at night lit warmly by the hurricane lantern she holds up beside her face, rain on her white sari over her head, squinting eyes full of hope and tears, dark stormy river behind; Thakuma in her plain borderless white widow's sari with the end over her head; the main subject fills the right side of the picture, the left 40 percent of the picture is dark, plain and empty; realistic painted faces, not cartoon, not chibi; one single continuous full-bleed painting edge to edge, no border, no frame, no white margin, no panels, no text, no letters"
   },
   {
    "id": "t2",

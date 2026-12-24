@@ -5,7 +5,7 @@
  "style": "stylised 2D animated film still, painted atmospheric backgrounds with cel-shaded characters, semi-realistic Indian faces, realistic body proportions (not chibi, no oversized heads or eyes), every character clearly looks their stated age, dramatic moonlight and rim lighting, rich saturated colour, feature-animation quality, no text",
  "setting": "sal forests and villages of Bankura district, Bengal, British India, monsoon 1912",
  "characters": {
-  "JAGU": "Jagu, a lean, wiry Bengali mail-runner of about forty with a weathered dark face, a grey-streaked moustache and close-cropped black hair, wearing a faded khaki cotton tunic, a white dhoti tucked up above the knees, a red cotton turban and a brass badge on a brown leather cross-belt, barefoot, with a canvas mail bag and a short spear hung with small brass bells",
+  "JAGU": "Jagu, a lean, wiry forty-year-old Bengali mail-runner with a weathered dark face, a grey-streaked moustache and close-cropped black hair, wearing a faded khaki cotton tunic, a white dhoti tucked up above the knees, a red cotton turban and a brass badge on a brown leather cross-belt, barefoot, with a canvas mail bag and a short spear hung with small brass bells",
   "KUSUM": "Kusum, a young Bengali village widow of twenty-one with a thin gentle face, large sad dark eyes and black hair tied in a plain knot, wearing a plain borderless white cotton widow's sari with the end drawn over her head, no jewellery, no bindi, no sindoor",
   "PANDIT": "Pandit, the village schoolmaster who also keeps the little branch post office, a thin Bengali man of sixty with a shaved head with a small tuft at the back, white stubble and round steel-rimmed spectacles, wearing a white dhoti and a white cotton chador over his bare shoulders"
  },
@@ -363,7 +363,7 @@
   },
   {
    "id": 10,
-   "narration_bn": "কুসুমকে জগু চেনে দু বছর ধরে। উনিশ বছরে বিধবা। সাদা থান, খালি হাত, খালি সিঁথি।",
+   "narration_bn": "কুসুমকে জগু চেনে দু বছর ধরে। অল্পদিনের সংসার, তারপরেই বিধবা। সাদা থান, খালি হাত, খালি সিঁথি।",
    "mood": "farewell",
    "gap": 1.0,
    "shots": [
