@@ -62,7 +62,9 @@ def check() -> dict:
     out: dict = {}
     me = requests.get(G + "me", params={"fields": "id,name", "access_token": tok}, timeout=30).json()
     if "error" in me:
-        out["token"] = {k: me["error"].get(k) for k in ("message", "code", "error_subcode")}
+        import re
+        out["token"] = {"message": re.sub(r"\d{6,}", "<id>", str(me["error"].get("message"))),
+                        "code": me["error"].get("code"), "subcode": me["error"].get("error_subcode")}
         return out
     out["token"] = "accepted"
     out["is_page_token"] = me.get("id") == pid  # a user token answers with the person's id, not the Page's

@@ -6,7 +6,9 @@ this page wins if they disagree.
 
 ## Publishing
 - Nothing goes public without the owner's confirmation; builds upload PRIVATE (22 Dec).
-- When a video is made public, post it to Facebook too (blocked until META_PAGE_TOKEN is replaced).
+- When a video is made public, post it to Facebook too (blocked: on 24 Dec Facebook answered code 200 "Cannot call API for app on behalf of user", so check the app and
+  the person's role in it before making a new token; test with release.yml action=facebook_check. The code posts only
+  Shorts, which are off: a teaser for Facebook needs the owner's choice).
 - Rebuilding an episode deletes its replaced private copy; public videos are never deleted or re-uploaded.
 - Don't change published videos unless the owner asks (24 Dec: not even to re-voice them).
 - Shorts are off for now (22 Dec).
