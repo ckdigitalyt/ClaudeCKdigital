@@ -28,3 +28,11 @@ Small samples; videos under 5 days old left out of `peers`.
 - Thumbnails: a woman or grandmother at a clay oven with a real flame, a loaded banana leaf along the bottom, "১০০ বছর" + one noun,
   yellow and white on dark, sometimes one red label. Full colour and sepia both win; Bengali food hits are all full colour.
 - Applied to purono_rannaghar: food history of an ordinary family, no zamindar (owner, 24 Dec: one clear topic per video).
+
+## Thumbnails looked at large (36 hits and weak ones, plus the ice videos; 24 Dec 2026, ice thumbnail redone)
+- The hits show **people doing the impossible thing**: a family asleep under straw (16.5M, 6.65M, 1.46M), a man holding glowing ice (239k),
+  men eating round a cauldron (337k). Ours had a man standing apart from a tall glowing slab that read as a glass door.
+- Bright full scene, not a dark empty text side. Year or "100 years ago" first, then one fact or question; 3-6 words; one red label.
+- Copies of a winning layout fail (1.37M against 10k; 5.55M against 3.9k), so take the principle and use our own scene.
+- Applied: a porter carrying the ice on his head, ship behind. Labels: ১৮৩৩ সালের কলকাতা + আমেরিকার বরফ!
+- `thumbnail.py` "blocks" places words around a full scene.
