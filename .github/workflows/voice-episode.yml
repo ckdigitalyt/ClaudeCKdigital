@@ -1,0 +1,55 @@
+name: Record an episode's voice once (ElevenLabs)
+# Records the narration before the video is built. The takes go into the cache the build reads, and into a 90-day backup,
+# so they are never bought twice (owner, 24 Dec 2026). Refuses an episode that is not in greenlit.txt.
+on:
+  workflow_dispatch:
+    inputs:
+      episode: {description: "episode name", required: true}
+concurrency: {group: voice-episode, cancel-in-progress: false}
+permissions:
+  contents: write  # voice_locked.json
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      EP: ${{ inputs.episode }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q -r requirements.txt requests soundfile
+      - uses: actions/cache/restore@v4
+        with:
+          path: output/longform/${{ inputs.episode }}/clips
+          key: lf-voice-${{ inputs.episode }}-${{ github.run_id }}
+          restore-keys: lf-voice-${{ inputs.episode }}-
+      - name: Record
+        env: {ELEVENLABS_API_KEY: "${{ secrets.ELEVENLABS_API_KEY }}"}
+        run: |
+          credits() { curl -s -H "xi-api-key: $ELEVENLABS_API_KEY" https://api.elevenlabs.io/v1/user/subscription | python -c "import json,sys; d=json.load(sys.stdin); print('credits used', d.get('character_count'), 'of', d.get('character_limit'))" || true; }
+          credits
+          python tools/longform/build_episode.py "tools/longform/episodes/$EP.json" "$PWD/output/longform/$EP" --voice-only
+          credits
+          ls "output/longform/$EP/clips"/*.wav | wc -l
+      - name: Keep the takes for the build
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: output/longform/${{ inputs.episode }}/clips
+          key: lf-voice-${{ inputs.episode }}-${{ github.run_id }}
+      - name: Keep a backup (90 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ inputs.episode }}
+          path: output/longform/${{ inputs.episode }}
+          retention-days: 90
+      - name: Lock the script
+        run: |
+          git config user.name "video-bot"; git config user.email "video-bot@users.noreply.github.com"
+          git add tools/longform/voice_locked.json; git diff --cached --quiet && exit 0
+          git commit -m "chore: voice recorded, script final: $EP"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && break; sleep $((i*5)); done
