@@ -60,9 +60,17 @@ jobs:
           if [ -z "$EP" ]; then echo "::notice::no episode with reviewed pictures (tools/longform/approved.txt) is due: nothing to build today"; echo "episode=" >> "$GITHUB_OUTPUT"; exit 0; fi
           echo "episode=$EP" >> "$GITHUB_OUTPUT"
           echo "img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$EP.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"
+          echo "film=$(python -c "import json; print('true' if json.load(open('tools/longform/episodes/$EP.json')).get('film') else 'false')")" >> "$GITHUB_OUTPUT"
           NX=$(python -c "import sys; sys.path.insert(0,'tools/longform'); import daily; print(daily.next_after('$EP') or '')" | tail -1)
           echo "next=$NX" >> "$GITHUB_OUTPUT"
           if [ -n "$NX" ]; then echo "next_img_dir=$(python -c "import json; print(json.load(open('tools/longform/episodes/$NX.json'))['img_dir'])")" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Browser for a code-drawn film (tools/longform/film.py)
+        if: steps.pick.outputs.film == 'true'
+        run: |
+          npm install --silent --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/pw/node_modules" >> "$GITHUB_ENV"
 
       - name: Keep generated images between runs (free image quota is daily)
         if: steps.pick.outputs.episode != ''

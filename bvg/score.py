@@ -310,6 +310,34 @@ def sfx_footsteps(rng, dur=4.0, rate=1.7):
     return out
 
 
+def _jingle(rng, L):
+    """One shake of a runner's spear: a handful of small brass bells, each a few inharmonic partials."""
+    tt, x = np.arange(L) / SR, np.zeros(L, np.float32)
+    for _ in range(7):
+        p, f = int(rng.uniform(0, 0.05) * SR), rng.uniform(2300, 4300)
+        for m, a in ((1, 1.0), (1.51, 0.5), (2.32, 0.3)):
+            y = a * np.sin(2 * np.pi * f * m * tt[: L - p]) * np.exp(-tt[: L - p] * rng.uniform(16, 30))
+            x[p:] += (rng.uniform(0.4, 1.0) * y).astype(np.float32)
+    return x
+
+
+def sfx_jhun(rng, dur=4.0, step=0.36):
+    """The runner's bells: "jhun, jhun" on every footfall (the drawings step every 0.36 s), with a soft step."""
+    n, out = int(dur * SR), np.zeros(int(dur * SR), np.float32)
+    L = int(0.33 * SR)
+    for i in range(int(dur / step)):
+        p = int(i * step * SR)
+        k = min(L, n - p)
+        thud = _band(rng.standard_normal(L).astype(np.float32), 90, 700) * np.exp(-np.arange(L) / (0.03 * SR))
+        out[p:p + k] += ((1.0 if i % 2 == 0 else 0.72) * _jingle(rng, L) + 1.2 * thud)[:k]
+    return out
+
+
+def sfx_jhun_shake(rng, dur=4.0):
+    """The spear shaken overhead: the same bells, hard and fast."""
+    return sfx_jhun(rng, dur, step=0.17)
+
+
 def sfx_heartbeat(rng, dur=4.0, bpm=78):
     n = int(dur * SR)
     out = np.zeros(n, np.float32)
@@ -359,7 +387,8 @@ def sfx_dog_howl(rng, dur=3.5):
 
 SFX.update({"crickets": amb_crickets, "wind": amb_wind, "rain": amb_rain, "water": amb_water, "frogs": amb_frogs,
             "owl": sfx_owl, "jackal": sfx_jackal, "footsteps": sfx_footsteps, "heartbeat": sfx_heartbeat,
-            "knock": sfx_knock, "thunder": sfx_thunder, "dog_howl": sfx_dog_howl})
+            "knock": sfx_knock, "thunder": sfx_thunder, "dog_howl": sfx_dog_howl,
+            "jhun": sfx_jhun, "jhun_shake": sfx_jhun_shake})
 AMBIENCE = {"crickets", "wind", "rain", "water", "frogs"}
 
 
