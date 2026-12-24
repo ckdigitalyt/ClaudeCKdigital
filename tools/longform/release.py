@@ -109,6 +109,10 @@ def facebook_reels(name: str, v: dict, t: dt.datetime, shorts_at: dt.datetime | 
 
 def main(argv: list[str]) -> None:
     action, name = argv[0], argv[1]
+    if action == "facebook_check":
+        import facebook
+        print("facebook check:", json.dumps(facebook.check()), flush=True)
+        return
     f = LF / "published.json"
     pub = json.loads(f.read_text())
     from bvg.upload import _service

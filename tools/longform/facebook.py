@@ -50,3 +50,26 @@ def caption(title: str, vid: str, series: str | None) -> str:
             else "#সেকালেরগল্প #banglagolpo #oldkolkata")
     return (f"{title}\n\nপুরো গল্পটা দেখুন YouTube-এ 👉 https://youtu.be/{vid}\n\n"
             f"{tags} #banglagolpo #গল্পজানলা #reels")
+
+
+def check() -> dict:
+    """What is wrong with the saved token, if anything. Never prints the token or the ids."""
+    if not available():
+        return {"secrets": "META_PAGE_ID or META_PAGE_TOKEN is missing"}
+    pid, tok = os.environ["META_PAGE_ID"].strip(), os.environ["META_PAGE_TOKEN"].strip()
+    if (pid, tok) != (os.environ["META_PAGE_ID"], os.environ["META_PAGE_TOKEN"]):
+        return {"secrets": "a secret has a space or line break around it: paste it again without"}
+    out: dict = {}
+    me = requests.get(G + "me", params={"fields": "id,name", "access_token": tok}, timeout=30).json()
+    if "error" in me:
+        out["token"] = {k: me["error"].get(k) for k in ("message", "code", "error_subcode")}
+        return out
+    out["token"] = "accepted"
+    out["is_page_token"] = me.get("id") == pid  # a user token answers with the person's id, not the Page's
+    d = requests.get(G + "debug_token", params={"input_token": tok, "access_token": tok}, timeout=30).json()
+    info = d.get("data", {})
+    out.update(type=info.get("type"), valid=info.get("is_valid"), scopes=info.get("scopes"),
+               expires_at=info.get("expires_at"), data_access_expires_at=info.get("data_access_expires_at"))
+    if "error" in d:
+        out["debug_error"] = d["error"].get("message")
+    return out
