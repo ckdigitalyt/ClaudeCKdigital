@@ -56,11 +56,53 @@ def greenlit() -> set[str]:
         if f.exists() else set()
 
 
+VOICE_LOCK = Path(__file__).resolve().parent / "voice_locked.json"
+
+
+def script_hash(ep: dict) -> str:
+    """What the voice actually reads: narration, speaker turns and cast. Titles and pictures are not part of it."""
+    import hashlib
+    read = [[s["narration_bn"], s.get("lines", [])] for s in ep["scenes"]] + [ep.get("voice_cast", {})]
+    return hashlib.sha1(json.dumps(read, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+
+def check_voice_lock(name: str, ep: dict, missing: int) -> None:
+    """Once an episode is voiced its script is final (owner, 24 Dec 2026: ElevenLabs is too costly to pay twice).
+    Stops the build when the words changed, or when saved takes are gone and would have to be bought again."""
+    locked = json.loads(VOICE_LOCK.read_text()) if VOICE_LOCK.exists() else {}
+    if name not in locked or os.environ.get("REVOICE_OK") == name:
+        return
+    if locked[name] != script_hash(ep):
+        raise SystemExit(f"{name} is already voiced: its script is final. Put the narration back, or ask the owner "
+                         f"and set REVOICE_OK={name}")
+    if missing:
+        raise SystemExit(f"{name}: {missing} saved voice takes are missing; buying them again needs the owner's OK "
+                         f"(REVOICE_OK={name})")
+
+
+def lock_voice(name: str, ep: dict) -> None:
+    locked = json.loads(VOICE_LOCK.read_text()) if VOICE_LOCK.exists() else {}
+    locked[name] = script_hash(ep)
+    VOICE_LOCK.write_text(json.dumps(locked, ensure_ascii=False, indent=1) + "\n")
+
+
+def missing_takes(ep: dict, out: Path) -> int:
+    from bvg.config import load_config
+    from bvg.tts import _scene_files
+    cfg = load_config(None)
+    cfg["tts"]["pauses"] = PAUSES
+    cfg["_voice_cast"] = ep.get("voice_cast", {})
+    return sum(not all(f.exists() for f in _scene_files(sc, "eleven", cfg, out / "clips")[1:]) for sc in ep["scenes"])
+
+
+PAUSES = {"sentence": 0.5, "question": 0.6, "clause": 0.22, "semicolon": 0.35}
+
+
 def voice(ep, out: Path):
     from bvg.config import load_config
     from bvg.tts import synthesize
     cfg = load_config(None)
-    cfg["tts"]["pauses"] = {"sentence": 0.5, "question": 0.6, "clause": 0.22, "semicolon": 0.35}
+    cfg["tts"]["pauses"] = dict(PAUSES)
     if os.environ.get("TTS_ENGINES"):  # e.g. TTS_ENGINES=eleven for a test voicing
         cfg["tts"]["engines"] = os.environ["TTS_ENGINES"].split(",")
     script = {"title": ep["title"], "voice_cast": ep.get("voice_cast", {}),
@@ -473,7 +515,11 @@ def main():
         if ep_path.stem not in greenlit() and not os.environ.get("TTS_ENGINES"):  # a voice test sets TTS_ENGINES
             raise SystemExit(f"{ep_path.stem} is not in tools/longform/greenlit.txt: no ElevenLabs credits are spent "
                              "on an episode before its deep topic and script review (owner, 24 Dec 2026)")
+        if not os.environ.get("TTS_ENGINES"):
+            check_voice_lock(ep_path.stem, ep, missing_takes(ep, out))
         voiced = voice(ep, out)
+        if not os.environ.get("TTS_ENGINES"):
+            lock_voice(ep_path.stem, ep)
     if "--voice-only" in sys.argv:
         return
     phrases, scenes, total = assemble(ep, voiced, out)
