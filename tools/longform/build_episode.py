@@ -188,6 +188,20 @@ OUTDOOR_WORDS = ("outside", "outdoors", "courtyard", "field", "lane", "village p
 GHOST_WORDS = ("ghost", "spirit", "shakchunni", "skondhokata", "petni", "bhoot")
 
 
+def open_sky(img: str) -> bool:
+    """True when the top of the picture really is bright, calm sky. Birds were once drawn over clay saucers, a brick
+    wall and a night street because the words "lane" or "sky" were in the description (ice video, 24 Dec 2026)."""
+    import cv2
+    im = cv2.imread(str(img))
+    if im is None:
+        return False
+    g = cv2.cvtColor(cv2.resize(im, (640, 360))[:100], cv2.COLOR_BGR2GRAY)
+    e = cv2.Canny(g, 50, 130)
+    calm = [g[y:y + 50, x:x + 40].mean() > 105 and e[y:y + 50, x:x + 40].mean() < 0.03 * 255
+            for y in (0, 50) for x in range(0, 640, 40)]
+    return bool(sum(calm) >= 0.6 * len(calm))
+
+
 def live_extras(pp: str, ep: dict, o: dict) -> dict:
     """Looping motion that the picture's own description calls for (23 Dec 2026)."""
     outdoor = _has(pp, OUTDOOR_WORDS) and not _has(pp, ("inside", "indoors", "bedroom", "kitchen", "room"))
@@ -251,7 +265,8 @@ def plan(ep, phrases, scenes, total, out: Path):
                          "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0,
                          "lights": _has(pp, LIGHT_WORDS),
                          "birds": _has(pp, SKY_WORDS) and not _has(pp, NIGHT_WORDS)
-                         and not o.get("bw_photo"),
+                         and not o.get("bw_photo")
+                         and open_sky(ROOT / (d.get("img") or f'{ep["img_dir"]}/{x["id"]}.jpg')),
                          **live_extras(pp, ep, o)}
             if x.get("archive"):  # a real old picture, framed (archive_frame.py): only the camera moves over it
                 d["img"] = x["archive"]
@@ -355,7 +370,7 @@ def related(ep, n: int = 3) -> str:
     chan = json.loads((lf / "channel.json").read_text()) if (lf / "channel.json").exists() else {}
     items = []
     for name, v in reversed(list(pub.items())):
-        if v.get("private"):  # taken down: a link to it would be dead
+        if v.get("private") or v.get("held"):  # taken down, or still waiting for the owner: a dead link for viewers
             continue
         f = lf / "episodes" / f"{name}.json"
         series = json.loads(f.read_text()).get("series") if f.exists() else None
