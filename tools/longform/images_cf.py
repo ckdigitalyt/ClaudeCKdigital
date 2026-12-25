@@ -183,13 +183,16 @@ SEED = {"2026-12-19": 21913}
 _USAGE_URL = "https://api.github.com/repos/{repo}/contents/cf_usage.json?ref=voice-test-results"
 
 
+REF_PX = 512  # longest side of a reference; a picture being edited ("edit_of") is sent larger
+
+
 def _neurons(w: int, h: int, refs: int) -> int:
     """Conservative estimate: ~180 neurons for a 1536x1024 shot with references (measured 160-180).
     klein 9B (pilot only) is billed per megapixel: 1363.64 for the first, 181.82 for each further output or input MP."""
     if MODEL.endswith("-9b"):
         mp = w * h / 1048576
         return int(1400 + 190 * max(0.0, mp - 1) + 50 * refs)
-    return int(max(60, 190 * (w * h) / (1536 * 1024)) + 10 * refs)
+    return int(max(60, 190 * (w * h) / (1536 * 1024)) + (10 if REF_PX <= 512 else 40) * refs)
 
 
 def _period_start(d):
@@ -261,7 +264,7 @@ def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     files = {}
     for i, r in enumerate(refs[:4]):
         im = Image.open(r).convert("RGB")
-        im.thumbnail((512, 512))
+        im.thumbnail((REF_PX, REF_PX))
         buf = io.BytesIO()
         im.save(buf, "PNG")
         files[f"input_image_{i}"] = (f"ref{i}.png", buf.getvalue(), "image/png")
@@ -368,6 +371,8 @@ def lean_prompt(sh: dict, spec: dict) -> str:
 
 
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
+    if sh.get("edit_of"):  # change one thing in a finished picture: its own words only, none of the scene rules
+        return sh["p"]
     if spec.get("prompt_mode") == "lean":
         return lean_prompt(sh, spec)
     style, chars, props = sh.get("style") or spec["style"], spec.get("characters", {}), spec.get("props", {})
@@ -500,6 +505,10 @@ def main():
         names = sh.get("chars", [])
         pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
         refs = [out / "chars" / f"{n}.png" for n in names] + [ROOT / props[k]["img"] for k in pnames]
+        global REF_PX
+        REF_PX = 1024 if sh.get("edit_of") else 512
+        if sh.get("edit_of"):
+            refs = [ROOT / sh["edit_of"]]
         print("shot", sh["id"], f"({len(refs)} refs)", flush=True)
         try:
             run(prompt, refs, *sh.get("size", [1536, 1024])).save(f, quality=94)
