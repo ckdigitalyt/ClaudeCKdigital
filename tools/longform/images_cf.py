@@ -374,7 +374,7 @@ def lean_prompt(sh: dict, spec: dict) -> str:
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
     if sh.get("edit_of"):  # change one thing in a finished picture: its own words only, none of the scene rules
         return sh["p"]
-    if spec.get("prompt_mode") == "lean":
+    if (sh.get("prompt_mode") or spec.get("prompt_mode")) == "lean":
         return lean_prompt(sh, spec)
     style, chars, props = sh.get("style") or spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
