@@ -175,7 +175,8 @@ BILLING_DAY = 19
 # passed $7 by ~3 cents; later that day the owner raised the standing limit to $10.
 # 25 Dec, evening: "Any new image required for the picnic and kitchen videos go ahead today now. Few cents is fine":
 # 31,000 more in all, ~34 cents, inside the $10 month (second pictures for both videos).
-OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 58000}
+# 25 Dec, night: "For ice thumbnail...paint now": 3,000 more, ~3 cents, inside the $10 month.
+OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 61000}
 OWNER_EXTRA_PERIOD: set[str] = set()  # dates whose extra may also pass the monthly margin; none since the $10 limit
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
