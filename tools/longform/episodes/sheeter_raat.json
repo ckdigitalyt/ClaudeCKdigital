@@ -1,0 +1,1336 @@
+{
+ "title": "শীতের রাত",
+ "title_sub": "বাংলা · ১৫০ বছর আগে",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "keyword": "সেকালের শীতের রাত",
+ "endcard": "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+ "style": "Realistic classical oil painting, warm amber lamp light against cool blue winter air, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
+ "setting": "Rural Bengal and old Calcutta, India, winters between 1830 and 1920; the husk hut in eastern Bihar; the last scene today",
+ "paint_setting": "Everything in the picture belongs to its own time and place, handmade and simple",
+ "characters": {
+  "KHOKA": "a Bengali boy of five, round face, medium brown skin, short black hair",
+  "BURO": "the old harvester, a thin man of sixty-five, dark brown skin, short white beard, white cloth turban, in a brown cotton wrap over a white dhoti",
+  "MA": "the young mother, a woman of twenty-eight, brown skin, a faded yellow handwoven cotton sari drawn over her black hair and wrapped fully round her shoulders",
+  "MAHENDRA": "Mahendra, a thin Bengali boy of eight, light brown skin, close-cropped black hair, in a white dhoti and a cream cotton wrap",
+  "BABU": "the Bengali gentleman, a man of thirty, brown skin, neat black hair, thin moustache, in a dark brown coat, white dhoti and grey wool shawl",
+  "BOU": "the housewife, a Bengali woman of thirty-five, brown skin, black hair, an off-white handwoven cotton sari with a wide red border drawn over her head, a brown wrap round her shoulders",
+  "MEYE": "the daughter, a Bengali girl of nine, brown skin, two short black plaits, a plain green cotton sari and a grey wrap round her shoulders",
+  "THAKUMA": "the grandmother, a small Bengali woman of sixty-five, brown skin, fine wrinkles, grey hair in a small bun, a plain white cotton sari and a white shawl wrapped round her shoulders, bare wrists, bare neck, bare forehead"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/sheeter_raat",
+ "seed": 197,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "বাইরে হাড়কাঁপানো শীতের রাত। ঘরে লেপ নেই, কম্বল নেই। তবু ছেলেটা ঘুমোচ্ছে একেবারে অঘোরে! শুধু মুখটুকু দেখা যাচ্ছে। বাকি শরীরটা একটা ভুসির ঢিবির ভেতরে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "wind",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Close view inside a straw hut on a winter night, soft orange light: the boy lies asleep, buried to the chin in a big soft heap of dry light brown husk, only his peaceful round face showing",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s01b",
+     "p": "Blue winter night outside, wide view: one small round straw hut stands alone in a wide flat harvested field, white mist on the ground, a faint warm glow in its low doorway, a clear starry sky",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "শুধু মুখটুকু বাইরে"
+  },
+  {
+   "id": 1,
+   "narration_bn": "দৃশ্যটা বিভূতিভূষণের আরণ্যক উপন্যাসের। জায়গাটা বাংলার পাশেই, পুব বিহারের মাঠ। ফসল কাটতে আসা এক বুড়ো মানুষ হেসে বলছেন, দু'খানা কম্বল গায়ে দিলেও অমন ওম হয় না!",
+   "mood": "reveal",
+   "gap": 3.4,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "At the low door of a small straw hut at night, warm firelight on his face: the old harvester sits wrapped in his brown cotton wrap, arms and hands inside it, laughing kindly with bright eyes",
+     "chars": [
+      "BURO"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s02b",
+     "p": "Soft morning light over a wide flat field of ripe pulse crop in eastern Bihar, 1920s: a few small straw huts of harvesters in the distance, pale mist, a bullock cart standing by",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "ওম! শীতের রাতে এর চেয়ে মিষ্টি কথা বাংলায় আছে? সেকালের বাংলাতেও বেশির ভাগ ঘরে লেপ-কম্বল ছিল না। তাহলে পৌষ-মাঘের লম্বা রাতগুলো বাকিরা কাটাতেন কীভাবে?",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "Blue winter dusk over a flat Bengal village of thatched mud huts, 1870s: thin mist lies on the harvested fields, one line of smoke rises straight up, a few date palms",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s03b",
+     "p": "Night inside a poor mud-walled hut in Bengal, 1870s: a clay oil lamp on the floor, beside it an empty reed mat, bare smooth mud floor and wall, everything simple and still",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "উত্তর আছে খড়ে, পুরোনো শাড়িতে আর এক মালসা আগুনে। আর ভোররাতের একটা গানে। সারা রাত যে শীতে কাঁপুনি, উঠে সেই শীতের মাসকেই এঁরা কী বলতেন, শুনলে চমকে যাবেন!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Close still life on a clean mud floor, warm light: a folded patched old kantha quilt, a tied sheaf of golden rice straw, and a little apart from them a wide round clay pot of glowing embers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s04b",
+     "p": "Before dawn in a mud courtyard in Bengal, deep blue air: one small clay oil lamp burns on the ground, its light on a swept floor and the edge of a tall straw stack behind",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "আঠারোশো চল্লিশ সাল। ছাপা হলো ঢাকার ডাক্তার জেমস টেলরের বই। তিনি লিখছেন, কম্বল আর তুলো-ভরা লেপ গায়ে দেন শুধু পয়সাওয়ালারা।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "A British doctor of fifty in a dark 1830s coat and white neckcloth, grey side whiskers, sits at a wooden table by a brass oil lamp, a quill in his right hand resting on a large blank sheet, thoughtful face, shuttered window behind, Dhaka, 1839",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s05b",
+     "p": "Inside a rich brick house in Bengal, 1840: a big carved wooden bed with a thick red cotton quilt and two plump white pillows, a brass oil lamp on a stand, rich shadows",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "খড়ের বিছানা",
+   "texts": [
+    {
+     "text": "১৮৪০",
+     "say": "আঠারোশো চল্লিশ",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "বাকিদের? নিচে মাদুর, নয়তো ধানের খড়। মাথায় শিমুল তুলোর বালিশ। গায়ে পুরোনো কাপড় জোড়া দেওয়া একখানা ঢাকা। ব্যস! এই নিয়েই শীত পার।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "A neat simple bed on a mud floor in evening light from the door, Bengal, 1840: a thick layer of golden straw, a reed mat on it, one small pillow, one folded patched cotton cover",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s06b",
+     "p": "A tall silk-cotton tree, bare of leaves, with split pods full of white fluffy cotton, some white tufts drifting down in clear winter sunlight, a Bengal village path below",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "খড় শুনে নাক কুঁচকোবেন না। একটা খড় ভেঙে দেখুন, ভেতরটা ফাঁপা। তাতে আটকে থাকে হাওয়া। আর সেই আটকানো হাওয়া মেঝের ঠান্ডাকে গায়ে উঠতে দেয় না। মাঠ থেকে তোলা গদি!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "Extreme close view of the cut ends of a bundle of golden rice straw, the small round hollow tubes clearly showing, bright sunlight behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s07b",
+     "p": "Low close view along a mud floor at night: a thick soft layer of golden straw with a reed mat laid on it, warm lamp light glowing between the stalks, cool blue shadow on the bare floor in front",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "পৌষ মাস। সবে ধান উঠেছে, উঠোনে নতুন খড়ের পাহাড়। সন্ধেবেলা এক আঁটি এনে মেঝেতে বিছিয়ে দিলেই হলো। পা ফেললেই খসখস, খসখস। আর ঘরময় রোদে শুকোনো খড়ের মিষ্টি গন্ধ!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Late golden afternoon in a mud courtyard, Bengal, 1870s: a farmer of forty in a white dhoti and cotton wrap, seen from behind, walks towards a hut door with one big sheaf of golden straw on his shoulder; a tall round straw stack beside him",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s08b",
+     "p": "Wide view of a mud courtyard in Bengal in winter sunshine, 1870s: a huge round golden straw stack as high as the thatched roof, heaps of fresh yellow rice grain on the swept floor, two brown cows resting",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "তার ওপর মাদুর। তার ওপর পাশাপাশি বাড়ির সব ছোটরা। সবচেয়ে আরামের জায়গা কোনটা? মাঝখানেরটা! দু'দিক থেকেই গরম। তাই নিয়ে রোজ রাতে একপ্রস্থ ঝগড়া।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Seen from above in warm lamp light: three Bengali children lie side by side on a mat over golden straw under one cover, a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle, pulled up to their chins; the boy in the middle smiles smugly, a girl on the left and a boy on the right look at him crossly",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s09b",
+     "p": "Inside a mud hut in the evening, warm lamp light, seen from behind: three small Bengali children in cotton wraps race across the floor towards a straw bed under the far wall",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "শুয়ে পড়ার পরে আর এক যুদ্ধ। চুপিচুপি পাশের জনের গায়ে ঠেকিয়ে দেওয়া একজোড়া বরফের মতো পা! অমনি চিৎকার, ও মা, দেখো না! এ কাজ আপনি করেননি, বলুন?",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Low view from the foot of a straw bed in warm lamp light: two small bare feet stick out from under a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle; at the far end, side by side, one child's face laughing and one child's face wide-eyed with shock",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s10b",
+     "p": "Night inside a mud hut, warm lamp light: a mother of thirty in a plain cotton sari, sitting by the wall wrapped in a shawl, turns her head with an amused, patient smile towards the bed",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "শীতের রাতের আসল রানি অবশ্য ওই গায়ের ঢাকাটা। আদরের নাম, কাঁথা! মোটা একখানায় ক'টা শাড়ি লাগতো? তিন থেকে সাতখানা! পরতের ওপর পরত। আর পরতের ফাঁকে ফাঁকে? আবার সেই আটকানো হাওয়া!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "A sunny veranda of a mud house, Bengal, 1870s: several old soft cotton saris, white, faded blue and faded red, lie spread flat one on top of another on a reed mat, their edges showing as many thin layers, a woman of fifty in a plain cotton sari kneels at the far side smoothing the cloth with one palm",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s11b",
+     "p": "Close view of a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle, neatly spread on a straw bed in soft morning light, thick and soft, its folded edge showing many thin layers of cloth",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "একখানা কাঁথার ভেতরে"
+  },
+  {
+   "id": 11,
+   "narration_bn": "সুতোও কিনতে হতো না। পুরোনো শাড়ির পাড় থেকে টেনে টেনে বের করা হতো লাল, নীল, কালো সুতো। শাড়ি বুড়ো হলো, তবু তার ছুটি নেই!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "Close still life in sunlight on a reed mat: the red border of an old white cotton sari, partly unpicked, with small loose curls of red, blue and black thread wound on three little bamboo sticks beside it, one brass needle",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s12b",
+     "p": "Morning in a mud courtyard, Bengal, 1870s: old faded cotton saris, white, red-bordered and blue, hang drying on a bamboo rail, moving in a light breeze, thatched hut behind",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "শীতের দুপুর। উঠোনে মাদুর পেতে বসেছেন পাড়ার মেয়েরা। ছুঁচ ওঠে, ছুঁচ নামে। পিঠে রোদ, মুখে রাজ্যের গল্প। কাঁথা এগোয় এক আঙুল, গল্প এগোয় এক মাইল!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Bright winter noon in a mud courtyard, Bengal, 1870s, wide view: four village women in cotton saris sit round one large white kantha spread over a reed mat, bent over their sewing, laughing together, long soft shadows",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s13b",
+     "p": "Close side view in winter sunshine: a Bengali woman of forty in a plain cotton sari laughs with her head thrown a little back, a white kantha over her knees, warm light on her shoulder, thatched roof behind",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "আচ্ছা, নতুন কাপড় নয় কেন? পুরোনো কাপড় নরম, সে তো বটেই। তাছাড়া লোকে মানতো, পুরোনো কাপড়ে নজর লাগে না। তাই কোলের খোকাও শুতো পুরোনো শাড়ির কাঁথায়!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Morning light at a hut door, Bengal, 1870s: a mother of twenty-eight in a plain cotton sari sits holding her baby close, the baby wrapped to the chin in a small soft faded kantha, one round black kajal dot on the side of the baby's forehead",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s14b",
+     "p": "Close view of a sleeping Bengali baby wrapped in a soft faded kantha of old saris, lying in a low cane cradle, one round black kajal dot on the side of the forehead, soft morning light",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "একখানা কাঁথার ভেতরে তাহলে কে কে আছেন? মা আছেন, ঠাকুমা আছেন, পিসিও আছেন! ছেলেটা রাতে ঘুমোচ্ছে আসলে গোটা বাড়ির আঁচলের তলায়।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Night in a mud hut, warm lamp light: a boy of seven sleeps under a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle; beside him the grandmother sits wrapped in her white shawl, looking down at him with a tender closed-lip smile",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s15b",
+     "p": "Evening, soft warm light inside a mud house in Bengal: three women of one family, a mother of thirty, an aunt of forty and a grandmother of sixty-five, in three different old cotton saris, sit close together on a mat, smiling gently",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "জোকার গুরুসদয় সংগ্রহশালার একটা কাঁথার কথা বলি। এক মেয়ে বানিয়েছিলেন তাঁর বাবার জন্য। ছুঁচের ফোঁড়ে তোলা আছে দু'জনেরই নাম। আর সেই সঙ্গে ছোট্ট একটা মিনতি।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Night, Bengal, 1880s: a young woman of twenty-five in a white sari with a blue border sits by a clay oil lamp, her head bent over a finely worked white kantha that covers her lap, a needle in her right hand, deep in thought",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s16b",
+     "p": "Close view of a finely worked white kantha: a red lotus in the middle, rows of tiny running stitches, a paisley border in red and blue, one brass needle with a red thread resting on the cloth, lamp light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "মেয়ে লিখছেন, এতে যদি কোনো ভুল থাকে, ক্ষমা করবেন। বড় ভালোবেসে বানিয়েছি! আমরা পড়েছি ইংরেজি অনুবাদে, তবু মেয়ের গলাটা যেন কানে আসে। দোকানের কোন কম্বলে এ কথা লেখা থাকে?",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Daylight in a simple old Bengal room, 1880s: an elderly father of sixty-five with a white moustache, in a white dhoti and shawl, sits on a wooden cot with a white kantha with a paisley border over his knees, smiling down at it with moist eyes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s17b",
+     "p": "Seen from behind: a young woman in a white sari with a blue border stands at the open wooden door of an old Bengal house in golden evening light, looking down an empty village road",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "টং! টং! টং! চেনা আওয়াজ? পাড়ায় ধুনুরি এসেছে! হাতে ধনুকের মতো মস্ত যন্ত্র। তুলো উড়ছে, যেন উঠোনের মধ্যেই কুয়াশা। যে বাড়ির পয়সা আছে, সেখানে এবার নতুন লেপ হবে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.3,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "A sunny brick-paved courtyard in old Calcutta: a cotton-carder of forty in a checked lungi and a headcloth squats behind his long wooden bow, white cotton fluff flying all round him like mist; a small boy watches in wonder from a few steps away",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s18b",
+     "p": "Close view in bright sun: a great soft white heap of fresh fluffed cotton on a mat beside a folded new red quilt cover, a long wooden carding bow leaning on a brick wall, white tufts floating in the air",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "কলকাতার হাড়কাঁপানো শীত"
+  },
+  {
+   "id": 18,
+   "narration_bn": "লেপ থাকলেই শীত জব্দ? মহেন্দ্রনাথ দত্ত শুনলে হাসতেন! তাঁর ছেলেবেলা কলকাতায়, আঠারোশো সত্তরের দশকে। বাড়িতে লেপ ছিল। তবু লিখেছেন, তখন কলকাতায় দারুণ শীত পড়তো!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "A foggy winter evening in a narrow north Calcutta lane, 1870s, seen from behind: one man wrapped in a shawl from head to knee walks away with an oil lantern, old brick houses with green wooden shutters on both sides",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s19b",
+     "p": "An old Bengali gentleman of seventy with white hair, wrapped in a thick brown shawl, sits in a wooden armchair by an oil lamp in an old Calcutta room full of books, smiling at a memory",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "শোবার সময় উনুন থেকে তুলে আনা হতো এক মালসা আগুন। ছোটরা সেঁক নিয়ে এক লাফে লেপের ভেতর! আজকের বন্ধ ঘরে এ কাজ কিন্তু ভুলেও নয়। নিভু আগুনেও চুপিচুপি বিষাক্ত গ্যাস জমে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Night in a high-ceilinged old Calcutta bedroom, 1870s: a wide round clay pot of dull red embers stands on the bare stone floor; well back from it two children wrapped in shawls stand beside a big wooden bed with a red quilt, their faces glowing",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s20b",
+     "p": "Close view of a wide round clay pot of grey ash and dull red embers on a bare stone floor in the dark, a thin pale wisp of smoke, a wooden window standing half open to the blue night behind it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "দরজা-জানলায় ঝুলতো চটের পর্দা। এক পরত নয়, দু'পরত! ঘরে আগুন, গায়ে লেপ, তাতেও রক্ষে নেই। মহেন্দ্রনাথ লিখছেন, হি-হি করে কাঁপতুম!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "wind",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Close view in a big wooden bed, 1870s, lamp light: the boy Mahendra lies under a thick red quilt pulled up to his nose, only his wide eyes and close-cropped hair showing",
+     "chars": [
+      "MAHENDRA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s21b",
+     "p": "Night in an old Calcutta bedroom, 1870s: a heavy brown sackcloth curtain hangs in two thick layers over a tall window with wooden shutters, one corner lifted by the cold wind, a clay oil lamp on the floor",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "এত ঠান্ডা কেন? তাঁর মতে, লোক কম, পাকা বাড়িও কম। চারদিকে পুকুর আর বাগান, হাওয়া আসতো হু-হু করে। কয়লার উনুন আর গ্যাসের তাতও তখন তেমন ছিল না।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "A misty early winter morning in old Calcutta, 1870s: the boy Mahendra stands on the brick steps of a wide pond with his cream wrap pulled tight round him, arms inside it, gardens with palms and a few tiled huts beyond",
+     "chars": [
+      "MAHENDRA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s22b",
+     "p": "Wide view of old Calcutta on a misty winter morning, 1870s: a large still pond, dense gardens of mango and coconut palms, a few tiled huts and one old brick house with arches, birds in a pale sky",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "পাড়ার বুড়ো মধু মুখুজ্যে শোনাতেন আরও তাজ্জব কথা। ছেলেবেলায় হুগলিতে নাকি দেখেছেন, ভোরবেলা খড়ের চালে গুঁড়ি গুঁড়ি বরফ। যেন কেউ চুন ছড়িয়ে দিয়ে গেছে!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Pale pink dawn in Bengal: a thatched mud hut in a flat village, a thin white dusting of frost all over its straw roof; a small boy in a cotton wrap, seen from behind, stands looking up at it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s23b",
+     "p": "On the brick step of an old Calcutta house, 1870s: a jolly old man of seventy-five with a white moustache, wrapped in a checked shawl, tells a story with raised eyebrows; three children in wraps sit in front of him, seen from behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "বানানো গল্প? বোধহয় না। সেকালে হুগলির চুঁচুড়ায় শীতের রাতে খোলা মাঠে সত্যিই বরফ জমানো হতো! মাটির সরায় জল। আর সরার নিচে কী পাতা থাকতো জানেন? সেই খড়!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "A clear starry winter night over a flat open field in Bengal, 1830: long rows of small shallow clay dishes of water stand on a bed of straw, thin ice shining in the nearest ones, dark trees far off",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s24b",
+     "p": "Night in a flat open field in Bengal, 1830, seen from far away: four workers in white dhotis and wraps move along rows of shallow clay dishes with clay water pots on their hips, a great starry sky",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "মজাটা দেখুন! একই খড়। ঘরের মেঝেতে সে আটকায় মাটির ঠান্ডা, আর খোলা মাঠে আটকায় মাটির গরম। তাই ঘরে খোকা ঘুমোয় আরামে, আর মাঠে সরার জল জমে বরফ!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Close view at dawn: one shallow clay dish on golden straw, a thin clear sheet of ice in it shining in the first light, the straw stalks glittering with frost",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s25b",
+     "p": "Warm lamp light, close view: a small Bengali child sleeps soundly on a mat over thick golden straw, a patched kantha up to the chin, the straw glowing gold beside the cheek",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ওদিকে গ্রামের রাত জমে উঠেছে উঠোনের কোণে। শুকনো পাতা, খড়, দু'চারটে ডাল। আগুন ধরলো কি ধরলো না, চারপাশে গোল হয়ে বসে পড়লো সবাই।",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 1,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s26",
+     "p": "A village courtyard at night, Bengal: three men of different ages, wrapped in cotton sheets with their arms inside, squat round a low fire of dry leaves and straw, faces glowing orange, a straw stack in the dark behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s26b",
+     "p": "Close view of a low fire of dry leaves, straw and thin twigs just catching flame on the bare ground of a dark courtyard, sparks and blue smoke rising",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "আগুনের ধারে"
+  },
+  {
+   "id": 26,
+   "narration_bn": "সামনেটা ঝলসে যাচ্ছে, পিঠটা বরফ! কাজেই খানিক বাদে বাদে ঘুরে বসা। ঠিক যেন রুটি সেঁকা হচ্ছে। এপিঠ, ওপিঠ! আগুন পোহাতে বসে ঘোরেননি, এমন কেউ আছেন?",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Night in a village courtyard, seen from the side: a stout cheerful man of fifty wrapped in a white cotton sheet sits with his back to a low fire, eyes closed in bliss, orange light along his back",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s27b",
+     "p": "Night in a village courtyard: a thin man of forty and a boy of ten, wrapped in cotton sheets with their arms inside, sit facing a low fire, laughing, faces lit bright orange, their backs in blue darkness",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "আগুন যত নিভে আসে, গল্প তত জমে। বিশেষ করে ভূতের গল্প! শেষ হলে দেখা যায়, অন্ধকার উঠোনটুকু একা পেরোনোর সাহস কারও নেই। বড়দেরও না!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Night in a village courtyard: a grandfather of seventy with a white beard, wrapped in a grey shawl, leans forward telling a story with wide eyes, his face lit from below by a small heap of dying embers",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s28b",
+     "p": "Night: two small Bengali children wrapped together in one kantha, pressed close, eyes wide, looking to the side into the darkness, faint orange light on their faces",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "আরণ্যকের সেই মাঠেও আগুন জ্বলছে। ও দেশে শীতকালে কাউকে আগুন পোহাতে ডাকাটা ভদ্রতা। আমরা যেমন বলি, এক কাপ চা খেয়ে যান!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "A wide flat harvested field under a starry sky, eastern Bihar, 1920s: a small straw hut with a low fire in front; the Bengali gentleman in his coat and shawl walks towards it, seen from behind",
+     "chars": [
+      "BABU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s29b",
+     "p": "Winter morning at a village tea place in Bengal: two small clay cups of steaming milky tea side by side on a wooden bench in soft golden light, mist behind",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "ডাক পেয়ে বসে পড়লেন গল্পের বাঙালি বাবু। দূর থেকে ফসল কাটতে এসেছে কয়েক ঘর মানুষ। লেপ-কাঁথা নেই। আছে শুধু মণ পাঁচেক কলাইয়ের ভুসি!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Night beside a small straw hut in a flat field: the Bengali gentleman on the left and the old harvester on the right sit on either side of a low fire, wrapped in their shawls, talking warmly",
+     "chars": [
+      "BABU",
+      "BURO"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s30b",
+     "p": "Inside a small round straw hut at night, soft orange light: a great soft heap of dry light brown husk fills the back of the hut up to the straw wall, a clay water pot beside it",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "ছোট ছেলেকে ঘুম পাড়িয়ে মা গলা পর্যন্ত ঢুকিয়ে দিলেন তার ভেতরে। শুধু মুখটুকু বাইরে! উপন্যাস ঠিকই। তবে বিভূতিভূষণ নিজে লিখেছেন, এর পটভূমি পুরোপুরি কাল্পনিক নয়।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Inside a small straw hut at night, soft warm light: the young mother kneels beside a big heap of dry brown husk, looking down tenderly at the boy who sleeps in it, buried to the chin, only his round face showing",
+     "chars": [
+      "MA",
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s31b",
+     "p": "A Bengali writer of thirty-five with neat black hair and a thin moustache, in a white cotton tunic, sits writing at a small wooden table by an oil lamp in a forest bungalow, 1930s, dark trees outside the open window",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "এবার আপনিই বলুন, ভুসিতে এত ওম কেন? ঠিক ধরেছেন! সেই আটকানো হাওয়া। খড়, কাঁথা, ভুসি, তিনজনের একটাই মন্ত্র। বিজ্ঞানের বই না পড়েও মানুষগুলো দিব্যি জানতেন।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Extreme close view of a heap of dry, light, curled brown husk in warm light, a few thin flakes floating up, the small hollow curls clearly showing",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s32b",
+     "p": "Close still life on a mud floor in warm sunlight: three things side by side, a small sheaf of golden straw, a folded patched kantha and a small heap of light brown husk",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "রাত প্রায় শেষ। নদীর ঘাটেও একফোঁটা আগুন। পল্লীবৈচিত্র্য বইয়ে আছে নফর মাঝির কথা। সারা গায়ে কাঁথা, হাতে নৌকা ঠেলার লগা, পাশে মোটা খড়ের গোছায় ধিকিধিকি আগুন। মাঝে মাঝে তাতেই তামাক ধরছে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Before dawn on a misty river in Bengal: a lean boatman of fifty with a grey moustache sits in a small wooden ferry boat, a patched kantha wrapped round his whole body, a long bamboo pole lying beside him",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s33b",
+     "p": "Close view on the floor of a small wooden boat before dawn: a thick twist of straw smoulders red in a shallow clay bowl, a small clay tobacco pipe beside it, mist on the dark river behind",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "ভোররাতের গান"
+  },
+  {
+   "id": 33,
+   "narration_bn": "আর সেই বইয়েই আছে আমাদের গানটা। পৌষের শেষ রাত। তিনটেও বাজেনি, কনকনে ঠান্ডা। একটা উঠোনে জ্বলে উঠলো মাটির প্রদীপ। কাঁথার ওম ছেড়ে উঠে পড়েছেন মেয়েরা। পেছনে চোখ রগড়াতে রগড়াতে ছোটরাও!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Before dawn, dark blue starry sky: the housewife comes out of the low door of a mud hut carrying one small clay oil lamp on her palm, her face lit gold by it",
+     "chars": [
+      "BOU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s34b",
+     "p": "Before dawn at the door of a mud hut: the daughter stands wrapped in her grey wrap, half asleep, eyes nearly closed, hair untidy, golden lamp light on her cheek, dark blue air behind",
+     "chars": [
+      "MEYE"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "উঠোনে ছড়ানো হলো চালের গুঁড়ো। তার ওপর বসলো গোবরের ছোট ছোট নুড়ি, মাথায় সিঁদুর আর দূর্বাঘাস। তারপর ওই ঠান্ডায় দাঁড়িয়ে সবাই একসুরে ডাকতে লাগলেন। কাকে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "Close view of a dark swept mud courtyard before dawn: white rice flour sprinkled in a round patch, four small round dung balls set on it, each with a red vermilion dot and a few blades of green grass, a clay oil lamp burning beside",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s35b",
+     "p": "Before dawn in a dark mud courtyard, wide view: five village women and girls in cotton saris and wraps stand close together in a half circle round one clay lamp on the ground, seen from behind, thatched huts and a dark blue starry sky",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "এসো পৌষ, যেও না। ভাতের হাঁড়িতে থাক পৌষ, যেও না। লেপ-কাঁথায় থাক পৌষ, যেও না। পোয়ালগাদায় থাক পৌষ, যেও না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Before dawn in a mud courtyard: the housewife, the daughter and the grandmother stand side by side, arms inside their wraps, looking down at one clay lamp on the ground, faces lit gold, tender, a big straw stack behind",
+     "chars": [
+      "BOU",
+      "MEYE",
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s36b",
+     "p": "Close still life before dawn inside a Bengal kitchen: a big round black rice pot on a clay oven, a folded red-stitched kantha on a wooden chest beside it, one clay lamp, soft gold light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "ঠিকই শুনলেন। যে মাস সারা রাত কাঁপিয়ে মেরেছে, তাকেই বলা হচ্ছে, যেও না! থাকবে কোথায়? লেপ-কাঁথায়, আর পোয়াল মানে ওই খড়ের গাদায়! যা দিয়ে শীত তাড়ানো, সেখানেই শীতের নেমন্তন্ন। কেন?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Before dawn, seen from a little above, a flat Bengal village of thatched mud huts, 1870s: small clay lamps glow in six courtyards among mango trees and bamboo, thatched roofs and straw stacks in blue mist",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s37b",
+     "p": "Before dawn: a tall round golden straw stack in a dark courtyard, one clay lamp burning at its foot, white mist round it, dark blue starry sky",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "উত্তর গানের শেষ লাইনে। পৌষ মাস, লক্ষ্মীমাস, যেও না। গোলায় নতুন ধান, উনুনে পিঠে। যে মাস এত দেয়, তার শীতটুকুও ঘরের লোক! গান শেষে প্রদীপ নিভিয়ে সবাই আবার ফিরে গেলেন কাঁথার তলায়। ভোরের সেই ঘুম, আহা!",
+   "mood": "farewell",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "First grey-gold light through a hut door: the daughter sleeps again on a straw bed under a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle, a small smile on her face; beside her the housewife, also asleep",
+     "chars": [
+      "MEYE",
+      "BOU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s38b",
+     "p": "Winter morning still life in a Bengal courtyard: a round thatched granary full of golden rice grain, a clay plate of white rice cakes steaming beside a clay oven, first sunlight",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "আপনার ছোটবেলার শীতের রাত কাটতো কিসের তলায়? লেপ, কম্বল, নাকি কারও পুরোনো শাড়ির কাঁথা? কার শাড়ি ছিল, কমেন্টে লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "Today: a Bengali woman of fifty in a cotton sari sits on a bed by a sunny window, an old faded patched kantha open over her lap, looking down at it with a warm smile",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s39b",
+     "p": "Today, soft winter sunshine on a rooftop in a Bengal town: one old faded patched kantha with red running stitches hangs over a rope to air, moving gently in the breeze, green trees beyond",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft warm amber light, gentle faded film tones, every face in crisp sharp focus",
+   "p": "A realistic vintage colour film photograph, 35mm look, fine grain, natural skin texture, sharp focus on the faces. Night inside a poor mud-walled hut in rural Bengal, 1870s. Exactly three Bengali people sit up close together in their bed on the floor, in the right half of the frame, a single large old patchwork kantha pulled up over all three to the chest. Left to right: a mother of about 32, a boy of about 8 in the middle, a grandmother of about 65 with grey hair. All three look straight at the camera with a calm, gentle, closed-mouth smile. Faces large, evenly lit and clear, dark brown Bengali skin, dark eyes open. The mother wears a plain coarse off-white cotton sari with a narrow red border, the end drawn over her head and wrapped fully around both shoulders, no blouse visible, thin conch-shell bangles. The grandmother wears a plain white borderless cotton sari over her head and wrapped fully around her shoulders, no jewellery. The boy has short black hair and a coarse cotton wrapper around his shoulders and neck. The mother's two hands hold the top edge of the kantha; the grandmother's two hands rest together on top of it; the boy's hands are hidden under the kantha. The kantha is thick and soft, layers of faded old saris in off-white, dull red and indigo, with rows of small running stitches clearly visible. They sit on a deep bed of golden rice straw with a woven mat over it. In front, at the lower left on the bare mud floor and well away from the straw, a wide round clay pot of glowing orange embers with a thin wisp of smoke, large and sharp. Warm amber light from the embers and one small clay oil lamp, soft fill light on the faces. The upper left of the frame is an empty, plain, softly dark brown mud wall with nothing on it."
+  },
+  {
+   "id": "t2",
+   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft warm amber light, gentle faded film tones, every face in crisp sharp focus",
+   "p": "A realistic vintage colour film photograph, 35mm look, fine grain, natural skin texture, sharp focus on the faces. Night inside a poor mud-walled hut in rural Bengal, 1870s. Exactly three Bengali people sit up close together in their bed on the floor, in the right half of the frame, a single large old patchwork kantha pulled up over all three to the chest. Left to right: a mother of about 32, a boy of about 8 in the middle, a grandmother of about 65 with grey hair. All three look straight at the camera with a calm, gentle, closed-mouth smile. Faces large, evenly lit and clear, dark brown Bengali skin, dark eyes open. The mother wears a plain coarse off-white cotton sari with a narrow red border, the end drawn over her head and wrapped fully around both shoulders, no blouse visible, thin conch-shell bangles. The grandmother wears a plain white borderless cotton sari over her head and wrapped fully around her shoulders, no jewellery. The boy has short black hair and a coarse cotton wrapper around his shoulders and neck. The mother's two hands hold the top edge of the kantha; the grandmother's two hands rest together on top of it; the boy's hands are hidden under the kantha. The kantha is thick and soft, layers of faded old saris in off-white, dull red and indigo, with rows of small running stitches clearly visible. They sit on a deep bed of golden rice straw with a woven mat over it. In front, at the lower left on the bare mud floor and well away from the straw, a wide round clay pot of glowing orange embers with a thin wisp of smoke, large and sharp. Warm amber light from the embers and one small clay oil lamp, soft fill light on the faces. The upper left of the frame is an empty, plain, softly dark brown mud wall with nothing on it. Camera a little closer, faces very large"
+  }
+ ],
+ "youtube": {
+  "title": "গায়ে লেপ নেই, কম্বলও নেই! ১৫০ বছর আগে শীতের রাতে বাঙালি ঘুমোতো কীভাবে?",
+  "comment": "আপনার ছোটবেলার শীতের রাত কাটতো কিসের তলায়? লেপ, কম্বল, নাকি কারও পুরোনো শাড়ির কাঁথা? লিখে জানান 🧡",
+  "tags": [
+   "শীতের রাত",
+   "সেকালের শীত",
+   "১৫০ বছর আগে শীত",
+   "কাঁথা",
+   "নকশি কাঁথা",
+   "পুরোনো দিনের শীত",
+   "গ্রামবাংলার শীত",
+   "পৌষ মাস",
+   "সেকালের গল্প",
+   "বাংলার ইতিহাস",
+   "অজানা ইতিহাস",
+   "old bengal winter",
+   "kantha history",
+   "nakshi kantha",
+   "how people slept in winter",
+   "bengali documentary",
+   "bangla itihas",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "ঘরে লেপ নেই, কম্বলও নেই। তাহলে ১৫০ বছর আগে হাড়কাঁপানো শীতের রাতে বাঙালি ঘুমোতো কীভাবে?\n\nউত্তর আছে খড়ে, পুরোনো শাড়ির কাঁথায় আর এক মালসা আগুনে। আর ভোররাতের একটা গানে।\n\nCHAPTERS\n\n📚 তথ্যসূত্র: James Taylor (Topography and Statistics of Dacca, 1840), মহেন্দ্রনাথ দত্ত (কলিকাতার পুরাতন কাহিনী ও প্রথা), বিভূতিভূষণ বন্দ্যোপাধ্যায় (আরণ্যক), দীনেন্দ্রকুমার রায় (পল্লীবৈচিত্র্য), Banglapedia (Nakshi Kantha), B. N. Goswamy (Sahapedia), T. A. Wise (চুঁচুড়ার বরফ, Journal of the Asiatic Society of Bengal, 1833)। ভুসির ভেতরে ঘুমোনো ছেলেটি উপন্যাসের চরিত্র, জায়গাটা পুব বিহার। মধু মুখুজ্যের কথাটি শোনা কথা। কাঁথার মিনতিটুকু ইংরেজি অনুবাদ থেকে বাংলা করা। ছোটদের ঝগড়া, আগুন ঘিরে বসা আর ভূতের গল্প চেনা স্মৃতি থেকে সাজানো। সাবধান: বন্ধ ঘরে কয়লা বা কাঠের আগুন রেখে ঘুমোবেন না, বিষাক্ত গ্যাসে প্রাণ যেতে পারে।\n\nRELATED\n\nআপনার ছোটবেলার শীতের রাত কাটতো কিসের তলায়? কমেন্টে লিখুন।\nSUBSCRIBE\n\nHow people in Bengal slept through winter nights about 150 years ago without quilts or blankets: rice straw, kantha made of old saris, a pot of embers and a song before dawn. Bengali history documentary.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#শীতেররাত #কাঁথা #বাংলারইতিহাস #সেকালেরগল্প #নকশিকাঁথা #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1
+  ],
+  "title": "লেপ নেই, কম্বল নেই! তবু ছেলেটা অঘোরে ঘুমোচ্ছে কীসের ভেতরে? 😲"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean"
+}

@@ -12,3 +12,4 @@ dak_harkara_raat | GO after the Opus deep review (GREENLIGHT, 38 line fixes appl
 saban_shampoo | GO after an independent Opus edit with sources; soap-and-shampoo theme 158k in 2 days on a small channel; owner approved script and voicing (25 Dec 2026); reviews/saban_shampoo.md
 choruibhati | GO after two Opus reads; remembered-picnic family story, 471k/244k/137k on similar channels; original puzzle; owner asked for it end to end (25 Dec 2026); reviews/choruibhati.md
 prothom_rail | GO after the Opus deep review with sources; first-train theme 591k/513k/110k on small Bengali channels, 981k in Hindi; owner approved title, thumbnail and voicing (25 Dec 2026); reviews/prothom_rail.md
+sheeter_raat | GO after the Opus deep review with sources; how-people-slept-in-winter theme 704k/653k/180k on Bengali channels; owner approved script, title and thumbnail idea (25 Dec 2026); reviews/sheeter_raat.md
