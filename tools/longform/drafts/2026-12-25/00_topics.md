@@ -55,3 +55,7 @@
 - ftmFPcAcC3M 11,675,764 and J-BvqJ1Rwsw 2,383,033 (Hindi), zyIUIwBk2W8 161,107 in 3 days (Bengali: soap, shampoo, toothpaste did not exist; how did Bengalis stay clean 150 years ago).
   Picture: washing long hair, bowls of the materials in front; words "no soap". Weak: "history of soap/shampoo" titles 842-5,044; exact copies of the Hindi thumbnail 1,264-3,147.
 - The "শ্যাম্পুর গলি" title has no proven match. Proposed: "ঘরে সাবান ছিল না, শ্যাম্পুও না! ১৫০ বছর আগে বাঙালি স্নান করতো কীভাবে?"; thumb_saban_shampoo_new.jpg (scenes 10-19).
+## Thumbnail look (read 25 Dec 2026, 137 recent "life in the past" videos from the three searches)
+- Sepia / black and white: 3 of 16 passed 100k views (11.7M, 2.4M, 228k); colour: 8 of 121. Small sample, and exact copies of the two big ones got 3-3,147 views.
+- All picnic and family hits in Bengali are in colour. So: soap = sepia old photograph; picnic = warm faded 1970s colour photograph (owner to choose).
+- Photographic look, not oil painting: `"style"` on the thumb art, `"grade": "soft"` in the thumb file. klein 9B not used: its licence may bar commercial use.
