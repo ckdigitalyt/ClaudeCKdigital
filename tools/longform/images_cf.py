@@ -449,7 +449,8 @@ def main():
     if "scenes" in spec:  # episode file: shots live inside the scenes
         spec["shots"] = [sh for sc in spec["scenes"] for sh in sc.get("shots", []) if not sh.get("reuse")]
     # thumbnail paintings (t1..t3): made for the feed, 16:9, more dramatic than the story frames
-    spec["shots"] += [{**t, "size": [1600, 896], "thumb": True} for t in spec.get("thumb_art", [])]
+    # (an entry may say "thumb": false, "size": [1536, 1024]: an extra version of a scene picture to choose from)
+    spec["shots"] += [{"size": [1600, 896], "thumb": True, **t} for t in spec.get("thumb_art", [])]
     (out / "chars").mkdir(parents=True, exist_ok=True)
     made = 0
     wanted = {c for sh in spec["shots"] if only is None or sh["id"] in only for c in sh.get("chars", [])}
