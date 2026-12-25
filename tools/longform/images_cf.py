@@ -356,7 +356,8 @@ def lean_prompt(sh: dict, spec: dict) -> str:
     chars, names = spec.get("characters", {}), sh.get("chars", [])
     who = "".join(f"Image {i + 1} is {chars[n]}. Keep this same face, age and clothing. " for i, n in enumerate(names))
     style, place = sh.get("style") or spec["style"], spec.get("paint_setting", spec.get("setting", ""))
-    kind = "Bright, bold, high contrast. " if sh.get("thumb") else ""
+    # a thumbnail with its own "style" (a film photograph, 25 Dec 2026) must not be pushed to harsh contrast
+    kind = "Bright, bold, high contrast. " if sh.get("thumb") and not sh.get("style") else ""
     return f"{kind}{style}. {who}{sh['p']}. {place}.".replace("..", ".")
 
 
