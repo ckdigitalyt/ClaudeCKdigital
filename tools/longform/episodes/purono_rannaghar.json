@@ -31,7 +31,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "a village mud kitchen in Bengal, 1926, early morning: at the left a low knee-high clay oven of smooth grey-brown mud built on the floor, split firewood burning with orange flames inside its open front mouth, a round-bottomed soot-black pot sitting on top of it, white steam rising; in the middle one woman of thirty in a red-bordered white cotton sari slices pumpkin on a curved iron floor-blade; at the right one woman of forty in a plain red-bordered cotton sari sits stirring a wide iron pan on a second low clay oven; brass water pots by the wall, open doorway with misty light",
+     "p": "A busy village mud kitchen, morning. On the left a low knee-high clay oven of smooth grey-brown mud with an arched front mouth, split firewood burning inside the mouth, a round soot-black pot steaming on top. In the middle a woman of thirty in a white cotton sari with a wide red border sits on the floor before a heap of cut orange pumpkin and a brass bowl, slicing a piece of pumpkin with both hands on an upright curved iron blade fixed to a small wooden board. On the right a woman of forty in a white cotton sari with a wide red border sits stirring a brass pot with a long ladle. Bare mud wall behind them",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -49,7 +49,7 @@
    "shots": [
     {
      "id": "s02",
-     "p": "On a mud veranda in soft noon light Jethu sits cross-legged on a woven palm mat, eating with his right hand from a large flat bell-metal plate of white rice with four small bell-metal bowls of curry around it, his eyes closed in delight, his left hand on his knee. Just behind his shoulder his old mother Thakuma sits in her white sari, watching him with lips pressed in a hidden smile. Plain mud wall behind them",
+     "p": "Exactly two people, a son and his old mother, on the mud veranda of a thatched village house, bamboo posts, soft winter noon light. In front Jethu sits cross-legged on a woven palm mat before one wide bell-metal plate of white rice resting on the mat, small bell-metal bowls around it, tasting a small bite from the fingers of his right hand, eyes closed in delight. Behind his shoulder in the doorway his mother Thakuma in her white sari watches him with a hidden closed-lip smile",
      "move": "push",
      "focus": [
       0.5,
@@ -101,7 +101,7 @@
    "shots": [
     {
      "id": "s04",
-     "p": "before sunrise in a flat Bengal village, winter 1926: a homestead of three thatched mud-walled houses around a swept earth courtyard, a small square mud platform with a green holy basil plant, bamboo grove behind, thick white mist lying low, one warm lamp glowing in a doorway, nobody about",
+     "p": "Before sunrise in winter: a homestead of three thatched mud houses around a swept earth courtyard, a small square mud pedestal in the middle with a bushy holy basil plant, a tiny clay oil lamp burning at its foot, bamboo grove behind, thick white mist lying low, blue dawn light, the whole village asleep",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -121,7 +121,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "a misty village pond before sunrise, winter: Thakuma stands on the lowest wooden step at the water, holding a small brass pot in both hands, a small clay oil lamp burning on the step beside her, still dark water with mist, palm trees far behind",
+     "p": "A misty village pond before sunrise in winter: Thakuma stands on the wooden steps at the water's edge, seen from the knees up, holding a small round brass water pot in both hands, her face peaceful. Beside her on the step a tiny flat clay oil lamp with one small flame. Still dark water, mist, palm trees far behind",
      "move": "push",
      "focus": [
       0.5,
@@ -148,7 +148,7 @@
    "shots": [
     {
      "id": "s06",
-     "p": "In a dark mud kitchen before sunrise Thakuma sits on the floor beside a low knee-high clay oven of smooth grey-brown mud built on the earthen floor, split firewood burning inside its open front mouth. She holds one hollow bamboo pipe to her lips with both hands and blows into the oven mouth, where dry leaves flare into orange flame. Thin smoke, warm light on her face, bare mud wall behind",
+     "p": "Side view in a dark mud kitchen before sunrise: Thakuma sits on the floor, both her hands holding a long hollow bamboo pipe to her lips, blowing at the fire in the arched front mouth of a low grey-brown clay oven, where dry leaves flare into orange flame. A round black pot sits on top of the oven. Thin smoke, warm light on her face, bare mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -178,7 +178,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "Misty winter dawn in a village courtyard: a lean Bengali sap gatherer of forty with a brown cotton wrap and a white dhoti walks towards us. A long bamboo pole rests across his right shoulder, his right hand on the pole, his left arm hanging at his side; from each end of the pole a big round red clay pot hangs on ropes. A small boy and a small girl wrapped in cotton shawls look up at him, each holding a clay cup",
+     "p": "Misty winter dawn in a village courtyard: a lean Bengali sap gatherer of forty in a brown cotton wrap and white dhoti stands smiling and pours pale date-palm sap from a round red clay pot, held in both hands, into a clay cup held up by a small boy of eight wrapped in a cotton shawl. A small girl of eight wrapped in a cotton shawl waits beside with her own clay cup. A tall date palm with a clay pot hanging at its top behind them",
      "move": "push",
      "focus": [
       0.5,
@@ -230,7 +230,7 @@
    "shots": [
     {
      "id": "s09",
-     "p": "busy village courtyard on a winter morning, 1926: at the left one woman of thirty in a red-bordered cotton sari carries a round brass water pot on her hip; in the middle one bare-chested man of thirty-five in a dhoti splits a log with an iron axe; at the right one woman of forty in a red-bordered cotton sari sits cutting vegetables on a curved iron floor-blade beside a big heap of gourds, pumpkins and leafy greens",
+     "p": "A busy village courtyard on a winter morning. On the left a woman of thirty in a white cotton sari with a wide red border walks with a round brass water pot held on her hip. In the middle a bare-chested man of thirty-five in a white dhoti swings an iron axe down on a log with both hands. On the right a woman of forty in a white cotton sari with a wide red border sits cutting vegetables beside a big heap of bottle gourds, pumpkins and leafy greens. Thatched mud houses behind",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -239,7 +239,7 @@
     },
     {
      "id": "s09b",
-     "p": "a large round cane basket heaped with white rice grains on a mud floor, a small wooden measuring bowl resting in the rice, a tall brass water pot beside it, warm side light",
+     "p": "Close view on an earthen floor against a bare mud wall: a large round cane basket heaped with white rice grains, a small wooden measuring bowl resting in the rice, a round narrow-necked brass water pitcher beside it, warm side daylight",
      "move": "push",
      "focus": [
       0.5,
@@ -256,7 +256,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "A mud kitchen seen from the front with two low clay ovens side by side on the earthen floor, orange flames in both oven mouths: on the left oven a round soot-black pot of bubbling yellow dal, on the right oven a very large round brass rice pot with a brass lid. White steam rises from both. A bare smooth mud wall fills the whole background, morning light from the left",
+     "p": "Still life of a quiet village kitchen: two low clay ovens side by side on the earthen floor, orange flames in both arched front mouths. On the left oven a round soot-black pot of bubbling yellow dal, on the right oven a very large round brass rice pot with a brass lid. White steam rises from both. Smooth mud wall behind, morning light from the left",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -283,7 +283,7 @@
    "shots": [
     {
      "id": "s11",
-     "p": "a small village store room with a high wooden shelf: Jethu stands on tiptoe behind the shelf, one hand holding a round white coconut ladoo, eyebrows raised like a boy caught stealing, an open round brass tin on the shelf in front of him; in the doorway Thakuma looks away with a small knowing smile",
+     "p": "A small village store room. On the left Jethu stands beside an open round brass tin of white coconut balls on a wooden shelf, holding one white coconut ball up near his mouth in his right hand, his left arm hanging at his side, eyebrows raised, eyes sideways like a boy caught stealing. On the right in the doorway Thakuma stands turned away with a small knowing closed-lip smile",
      "move": "push",
      "focus": [
       0.5,
@@ -312,7 +312,7 @@
    "shots": [
     {
      "id": "s12",
-     "p": "close view on a mud floor: a flat dark grey grinding stone slab, slightly tilted, with a heavy stone roller lying across it, wet yellow mustard paste on the slab, and beside it four small separate heaps of paste on a green banana leaf, pale ginger, brown cumin, green coriander seed and yellow mustard, water drops shining",
+     "p": "Close view from above on an earthen floor: a flat dark grey grinding stone slab with a pitted surface, a smooth stone roller lying across it, wet bright yellow mustard paste on the slab. Beside it a green banana leaf with four small heaps of ground paste: pale ginger, brown cumin, green coriander and yellow mustard. Water drops shining",
      "move": "push",
      "focus": [
       0.5,
@@ -357,7 +357,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "Thakuma sits beside a low clay oven with orange flames, her eyes half closed, face over the thick white steam of a big round pot of yellow dal, smelling it, her right hand open above the pot dropping a pinch of white salt, her left hand on her knee",
+     "p": "Close view: Thakuma sits beside a big round black pot of steaming yellow dal on a low clay oven, glowing embers in the oven's front mouth. Her eyes are half closed as she smells the thick white steam; her right hand above the pot drops a pinch of white salt, her left hand rests on her knee. Bare dark mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -409,7 +409,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "misty early morning at a village pond, 1926: two bare-chested fishermen standing knee-deep pull a wet cotton fishing net towards the bank, one big silver rohu fish in the net; on the grassy bank four village children in dhotis and cotton wraps cheer with raised arms",
+     "p": "Misty early morning at a village pond: two lean bare-chested Bengali fishermen in short white dhotis stand knee-deep in the water, holding a wet cotton net between them with one big silver rohu fish leaping in it. On the grassy bank behind them four village children in dhotis and cotton wraps cheer with raised arms. Thatched mud huts and palms in the mist",
      "move": "pan_left",
      "focus": [
       0.5,
@@ -426,7 +426,7 @@
    "shots": [
     {
      "id": "s17",
-     "p": "a sunny village courtyard in winter: a row of six old clay and stone jars with cloth tied over their mouths standing in the sun on a low mud ledge, one open jar showing green mango pickle in golden oil, and in front a bell-metal bowl of soaked rice in water with a green chilli and an onion",
+     "p": "A sunny village courtyard in winter: along the foot of a mud wall under a thatched roof stands a row of five brown clay pickle jars with white cloth tied over their mouths, warm in the sun. In front, close and large, a bell-metal bowl of white rice soaked in clear water with a green chilli and a small red onion, and a small clay dish of green mango pickle in golden oil",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -460,7 +460,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "a boy of seven, bare-chested in a small dhoti, caught in a sunny courtyard with white lentil paste smeared around his lips and on one finger, big guilty eyes; Thakuma stands behind him with one hand on her hip, pretending to be cross, a smile in her eyes",
+     "p": "A sunny village courtyard of thatched mud houses: in front a boy of seven, bare-chested in a small dhoti, licks white lentil paste from one finger, a little of the paste on his chin, looking up with big guilty eyes. Behind him Thakuma stands with one hand on her hip, looking down at him with a kind amused closed-lip smile. A white cloth of small white lentil dumplings dries on a mat beside them",
      "move": "push",
      "focus": [
       0.5,
@@ -487,7 +487,7 @@
    "shots": [
     {
      "id": "s20",
-     "p": "a woman of thirty in a red-bordered white cotton sari sits at a low clay oven and fries thick pieces of rohu fish in a wide iron pan of hot mustard oil, bubbling and smoking, orange flames below, a clay plate of raw turmeric-yellow fish pieces beside her",
+     "p": "In a village kitchen a woman of thirty in a white cotton sari with a wide red border sits on the floor beside a low knee-high clay oven of smooth grey-brown mud with an arched front mouth, split firewood burning inside the mouth. On top of the oven a wide black iron pan of hot golden oil, in which thick round slices of fish are frying and smoking; she turns a slice with a long iron spatula. A clay plate of raw turmeric-yellow fish slices beside her. Bare mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -506,7 +506,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "A quiet, freshly mud-washed kitchen corner: Thakuma sits on the floor with folded hands in one ray of soft morning light, her face calm and gently content. Beside her a low knee-high clay oven of smooth grey-brown mud built on the earthen floor, split firewood burning inside its open front mouth with a small flame and a bell-metal pot on top, and a cane basket of pumpkin, bottle gourd, green beans and leafy greens. Bare mud wall behind",
+     "p": "A quiet, freshly mud-washed kitchen corner: Thakuma sits on the floor with folded hands in one ray of soft morning light, her face calm with a faint kind smile. On the left a low knee-high clay oven of smooth grey-brown mud with an arched front mouth, split firewood burning inside the mouth, a small bell-metal pot on its top. On the right a flat cane tray holding one orange pumpkin, one long pale green bottle gourd and a bunch of spinach. Bare mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -536,7 +536,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "at the open wooden doorway of a mud kitchen Jethu leans in, twisting the tip of his moustache with his right hand, a teasing smile; in front, Thakuma sits by the low clay oven and keeps stirring a pot with a long iron ladle, eyes on the pot",
+     "p": "In a village mud kitchen: on the right Thakuma sits on the floor by a low clay oven with orange flames in its front mouth, stirring the round black pot on top with a long iron ladle, eyes on the pot. On the left Jethu leans in at the doorway, twisting the tip of his moustache with his right hand, his left arm hidden behind the door frame, a teasing smile",
      "move": "push",
      "focus": [
       0.5,
@@ -592,7 +592,7 @@
    "shots": [
     {
      "id": "s24",
-     "p": "a round cane tray on a mud floor with three separate heaps: long thin green strips of bottle-gourd peel, flat cream-white pumpkin seeds, and one big dark-purple banana flower partly opened to show its pale yellow florets, side light",
+     "p": "A round flat cane tray on an earthen floor with three separate heaps: long thin curly strips of pale green gourd peel, a heap of flat oval cream-white pumpkin seeds, and one whole banana blossom, a big closed teardrop-shaped bud of overlapping dark purple-red petals with one petal lifted showing a row of small pale yellow florets. Side daylight",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -609,7 +609,7 @@
    "shots": [
     {
      "id": "s25",
-     "p": "three old Bengali dishes in a row on a green banana leaf, close and appetising: a grey stone bowl of pale soft ash-gourd cooked with white grated coconut; an opened scorched banana-leaf parcel showing yellow mustard-coated flat green beans, steaming; and a stack of three round thin coconut flatbreads with crisp brown edges on a black iron griddle",
+     "p": "Three old Bengali dishes in a row on a green banana leaf, close and appetising: a grey stone bowl of pale soft cooked ash gourd topped with white grated coconut; an opened scorched banana-leaf parcel of flat green broad beans coated in yellow mustard paste, steaming; a stack of three round thin white coconut flatbreads with crisp brown edges. Dark mud wall behind",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -644,7 +644,7 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Thakuma sits on the kitchen floor and cuts a flat golden slab of cooked lentil paste on a bell-metal plate into neat diamond shapes with a small iron knife in her right hand, her left hand steadying the plate; beside her a black iron pan on a low clay oven with golden diamond cakes frying in oil",
+     "p": "Thakuma sits on the kitchen floor before a flat bell-metal plate holding a smooth golden-yellow slab of cooked lentil paste, cutting it into neat diamond shapes with a small iron knife in her right hand, her left hand steadying the plate. Beside her a black iron pan on a low clay oven with golden diamond-shaped cakes frying in oil. Bare mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -664,7 +664,7 @@
    "shots": [
     {
      "id": "s28",
-     "p": "seen from above at an angle: one green banana leaf on a clean mud floor with a neat mound of steaming white rice in the middle and separate small servings around it, pale vegetable stew, dark green spinach, fried white lentil dumplings, a clay bowl of thick yellow dal, a clay bowl of rohu fish in thin golden curry, a dark red plum chutney and a small clay bowl of creamy light-brown rice pudding",
+     "p": "Seen from above at an angle: a Bengali midday meal on one long green banana leaf on a clean earthen floor. A neat mound of steaming white rice in the middle; around it a small heap of dark green cooked spinach, five small crisp brown lentil dumplings, a spoon of dark red plum chutney; and in small clay bowls thick yellow dal, a thick round slice of fish in thin golden gravy, and creamy pale rice pudding",
      "move": "push",
      "focus": [
       0.5,
@@ -699,7 +699,7 @@
    "shots": [
     {
      "id": "s29",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: five village children of different ages sit cross-legged in one row on mats, each before a green banana leaf with rice, eating happily with their right hands; one aunt of thirty in a red-bordered cotton sari bends down and serves rice from a brass pot with a brass ladle",
+     "p": "On the mud veranda of a thatched village house, bamboo posts, soft winter noon light: five village children, boys bare-chested in small white dhotis and girls in small cotton saris, sit cross-legged in one row on mats, each before a green banana leaf with rice, eating happily with the fingers of the right hand. An aunt of thirty in a white cotton sari with a wide red border bends down and serves rice from a brass pot with a brass ladle",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -716,7 +716,7 @@
    "shots": [
     {
      "id": "s30",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Thakuma, bending down, has just placed a small bell-metal bowl of brown gravy with diamond-shaped golden cakes beside the round plate of Jethu, who sits cross-legged on a mat, eyes closed in bliss, right hand at his mouth, left hand on his knee; through the dark doorway a clay oven glows",
+     "p": "Exactly two people, a son and his old mother, on the mud veranda of a thatched village house, bamboo posts, soft winter noon light. Jethu sits cross-legged on a palm mat, a wide bell-metal plate of rice before him, tasting a bite from the fingers of his right hand, eyes closed in bliss, his left hand on his knee. Thakuma sits beside him, both her hands setting down a small bell-metal bowl of brown gravy with golden diamond-shaped lentil cakes next to his plate, smiling with closed lips",
      "move": "push",
      "focus": [
       0.5,
@@ -756,7 +756,7 @@
    "shots": [
     {
      "id": "s31",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Jethu, sitting on a mat before his plate, throws his head back in a big laugh, moustache lifted, one hand on his belly; Thakuma sits beside him laughing softly with the end of her sari at her lips; between them a bell-metal bowl of diamond-shaped golden lentil cakes in brown gravy",
+     "p": "Exactly two people, a son and his old mother, on the mud veranda of a thatched village house, bamboo posts, soft winter noon light. Jethu sits on a palm mat, head thrown back in a big laugh, both hands on his belly. Thakuma sits beside him smiling with amusement, both hands resting together in her lap. On the mat between them stands a bell-metal bowl of golden diamond-shaped lentil cakes in brown gravy",
      "move": "push",
      "focus": [
       0.5,
@@ -786,7 +786,7 @@
    "shots": [
     {
      "id": "s32",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: Jethu, sitting on a mat, holds out an empty bell-metal bowl with both hands and a hopeful boyish smile; Thakuma stands in front of him with a brass ladle over a small pot, smiling kindly",
+     "p": "Exactly two people, a son and his old mother, on the mud veranda of a thatched village house, bamboo posts, soft winter noon light. Jethu, sitting on a palm mat, holds up an empty bell-metal bowl with both hands and looks up at his mother with a hopeful boyish smile. Thakuma stands before him, a small brass pot in her left hand and a brass ladle in her right hand, smiling kindly down at him",
      "move": "push",
      "focus": [
       0.5,
@@ -817,7 +817,7 @@
    "shots": [
     {
      "id": "s33",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light: a tired thin traveller of fifty with a cloth bundle beside him, dusty dhoti and a cotton wrap, sits down before a fresh banana leaf at the end of a row; Thakuma puts a ladle of rice on his leaf, his face full of relief",
+     "p": "Exactly two people on the mud veranda of a thatched village house, bamboo posts, soft winter noon light: a tired thin traveller of fifty in a dusty dhoti and brown cotton wrap, a cloth bundle at his side, sits cross-legged before a green banana leaf with a neat mound of white rice, looking up with a grateful smile. Thakuma sits facing him, kindly holding a brass ladle of rice over his leaf with her right hand, a brass pot in her left hand",
      "move": "push",
      "focus": [
       0.5,
@@ -866,7 +866,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light, late afternoon golden light: four women of the family sit in a small circle on the floor with banana leaves of rice before them, talking and smiling; one mother of thirty in a red-bordered cotton sari feeds a small boy of four from her right hand",
+     "p": "Late golden afternoon on the mud veranda of a thatched village house: four Bengali women in white cotton saris with coloured borders sit in a small circle on the floor, a green banana leaf with rice before each of them, talking and smiling. One mother of thirty gently feeds a bite of rice from her right hand to a small boy of four sitting beside her",
      "move": "push",
      "focus": [
       0.5,
@@ -883,7 +883,7 @@
    "shots": [
     {
      "id": "s36",
-     "p": "the raised mud veranda of a thatched village house, plain mud wall, bamboo posts, soft winter noon light, warm late sun: Thakuma sits on a mat telling a story with one hand raised, six children sit in a half circle close around her listening with open faces, a small brass betel box beside her",
+     "p": "Warm late sun on the mud veranda of a thatched village house: Thakuma sits on a palm mat telling a story, her right hand raised, her left hand in her lap, eyes bright, a gentle smile. Around her in a half circle sit six village children, boys in small dhotis and cotton shawls, girls in small cotton saris, listening with delighted faces. A small brass betel box beside her",
      "move": "push",
      "focus": [
       0.5,
@@ -927,7 +927,7 @@
    "shots": [
     {
      "id": "s38",
-     "p": "an old low clay oven, cold and unlit, cracked grey mud with a little ash in its mouth, in an empty old mud kitchen, golden evening light through an open doorway, two dry leaves on the floor, nobody about",
+     "p": "An old low clay oven, cold and unlit, cracked grey mud, a little grey ash in its arched front mouth, a forgotten round black pot on its top, in a deserted old mud kitchen. Golden evening light falls through an open doorway across the earthen floor, two dry leaves, a cobweb in the corner of the bare mud wall",
      "move": "push",
      "focus": [
       0.5,
@@ -955,7 +955,7 @@
    "shots": [
     {
      "id": "s39",
-     "p": "in a mud kitchen Thakuma sits by a low clay oven and guides the hand of her granddaughter, a girl of ten in a small red-bordered cotton sari, as the girl drops a pinch of yellow turmeric into a steaming pot; the girl looks up at her face",
+     "p": "In a mud kitchen Thakuma sits on the floor by a low clay oven, a round steaming black pot on it. Her granddaughter, a girl of ten in a small white cotton sari with a red border, drops a pinch of yellow turmeric into the pot with her right hand and looks up at her grandmother's face. Thakuma's right hand gently holds the girl's wrist, her left hand on her own knee, a tender smile. Bare mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -1014,7 +1014,7 @@
    "shots": [
     {
      "id": "s41",
-     "p": "evening in a mud kitchen: Thakuma sits beside a low clay oven of glowing red embers, looking straight at us with a gentle warm closed-lip smile, both hands resting in her lap, soft firelight on her face, dark calm wall behind",
+     "p": "Evening in a mud kitchen: Thakuma sits beside a low clay oven with glowing red embers in its front mouth, looking straight at us with a gentle warm closed-lip smile, both hands resting in her lap, soft firelight on her face, dark calm mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -1043,14 +1043,14 @@
    "chars": [
     "THAKUMA"
    ],
-   "p": "in an old Bengal village mud kitchen, 1926: on the right, large, Thakuma sits on the floor, looking at us with a soft gentle closed-lip smile and kind eyes, her bare right hand resting on her knee and her left hand in her lap, bare wrists; in the centre a low knee-high clay oven of grey-brown mud, split firewood burning with bright orange flames only inside its open front mouth, and on its top a wide round soot-black cooking pot full of golden curry with white steam rising; along the bottom, very close and large, filling the bottom third, a long green banana leaf with six clearly different foods side by side: a tall mound of snow-white rice with ghee, a brass bowl of bright yellow dal, a heap of dark green spinach, three round fried brinjal slices with purple skin, a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes, a stone bowl of glossy dark-red plum chutney; the upper left is a plain dark mud wall, calm and empty"
+   "p": "On the right, large, Thakuma sits on the floor looking at us with a soft gentle closed-lip smile, both hands resting in her lap. In the centre behind a low knee-high clay oven of smooth grey-brown mud with an arched front mouth, split firewood burning inside the mouth with bright orange flames, a wide round black pot of golden curry steaming on its top. Along the bottom, very close and large, a long green banana leaf with a row of six different foods: a tall mound of snow-white rice, a brass bowl of bright yellow dal, a heap of dark green spinach, three round purple-skinned fried brinjal slices, a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes, a stone bowl of dark red plum chutney. The upper left is a plain dark mud wall, calm and empty"
   },
   {
    "id": "t7",
    "chars": [
     "THAKUMA"
    ],
-   "p": "in an old Bengal village mud kitchen, 1926: on the right, large, Thakuma sits on the floor, looking down at the food with a soft gentle closed-lip smile and lowered kind eyes, her bare right hand resting on her knee and her left hand in her lap, bare wrists; in the centre a low knee-high clay oven of grey-brown mud, split firewood burning with bright orange flames only inside its open front mouth, and on its top a wide round soot-black cooking pot full of golden curry with white steam rising; along the bottom, very close and large, filling the bottom third, a long green banana leaf with six clearly different foods side by side: a tall mound of snow-white rice with ghee, a brass bowl of bright yellow dal, a heap of dark green spinach, three round fried brinjal slices with purple skin, a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes, a stone bowl of glossy dark-red plum chutney; warm firelight on her face; the upper left is a plain dark mud wall, calm and empty"
+   "p": "On the right, large, Thakuma leans over a wide round black pot on a low clay oven, orange flames in the oven's front mouth, stirring golden curry with a long iron ladle in her right hand, looking down at it with a soft closed-lip smile, white steam rising, firelight on her face. In front along the bottom, very close and large, a green banana leaf with a tall mound of snow-white rice, a brass bowl of bright yellow dal, a heap of dark green spinach, and a clay bowl of red-brown gravy with golden diamond-shaped lentil cakes. The upper left is a plain dark mud wall, calm and empty"
   }
  ],
  "youtube": {
