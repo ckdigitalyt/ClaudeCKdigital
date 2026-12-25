@@ -25,3 +25,15 @@ def test_retouched_pictures_win_over_the_cache(tmp_path):
                    env={"PATH": f"{fake}:/usr/bin:/bin"})
     assert (img / "s01.jpg").read_bytes() == b"clean"
     assert (img / "s02.jpg").read_bytes() == b"other"
+
+
+def test_retouched_pictures_are_marked_reviewed():
+    """The upload check compares the exact file: a retouched copy that was not marked blocks the upload after the
+    whole render (purono_rannaghar, 25 Dec 2026: nine pictures)."""
+    import hashlib
+    import json
+    lf = Path(__file__).resolve().parents[1] / "tools" / "longform"
+    for d in (lf / "retouched").iterdir():
+        seen = json.loads((lf / "reviewed" / f"{d.name}.json").read_text())
+        for f in d.glob("*.jpg"):
+            assert seen.get(f.stem) == hashlib.sha1(f.read_bytes()).hexdigest(), f"{d.name}/{f.name}"

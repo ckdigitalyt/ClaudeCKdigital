@@ -19,6 +19,9 @@ REPO = "ckdigitalyt/ClaudeCKdigital"
 
 
 def fetch(name: str, pid: str) -> bytes | None:
+    own = LF / "retouched" / name / f"{pid}.jpg"  # a retouched copy is what the build uses (fill_from_sheets.sh)
+    if own.exists():
+        return own.read_bytes()
     r = subprocess.run(["gh", "api", f"repos/{REPO}/contents/sheets/{name}/{pid}.jpg?ref=voice-test-results",
                         "-H", "Accept: application/vnd.github.raw"], capture_output=True)
     return r.stdout if r.returncode == 0 and r.stdout[:2] == b"\xff\xd8" else None
