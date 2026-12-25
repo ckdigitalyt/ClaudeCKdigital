@@ -47,7 +47,9 @@ def cover(img, w, h, fx=0.5, fy=0.5):
     return img.crop((x, y, x + w, y + h))
 
 
-def grade(img):
+def grade(img, soft=False):
+    if soft:  # a photographic picture keeps its own light: the full grade below made it harsh (owner, 25 Dec 2026)
+        return ImageEnhance.Color(ImageEnhance.Contrast(img).enhance(1.04)).enhance(1.06)
     # lift the shadows first: our night paintings came out far darker (mean luma ~53) than the thumbnails that win
     # Bengali story feeds (70-130), and a dark thumbnail disappears in a dark-mode feed
     lut = [int(255 * (i / 255) ** 0.78) for i in range(256)]
@@ -95,7 +97,7 @@ def draw_strip(canvas, strip):
 
 def render(v, badge, out):
     art = Image.open(ROOT / v["art"]).convert("RGB")
-    canvas = grade(cover(art, W, H, *v.get("focus", [0.5, 0.4]))).convert("RGBA")
+    canvas = grade(cover(art, W, H, *v.get("focus", [0.5, 0.4])), v.get("grade") == "soft").convert("RGBA")
     side = v.get("text_side", "left")
     if v.get("blocks"):  # words placed one by one around a full bright scene, as the 100-years-ago hits do (24 Dec 2026)
         smallest = 10**9
