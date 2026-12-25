@@ -38,3 +38,10 @@
 - The median of the channel behind Wgt6Z6ti1ko (History Rocks) was not obtained, so there is no "x" for it.
 - Click rate and watch time of rivals are never public. No claim is made about them.
 - Channel medians come from the videos visible on the channel page, so they are approximate.
+
+## First train: what won on this exact topic (read 25 Dec 2026)
+- Won: "১৭৩ বছর আগে ভারতের প্রথম রেলগাড়ি কীভাবে চলেছিল অবাক করে দেওয়া ইতিহাস!" 513,348 in 2 weeks (Wgt6Z6ti1ko); the same title and picture in Hindi 981,115 in 3 weeks (KUgwfGV8irw);
+  "ট্রেনে চড়লেই জাত যাবে! প্রথম ট্রেন দেখে কেন পালিয়েছিল মানুষ?" 591,527 in a month (cgvP3hvCc8w), engine rushing at us, people running. t8QxL3qlbGA 228,317.
+- Weak: ১৮৫৪ / হাওড়া থেকে হুগলি / "ঐতিহাসিক যাত্রা" titles: 2,271 (jxrl6mi27fs), 1,241, 1,034, 851. Even the Australia hook failed with a dark crowd thumbnail: 758 (fzyb1LPAe5U);
+  with "৩ টাকা বনাম ৭ আনা!" it reached 110,472 (WXeCOtEO2Fc).
+- Pattern: "N বছর আগে ... প্রথম রেলগাড়ি কীভাবে চলেছিল" + huge plain words "প্রথম রেলগাড়ি" + the engine in a strange or startling scene, bright daylight. Copies of it also failed (AqH4n7nbkTg 1,896).
