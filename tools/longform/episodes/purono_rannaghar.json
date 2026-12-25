@@ -39,6 +39,28 @@
      ],
      "cy": 0.35,
      "crop_fy": 0.35
+    },
+    {
+     "id": "s01c",
+     "reuse": "s10",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 1.0,
+     "crop_fy": 1.0
+    },
+    {
+     "id": "s01d",
+     "reuse": "s29b",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "শুরু"
@@ -63,6 +85,28 @@
      ],
      "cy": 0.15,
      "crop_fy": 0.15
+    },
+    {
+     "id": "s02c",
+     "reuse": "s28",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 1.0,
+     "crop_fy": 1.0
+    },
+    {
+     "id": "s02d",
+     "reuse": "s21",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
     }
    ]
   },
@@ -111,6 +155,17 @@
       0.5,
       0.5
      ]
+    },
+    {
+     "id": "s04c",
+     "reuse": "s20b",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "ভোরের উনুন"
@@ -298,14 +353,26 @@
      "crop_fy": 1.0
     },
     {
-     "id": "s10b",
-     "reuse": "s01",
+     "id": "s10c",
+     "reuse": "s20",
+     "move": "push",
      "focus": [
-      0.7,
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s10d",
+     "reuse": "s34",
+     "move": "pull",
+     "focus": [
+      0.5,
       0.5
      ],
-     "zoom": 1.35,
-     "move": "push"
+     "cy": 1.0,
+     "crop_fy": 1.0
     }
    ]
   },
@@ -367,6 +434,15 @@
      ],
      "cy": 1.0,
      "crop_fy": 1.0
+    },
+    {
+     "id": "s12c",
+     "reuse": "s23",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ]
     }
    ],
    "chapter": "শিলনোড়া"
@@ -578,6 +654,17 @@
      ],
      "cy": 0.0,
      "crop_fy": 0.0
+    },
+    {
+     "id": "s19c",
+     "reuse": "s18",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.75,
+     "crop_fy": 0.75
     }
    ]
   },
@@ -639,6 +726,17 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s21c",
+     "reuse": "s24b",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     },
     {
      "id": "s21b",
@@ -869,6 +967,17 @@
      "crop_fy": 1.0
     },
     {
+     "id": "s28c",
+     "reuse": "s14b",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
      "id": "s28b",
      "reuse": "s26",
      "focus": [
@@ -984,6 +1093,17 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s31c",
+     "reuse": "s27b",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     },
     {
      "id": "s31b",
@@ -1250,16 +1370,15 @@
      "crop_fy": 0.4
     },
     {
-     "id": "s39b",
-     "reuse": "s13",
+     "id": "s39d",
+     "reuse": "s01",
+     "move": "push",
      "focus": [
       0.5,
       0.45
      ],
-     "zoom": 1.25,
-     "move": "pull",
-     "cy": 0.6,
-     "crop_fy": 0.6
+     "cy": 0.35,
+     "crop_fy": 0.35
     }
    ]
   },
