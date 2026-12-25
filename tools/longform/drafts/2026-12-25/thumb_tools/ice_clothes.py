@@ -32,6 +32,7 @@ shade = 1 - .30 * np.clip((yy - 230) / 170, 0, 1)   # a darker river, so that th
 shade = np.repeat(shade[:, None], W, 1)
 shade[505:, 118:1192] = 1
 res *= cv2.GaussianBlur(shade, (0, 0), 3)[..., None]
+people = np.zeros((H, W), np.float32)  # saved beside OUT, for ice_depth.py
 for name, (pic, (dx, dy), poly) in P.items():
     a = cv2.imread(f"{D}/{pic}.jpg")
     if name == "boy":   # no shirt pocket in 1833: plain cloth from beside it
@@ -62,6 +63,7 @@ for name, (pic, (dx, dy), poly) in P.items():
         f = cv2.GaussianBlur(f, (0, 0), 9)[..., None]
         w = w * (1 - f) + b.astype(np.float32) * f
     res = res * (1 - m[..., None]) + w * m[..., None]
+    people = np.maximum(people, m)
 # the labels stay on top
 for x, y, X, Y in ((30, 604, 404, 716), (415, 606, 780, 716)):
     res[y:Y, x:X] = b[y:Y, x:X]
@@ -70,3 +72,4 @@ yel[116:] = 0
 k = cv2.GaussianBlur(cv2.dilate(yel, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25))).astype(np.float32), (0, 0), 1)[..., None]
 res = res * (1 - k) + b * k
 cv2.imwrite(out, np.clip(res, 0, 255).astype(np.uint8), [1, 96])
+cv2.imwrite(out + ".people.png", (people * 255).astype(np.uint8))
