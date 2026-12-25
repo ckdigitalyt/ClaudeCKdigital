@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: "10 15 * * *"   # 15:10 UTC = 20:40 IST, after the day's video is public
   workflow_dispatch:
+    inputs:
+      reach: {description: "video ids, space separated: only print their impressions and click rate per day", default: ""}
 
 permissions:
   contents: write   # commits reports/ and tools/longform/ops.json
@@ -22,13 +24,23 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Impressions and click rate per day
+        if: inputs.reach != ''
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.reach }}
+        run: python tools/longform/reach_check.py $IDS
       - name: Apply decided title/thumbnail changes, then write the report
+        if: ${{ !inputs.reach }}
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python tools/longform/report.py --ops
       - name: Record
+        if: ${{ !inputs.reach }}
         run: |
           git config user.name "video-bot"
           git config user.email "video-bot@users.noreply.github.com"
