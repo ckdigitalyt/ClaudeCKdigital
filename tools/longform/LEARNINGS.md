@@ -432,3 +432,13 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - Heads are cut at the default framing: for waist-up pictures set `cy` 0 to 0.2, and check with framing.py before the build.
 - Real archive pictures (archive_frame.py) need zoom about [.82, .85] with cy .5 and crop_fy .8, or the head and the Bengali label are cut
   (saban_shampoo's first upload). framing.py now shows the archive picture itself. Lanes must be bhoot, food or history (tested).
+
+## 2026-12-25 (night) · Ice thumbnail research: 21 real thumbnails, winners beside losers
+- Same story, same month: every "huge ice block + sailing ship + America/1833" thumbnail stayed at 95-889 views (9 of 9), whatever its
+  art style. Ours (three people looking at a block, "কলকাতায় এত বরফ!") is in that group. States a fact; asks nothing.
+- The two ice videos that did better open with a claim that sounds impossible: "মাঠে বরফ চাষ হতো!" 246k in 2 weeks (night blue, one lit face,
+  lantern, ice in hand; Hooghly ice fields, not the ship) and "বরফ কোন গাছে ফলে?" 22k.
+- Bengali winter/old-days hits (0.16-1.36M): dark or cold blue beside warm light, one clear human feeling, 2-5 huge words; not cream on cream.
+  Views also depend on topic, title and channel size: this is a pattern, not proof.
+- Rule: before a thumbnail, line up the rivals on the same story and avoid the group that failed; take the strangest TRUE line
+  of the script (here "পুড়ে গেলো!", said on touching ice) as the words.
