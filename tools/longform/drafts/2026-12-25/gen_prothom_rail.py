@@ -103,8 +103,8 @@ Bengal's first train, 1854: the carriages were lost at sea and the engine travel
 
 ছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।
 #বাংলারইতিহাস #প্রথমরেলগাড়ি #হাওড়াস্টেশন #ভারতীয়রেল #সেকালেরগল্প #গল্পজানলা"""
-TH=[dict(id='t1',p=f"On the right, very large, coming straight at us along a track: {ENG}, thick white steam round its wheels; in front of it at the edge of the track, seen from behind, one small village boy in a white dhoti stands staring up at it. The left background is plain flat bright green rice field under a pale sky, Bengal, 1854"),
- dict(id='t2',p=f"On the right, very large: {ENG} tied with thick ropes on the wooden deck of a sailing ship; on the shore in front of it one brown kangaroo looks up at the engine in surprise. The left background is a plain calm bright blue sea and pale sky, 1854")]
+TH=[dict(id='t1',p=f"On the right, very large, coming straight towards us along a railway track: {ENG}, thick black smoke rising from the chimney and white steam round its wheels. In front at the lower left, a startled bare-chested Bengali farmer in a white dhoti runs away from it towards us, eyes and mouth wide open, and one white bullock gallops beside him. The upper left background is plain bright sky over flat green rice fields, Bengal, 1854, dramatic golden light"),
+ dict(id='t2',p=f"On the right, very large: {ENG} tied with thick ropes on the wooden deck of a sailing ship close to the shore; in front of it on dry golden grass two big brown kangaroos stand upright and stare at the engine. The upper left background is plain bright blue sky over a calm blue sea, 1854, strong sunny light")]
 for h in TH: h['p']=FIX.get(h['id'],h['p'])
 ep=dict(title="বাংলার প্রথম রেলগাড়ি",title_sub="হাওড়া · ১৮৫৪",series='sekal',format='documentary',lane='history',keyword='বাংলার প্রথম রেলগাড়ি',endcard="পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
  style="Realistic classical oil painting, warm natural colours, soft monsoon and golden light, fine visible brushwork, true-to-life faces and proportions",
@@ -114,7 +114,7 @@ ep=dict(title="বাংলার প্রথম রেলগাড়ি",titl
   tags=["বাংলার প্রথম রেলগাড়ি","প্রথম রেল ১৮৫৪","হাওড়া স্টেশন","হাওড়া স্টেশনের ইতিহাস","ভারতীয় রেলের ইতিহাস","রেলের ইতিহাস","পুরোনো কলকাতা","রবীন্দ্রনাথের ছোটবেলা","সেকালের গল্প","বাংলার ইতিহাস","অজানা ইতিহাস","first train in bengal","howrah station history","indian railways history","east indian railway","bengali documentary","bangla itihas","golpo janla","গল্পজানলা"],description=desc),
  short=dict(scenes=[0,1],title="ইঞ্জিন গেল অস্ট্রেলিয়া! তবু চললো বাংলার প্রথম রেল 😲"),extra_shorts=[],prompt_mode='lean')
 json.dump(ep,open(R+'episodes/prothom_rail.json','w'),ensure_ascii=False,indent=1)
-bl=lambda a,b,c:[dict(t=a,at=[36,30],w=520,h=130,c='yellow'),dict(t=b,at=[36,196],w=480,h=180,c='white'),dict(t=c,at=[36,604],w=340,h=76,c='white',bg='red')]
+bl=lambda a,b,c:[dict(t=a,at=[30,24],w=560,h=140,c='white'),dict(t=b,at=[30,180],w=620,h=170,c='yellow'),dict(t=c,at=[36,604],w=330,h=80,c='white',bg='red')]
 vb=lambda art,a,b,c,title:dict(art=f'tools/longform/prothom_rail/{art}.jpg',focus=[.5,.5],badge=None,title=title,blocks=bl(a,b,c))
-json.dump(dict(badge='',variants=[vb('t1','বাংলার প্রথম','রেল!','ইঞ্জিন অস্ট্রেলিয়ায়?',T[0]),vb('t2','রেলের ইঞ্জিন','অস্ট্রেলিয়ায়?','বাংলার প্রথম রেল',T[0]),vb('s21','হাওড়ার','প্রথম রেল!','১৫ আগস্ট ১৮৫৪',T[1])]),open(R+'episodes/prothom_rail_thumb.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(badge='',variants=[vb('t1','বাংলার প্রথম','রেলগাড়ি!','১৭২ বছর আগে',T[0]),vb('t2','বাংলার প্রথম','রেলগাড়ি!','অস্ট্রেলিয়ায়?',T[0])]),open(R+'episodes/prothom_rail_thumb.json','w'),ensure_ascii=False,indent=1)
 sh=[h for s in sc for h in s['shots']]; print(len(sc),len(sh),'painted',sum('p' in h for h in sh),[len(x) for x in T],sum(map(len,N.values())))
