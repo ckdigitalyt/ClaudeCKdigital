@@ -169,7 +169,9 @@ BILLING_DAY = 19
 # 24 Dec 2026, "Some more pictures is fine today", then "Do now" (inked runner thumbnails): ~6 cents.
 # 25 Dec 2026, "It's OK to spend some money on the images if more than daily limit...but 2 videos need to be ready"
 # (soap and winter picnic): ~22 cents, and it may also pass this month's safety margin; the month still ends under $7.
-OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 20000}
+# Later the same day, "Go ahead with new images...little more money spend on images is fine" (new soap and picnic
+# thumbnails): 1,800 more, ~2 cents: all that is left under $7 this month.
+OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 21800}
 OWNER_EXTRA_PERIOD = {"2026-12-25"}
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
