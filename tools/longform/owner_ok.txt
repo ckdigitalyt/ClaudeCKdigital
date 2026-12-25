@@ -1,0 +1,2 @@
+# Episodes the owner has said to make. The automatic jobs (picture gate, daily build, painting ahead) touch only these.
+# One name per line, with the date and the owner's words after a "|". Add a name only when the owner says so.
