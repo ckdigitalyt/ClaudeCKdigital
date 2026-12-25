@@ -165,6 +165,12 @@ FREE_PER_DAY = 10000
 CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
 CF_DAY_OVERAGE = 28000      # neurons ~ $0.30 a day at most (owner, 20 Dec 2026: fixes and the 9B pilot, inside the $7 month)
 BILLING_DAY = 19
+# Extra neurons the owner approved for one date only.
+# 24 Dec 2026, "Some more pictures is fine today", then "Do now" (inked runner thumbnails): ~6 cents.
+# 25 Dec 2026, "It's OK to spend some money on the images if more than daily limit...but 2 videos need to be ready"
+# (soap and winter picnic): ~22 cents, and it may also pass this month's safety margin; the month still ends under $7.
+OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 20000}
+OWNER_EXTRA_PERIOD = {"2026-12-25"}
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
 SEED = {"2026-12-19": 21913}
@@ -197,9 +203,9 @@ def allowed(days: dict, today, cost: int) -> bool:
     # a one-off extra the owner approves (24 Dec 2026: "if little extra money is required, so be it"), never more than
     # 10,000 (~$0.11) a day and always inside the month's limit below
     extra = min(max(int(os.environ.get("CF_DAY_EXTRA", "0") or 0), 0), 10000)
-    # owner, 24 Dec 2026, "Some more pictures is fine today", then "Do now" (inked runner thumbnails): this one date, ~6 cents
-    extra += {"2026-12-24": 5500}.get(today.isoformat(), 0)
-    return t_over == 0 or (t_over <= CF_DAY_OVERAGE + extra and over + t_over <= CF_PERIOD_OVERAGE)
+    dated = OWNER_EXTRA.get(today.isoformat(), 0)
+    more = dated if today.isoformat() in OWNER_EXTRA_PERIOD else 0
+    return t_over == 0 or (t_over <= CF_DAY_OVERAGE + extra + dated and over + t_over <= CF_PERIOD_OVERAGE + more)
 
 
 def _usage(add: int = 0):

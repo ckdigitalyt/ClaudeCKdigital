@@ -13,8 +13,8 @@ on:
         type: boolean
         default: true
 
-concurrency:
-  group: longform-daily
+concurrency:  # one build per episode at a time; different episodes build side by side (owner, 25 Dec 2026: two videos in two hours)
+  group: longform-daily-${{ github.event.inputs.episode || 'scheduled' }}
   cancel-in-progress: false
 
 permissions:
