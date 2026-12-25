@@ -413,3 +413,9 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - Also learnt: "firelight"/"oil lamp" in the style paints fire in every pot; "YouTube thumbnail" paints fake lettering;
   "bare mud wall behind" removes windows; for two people name them by looks and side ("on the left the moustached man
   Jethu"), left person first in "chars"; say where BOTH hands are; "both hands raised", not one, stops a third hand.
+
+## 25 Dec 2026: the zoom cut off heads (purono_rannaghar check build)
+- "focus" height only acts when zoomed in and never reaches the edge, so standing people lost their eyes and dishes fell
+  below the frame. Set "cy" (0 = top edge, 1 = bottom) and the same "crop_fy" on a shot: people 0-0.35, food 0.6-1.
+- Before every painted build run `python tools/longform/framing.py NAME` (8 s) and look at the sheets: first and last
+  frame of every shot, instead of finding it after a 75-minute build.

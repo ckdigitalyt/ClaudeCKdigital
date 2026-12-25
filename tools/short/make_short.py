@@ -129,6 +129,9 @@ def view(sh, base, p):
     z = z0 + (z1 - z0) * e
     cx = 0.5 + (fx - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dx
     cy = 0.5 + (fy - 0.5) * (z - 1) / max(z, 1e-6) * 2 + dy
+    if "cy" in sh:  # height of the camera, 0 = top edge of the picture, 1 = bottom edge ("focus" only bites when zoomed in)
+        vh = H / z / base.height
+        cy = vh / 2 + float(sh["cy"]) * (1 - vh) + dy
     return cx, cy, z
 
 
