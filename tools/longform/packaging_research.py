@@ -39,6 +39,10 @@ LANES = {
     "runner": [("ডাক হরকরা রানার ইতিহাস", "bn"), ("রানার চিঠি জঙ্গল বাঘ ডাক হরকরা", "bn"), ("ডাকহরকরা গল্প কার্টুন", "bn"),
                ("डाक हरकारा इतिहास", "hi"), ("पुराने जमाने में चिट्ठी कैसे पहुंचती थी डाकिया", "hi"),
                ("dak runner history india mail runner", "en"), ("history of indian postal service mail runners", "en")],
+    # Bengal's first train (prothom_rail, 25 Dec 2026)
+    "rail": [("ভারতের প্রথম রেলগাড়ি ইতিহাস", "bn"), ("হাওড়া স্টেশনের ইতিহাস প্রথম ট্রেন", "bn"), ("বাংলার প্রথম রেল ১৮৫৪", "bn"),
+             ("भारत की पहली ट्रेन इतिहास 1853", "hi"), ("अंग्रेजों ने भारत में रेल कैसे बनाई", "hi"),
+             ("first train in india history documentary", "en")],
     "history": ["বাংলার ইতিহাস", "সেকালের কলকাতা", "জমিদার বাড়ির ইতিহাস"],
 }
 
@@ -154,7 +158,7 @@ def main(lane: str, out: Path) -> None:
     ids: dict[str, set] = {}
     for q in LANES[lane]:
         q, lang = q if isinstance(q, tuple) else (q, "bn")
-        ice = lane in ("ice", "kitchen", "runner")  # relevance keeps it on the subject; one region, to spare the API's daily allowance
+        ice = lane in ("ice", "kitchen", "runner", "rail")  # relevance keeps it on the subject; one region, to spare the API's daily allowance
         for region in ("IN",) if ice else ("IN", "BD"):
             for extra, tag in ((({"order": "relevance"}, "all"), ({}, "all")) if ice else
                                (({}, "all"), ({"publishedAfter": since}, "60d"))):
@@ -188,11 +192,11 @@ def main(lane: str, out: Path) -> None:
                          th=(v["snippet"]["thumbnails"].get("high") or v["snippet"]["thumbnails"]["default"])["url"]))
     alltime = sorted(rows, key=lambda r: -r["n"])[:40]
     recent = sorted([r for r in rows if (now - r["pub"]).days <= 60], key=lambda r: -r["day"])[:40]
-    if lane in ("ice", "kitchen", "runner"):  # what beat its own channel: packaging and topic, not the size of the channel
+    if lane in ("ice", "kitchen", "runner", "rail"):  # what beat its own channel: packaging and topic, not the size of the channel
         recent = sorted([r for r in rows if r["n"] >= 30000], key=lambda r: -r["x"])[:40]
     lines = [f"# Packaging research: {lane} — {now:%Y-%m-%d}", ""]
     num = {}
-    for head, lst in (("All time, most viewed", alltime), ("Most above its channel's average" if lane in ("ice", "kitchen", "runner") else "Last 60 days, most views per day", recent)):
+    for head, lst in (("All time, most viewed", alltime), ("Most above its channel's average" if lane in ("ice", "kitchen", "runner", "rail") else "Last 60 days, most views per day", recent)):
         lines += [f"## {head}", "", "| # | views | x channel average | views/day | published | length | channel | title |",
                   "|---|---|---|---|---|---|---|---|"]
         for r in lst:
