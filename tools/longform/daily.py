@@ -40,6 +40,14 @@ def approved() -> set[str]:
     return {w for line in f.read_text().splitlines() if not line.startswith("#") for w in line.split()} if f.exists() else set()
 
 
+def owner_ok() -> set[str]:
+    """Episodes the owner said to make (tools/longform/owner_ok.txt). The automatic jobs paint, voice and build only
+    these: the owner approves every next video, and greenlit.txt is only our own review (owner, 24 Dec 2026)."""
+    f = LF / "owner_ok.txt"
+    return {ln.split("|")[0].strip() for ln in f.read_text().splitlines() if ln.strip() and not ln.startswith("#")} \
+        if f.exists() else set()
+
+
 def next_episode(approved_only: bool = False) -> str | None:
     """The next queued, unpublished episode. With approved_only (the scheduled build), only one whose pictures
     passed review: an unreviewed episode is never built and uploaded on its own (owner, 21 Dec 2026)."""
@@ -50,6 +58,8 @@ def next_episode(approved_only: bool = False) -> str | None:
         return None
     for name in (LF / "queue.txt").read_text().split():
         if name not in done and (LF / "episodes" / f"{name}.json").exists():
+            if name not in owner_ok():
+                return None  # waits for the owner; never jumps the queue
             return name if not approved_only or name in approved() else None
     return None
 
@@ -59,7 +69,7 @@ def next_after(name: str) -> str | None:
     done = json.loads((LF / "published.json").read_text()) if (LF / "published.json").exists() else {}
     q = (LF / "queue.txt").read_text().split()
     later = q[q.index(name) + 1:] if name in q else q
-    return next((n for n in later if n not in done and n != name and (LF / "episodes" / f"{n}.json").exists()), None)
+    return next((n for n in later if n not in done and n != name and n in owner_ok() and (LF / "episodes" / f"{n}.json").exists()), None)
 
 
 def prepaint(name: str) -> None:

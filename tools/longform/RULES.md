@@ -52,3 +52,5 @@ this page wins if they disagree.
 ## Before every upload (automatic: `tools/longform/preflight.py`)
 ElevenLabs voice, every picture reviewed, end card and title card, 1920x1080 with sound, long enough. A failed
 check uploads nothing; fix the cause, never the check.
+- **The owner approves each next video.** Automatic jobs paint, voice and build only names in `tools/longform/owner_ok.txt`;
+  add one only when the owner says so. `greenlit.txt` is our own script review, not the owner's yes.
