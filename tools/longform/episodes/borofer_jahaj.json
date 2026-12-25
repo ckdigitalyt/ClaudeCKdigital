@@ -1556,6 +1556,34 @@
    "p": "Shady Kolkata lane, 1833. Close view, left half of the picture: one Bengali house servant of fifty, grey moustache, white cotton turban, collarless long white cotton tunic, red cloth sash. He holds one lump of clear ice on his two cupped palms in front of his chest and looks down at it, worried and tender. Water drips from his hands. The ice shines pale blue. Right half: empty dark shade.",
    "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
    "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t25",
+   "p": "Close shot. one lean dark-skinned Bengali porter of forty, black moustache, clean-shaven chin, a red and white checked cotton gamcha wound loosely round his head, a coarse off-white handspun cotton shawl over both shoulders, stands at the left side of the frame, in front of a big clear block of ice, glowing pale blue, white cold mist rising from it. He has just touched it and springs back in fright, eyes wide, mouth open, looking down at the ice, one hand raised by his cheek with five spread fingers, palm towards us. Behind him only the wide dark blue river Hooghly and mist, empty to the right.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set in 1833, natural skin with fine lifelike detail, warm firelight from the left on the face, cold blue dawn behind, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t26",
+   "p": "Close shot. one lean dark-skinned Bengali porter of forty, black moustache, clean-shaven chin, a red and white checked cotton gamcha wound loosely round his head, a coarse off-white handspun cotton shawl over both shoulders, stands at the left side of the frame, in front of a big clear block of ice, glowing pale blue, white cold mist rising from it. He has just touched it and springs back in fright, eyes wide, mouth open, looking down at the ice, clutching one fist in the other hand at his chest. Behind him only the wide dark blue river Hooghly and mist, empty to the right.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set in 1833, natural skin with fine lifelike detail, warm firelight from the left on the face, cold blue dawn behind, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t27",
+   "p": "Close shot, face large. one lean dark-skinned Bengali porter of forty, black moustache, clean-shaven chin, a red and white checked cotton gamcha wound loosely round his head, a coarse off-white handspun cotton shawl over both shoulders, leans back at the left side of the frame, in fright, eyes wide, mouth open, looking down at a big clear block of ice, glowing pale blue, white cold mist rising from it in the lower centre. His arms are under the shawl. Behind him only the wide dark blue river Hooghly and mist, empty to the right.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set in 1833, natural skin with fine lifelike detail, warm firelight from the left on the face, cold blue dawn behind, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t28",
+   "p": "Close shot. One Bengali house servant of fifty, grey moustache, clean-shaven chin, small flat white cotton pagri, plain white cotton tunic crossed and tied at the side with strings, stands at the left side of the frame. On his two cupped palms in front of his chest lies one lump of clear ice glowing pale blue, water dripping from his hands; he looks at it, worried and tender. Behind him only a dark brown mud wall in deep shade, empty to the right.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set in 1833, natural skin with fine lifelike detail, warm firelight from the left on the face, cold blue dawn behind, the face in crisp sharp focus",
+   "prompt_mode": "lean"
   }
  ],
  "lane": "food",
