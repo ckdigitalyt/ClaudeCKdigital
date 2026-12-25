@@ -776,7 +776,7 @@
     },
     {
      "id": "s25b",
-     "p": "Close view, Bengal, 1926: one opened scorched green banana-leaf parcel on a clay plate, flat green broad beans in shining yellow mustard paste inside, steam rising, a clay griddle with one round white coconut flatbread on a clay oven behind",
+     "p": "Close still life filling the picture, Bengal, 1926: one opened scorched green banana-leaf parcel on a clay plate, flat green broad beans in shining yellow mustard paste inside, steam rising, beside it one round white coconut flatbread on a black clay griddle. The whole background is one plain dark brown mud wall, close behind, nothing else in the picture",
      "move": "push",
      "focus": [
       0.5,
@@ -807,7 +807,7 @@
     },
     {
      "id": "s26b",
-     "p": "Close view on a winter morning, Bengal, 1926: a round black clay griddle on a low clay oven with one paper-thin white crepe cooking on it, edges curling, steam, a clay bowl of white batter beside it, soft misty light",
+     "p": "Close still life filling the picture, winter morning, Bengal, 1926: a round black clay griddle resting on a low mud oven with glowing wood embers in its arched mouth, one paper-thin white crepe cooking on the griddle, curling edges, steam, a clay bowl of white batter beside it. The whole background is one plain dark brown mud wall, close behind, nothing else in the picture",
      "move": "pan_left",
      "focus": [
       0.5,
@@ -840,7 +840,7 @@
     },
     {
      "id": "s27b",
-     "p": "Close view of a black iron pan on a clay oven, Bengal, 1926: many small diamond-shaped golden-brown lentil cakes frying in bubbling oil, a brass bowl of thin brown gravy with ginger beside it, warm firelight",
+     "p": "Close still life filling the picture, Bengal, 1926: a black iron pan resting on a low mud oven with split firewood burning orange in its arched mouth, many diamond-shaped golden-brown lentil cakes frying in bubbling oil, a brass bowl of thin brown gravy beside it. The whole background is one plain dark brown mud wall, close behind, nothing else in the picture",
      "move": "pull",
      "focus": [
       0.5,
@@ -1118,7 +1118,7 @@
     },
     {
      "id": "s35b",
-     "p": "Close view in late golden light on a mud floor, Bengal, 1926: a big round black rice pot tilted on its side, almost empty, a little white rice left at the bottom, one green banana leaf with a very small portion beside it",
+     "p": "Close still life filling the picture, late golden light, Bengal, 1926: a big round black rice pot on a mud floor, almost empty, only a little white rice left at the bottom, a brass ladle resting in it, one green banana leaf with one very small mound of rice beside it. The whole background is one plain dark brown mud wall, close behind, nothing else in the picture",
      "move": "pan_left",
      "focus": [
       0.5,
