@@ -18,11 +18,13 @@ def room(days, day):
     return n
 
 
-def test_two_videos_fit_on_the_day_the_owner_approved_and_the_month_stays_under_seven_dollars():
+def test_two_videos_fit_on_the_day_the_owner_approved_and_the_month_ends_at_seven_dollars_six_at_most():
     n = room(USED, dt.date(2026, 12, 25))
     assert n >= 19000  # about 100 pictures
     over = sum(max(0, v - c.FREE_PER_DAY) for v in USED.values()) + n
-    assert 5 + over * 0.011 / 1000 <= 7
+    # $7, plus the 6 cents the owner approved on 25 Dec 2026 for new thumbnails after the $7 was used up
+    assert 5 + over * 0.011 / 1000 <= 7.06
+    assert 5 + c.CF_PERIOD_OVERAGE * 0.011 / 1000 <= 7  # the standing monthly limit is unchanged
 
 
 def test_the_extra_is_for_that_date_only():
