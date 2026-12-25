@@ -230,7 +230,7 @@
    "shots": [
     {
      "id": "s09",
-     "p": "A busy village courtyard on a cool winter morning. On the left a woman of thirty in a white cotton sari with a wide red border carries a round brass water pot on her hip. In the middle a lean bare-chested man of thirty-five in a white dhoti splits a small log with an iron axe held in both hands, pale wood chips on the ground. On the right a woman of forty in a white cotton sari with a wide red border sits beside a big heap of bottle gourds, pumpkins and leafy greens, cutting a gourd. Thatched mud houses behind",
+     "p": "A busy village courtyard on a cool winter morning. On the left a woman of thirty in a white cotton sari with a wide red border walks carrying a round brass water pot on her hip. In the middle distance a neat stack of split firewood beside a chopping block with an iron axe standing in it. On the right a woman of forty in a white cotton sari with a wide red border sits on the ground cutting a bottle gourd with both hands, a big heap of bottle gourds, pumpkins and leafy greens beside her. Thatched mud houses behind",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -460,7 +460,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "A sunny village courtyard: a small boy of seven in a white dhoti stands with one finger in his mouth, a smear of white rice flour on his cheek, looking up with big guilty eyes. Beside him the silver-haired grandmother Thakuma bends a little towards him with one hand on her hip and the other hand on his shoulder, an amused closed-lip smile. Behind them on a mat a white cloth covered with rows of small white lentil dumplings dries in the sun",
+     "p": "A sunny village courtyard: a small bare-chested boy of seven in a white dhoti stands licking one finger, a smear of white paste on his cheek, looking up with big guilty eyes. Beside him Thakuma stands with both hands on her hips, looking down at him with an amused closed-lip smile. In front on a mat a white cloth covered with neat rows of tiny pointed white lentil dumplings dries in the sun",
      "move": "push",
      "focus": [
       0.5,
@@ -536,15 +536,14 @@
    "shots": [
     {
      "id": "s22",
-     "p": "In a village mud kitchen: on the left the moustached man Jethu stands in the doorway leaning on the door post, twisting the tip of his moustache with his right hand, a teasing smile. On the right the silver-haired grandmother Thakuma in her white sari sits on the floor by a low clay oven, stirring a round black pot of vegetables with a long iron ladle, her eyes on the pot, split wood glowing in the oven's front mouth",
+     "p": "In a village mud kitchen: on the left Jethu stands in the open doorway, his right hand at his moustache, twisting its tip, his left arm relaxed at his side, a teasing smile. On the right, seen from behind, an old woman with a silver hair bun in a plain white sari sits on the floor by a low clay oven, stirring a round black pot with a long ladle, split wood glowing in the oven's front mouth",
      "move": "push",
      "focus": [
       0.5,
       0.4
      ],
      "chars": [
-      "JETHU",
-      "THAKUMA"
+      "JETHU"
      ]
     }
    ]
@@ -716,7 +715,7 @@
    "shots": [
     {
      "id": "s30",
-     "p": "On the mud veranda of a thatched village house, soft winter noon light: the moustached man Jethu sits on the left, cross-legged on a palm mat before a bell-metal plate of rice, his right hand at his lips, eating with bare fingers, eyes closed in bliss. On the right the silver-haired grandmother Thakuma in her white sari kneels beside him, setting down with both hands a small bell-metal bowl of brown gravy with golden diamond-shaped lentil cakes, a closed-lip smile",
+     "p": "On the mud veranda of a thatched village house, soft winter noon light: on the left the silver-haired grandmother Thakuma in her white sari kneels and holds out with both hands a small bell-metal bowl of brown gravy with golden diamond-shaped lentil cakes, a closed-lip smile. On the right the black-moustached man Jethu sits cross-legged on a palm mat before a bell-metal plate of rice, eating with the bare fingers of his right hand, eyes closed in bliss",
      "move": "push",
      "focus": [
       0.5,
@@ -756,7 +755,7 @@
    "shots": [
     {
      "id": "s31",
-     "p": "On the mud veranda of a thatched village house, soft winter noon light: on the left the moustached man Jethu in a white dhoti sits on a palm mat, head thrown back in a big laugh, both hands on his belly. On the right the silver-haired grandmother Thakuma in her white sari sits smiling with amusement, both hands resting together in her lap. On the mat between them a bell-metal bowl of golden diamond-shaped lentil cakes in brown gravy",
+     "p": "On the mud veranda of a thatched village house, soft winter noon light: on the left the moustached man Jethu in a white dhoti, bare wrists, sits on a palm mat, head thrown back in a big laugh, both hands on his belly. On the right the silver-haired grandmother Thakuma in her white sari sits smiling with amusement, both hands resting together in her lap. On the mat between them a bell-metal bowl of golden diamond-shaped lentil cakes in brown gravy",
      "move": "push",
      "focus": [
       0.5,
