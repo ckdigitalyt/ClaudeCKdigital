@@ -243,7 +243,7 @@
       0.5,
       0.45
      ],
-     "p": "Early sunny morning in a small Bengal town street, 1974, seen from behind and above: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides drives away down the street. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, looking back; far behind on the left the open wooden door of an old brick house"
+     "p": "Golden winter morning in a small-town Bengal lane, 1974, seen from behind: a dark green goods lorry with an open wooden back drives slowly away down the lane, its back crowded with cheerful men in sweaters and mufflers and women in shawls, seen from behind and waving, thin dust in the sunlight"
     }
    ],
    "chapter": "যিনি রয়ে গেলেন"
@@ -308,7 +308,10 @@
       0.5,
       0.45
      ],
-     "p": "Early misty morning in a small-town Bengal street, 1974: four neighbours, two men in shawls, a woman in a green cotton sari and a boy in a blue sweater, hurry in a line towards the wooden tailboard of an old dark green goods lorry, each hugging a cloth bundle against the chest, amused faces"
+     "p": "Winter morning in a small-town Bengal lane, 1974, waist-up view: Jethu stands very straight with both hands behind his back, a stern schoolmaster look over his glasses, one eyebrow raised, old tiled houses and soft mist behind him",
+     "chars": [
+      "JETHU"
+     ]
     }
    ]
   },
@@ -462,7 +465,7 @@
     },
     {
      "id": "s14b",
-     "p": "Winter morning on pale river sand, 1974: a group of eight picnic people of a small Bengal town, men in shawls, women in cotton saris, children in sweaters, stand and sit about disappointed beside baskets and big black cooking pots, a wide shallow pale winter river with broad flat sandbanks, flat level horizon behind them, an old dark green lorry on the road above",
+     "p": "Close view on pale river sand, winter morning, 1974: an open school exercise book lying on the sand, on its page a child's simple pencil drawing of a long dam with a row of arches and wavy water, one stub of a pencil beside it, a jute sack of potatoes behind",
      "focus": [
       0.5,
       0.45
@@ -862,7 +865,7 @@
       0.5,
       0.45
      ],
-     "p": "Winter noon on pale river sand, Bengal, 1974: a long row of eight neighbours in sweaters and shawls, men, women and children, sit cross-legged on mats, each before a round leaf plate heaped with white rice and red-brown curry, heads bent, eating hungrily with the right hand"
+     "p": "Close still life, sunny pale river sand, winter noon, 1974: a neat row of round stitched brown-green sal leaf plates on a long mat, each with steaming white rice, dark red mutton curry with potato, a spoon of red tomato chutney and one round crisp papad"
     }
    ],
    "chapter": "প্রথম পাত"
@@ -961,7 +964,7 @@
       0.5,
       0.45
      ],
-     "p": "Golden late afternoon on an earth road along a river, 1974, seen from behind: a cycle-rickshaw with a black folding hood rolls away under green trees, a small grey-haired woman in a white sari sitting inside, long soft shadows on the road"
+     "p": "Golden late afternoon on an earth road along a river, Bengal, 1974, seen from behind: a cycle-rickshaw goes away under green trees; a thin rickshaw driver in a checked lungi sits on the bicycle saddle in front, pedalling; an old grey-haired woman in a white sari sits on the seat behind him under a folded black hood"
     }
    ]
   },
@@ -1085,7 +1088,7 @@
       0.5,
       0.45
      ],
-     "p": "Sunny morning, 1999, on a road above a wide pale river in Bengal: an old blue and yellow country bus with a rounded front stands at a small roadside tea stall with bamboo posts and a thatched roof, a few passengers in shawls beside it"
+     "p": "Close view of a small roadside tea stall by a river, Bengal, 1999: a dented aluminium kettle steaming on a clay coal stove, a row of small thick glasses of milky tea on a worn wooden counter, two glass jars of biscuits, a thatched roof edge above, a blue country bus blurred in the background"
     }
    ]
   },
@@ -1183,7 +1186,7 @@
       0.5,
       0.45
      ],
-     "p": "Night inside an old Bengal house, 1974: a half-open wooden door between two rooms; through the gap, in warm lantern light, a small grey-haired grandmother in a white sari and a little girl with two plaits sit in bed under a red quilt, talking; the near room is dark"
+     "p": "Night inside an old Bengal house, 1974, seen from a dark room through one half-open wooden door: in the warm lantern light of the next room one grey-haired grandmother in a plain white sari sits on the edge of a bed, and one small girl lies in the bed under a red quilt listening to her"
     }
    ]
   },
@@ -1295,8 +1298,8 @@
    "p": "On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain wide winter river in warm morning light, Winter 1974, Bengal"
   },
   {
-   "id": "k07a",
-   "p": "Early sunny morning, 1974: a small grandmother of sixty-five, grey hair in a neat bun, in a plain all-white cotton sari and an ash-grey woollen shawl, stands in the open wooden doorway of an old brick house in a small Bengal town, seen from the waist up; her right hand is raised beside her shoulder in a small wave, her left arm wrapped inside the shawl; a gentle closed-lip smile; the long empty verandah behind her",
+   "id": "r07",
+   "p": "Golden winter morning in a small-town Bengal lane, 1974, seen from behind: a dark green goods lorry with an open wooden back drives slowly away down the lane, its back crowded with cheerful men in sweaters and mufflers and women in shawls, seen from behind and waving, thin dust in the sunlight",
    "thumb": false,
    "size": [
     1536,
@@ -1304,116 +1307,11 @@
    ]
   },
   {
-   "id": "k07b",
-   "p": "Early sunny morning, 1974: a small grandmother of sixty-five, grey hair in a neat bun, in a plain all-white cotton sari and an ash-grey woollen shawl, stands in the open wooden doorway of an old brick house in a small Bengal town, seen from the waist up; her right hand is raised beside her shoulder in a small wave, her left arm wrapped inside the shawl; a gentle closed-lip smile; the long empty verandah behind her. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k07c",
-   "p": "Early sunny morning, 1974: a small grandmother of sixty-five, grey hair in a neat bun, in a plain all-white cotton sari and an ash-grey woollen shawl, stands in the open wooden doorway of an old brick house in a small Bengal town, seen from the waist up; her right hand is raised beside her shoulder in a small wave, her left arm wrapped inside the shawl; a gentle closed-lip smile; the long empty verandah behind her. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k10a",
-   "p": "Early misty morning, 1974: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides drives along a dusty red-earth road beside a wide pale river, dust rising behind its wheels. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, singing, a driver at the wheel",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k10b",
-   "p": "Early misty morning, 1974: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides drives along a dusty red-earth road beside a wide pale river, dust rising behind its wheels. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, singing, a driver at the wheel. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k10c",
-   "p": "Early misty morning, 1974: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides drives along a dusty red-earth road beside a wide pale river, dust rising behind its wheels. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, singing, a driver at the wheel. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k11a",
-   "p": "Early morning beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon, in the level red-earth country of Birbhum, Bengal, 1974, wide view: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped at the side of an earth road high on the bank. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy but puzzled now, looking towards the bonnet; far away across the water the long low line of a river barrage in the mist",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k11b",
-   "p": "Early morning beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon, in the level red-earth country of Birbhum, Bengal, 1974, wide view: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped at the side of an earth road high on the bank. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy but puzzled now, looking towards the bonnet; far away across the water the long low line of a river barrage in the mist. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k11c",
-   "p": "Early morning beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon, in the level red-earth country of Birbhum, Bengal, 1974, wide view: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped at the side of an earth road high on the bank. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy but puzzled now, looking towards the bonnet; far away across the water the long low line of a river barrage in the mist. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k12a",
-   "p": "Close view from the waist up beside a misty river: the lorry driver Anwar faces us, both hands raised open at the height of his shoulders, wide apart, palms towards us, five separate fingers on each hand, palms smeared with black soot, a helpless look on his round clean-shaven face; behind him the round headlamp and radiator grille of an old dark green lorry",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
+   "id": "r09",
+   "p": "Winter morning in a small-town Bengal lane, 1974, waist-up view: Jethu stands very straight with both hands behind his back, a stern schoolmaster look over his glasses, one eyebrow raised, old tiled houses and soft mist behind him",
    "chars": [
-    "ANWAR"
-   ]
-  },
-  {
-   "id": "k12b",
-   "p": "Close view from the waist up beside a misty river: the lorry driver Anwar faces us, both hands raised open at the height of his shoulders, wide apart, palms towards us, five separate fingers on each hand, palms smeared with black soot, a helpless look on his round clean-shaven face; behind him the round headlamp and radiator grille of an old dark green lorry. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
+    "JETHU"
    ],
-   "chars": [
-    "ANWAR"
-   ]
-  },
-  {
-   "id": "k12c",
-   "p": "Close view from the waist up beside a misty river: the lorry driver Anwar faces us, both hands raised open at the height of his shoulders, wide apart, palms towards us, five separate fingers on each hand, palms smeared with black soot, a helpless look on his round clean-shaven face; behind him the round headlamp and radiator grille of an old dark green lorry. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "ANWAR"
-   ]
-  },
-  {
-   "id": "k15a",
-   "p": "On a sunny sandy river bank, 1974, seen from the waist up: a jolly bald Bengali cook of fifty in a white sleeveless vest, a red-checked cotton cloth over one shoulder, stands with both arms folded across his chest, his hands tucked under his arms, smiling warmly; in front of him the wide rim of a very big empty blackened cooking pot with a long iron ladle standing in it",
    "thumb": false,
    "size": [
     1536,
@@ -1421,8 +1319,8 @@
    ]
   },
   {
-   "id": "k15b",
-   "p": "On a sunny sandy river bank, 1974, seen from the waist up: a jolly bald Bengali cook of fifty in a white sleeveless vest, a red-checked cotton cloth over one shoulder, stands with both arms folded across his chest, his hands tucked under his arms, smiling warmly; in front of him the wide rim of a very big empty blackened cooking pot with a long iron ladle standing in it. Calm, simple composition",
+   "id": "r14",
+   "p": "Close view on pale river sand, winter morning, 1974: an open school exercise book lying on the sand, on its page a child's simple pencil drawing of a long dam with a row of arches and wavy water, one stub of a pencil beside it, a jute sack of potatoes behind",
    "thumb": false,
    "size": [
     1536,
@@ -1430,8 +1328,8 @@
    ]
   },
   {
-   "id": "k15c",
-   "p": "On a sunny sandy river bank, 1974, seen from the waist up: a jolly bald Bengali cook of fifty in a white sleeveless vest, a red-checked cotton cloth over one shoulder, stands with both arms folded across his chest, his hands tucked under his arms, smiling warmly; in front of him the wide rim of a very big empty blackened cooking pot with a long iron ladle standing in it. Seen from slightly further back",
+   "id": "r26",
+   "p": "Close still life, sunny pale river sand, winter noon, 1974: a neat row of round stitched brown-green sal leaf plates on a long mat, each with steaming white rice, dark red mutton curry with potato, a spoon of red tomato chutney and one round crisp papad",
    "thumb": false,
    "size": [
     1536,
@@ -1439,83 +1337,8 @@
    ]
   },
   {
-   "id": "k21a",
-   "p": "The old woman Thakuma sits in a cane armchair on a sunny sandy river bank, 1974, both hands resting in her lap under her grey shawl, smiling softly, looking down at one small white badminton shuttlecock that lies on her lap",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k21b",
-   "p": "The old woman Thakuma sits in a cane armchair on a sunny sandy river bank, 1974, both hands resting in her lap under her grey shawl, smiling softly, looking down at one small white badminton shuttlecock that lies on her lap. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k21c",
-   "p": "The old woman Thakuma sits in a cane armchair on a sunny sandy river bank, 1974, both hands resting in her lap under her grey shawl, smiling softly, looking down at one small white badminton shuttlecock that lies on her lap. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k23a",
-   "p": "Seen from behind on wide pale sand, soft winter light, 1974: the grandmother Thakuma, wrapped in her grey shawl from shoulders to elbows, walks barefoot slowly towards the shining shallow river, her bare arm round the shoulders of the girl Tuku who walks close beside her",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA",
-    "TUKU"
-   ]
-  },
-  {
-   "id": "k23b",
-   "p": "Seen from behind on wide pale sand, soft winter light, 1974: the grandmother Thakuma, wrapped in her grey shawl from shoulders to elbows, walks barefoot slowly towards the shining shallow river, her bare arm round the shoulders of the girl Tuku who walks close beside her. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA",
-    "TUKU"
-   ]
-  },
-  {
-   "id": "k23c",
-   "p": "Seen from behind on wide pale sand, soft winter light, 1974: the grandmother Thakuma, wrapped in her grey shawl from shoulders to elbows, walks barefoot slowly towards the shining shallow river, her bare arm round the shoulders of the girl Tuku who walks close beside her. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA",
-    "TUKU"
-   ]
-  },
-  {
-   "id": "k24a",
-   "p": "View from behind and above in clear shallow river water over rippled golden sand, 1974: an old woman's two bare brown heels and ankles, side by side, the plain white hem of her cotton sari lifted just above the water, small bright ripples round her ankles, winter sun",
+   "id": "r29",
+   "p": "Golden late afternoon on an earth road along a river, Bengal, 1974, seen from behind: a cycle-rickshaw goes away under green trees; a thin rickshaw driver in a checked lungi sits on the bicycle saddle in front, pedalling; an old grey-haired woman in a white sari sits on the seat behind him under a folded black hood",
    "thumb": false,
    "size": [
     1536,
@@ -1523,8 +1346,8 @@
    ]
   },
   {
-   "id": "k24b",
-   "p": "View from behind and above in clear shallow river water over rippled golden sand, 1974: an old woman's two bare brown heels and ankles, side by side, the plain white hem of her cotton sari lifted just above the water, small bright ripples round her ankles, winter sun. Calm, simple composition",
+   "id": "r33",
+   "p": "Close view of a small roadside tea stall by a river, Bengal, 1999: a dented aluminium kettle steaming on a clay coal stove, a row of small thick glasses of milky tea on a worn wooden counter, two glass jars of biscuits, a thatched roof edge above, a blue country bus blurred in the background",
    "thumb": false,
    "size": [
     1536,
@@ -1532,8 +1355,8 @@
    ]
   },
   {
-   "id": "k24c",
-   "p": "View from behind and above in clear shallow river water over rippled golden sand, 1974: an old woman's two bare brown heels and ankles, side by side, the plain white hem of her cotton sari lifted just above the water, small bright ripples round her ankles, winter sun. Seen from slightly further back",
+   "id": "r36",
+   "p": "Night inside an old Bengal house, 1974, seen from a dark room through one half-open wooden door: in the warm lantern light of the next room one grey-haired grandmother in a plain white sari sits on the edge of a bed, and one small girl lies in the bed under a red quilt listening to her",
    "thumb": false,
    "size": [
     1536,
@@ -1541,155 +1364,8 @@
    ]
   },
   {
-   "id": "k27a",
-   "p": "Winter noon on a sunny river bank, 1974: the tall man Sudhir, in his long-sleeved white panjabi and brown sleeveless sweater with a red-checked cotton cloth tied round his waist, bends forward and with a ladle in his right hand serves yellow khichuri onto a leaf plate on a low wooden stool; the grandmother Thakuma sits in a cane armchair on the right, her arms and hands wrapped in her grey shawl, looking up at him with shining eyes",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR",
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k27b",
-   "p": "Winter noon on a sunny river bank, 1974: the tall man Sudhir, in his long-sleeved white panjabi and brown sleeveless sweater with a red-checked cotton cloth tied round his waist, bends forward and with a ladle in his right hand serves yellow khichuri onto a leaf plate on a low wooden stool; the grandmother Thakuma sits in a cane armchair on the right, her arms and hands wrapped in her grey shawl, looking up at him with shining eyes. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR",
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k27c",
-   "p": "Winter noon on a sunny river bank, 1974: the tall man Sudhir, in his long-sleeved white panjabi and brown sleeveless sweater with a red-checked cotton cloth tied round his waist, bends forward and with a ladle in his right hand serves yellow khichuri onto a leaf plate on a low wooden stool; the grandmother Thakuma sits in a cane armchair on the right, her arms and hands wrapped in her grey shawl, looking up at him with shining eyes. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR",
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k28a",
-   "p": "Close portrait in warm sunlight on a sandy river bank, 1974: the old woman Thakuma, in her white sari, the grey shawl covering her arms, sits in a cane armchair, smiling warmly with closed lips, looking up; on a low wooden stool in front of her a round green leaf plate of soft yellow khichuri; the shining river behind her",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k28b",
-   "p": "Close portrait in warm sunlight on a sandy river bank, 1974: the old woman Thakuma, in her white sari, the grey shawl covering her arms, sits in a cane armchair, smiling warmly with closed lips, looking up; on a low wooden stool in front of her a round green leaf plate of soft yellow khichuri; the shining river behind her. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k28c",
-   "p": "Close portrait in warm sunlight on a sandy river bank, 1974: the old woman Thakuma, in her white sari, the grey shawl covering her arms, sits in a cane armchair, smiling warmly with closed lips, looking up; on a low wooden stool in front of her a round green leaf plate of soft yellow khichuri; the shining river behind her. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k36a",
-   "p": "Night in an empty plain clubroom, 1974: the tall man Sudhir sits alone on a long wooden bench, wrapped in a brown shawl that covers his arms and hands, looking down in thought, his face clearly lit by one bright hurricane lantern on the table beside him",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR"
-   ]
-  },
-  {
-   "id": "k36b",
-   "p": "Night in an empty plain clubroom, 1974: the tall man Sudhir sits alone on a long wooden bench, wrapped in a brown shawl that covers his arms and hands, looking down in thought, his face clearly lit by one bright hurricane lantern on the table beside him. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR"
-   ]
-  },
-  {
-   "id": "k36c",
-   "p": "Night in an empty plain clubroom, 1974: the tall man Sudhir sits alone on a long wooden bench, wrapped in a brown shawl that covers his arms and hands, looking down in thought, his face clearly lit by one bright hurricane lantern on the table beside him. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR"
-   ]
-  },
-  {
-   "id": "k37a",
-   "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, her arms and hands inside her grey shawl, a round tin box beside her on the floor, a secret closed-lip smile, first golden light on her face",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k37b",
-   "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, her arms and hands inside her grey shawl, a round tin box beside her on the floor, a secret closed-lip smile, first golden light on her face. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k37c",
-   "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, her arms and hands inside her grey shawl, a round tin box beside her on the floor, a secret closed-lip smile, first golden light on her face. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "q02",
-   "p": "Close view at dusk beside a river road, 1974: the round glowing headlamp and dark green bonnet of an old Indian goods lorry on the right, warm light spreading in thin mist, dry grass and a pale empty road beyond. Calm, simple composition",
+   "id": "r15a",
+   "p": "sunny pale river sand, winter morning, 1974, waist-up view: the cook grins warmly, holding one long iron ladle upright like a staff in his right fist, his left arm hanging down at his side, a big black cooking pot and a few red bricks behind him",
    "thumb": false,
    "size": [
     1536,
@@ -1697,315 +1373,8 @@
    ]
   },
   {
-   "id": "q03",
-   "p": "Grey winter dawn at a small-town street corner in Bengal, 1974, plain lime-washed one-storey houses with tiled roofs: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides waits with its headlamps on. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, looking down the street for someone late. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q04",
-   "p": "Early morning street in a small Bengal town, 1974, seen from behind: the girl Tuku runs down the empty lane towards an old dark green goods lorry waiting far ahead, her plaits flying, pale golden light. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "TUKU"
-   ]
-  },
-  {
-   "id": "q05",
-   "p": "Wide calm view, winter morning, Bengal, 1974: a long low grey concrete dam with a row of arches across a broad blue lake, flat green land on both sides, a pale clear sky, a few white birds on the water. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q06",
-   "p": "Evening in a small plain clubroom in a Bengal town, 1974, warm yellow light, seen from behind: ten neighbours in shawls and sweaters sit in rows on wooden benches facing a table, several with one arm raised high to vote; bare lime-washed wall in front of them. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q07",
-   "p": "Early sunny morning in a small Bengal town street, 1974, seen from behind and above: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides drives away down the street. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, looking back; far behind on the left the open wooden door of an old brick house. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q08",
-   "p": "Night, 1974: a plain wooden window with iron bars in a small dark Bengal bedroom, soft silver light on the sill, a hurricane lantern glowing low on a small table beside it, a folded red patchwork quilt at the edge of a wooden bed. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q09",
-   "p": "Early misty morning in a small-town Bengal street, 1974: four neighbours, two men in shawls, a woman in a green cotton sari and a boy in a blue sweater, hurry in a line towards the wooden tailboard of an old dark green goods lorry, each hugging a cloth bundle against the chest, amused faces. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q12",
-   "p": "Early morning beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon, 1974: the dark green bonnet of an old Indian goods lorry stands propped wide open, a curl of white steam rising from the engine; six neighbours in shawls and sweaters stand in a half circle a few steps away watching with worried faces, their arms wrapped in their shawls. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q13",
-   "p": "Close portrait on a misty river road, 1974: the girl Tuku looks up sideways with narrowed curious eyes and closed lips, as if she has noticed something; behind her, blurred, the dark green side of an old lorry. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "TUKU"
-   ]
-  },
-  {
-   "id": "q14",
-   "p": "Winter morning on pale river sand, 1974: a group of eight picnic people of a small Bengal town, men in shawls, women in cotton saris, children in sweaters, stand and sit about disappointed beside baskets and big black cooking pots, a wide shallow pale winter river with broad flat sandbanks, flat level horizon behind them, an old dark green lorry on the road above. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q15",
-   "p": "Sunny morning on pale river sand, 1974: eight picnic people of a small Bengal town, men in shawls and sweaters, women in cotton saris and two children, burst into happy laughter together, seen from the chest up, close together, a wide shallow pale winter river with broad flat sandbanks, flat level horizon behind them. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q17",
-   "p": "Sunny river bank, 1974: the tall schoolmaster with black-rimmed glasses and a thick black moustache, in a white panjabi and a brown sleeveless sweater, stands with a grave face, his hands behind his back; next to him a lanky youth with a big mop of black hair in a mustard yellow sweater listens, his hands in his pockets. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q18",
-   "p": "Sunny earth road under green trees, Bengal, 1974, wide view: the youth Nontu runs along the road away from the river, dust at his heels, his yellow sweater bright in the sun. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "NONTU"
-   ]
-  },
-  {
-   "id": "q19",
-   "p": "Sunny river road, 1974, wide view: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides stands at the side of the road with its bonnet open, a cycle-rickshaw with a black folding hood parked behind it, a wide shallow pale winter river with broad flat sandbanks, flat level horizon below. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q20",
-   "p": "Sunny pale river sand, 1974, seen from behind: the girl Tuku stands looking at one empty old cane armchair with a round woven back placed on the sand facing a wide shallow pale winter river with broad flat sandbanks, flat level horizon. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "TUKU"
-   ]
-  },
-  {
-   "id": "q21",
-   "p": "Sunny sandy river bank, Bengal, 1974, wide view: two boys in sweaters play badminton, one leaping with his racket raised; to the side three children crouch round a small neat stack of flat stones, playing; green trees and a wide pale river behind. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q22",
-   "p": "Sunny river bank, 1974: a jolly bald Bengali cook of fifty in a white sleeveless vest, a red-checked cotton cloth over one shoulder, sits on a low wooden stool behind a very big round blackened cooking pot steaming on red bricks, frowning playfully at a lanky youth with a mop of black hair in a mustard yellow sweater who leans over to smell the steam with his eyes closed. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q23",
-   "p": "Low view over pale rippled river sand, winter 1974: a line of small bare footprints of two people walking side by side leads down to a wide shallow pale winter river with broad flat sandbanks, flat level horizon, sparkling morning light on the water. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q24",
-   "p": "Winter morning, 1974, side view from a little distance: the old woman Thakuma and the girl Tuku stand side by side ankle-deep in the clear shallow water of a wide shallow pale winter river with broad flat sandbanks, flat level horizon; Thakuma's face is lifted to the sun with closed eyes, her shawl wrapped round both arms; Tuku looks up at her. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA",
-    "TUKU"
-   ]
-  },
-  {
-   "id": "q25",
-   "p": "Winter morning, Bengal, 1974, wide quiet view: a wide shallow pale winter river with broad flat sandbanks, flat level horizon, soft golden light on the ripples, two white egrets standing in the shallows, a narrow wooden country boat resting on the sand. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q26",
-   "p": "Winter noon on pale river sand, Bengal, 1974: a long row of eight neighbours in sweaters and shawls, men, women and children, sit cross-legged on mats, each before a round leaf plate heaped with white rice and red-brown curry, heads bent, eating hungrily with the right hand. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q27",
-   "p": "Close still life, winter noon on river sand, Bengal, 1974: one small shiny brass pot of steaming yellow khichuri standing apart on a clean low wooden stool, a round green leaf plate beside it; far behind, blurred, a very big black pot on red bricks. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q28",
-   "p": "Close portrait in warm winter sunlight on a river bank, 1974: the tall man Sudhir, his stern face gone soft, looks down with moist eyes and a small closed-lip smile, the shining river behind him. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "SUDHIR"
-   ]
-  },
-  {
-   "id": "q29",
-   "p": "Golden late afternoon on an earth road along a river, 1974, seen from behind: a cycle-rickshaw with a black folding hood rolls away under green trees, a small grey-haired woman in a white sari sitting inside, long soft shadows on the road. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q30",
-   "p": "Nightfall on a river road, 1974, deep blue mist: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides, both headlamps shining. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy in the lamplight, cheering. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q32",
-   "p": "Bright sunny winter morning, 1975: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, all laughing, two boys already on the ground running towards the sand. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q33",
-   "p": "Sunny morning, 1999, on a road above a wide pale river in Bengal: an old blue and yellow country bus with a rounded front stands at a small roadside tea stall with bamboo posts and a thatched roof, a few passengers in shawls beside it. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q34",
-   "p": "Close still life, 1999, roadside tea stall in Bengal: the soot-black underside of a big old round cooking pot leaning against a mud oven, soft black soot on the clay beside it, a red and white checked cotton cloth hanging next to it, morning light. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q35",
-   "p": "Night, 1974, small-town Bengal lane in deep blue darkness: a tall thin man in a white dhoti and a brown shawl, seen from behind, walks alone towards the lit window of a small tiled house, one hurricane lantern glowing at his side, a dark lorry parked by the wall. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q36",
-   "p": "Night inside an old Bengal house, 1974: a half-open wooden door between two rooms; through the gap, in warm lantern light, a small grey-haired grandmother in a white sari and a little girl with two plaits sit in bed under a red quilt, talking; the near room is dark. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q37",
-   "p": "Winter dawn, 1974: the long empty verandah of an old brick house in a small Bengal town, red cement floor, one bare spot by the wall where a chair has always stood, four faint round marks on the floor there, soft first light. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q38",
-   "p": "Close view, golden winter light, 1999: two pairs of bare feet, a grown woman's and a small child's, seen from behind up to the ankles in clear shallow river water, the green cotton hem of a sari just above the ripples. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "q39",
-   "p": "Golden evening on a river bank, Bengal, 1974, wide view from behind: ten picnic people of all ages in shawls and sweaters sit close together in a half circle round a small fire on the sand, a wide shallow pale winter river with broad flat sandbanks, flat level horizon shining under an orange sky. Calm, simple composition",
+   "id": "r15b",
+   "p": "sunny pale river sand, winter morning, 1974, waist-up view: the cook grins warmly, holding one long iron ladle upright like a staff in his right fist, his left arm hanging down at his side, a big black cooking pot and a few red bricks behind him",
    "thumb": false,
    "size": [
     1536,
