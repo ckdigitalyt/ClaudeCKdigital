@@ -1,5 +1,5 @@
 """Ice thumbnail in old-photo sepia; only the ice and the words keep their colour. No new picture is painted.
-usage: ice_tone.py IN OUT"""
+usage: ice_tone.py thumb_a_colour.jpg thumb_a.jpg"""
 import sys
 import cv2
 import numpy as np
