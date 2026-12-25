@@ -120,8 +120,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0,
+     "crop_fy": 0
     },
     {
      "id": "s04b",
@@ -132,8 +132,8 @@
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0,
+     "crop_fy": 0
     }
    ],
    "chapter": "তেল দিয়ে শুরু"
@@ -272,12 +272,12 @@
      "reuse": "s08",
      "move": "push",
      "focus": [
-      0.4,
-      0.5
+      0.68,
+      0.4
      ],
      "zoom": 1.35,
-     "cy": 0.6,
-     "crop_fy": 0.6
+     "cy": 0.35,
+     "crop_fy": 0.35
     }
    ]
   },
@@ -327,8 +327,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0.05,
+     "crop_fy": 0.05
     },
     {
      "id": "s11b",
@@ -339,8 +339,8 @@
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -516,8 +516,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0,
+     "crop_fy": 0
     },
     {
      "id": "s17b",
@@ -528,8 +528,8 @@
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -613,7 +613,7 @@
    "shots": [
     {
      "id": "s20",
-     "p": "A calm Bengali woman of thirty in a cream cotton sari with a dark red border stands at a tall open window with green wooden shutters in an old Calcutta house, about 1900, drying her long damp black hair with a white cotton cloth held in both hands, soft evening light on her face",
+     "p": "A serene Bengali woman of thirty, eyes half closed, relaxed smooth brow and a soft closed-lip smile as she enjoys the scent of her hair, in a cream cotton sari with a dark red border stands at a tall open window with green wooden shutters in an old Calcutta house, about 1900, drying her long damp black hair with a white cotton cloth held in both hands, soft evening light on her face",
      "move": "push",
      "focus": [
       0.5,
@@ -681,9 +681,9 @@
       0.5,
       0.8
      ],
-     "zoom": 1.4,
-     "cy": 0.9,
-     "crop_fy": 0.9
+     "zoom": 1.05,
+     "cy": 0.1,
+     "crop_fy": 0.1
     }
    ]
   },
@@ -830,8 +830,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -980,8 +980,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.45,
-     "crop_fy": 0.45
+     "cy": 0.05,
+     "crop_fy": 0.05
     },
     {
      "id": "s31b",
@@ -992,8 +992,8 @@
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0.45,
-     "crop_fy": 0.45
+     "cy": 0.05,
+     "crop_fy": 0.05
     }
    ],
    "chapter": "শ্যাম্পু কথাটা কোথাকার"
@@ -1070,8 +1070,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.25,
-     "crop_fy": 0.25
+     "cy": 0,
+     "crop_fy": 0
     },
     {
      "id": "s34b",
@@ -1082,8 +1082,8 @@
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0.25,
-     "crop_fy": 0.25
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -1103,8 +1103,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0,
+     "crop_fy": 0
     },
     {
      "id": "s35b",
@@ -1128,8 +1128,8 @@
       0.45
      ],
      "zoom": 1.25,
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -1239,8 +1239,8 @@
       0.4
      ],
      "zoom": 1.3,
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
@@ -1263,15 +1263,15 @@
     },
     {
      "id": "s39b",
-     "reuse": "s20",
+     "reuse": "s38",
      "move": "pull",
      "focus": [
       0.5,
       0.35
      ],
-     "zoom": 1.3,
-     "cy": 0.1,
-     "crop_fy": 0.1
+     "zoom": 1.15,
+     "cy": 0.15,
+     "crop_fy": 0.15
     }
    ]
   }
