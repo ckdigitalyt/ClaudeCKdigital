@@ -17,7 +17,7 @@ P = {
 "s33b": ([], "Close view of a small roadside tea stall by a river, Bengal, 1999: a dented aluminium kettle steaming on a clay coal stove, a row of small thick glasses of milky tea on a worn wooden counter, two glass jars of biscuits, a thatched roof edge above, a blue country bus blurred in the background"),
 "s36b": ([], "Night inside an old Bengal house, 1974, seen from a dark room through one half-open wooden door: in the warm lantern light of the next room one grey-haired grandmother in a plain white sari sits on the edge of a bed, and one small girl lies in the bed under a red quilt listening to her"),
 }
-COOK = "sunny pale river sand, winter morning, 1974, waist-up view: the cook grins warmly, holding one long iron ladle upright like a staff in his right fist, his left arm hanging down at his side, a big black cooking pot and a few red bricks behind him"
+COOK = "On a sunny sandy river bank, 1974, seen from the waist up: a jolly completely bald Bengali cook of fifty with a round clean-shaven face, in a white sleeveless vest, a red-checked cotton cloth over one shoulder, smiling warmly, both arms hanging straight down at his sides out of view; behind him a very big blackened cooking pot on a few red bricks"
 if __name__ == "__main__":
     e, i = load("purono_rannaghar")
     for s in e["scenes"]:
