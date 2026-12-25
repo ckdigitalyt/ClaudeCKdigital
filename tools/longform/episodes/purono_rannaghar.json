@@ -136,6 +136,17 @@
      ],
      "cy": 0.0,
      "crop_fy": 0.0
+    },
+    {
+     "id": "s05b",
+     "p": "Close view before sunrise in the courtyard of a flat village in rural Bengal, 1926: a clean swept mud kitchen step with a round brass water pot full of clear water, a few red hibiscus flowers on a leaf beside it, the cold clay oven waiting in the dark doorway, first pale light",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -218,6 +229,17 @@
       0.5,
       0.45
      ]
+    },
+    {
+     "id": "s08b",
+     "p": "Close still life in a mud store room, Bengal, 1926: a small round cane measuring bowl heaped with white rice in front, a long-handled little brass oil ladle dripping golden mustard oil into a clay jar, a lump of dark brown jaggery on a leaf, warm side light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "ভাঁড়ারের চাবি"
@@ -307,6 +329,17 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s11b",
+     "p": "Close view of a wooden shelf in a mud store room, Bengal, 1926: an open round brass tin with only three white coconut balls left in it, crumbs of coconut beside it, a plump striped grey cat sitting next to the tin and looking at it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -352,8 +385,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0.8,
+     "crop_fy": 0.8
     },
     {
      "id": "s13b",
@@ -388,6 +421,17 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4
+    },
+    {
+     "id": "s14b",
+     "p": "Close view from above, Bengal, 1926: a big round black pot of bubbling bright yellow dal on a clay oven, a pinch of white salt crystals and brown cumin seeds just falling on the surface, thick steam, orange glow below",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -441,6 +485,17 @@
       0.5,
       0.45
      ]
+    },
+    {
+     "id": "s16b",
+     "p": "Misty early morning on the grassy bank of a pond in a flat village in rural Bengal, 1926: five village children wrapped in cotton shawls, seen from behind, jump with excitement as one big silver fish leaps out of the water in front of them, bright drops flying",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -460,6 +515,17 @@
      ],
      "cy": 1.0,
      "crop_fy": 1.0
+    },
+    {
+     "id": "s17b",
+     "p": "Close still life in strong winter sun, Bengal, 1926: green mango pieces and small round brown jujube berries shining with mustard oil and red spice, spread on a flat cane tray on a mud wall, two clay jars beside it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -479,6 +545,17 @@
      ],
      "cy": 0.75,
      "crop_fy": 0.75
+    },
+    {
+     "id": "s18b",
+     "p": "Close low view in winter sun, Bengal, 1926: rows of small pointed white lentil dumplings drying on a white cotton cloth; a black crow stands at the edge of the cloth with its head tilted, looking at them, thatched hut behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -527,6 +604,17 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5
+    },
+    {
+     "id": "s20b",
+     "p": "Wide quiet view of a village mud kitchen, Bengal, 1926: two low clay ovens in two opposite corners, far apart; the left one with a black iron pan of frying fish pieces and smoke, the right one clean, with a shining brass pot and one banana leaf beside it",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "দুই উনুন"
@@ -585,6 +673,20 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s22b",
+     "p": "Close portrait in a sunny mud doorway, Bengal, 1926: Jethu looks sideways with one raised eyebrow and a teasing closed-lip smile under his thick black moustache, courtyard in soft light behind him",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "chars": [
+      "JETHU"
+     ]
     }
    ]
   },
@@ -641,6 +743,17 @@
      ],
      "cy": 1.0,
      "crop_fy": 1.0
+    },
+    {
+     "id": "s24b",
+     "p": "Close view of a round brass plate on a mud floor, Bengal, 1926: three small cooked dishes side by side, crisp thin golden-green fried gourd peel, a scoop of smooth cream seed paste with a green chilli, and dark brown cooked banana blossom with coconut, light steam",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -660,6 +773,17 @@
      ],
      "cy": 1.0,
      "crop_fy": 1.0
+    },
+    {
+     "id": "s25b",
+     "p": "Close view, Bengal, 1926: one opened scorched green banana-leaf parcel on a clay plate, flat green broad beans in shining yellow mustard paste inside, steam rising, a clay griddle with one round white coconut flatbread on a clay oven behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "হারাতে বসা পদ"
@@ -680,6 +804,17 @@
      ],
      "cy": 1.0,
      "crop_fy": 1.0
+    },
+    {
+     "id": "s26b",
+     "p": "Close view on a winter morning, Bengal, 1926: a round black clay griddle on a low clay oven with one paper-thin white crepe cooking on it, edges curling, steam, a clay bowl of white batter beside it, soft misty light",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -702,6 +837,17 @@
      ],
      "cy": 0.45,
      "crop_fy": 0.45
+    },
+    {
+     "id": "s27b",
+     "p": "Close view of a black iron pan on a clay oven, Bengal, 1926: many small diamond-shaped golden-brown lentil cakes frying in bubbling oil, a brass bowl of thin brown gravy with ginger beside it, warm firelight",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -757,7 +903,20 @@
      "focus": [
       0.5,
       0.45
-     ]
+     ],
+     "cy": 0.9,
+     "crop_fy": 0.9
+    },
+    {
+     "id": "s29b",
+     "p": "Seen from the end of a long mud veranda, Bengal, 1926, winter noon light: a long row of fresh green banana leaves laid on the clean floor before empty reed mats, each with a small mound of white rice, a pinch of salt and a lime wedge, a clay water cup beside each",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -893,6 +1052,17 @@
      ],
      "cy": 0.45,
      "crop_fy": 0.45
+    },
+    {
+     "id": "s33b",
+     "p": "Golden noon light, a flat village in rural Bengal, 1926, seen from behind: a tired traveller in a brown cotton wrap with a cloth bundle on his shoulder walks up a village path towards the open door of a thatched mud house, thin kitchen smoke rising from its roof",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ],
    "chapter": "সবার জন্য"
@@ -945,6 +1115,17 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5
+    },
+    {
+     "id": "s35b",
+     "p": "Close view in late golden light on a mud floor, Bengal, 1926: a big round black rice pot tilted on its side, almost empty, a little white rice left at the bottom, one green banana leaf with a very small portion beside it",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -967,6 +1148,17 @@
      ],
      "cy": 0.3,
      "crop_fy": 0.3
+    },
+    {
+     "id": "s36b",
+     "p": "Close still life in warm late sun on a palm mat, Bengal, 1926: an open round brass betel box with green heart-shaped betel leaves, small bowls of areca nut pieces and white lime, a pair of iron nut cutters, soft shadows",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -990,7 +1182,20 @@
      "focus": [
       0.5,
       0.45
-     ]
+     ],
+     "cy": 0.9,
+     "crop_fy": 0.9
+    },
+    {
+     "id": "s37b",
+     "p": "Close festive still life by lamp light, Bengal, 1926: a big bell-metal plate heaped with rolled thin white crepes and half-moon rice dumplings, a clay bowl of dumplings in thick creamy milk, a round cake of dark date-palm jaggery, a clay oil lamp",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
     }
    ]
   },
@@ -1041,8 +1246,8 @@
      "chars": [
       "THAKUMA"
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2
+     "cy": 0.7,
+     "crop_fy": 0.7
     },
     {
      "id": "s39b",
@@ -1053,8 +1258,8 @@
      ],
      "zoom": 1.25,
      "move": "pull",
-     "cy": 0.2,
-     "crop_fy": 0.2
+     "cy": 0.8,
+     "crop_fy": 0.8
     }
    ]
   },
@@ -1138,150 +1343,6 @@
     "THAKUMA"
    ],
    "p": "On the right, large, Thakuma in her white sari sits beside one wide round black pot of golden curry on a low clay oven, stirring it with a long iron ladle in her right hand, looking down with a soft closed-lip smile, white steam rising, split wood glowing in the oven's front mouth. In front along the bottom, very close and large, a green banana leaf with a tall mound of snow-white rice, a brass bowl of bright yellow dal, a heap of dark green spinach, and a clay bowl of golden diamond-shaped cakes in brown gravy. The left background is a plain dark mud wall"
-  },
-  {
-   "id": "k07a",
-   "p": "Misty winter dawn in a village courtyard, one man only: on the left a lean bearded sap gatherer of forty in a brown cotton wrap and white dhoti kneels on one knee and tips a round red clay pot, held between his two hands, over a small clay cup standing on a low wooden stool in front of him; a thin stream of clear golden juice falls into the cup. On the right, a step away, a small boy with short black hair, wrapped from neck to ankles in a grey cotton shawl with his arms hidden inside it, watches the cup with a happy closed-lip smile. A tall date palm behind them, pale mist over the level field",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k07b",
-   "p": "Misty winter dawn in a village courtyard, one man only: on the left a lean bearded sap gatherer of forty in a brown cotton wrap and white dhoti kneels on one knee and tips a round red clay pot, held between his two hands, over a small clay cup standing on a low wooden stool in front of him; a thin stream of clear golden juice falls into the cup. On the right, a step away, a small boy with short black hair, wrapped from neck to ankles in a grey cotton shawl with his arms hidden inside it, watches the cup with a happy closed-lip smile. A tall date palm behind them, pale mist over the level field. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k07c",
-   "p": "Misty winter dawn in a village courtyard, one man only: on the left a lean bearded sap gatherer of forty in a brown cotton wrap and white dhoti kneels on one knee and tips a round red clay pot, held between his two hands, over a small clay cup standing on a low wooden stool in front of him; a thin stream of clear golden juice falls into the cup. On the right, a step away, a small boy with short black hair, wrapped from neck to ankles in a grey cotton shawl with his arms hidden inside it, watches the cup with a happy closed-lip smile. A tall date palm behind them, pale mist over the level field. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k37a",
-   "p": "A village kitchen at night in winter, warm light from a low clay oven and one small clay oil lamp on the floor. Three people sit apart with clear space between them. On the left a woman of thirty in a white cotton sari with a wide red border shapes one white rice dumpling between her two palms. On the right a woman of forty in a white cotton sari with a wide red border rolls one thin white crepe on a brass plate with both hands. In the middle, behind the plates, a boy of six with short black hair sits wrapped in a brown cotton shawl, his arms hidden inside it, gazing down at the sweets with big hopeful eyes. In front of them on the floor two wide brass plates heaped with white dumplings and rolled crepes. Bare mud wall behind",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k37b",
-   "p": "A village kitchen at night in winter, warm light from a low clay oven and one small clay oil lamp on the floor. Three people sit apart with clear space between them. On the left a woman of thirty in a white cotton sari with a wide red border shapes one white rice dumpling between her two palms. On the right a woman of forty in a white cotton sari with a wide red border rolls one thin white crepe on a brass plate with both hands. In the middle, behind the plates, a boy of six with short black hair sits wrapped in a brown cotton shawl, his arms hidden inside it, gazing down at the sweets with big hopeful eyes. In front of them on the floor two wide brass plates heaped with white dumplings and rolled crepes. Bare mud wall behind. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k37c",
-   "p": "A village kitchen at night in winter, warm light from a low clay oven and one small clay oil lamp on the floor. Three people sit apart with clear space between them. On the left a woman of thirty in a white cotton sari with a wide red border shapes one white rice dumpling between her two palms. On the right a woman of forty in a white cotton sari with a wide red border rolls one thin white crepe on a brass plate with both hands. In the middle, behind the plates, a boy of six with short black hair sits wrapped in a brown cotton shawl, his arms hidden inside it, gazing down at the sweets with big hopeful eyes. In front of them on the floor two wide brass plates heaped with white dumplings and rolled crepes. Bare mud wall behind. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k39a",
-   "p": "In a mud kitchen, two people sit on the floor on either side of a low clay oven with a round black pot steaming on it. On the left Thakuma in her white sari, both her hands resting together in her own lap, watches with a tender closed-lip smile. On the right, across the pot, her granddaughter, a girl of ten with two short plaits in a small white cotton sari with a red border, bare wrists, holds her right hand above the pot and drops a pinch of yellow turmeric into it; her left hand rests on her own knee. Clear empty space between the grandmother and the girl. Bare mud wall behind, warm light",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k39b",
-   "p": "In a mud kitchen, two people sit on the floor on either side of a low clay oven with a round black pot steaming on it. On the left Thakuma in her white sari, both her hands resting together in her own lap, watches with a tender closed-lip smile. On the right, across the pot, her granddaughter, a girl of ten with two short plaits in a small white cotton sari with a red border, bare wrists, holds her right hand above the pot and drops a pinch of yellow turmeric into it; her left hand rests on her own knee. Clear empty space between the grandmother and the girl. Bare mud wall behind, warm light. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k39c",
-   "p": "In a mud kitchen, two people sit on the floor on either side of a low clay oven with a round black pot steaming on it. On the left Thakuma in her white sari, both her hands resting together in her own lap, watches with a tender closed-lip smile. On the right, across the pot, her granddaughter, a girl of ten with two short plaits in a small white cotton sari with a red border, bare wrists, holds her right hand above the pot and drops a pinch of yellow turmeric into it; her left hand rests on her own knee. Clear empty space between the grandmother and the girl. Bare mud wall behind, warm light. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "chars": [
-    "THAKUMA"
-   ]
-  },
-  {
-   "id": "k13a",
-   "p": "Two Bengali women in white cotton saris with wide red borders sit side by side on a mud floor in a kitchen, both with natural beautiful faces and gentle amused smiles, eyes a little wet from the sharp mustard. The woman on the left, thirty, holds the end of her sari to the corner of one eye with her right hand; her left hand rests in her lap. The woman on the right, forty, holds a small stone roller with both hands on a flat slanted grey stone slab covered with yellow mustard paste. Bare mud wall behind, soft daylight",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k13b",
-   "p": "Two Bengali women in white cotton saris with wide red borders sit side by side on a mud floor in a kitchen, both with natural beautiful faces and gentle amused smiles, eyes a little wet from the sharp mustard. The woman on the left, thirty, holds the end of her sari to the corner of one eye with her right hand; her left hand rests in her lap. The woman on the right, forty, holds a small stone roller with both hands on a flat slanted grey stone slab covered with yellow mustard paste. Bare mud wall behind, soft daylight. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k13c",
-   "p": "Two Bengali women in white cotton saris with wide red borders sit side by side on a mud floor in a kitchen, both with natural beautiful faces and gentle amused smiles, eyes a little wet from the sharp mustard. The woman on the left, thirty, holds the end of her sari to the corner of one eye with her right hand; her left hand rests in her lap. The woman on the right, forty, holds a small stone roller with both hands on a flat slanted grey stone slab covered with yellow mustard paste. Bare mud wall behind, soft daylight. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k29a",
-   "p": "On the mud veranda of a thatched village house, soft winter noon light: three village children sit cross-legged in one row on mats on the left, two boys bare-chested in small white dhotis and a girl in a small cotton sari, each with a green banana leaf with white rice on the floor in front, eating rice with the fingers of the right hand and smiling. On the right an aunt of thirty in a white cotton sari with a wide red border kneels before the last leaf; her left arm holds one round brass pot of rice against her hip, and her right hand lowers one brass ladle of rice onto the leaf. Level green field behind",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k29b",
-   "p": "On the mud veranda of a thatched village house, soft winter noon light: three village children sit cross-legged in one row on mats on the left, two boys bare-chested in small white dhotis and a girl in a small cotton sari, each with a green banana leaf with white rice on the floor in front, eating rice with the fingers of the right hand and smiling. On the right an aunt of thirty in a white cotton sari with a wide red border kneels before the last leaf; her left arm holds one round brass pot of rice against her hip, and her right hand lowers one brass ladle of rice onto the leaf. Level green field behind. Seen from slightly further back",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
-  },
-  {
-   "id": "k29c",
-   "p": "On the mud veranda of a thatched village house, soft winter noon light: three village children sit cross-legged in one row on mats on the left, two boys bare-chested in small white dhotis and a girl in a small cotton sari, each with a green banana leaf with white rice on the floor in front, eating rice with the fingers of the right hand and smiling. On the right an aunt of thirty in a white cotton sari with a wide red border kneels before the last leaf; her left arm holds one round brass pot of rice against her hip, and her right hand lowers one brass ladle of rice onto the leaf. Level green field behind. Calm, simple composition",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ]
   }
  ],
  "youtube": {
