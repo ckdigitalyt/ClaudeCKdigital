@@ -90,7 +90,7 @@ Root causes and fixes (all future pictures):
 - The end card now fits the series (ghost episodes no longer say "ফিরব সেকালে").
 
 ## 2026-12-19 · Cloudflare spending rule (owner)
-- Owner later set the limit at $7/month in all ($5 plan + max $2 usage), enforced by images_cf.py (period from the 19th,
+- (Raised to $10/month by the owner on 25 Dec 2026.) Owner later set the limit at $7/month in all ($5 plan + max $2 usage), enforced by images_cf.py (period from the 19th,
   ≤160k extra neurons a period, ≤12k a day). Earlier note, superseded: the owner allowed NO usage charges beyond
   $5: Cloudflare images stay inside the free 10,000 neurons per UTC day (guard in images_cf.py, counter
   voice-test-results/cf_usage.json, stop at 9,000). Anything that would cost more needs the owner's OK first.
