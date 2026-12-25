@@ -21,7 +21,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Early golden morning in a narrow lane of old north Calcutta in the 1870s between tall brick houses with green wooden shutters, the tall brick walls filling the picture to its top edge: a small open spice shop on the right, wide cane baskets heaped with dried brown roots, bark and seeds on its wooden ledge, a shopkeeper of fifty in a white dhoti and a cream cotton shawl sitting cross-legged behind them; an elderly maidservant in a plain white cotton sari drawn over her head walks away down the lane",
+     "p": "Early golden morning in a narrow lane of old north Calcutta in the 1870s between tall brick houses with green wooden shutters, the tall brick walls filling the picture to its top edge: a small open spice shop on the right, wide cane baskets heaped with dried brown roots, bark and seeds on its wooden ledge, a shopkeeper of fifty in a white dhoti and a cream cotton shawl sitting cross-legged behind them; an elderly maidservant, seen from behind, walks away down the lane, wrapped in one plain white cotton sari drawn over her head and round both shoulders, her thin arms bare, a small cane basket on her hip",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -53,7 +53,7 @@
    "shots": [
     {
      "id": "s02",
-     "p": "Seen from behind, a woman sits on the stone steps of a village pond in Bengal, 1870s, in one long unstitched white cotton sari with a red border wrapped round her back and both shoulders like a shawl, her loosened glossy black hair falling straight down past her waist, soft morning light on the still green water, banana plants on the far bank",
+     "p": "Seen from behind, a woman sits on the stone steps of a village pond in Bengal, 1870s, her arms bare, wrapped in one white cotton sari with a red border drawn round her back and both shoulders, her loosened glossy black hair falling straight down past her waist, soft morning light on the still green water, banana plants on the far bank",
      "move": "push",
      "focus": [
       0.5,
@@ -200,7 +200,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "A lean bare-chested Bengali farmer of forty-five with short greying hair and a moustache, in a white dhoti, sits on the grassy bank of a village pond in the 1870s, seen from the side, his right hand rubbing shining golden oil on his left upper arm, a short bamboo tube of oil and a folded red-checked cotton cloth on the grass beside him, coconut palms behind the pond",
+     "p": "One lean bare-chested Bengali farmer of forty-five, alone, seen from behind over his left shoulder, sits on the grassy bank of a village pond in the 1870s in a white dhoti; his right hand rubs golden mustard oil on his own left shoulder and his bare back shines with oil in the low sun; a short bamboo tube of oil and a folded red-checked cotton cloth on the grass beside him, coconut palms across the pond",
      "move": "push",
      "focus": [
       0.5,
@@ -321,7 +321,7 @@
    "shots": [
     {
      "id": "s11",
-     "p": "On the shaded inner verandah of a north Calcutta brick house, 1870s: a woman of thirty in one long unstitched white cotton sari with a red border wrapped round her body and drawn over both shoulders like a shawl, white shell bangles on her wrists, sits on a low wooden stool and rubs soft pale yellow dough along the outstretched forearm of a boy of six, who stands before her wrapped from shoulders to knees in a checked cotton bathing cloth, his eyes squeezed shut; a brass bowl of the same dough beside her",
+     "p": "On the shaded inner verandah of a north Calcutta brick house, 1870s, seen from the side: a woman of thirty, bare arms, wrapped in one white cotton sari with a red border drawn over both shoulders, white shell bangles on her wrists, sits on a low wooden stool and rubs soft pale yellow dough on the back of a bare-chested boy of six in a small white dhoti, who stands in front of her facing away, his eyes squeezed shut; a brass bowl of the same dough on the floor",
      "move": "push",
      "focus": [
       0.5,
@@ -476,7 +476,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "In a sunny brick courtyard in Calcutta, 1870s, a woman of twenty-eight in one long unstitched white cotton sari with a red border drawn over both shoulders like a shawl sits on a mat with her back to us; behind her an older woman of fifty, wrapped the same way in a white cotton sari with a thin green border, kneels and draws a wooden comb down through the seated woman's shining, oiled, waist-long black hair",
+     "p": "In a sunny brick courtyard in Calcutta, 1870s, a woman of twenty-eight, wrapped in one white cotton sari with a red border drawn round her body and both shoulders, her arms bare, sits on a mat with her back to us; behind her an older woman of fifty, bare arms, wrapped the same way in a white cotton sari with a thin green border, kneels and draws a wooden comb down through the seated woman's shining, oiled, waist-long black hair",
      "move": "push",
      "focus": [
       0.5,
@@ -543,7 +543,7 @@
    "shots": [
     {
      "id": "s18",
-     "p": "Extreme close view, Bengal, 1870s: a smooth shining wet lump of fine grey-brown river clay on a flat stone at the edge of the water, clear water trickling over it and making thin silky streaks, soft sunlight, blurred green river behind",
+     "p": "Extreme close view, Bengal, 1870s: an irregular rough-torn slab of wet grey-brown river clay, with finger marks pressed into its shining surface, on a flat stone at the edge of the water, a thin clear trickle of water carrying silky grey streaks away over the stone, soft sunlight, blurred green river behind",
      "move": "push",
      "focus": [
       0.5,
@@ -738,7 +738,7 @@
     },
     {
      "id": "s24b",
-     "p": "Close view in a Bengal village kitchen yard, 1870s: a plain white cotton cloth stained with dark cooking soot and yellow turmeric hangs over a bamboo pole, a low clay oven with a round soot-black pot behind it",
+     "p": "Close view in a Bengal village kitchen yard, 1870s: a plain white cotton cloth stained with dark cooking soot and yellow turmeric hangs over a bamboo pole; behind it on the mud floor a very low hand-shaped clay hearth, a horseshoe-shaped ridge of mud only knee-high with firewood pushed in at the front, and one round soot-black clay cooking pot sitting on top",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -905,7 +905,7 @@
    "shots": [
     {
      "id": "s29",
-     "p": "A sunny village yard in Bengal, 1870s: a farmer's wife of thirty in one long unstitched white cotton sari with a red border wrapped round her body and drawn over both shoulders like a shawl, white shell bangles on her wrists, spreads a clean bright white cloth over a low bamboo fence with both hands, smiling softly; one small brown humped zebu cow stands calmly beside a thatched shed behind her",
+     "p": "A sunny village yard in Bengal, 1870s: a farmer's wife of thirty, bare arms, wrapped in one white cotton sari with a red border drawn round her body and over both shoulders, white shell bangles on her wrists, spreads a clean bright white cloth over a low bamboo fence with both hands, smiling softly; one small brown humped zebu cow stands calmly beside a thatched shed behind her",
      "move": "push",
      "focus": [
       0.5,
@@ -1143,7 +1143,7 @@
     },
     {
      "id": "s36c",
-     "p": "Close still life in a bath-house room in England, 1826: a small brown leather-bound book with a plain cover lying closed on a polished table, beside it a white china basin of steaming water and a stack of folded white towels, soft grey daylight",
+     "p": "Close still life in a bath-house room in England, 1822: a small brown leather-bound book with a plain cover lying closed on a polished table, beside it a white china basin of steaming water and a stack of folded plain white linen cloths, soft grey daylight",
      "move": "push",
      "focus": [
       0.5,
@@ -1197,7 +1197,7 @@
    "shots": [
     {
      "id": "s38",
-     "p": "Winter afternoon sun on broad worn brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s: three Bengali women, each in one long white cotton sari with a coloured border wrapped over both shoulders like a shawl, sit apart on the steps, their long damp black hair spread over their backs to dry, talking and smiling together",
+     "p": "Winter afternoon sun on broad worn brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s: three Bengali women, bare arms, each wrapped in one white cotton sari with a coloured border drawn round her body and both shoulders, sit apart on the steps, their long damp black hair spread over their backs to dry, talking and smiling together",
      "move": "push",
      "focus": [
       0.5,
@@ -1228,7 +1228,7 @@
    "shots": [
     {
      "id": "s39",
-     "p": "In winter morning sun on the verandah of a village house in Bengal, 1950s, seen from the side, both facing right: a silver-haired grandmother of sixty-five in a plain white cotton sari sits on a low stool and draws one wooden comb down the long black hair of her granddaughter of nine, who sits on the floor in front of her in a simple blue cotton frock, hands in her lap, both smiling softly with closed lips",
+     "p": "In winter morning sun on the verandah of a village house in Bengal, 1950s, seen from the side: a silver-haired grandmother of sixty-five in a plain white cotton sari sits on a low stool directly behind her granddaughter of ten, who sits on the floor in a simple blue cotton frock with her back to the grandmother, hands in her lap, looking out to the left; the grandmother draws a wooden comb down the long black hair on the girl's back; both smile softly with closed lips",
      "move": "push",
      "focus": [
       0.5,
@@ -1263,7 +1263,7 @@
   },
   {
    "id": "t3",
-   "p": "On the right, large, waist up, filling the right half: a Bengali woman of thirty in one long unstitched white cotton sari with a wide red border wrapped round her body and drawn over both shoulders like a shawl, white shell bangles on her wrists, sits on river steps and looks straight at us with wide curious eyes and closed lips; her very long wet black hair falls forward over one shoulder down to her lap, and both her hands press thick smooth wet grey clay all along it. In front along the bottom, very close and large: a brass bowl of pale yellow paste, a dark brown round cake of pressed mustard seed and strips of orange peel on a wooden plank. The left background is a plain calm deep green river in shade, Bengal, 1870s"
+   "p": "Close portrait on the right half: a Bengali woman of thirty, seen from the chest up, bare arms, wrapped in one white cotton sari with a wide red border drawn round both shoulders, white shell bangles, looks straight at us with wide bright eyes and a small closed-lip smile; her long black hair is thickly coated with smooth wet shining grey clay from the crown down over her shoulder, and one hand spreads the clay through it. In front along the bottom, very close and large: a brass bowl of pale yellow paste, a dark brown round cake of pressed mustard seed and strips of orange peel on a wooden plank. The left background is a plain calm deep green river in shade, Bengal, 1870s"
   }
  ],
  "youtube": {
