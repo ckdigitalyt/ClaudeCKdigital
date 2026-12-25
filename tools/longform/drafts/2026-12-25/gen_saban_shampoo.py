@@ -113,7 +113,9 @@ ep=dict(title="সাবান-শ্যাম্পুর আগে",title_sub=
  extra_shorts=[dict(scenes=[24,25,26],title="ছাই দিয়ে কাপড় সাদা! ১৫০ বছর আগে কীভাবে হতো? 😲"),dict(scenes=[32,33],title="শ্যাম্পু শব্দটা এসেছে কোন দেশ থেকে? 😲")],prompt_mode='lean')
 json.dump(ep,open(R+'episodes/saban_shampoo.json','w'),ensure_ascii=False,indent=1)
 v=lambda art,l1,l2,title,pill,w=.52:dict(art=f'tools/longform/saban_shampoo/{art}.jpg',focus=[.5,.5],text_side='left',text_w=w,badge=None,lines=[[l1,'yellow'],[l2,'white']],title=title,text_top=34,pill=pill,pill_w=250)
-json.dump(dict(badge='',variants=[v('t1','চুলে মাখতো','মাটি!',T[0],'১৫০ বছর আগে'),v('t3','চুলে মাখতো','মাটি!',T[1],'১৫০ বছর আগে'),v('t2','ছাই দিয়ে','কাপড় সাদা!',T[2],'সাবান ছাড়া')]),open(R+'episodes/saban_shampoo_thumb.json','w'),ensure_ascii=False,indent=1)
+bl=lambda a,b,c:[dict(t=a,at=[36,30],w=530,h=120,c='yellow'),dict(t=b,at=[36,196],w=440,h=180,c='white'),dict(t=c,at=[36,412],w=300,h=80,c='white',bg='red')]
+vb=lambda art,a,b,c,title:dict(art=f'tools/longform/saban_shampoo/{art}.jpg',focus=[.5,.5],badge=None,title=title,blocks=bl(a,b,c))
+json.dump(dict(badge='',variants=[vb('t3','চুলে মাখতো','মাটি!','১৫০ বছর আগে',T[0]),vb('t1','শ্যাম্পু নেই,','মাটি!','১৫০ বছর আগে',T[1]),vb('t2','ছাই দিয়ে','কাপড় সাদা!','সাবান ছাড়া',T[2])]),open(R+'episodes/saban_shampoo_thumb.json','w'),ensure_ascii=False,indent=1)
 sh=[h for s in sc for h in s['shots']]; print(len(sc),'scenes',len(sh),'shots',sum('p' in h for h in sh),'painted',[len(x) for x in T], sum(len(s['narration_bn']) for s in sc))
 ids=[]; 
 for h in sh:
