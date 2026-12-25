@@ -45,7 +45,7 @@ this page wins if they disagree.
   that was repainted or never reviewed.
 
 ## Money
-- Cloudflare: at most $7 a month, enforced in code (`images_cf.py`). More needs the owner's approval.
+- Cloudflare: at most $10 a month (owner, 25 Dec; was $7), enforced in code (`images_cf.py`). More needs the owner's approval.
 - ElevenLabs: Creator plan, 121k credits a month (~6k per episode). Pay-as-you-go top-ups only with the owner's OK.
 - Never force-push or re-create the branch `voice-test-results` (it holds the Cloudflare spend counter).
 

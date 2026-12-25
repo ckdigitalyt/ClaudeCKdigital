@@ -157,13 +157,13 @@ def run(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
 
 
 # ---------------------------------------------------------------- spend guard (owner, 19 Dec 2026)
-# Owner's limit: at most $7 a month in all = the $5 Workers Paid plan + at most $2 of usage. Usage is free up to
+# Owner's limit (raised from $7 on 25 Dec 2026): at most $10 a month in all = the $5 Workers Paid plan + at most $5 of usage. Usage is free up to
 # 10,000 neurons a UTC day, then $0.011 per 1,000. Every image is counted per UTC day in cf_usage.json on branch
 # voice-test-results (shared by all runs); the overage of the billing period (from the 19th) may not pass
-# CF_PERIOD_OVERAGE (kept under $2 for estimation error), nor CF_DAY_OVERAGE in one day (so it lasts the month).
+# CF_PERIOD_OVERAGE (kept under $5 for estimation error), nor CF_DAY_OVERAGE in one day (so it lasts the month).
 FREE_PER_DAY = 10000
-CF_PERIOD_OVERAGE = 160000  # neurons ~ $1.76
-CF_DAY_OVERAGE = 28000      # neurons ~ $0.30 a day at most (owner, 20 Dec 2026: fixes and the 9B pilot, inside the $7 month)
+CF_PERIOD_OVERAGE = 432000  # neurons ~ $4.75
+CF_DAY_OVERAGE = 28000      # neurons ~ $0.30 a day at most (owner, 20 Dec 2026: fixes and the 9B pilot, inside the month's limit)
 BILLING_DAY = 19
 # Extra neurons the owner approved for one date only.
 # 24 Dec 2026, "Some more pictures is fine today", then "Do now" (inked runner thumbnails): ~6 cents.
@@ -171,10 +171,10 @@ BILLING_DAY = 19
 # (soap and winter picnic): ~22 cents, and it may also pass this month's safety margin; the month still ends under $7.
 # Later the same day, "Go ahead with new images...little more money spend on images is fine" (new soap and picnic
 # thumbnails): 1,800 more, ~2 cents: all that is left under $7 this month.
-# 25 Dec, told that the $7 was used up: "Go ahead with new images now. It's ok": 5,200 more, ~6 cents. This one
-# billing month may reach $7.06; every other month keeps the $7 limit.
+# 25 Dec, told that the $7 was used up: "Go ahead with new images now. It's ok": 5,200 more, ~6 cents. The month
+# passed $7 by ~3 cents; later that day the owner raised the standing limit to $10.
 OWNER_EXTRA = {"2026-12-24": 5500, "2026-12-25": 27000}
-OWNER_EXTRA_PERIOD = {"2026-12-25"}
+OWNER_EXTRA_PERIOD: set[str] = set()  # dates whose extra may also pass the monthly margin; none since the $10 limit
 # Floors for days whose counter was lost: 2026-12-19 was 21,913 when an old test workflow wiped the branch
 # (the counter file is now never wiped; a day's count is the larger of this and the file).
 SEED = {"2026-12-19": 21913}
@@ -254,7 +254,7 @@ def run_cf(prompt: str, refs: list[Path], w: int, h: int) -> Image.Image:
     days = _usage()
     if days is None or not allowed(days, _dt.datetime.now(_dt.timezone.utc).date(), cost):
         DEAD.add("cf")
-        raise RuntimeError("Cloudflare skipped: owner's $7/month limit reached for now" if days is not None
+        raise RuntimeError("Cloudflare skipped: owner's $10/month limit reached for now" if days is not None
                            else "Cloudflare skipped: usage counter unavailable")
     files = {}
     for i, r in enumerate(refs[:4]):

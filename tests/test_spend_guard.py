@@ -1,4 +1,4 @@
-"""The picture budget: $7 a month in all, with one-date extras only where the owner said so."""
+"""The picture budget: $10 a month in all, with one-date extras only where the owner said so."""
 import datetime as dt
 import sys
 from pathlib import Path
@@ -18,19 +18,26 @@ def room(days, day):
     return n
 
 
-def test_two_videos_fit_on_the_day_the_owner_approved_and_the_month_ends_at_seven_dollars_six_at_most():
+def test_two_videos_fit_on_the_day_the_owner_approved_and_the_month_stays_under_ten_dollars():
     n = room(USED, dt.date(2026, 12, 25))
     assert n >= 19000  # about 100 pictures
     over = sum(max(0, v - c.FREE_PER_DAY) for v in USED.values()) + n
-    # $7, plus the 6 cents the owner approved on 25 Dec 2026 for new thumbnails after the $7 was used up
-    assert 5 + over * 0.011 / 1000 <= 7.06
-    assert 5 + c.CF_PERIOD_OVERAGE * 0.011 / 1000 <= 7  # the standing monthly limit is unchanged
+    assert 5 + over * 0.011 / 1000 <= 10
+
+
+def test_no_month_can_pass_ten_dollars_even_at_the_daily_maximum():
+    days, day = {}, dt.date(2027, 1, 19)
+    while day < dt.date(2027, 2, 19):
+        days[day.isoformat()] = room(days, day)
+        day += dt.timedelta(days=1)
+    over = sum(max(0, v - c.FREE_PER_DAY) for v in days.values())
+    assert 9 < 5 + over * 0.011 / 1000 <= 10
+    assert days["2027-02-18"] == c.FREE_PER_DAY  # once the money is used, the free allowance still works
 
 
 def test_the_extra_is_for_that_date_only():
     days = dict(USED, **{"2026-12-25": 31195 + 19000})
-    assert room(days, dt.date(2026, 12, 26)) == c.FREE_PER_DAY  # free allowance only, until the 19th
-    assert room(USED, dt.date(2026, 12, 26)) <= c.FREE_PER_DAY + c.CF_PERIOD_OVERAGE - 151251
+    assert room(days, dt.date(2026, 12, 26)) == c.FREE_PER_DAY + c.CF_DAY_OVERAGE  # the normal day again
 
 
 def test_builds_of_different_episodes_run_side_by_side():

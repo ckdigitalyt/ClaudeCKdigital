@@ -26,4 +26,4 @@ The channel's playbook, standing decisions and history are in `tools/longform/PL
 `tools/longform/LEARNINGS.md`; read the parts a task touches before changing the pipeline.
 - Never force-push or re-create the branch `voice-test-results`: it holds the Cloudflare spend counter
   (`cf_usage.json`). Workflows write only their own folder on it.
-- Cloudflare spend is capped at $7/month in code (`tools/longform/images_cf.py`); more needs the owner's approval.
+- Cloudflare spend is capped at $10/month in code (`tools/longform/images_cf.py`); more needs the owner's approval.
