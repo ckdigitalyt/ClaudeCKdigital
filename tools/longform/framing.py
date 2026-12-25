@@ -17,6 +17,24 @@ import make_short as ms  # noqa: E402
 CPS = 13.0  # Bengali characters read per second: close enough to know which shots the fast opening re-cuts
 
 
+READ_CPS = 11.5  # what the finished kitchen and picnic videos really ran at (25 Dec 2026)
+
+
+def long_holds(ep: dict, limit: float = 8.0) -> list:
+    """Pictures that stay up longer than `limit` seconds, zooms on the same picture counted as one (owner, 25 Dec)."""
+    runs = []
+    for s in ep["scenes"]:
+        span = len(s["narration_bn"]) / READ_CPS + min(s.get("gap", 0.8), 1.0)
+        tot = sum(x.get("w", 1.0) for x in s["shots"])
+        for x in s["shots"]:
+            pic, d = x.get("reuse") or x["id"], span * x.get("w", 1.0) / tot
+            if runs and runs[-1][0] == pic:
+                runs[-1][1] += d
+            else:
+                runs.append([pic, d])
+    return [(p, round(d, 1)) for p, d in runs if d > limit]
+
+
 def shots_of(ep: dict) -> list:
     out, t = [], 0.0
     for s in ep["scenes"]:
@@ -58,3 +76,5 @@ if __name__ == "__main__":
             sheet.paste(im, (k % 3 * 646, k // 3 * 186))
         sheet.save(out / f"framing_{n // 15 + 1}.jpg", quality=88)
     print(len(tiles), "shots ->", out)
+    ep = json.loads((ROOT / f"tools/longform/episodes/{name}.json").read_text())
+    print("held too long, needs another picture:", long_holds(ep) or "none")
