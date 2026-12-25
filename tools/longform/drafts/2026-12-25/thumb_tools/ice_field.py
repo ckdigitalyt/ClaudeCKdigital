@@ -28,13 +28,18 @@ def make(name, pic, scale, shift, erase, lines, strip):
     a = cv2.imread(str(D / f"{pic}.jpg"))
     H, W = a.shape[:2]
     k = W / 960
-    for x, y, rx, ry in erase:
-        m = np.zeros((H, W), np.uint8)
-        cv2.ellipse(m, (int(x * k), int(y * k)), (int(rx * k), int(ry * k)), 0, 0, 360, 255, -1)
-        a = cv2.inpaint(a, m, 5, cv2.INPAINT_NS)
-        soft = cv2.GaussianBlur(a, (0, 0), 9 * k)  # no streak left where the flame was
-        g = cv2.GaussianBlur(m.astype(np.float32) / 255, (0, 0), 1.5 * k)[..., None]
-        a = (a * (1 - g) + soft * g).astype(np.uint8)
+    for l, r, t, b in erase:  # each row runs smoothly from the clay on the left of the flame to the clay on its right
+        l, r, t, b = (int(v * k) for v in (l, r, t, b))
+        f = a.astype(np.float32)
+        n = 6
+        L, R = (f[t:b, c - n:c + n].mean(1, keepdims=True) for c in (l, r))
+        u = np.linspace(0, 1, r - l)[None, :, None]
+        fill = L * (1 - u) + R * u + np.random.default_rng(3).normal(0, 3, (b - t, r - l, 1))
+        m = np.zeros((b - t, r - l), np.float32)
+        m[2:, 6:-6] = 1
+        m = cv2.GaussianBlur(m, (0, 0), 3)[..., None]
+        f[t:b, l:r] = f[t:b, l:r] * (1 - m) + fill * m
+        a = np.clip(f, 0, 255).astype(np.uint8)
     w, h = int(1280 * scale), int(round(1280 * scale * H / W))
     a = cv2.resize(a, (w, h), interpolation=cv2.INTER_AREA)
     x0 = int((w - 1280) * shift)
@@ -64,5 +69,5 @@ def make(name, pic, scale, shift, erase, lines, strip):
     o.convert("RGB").save(O / f"{name}.jpg", quality=95)
 
 
-make("field_family", "t30", 1.0, 0, [(475, 495, 21, 24)], [("মাঠে জমতো বরফ!", 170, 14, 940, 122, Y)], ("২০০ বছর আগে", 26, 612, 330, 90))
+make("field_family", "t30", 1.0, 0, [(444, 508, 469, 519)], [("মাঠে জমতো বরফ!", 170, 14, 940, 122, Y)], ("২০০ বছর আগে", 26, 612, 330, 90))
 make("field_grandpa", "t29", 1.0, 0, [], [("মাঠে বরফ!", 560, 16, 690, 150, Y)], ("২০০ বছর আগে", 26, 612, 330, 90))
