@@ -39,6 +39,15 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s01c",
+     "reuse": "s12b",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ]
     }
    ],
    "chapter": "যে লরি থেমে যেতো"
@@ -375,6 +384,15 @@
      ],
      "cy": 0.15,
      "crop_fy": 0.15
+    },
+    {
+     "id": "s11c",
+     "reuse": "s19b",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
     }
    ]
   },
@@ -529,6 +547,17 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.6
+    },
+    {
+     "id": "s16b",
+     "p": "On a sunny sandy river bank, 1974: a jolly completely bald Bengali cook of fifty in a white sleeveless vest, a red-checked cotton cloth over his shoulders, kneels smiling behind a big black iron wok with a ladle in it, arms folded",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0,
+     "crop_fy": 0
     }
    ],
    "chapter": "নদীর ধারে"
@@ -891,6 +920,29 @@
    "gap": 0.9,
    "shots": [
     {
+     "id": "s27c",
+     "p": "The old woman Thakuma sits in a cane armchair on a sunny sandy river bank, smiling softly, a white badminton shuttlecock, a small round cork tip with a neat cone of white feathers, held in her raised right hand, her left hand resting in her lap, bare fingers, 1974",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0,
+     "crop_fy": 0
+    },
+    {
+     "id": "s27b",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "p": "Close still life, winter noon on river sand, Bengal, 1974: one small shiny brass pot of steaming yellow khichuri standing apart on a clean low wooden stool, a round green leaf plate beside it; far behind, blurred, a very big black pot on red bricks"
+    },
+    {
      "id": "s27",
      "p": "Winter noon on a sunny river bank, 1974: the tall man Sudhir, a red-checked cotton cloth tied round his waist, bends forward and serves yellow khichuri with a ladle from a small shiny pot onto a leaf plate on a low wooden stool in front of the grandmother Thakuma, who sits in a cane armchair looking up at him with shining eyes",
      "chars": [
@@ -904,15 +956,6 @@
      ],
      "cy": 0.42,
      "crop_fy": 0.42
-    },
-    {
-     "id": "s27b",
-     "move": "pull",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "p": "Close still life, winter noon on river sand, Bengal, 1974: one small shiny brass pot of steaming yellow khichuri standing apart on a clean low wooden stool, a round green leaf plate beside it; far behind, blurred, a very big black pot on red bricks"
     }
    ]
   },
@@ -1050,6 +1093,28 @@
    ],
    "shots": [
     {
+     "id": "s32c",
+     "reuse": "s10b",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.12,
+     "crop_fy": 0.12
+    },
+    {
+     "id": "s32b",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "p": "Bright sunny winter morning, 1975: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, all laughing, two boys already on the ground running towards the sand",
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
      "id": "s32",
      "p": "Bright sunny morning on a wide pale river sandbank, 1975: the youth Nontu walks across the sand towards us, laughing, carrying a big round blackened cooking pot in both arms, the calm river and green trees behind him",
      "chars": [
@@ -1062,17 +1127,6 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
-    },
-    {
-     "id": "s32b",
-     "move": "pan_right",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "p": "Bright sunny winter morning, 1975: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped beside a wide shallow pale winter river with broad flat sandbanks, flat level horizon. Eight cheerful Bengali neighbours of 1974, men in shawls and sweaters, two women in cotton saris and three children, ride standing close together in the open back, seen from the chest up above the wooden side, their faces happy, all laughing, two boys already on the ground running towards the sand",
-     "cy": 0.15,
-     "crop_fy": 0.15
     }
    ],
    "chapter": "পঁচিশ বছর পরে"
@@ -1196,6 +1250,15 @@
      "crop_fy": 0.12
     },
     {
+     "id": "s36c",
+     "reuse": "s06b",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ]
+    },
+    {
      "id": "s36b",
      "move": "pan_right",
      "focus": [
@@ -1213,11 +1276,8 @@
    "gap": 0.9,
    "shots": [
     {
-     "id": "s37",
-     "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, a round tin box held in her lap with both hands, a secret closed-lip smile, first golden light on her face",
-     "chars": [
-      "THAKUMA"
-     ],
+     "id": "s37c",
+     "reuse": "s29",
      "move": "push",
      "focus": [
       0.5,
@@ -1234,6 +1294,20 @@
       0.45
      ],
      "p": "Winter dawn, 1974: the long empty verandah of an old brick house in a small Bengal town, red cement floor, one bare spot by the wall where a chair has always stood, four faint round marks on the floor there, soft first light"
+    },
+    {
+     "id": "s37",
+     "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, a round tin box held in her lap with both hands, a secret closed-lip smile, first golden light on her face",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0,
+     "crop_fy": 0
     }
    ]
   },
