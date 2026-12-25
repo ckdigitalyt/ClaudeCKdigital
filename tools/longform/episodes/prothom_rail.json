@@ -522,6 +522,17 @@
    "amb_gain": 0.13,
    "shots": [
     {
+     "id": "s16c",
+     "p": "Morning at a riverside landing in Calcutta, 1854: a small plain wooden ticket office with one square window and a thatched porch stands on the paved bank above the wide calm Hooghly river, flat green far bank, two country boats at the steps, blank wooden walls",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
      "id": "s16",
      "p": "The Calcutta bank of the wide calm Hooghly river in flat green Bengal, 1854: a white paddle steamer with one tall black chimney waits at a wooden jetty; two passengers in white dhotis with cloth bundles on their shoulders walk towards it, seen from behind",
      "move": "pan_right",
@@ -615,6 +626,17 @@
      ],
      "cy": 0.35,
      "crop_fy": 0.35
+    },
+    {
+     "id": "s18b",
+     "p": "Close view from behind, 1860s Calcutta, bright morning: the heads and shoulders of a tight crowd of Bengali men in white cotton shawls and cotton turbans press towards one small square ticket window in a plain plank wall, a clerk in a white coat looking out of it",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
     }
    ]
   },
@@ -838,6 +860,17 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5
+    },
+    {
+     "id": "s25b",
+     "p": "Bright noon at a small country railway halt in flat green Bengal, 1854: a low brick platform under a big banyan tree, village men and women in white and red cotton standing back and watching four small dark red wooden railway carriages like horse coaches that have just stopped, white steam drifting",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
     }
    ],
    "texts": [
@@ -1040,6 +1073,17 @@
      "crop_fy": 0.5
     },
     {
+     "id": "s31c",
+     "p": "Close view in soft window light: the big spoked green iron wheel, polished brass dome and shining steel rods of a small 1855 steam engine, every part clean and oiled",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
      "id": "s31b",
      "move": "pan_left",
      "focus": [
@@ -1171,6 +1215,17 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2
+    },
+    {
+     "id": "s35b",
+     "p": "Seen from inside a wooden railway carriage through its open square window, 1873: flat green Bengal rice fields, a pond and tall palm trees going past in soft morning light, the plain wooden window frame around them",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
     }
    ]
   },

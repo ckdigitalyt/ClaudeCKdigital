@@ -1228,13 +1228,9 @@
    "gap": 0.8,
    "shots": [
     {
-     "id": "s38",
-     "p": "First grey-gold light through a hut door: the daughter sleeps again on a straw bed under a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle, a small smile on her face; beside her the housewife, also asleep",
-     "chars": [
-      "MEYE",
-      "BOU"
-     ],
-     "move": "push",
+     "id": "s38b",
+     "p": "Winter morning still life in a Bengal courtyard: a round thatched granary full of golden rice grain, a clay plate of white rice cakes steaming beside a clay oven, first sunlight",
+     "move": "pan_left",
      "focus": [
       0.5,
       0.45
@@ -1243,9 +1239,24 @@
      "crop_fy": 0.4
     },
     {
-     "id": "s38b",
-     "p": "Winter morning still life in a Bengal courtyard: a round thatched granary full of golden rice grain, a clay plate of white rice cakes steaming beside a clay oven, first sunlight",
-     "move": "pan_left",
+     "id": "s38c",
+     "p": "Before dawn in the courtyard of a mud hut: one small clay oil lamp on the earth step has just gone out, a thin curl of white smoke rising from its wick, the first pale gold light behind a thatched roof",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s38",
+     "p": "First grey-gold light through a hut door: the daughter sleeps again on a straw bed under a large soft off-white kantha quilt of old saris with rows of small red running stitches, faded blue and red patches and one red lotus in the middle, a small smile on her face; beside her the housewife, also asleep",
+     "chars": [
+      "MEYE",
+      "BOU"
+     ],
+     "move": "push",
      "focus": [
       0.5,
       0.45
