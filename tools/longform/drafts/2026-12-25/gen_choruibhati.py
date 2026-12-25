@@ -104,12 +104,14 @@ A Bengali winter picnic story, 1974: three years running, the picnic lorry break
 W="Winter 1974, Bengal"
 THA=[dict(id='t1',chars=['ANWAR'],p=f"On the right, large, waist up: {AN} faces us holding up both open palms black with soot, lips pressed together, trying not to smile; behind him {LORRY} with its bonnet raised open. The left background is a plain pale misty winter river, {W}"),
  dict(id='t2',p=f"On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them {LORRY}. The left background is a plain wide winter river in warm morning light, {W}"),
- dict(id='t3',chars=['TUKU','ANWAR'],p=f"On the right, large: {TK} stands in front looking straight at us with wide puzzled eyes; behind her {AN} holds up both palms black with soot beside the raised bonnet of {LORRY}. The left background is a plain pale misty winter river, {W}")]
+ dict(id='t3',chars=['TUKU'],p=f"On the right, large: {TK} stands in front looking straight at us with wide puzzled eyes; behind her {AN} holds up both palms black with soot beside the raised bonnet of {LORRY}. The left background is a plain pale misty winter river, {W}")]
 FIX=json.load(open('/tmp/claude-0/s/380597085091/scratchpad/picnic/fix.json'))
 for h in [h for s in sc for h in s['shots']]+THA:
     if h['id'] in FIX: h['p']=FIX[h['id']]
 for q in sc:
     if q['id']==27: q['shots'][1:]=[dict(id='s28b',reuse='s27',move='push',focus=[.66,.4],zoom=1.36,cy=.2,crop_fy=.2)]
+for h in [h for s in sc for h in s['shots']]:
+    if h['id']=='s28': h['chars']=['THAKUMA']
 ep=dict(title="শীতের চড়ুইভাতি",title_sub="সিউড়ি · শীত ১৯৭৪",series='sekal',format='story',lane='nostalgia',keyword='সেকালের চড়ুইভাতি',
  style="Realistic classical oil painting, warm golden morning light, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
  setting="Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",

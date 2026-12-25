@@ -31,7 +31,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Side view, misty golden morning beside a wide shallow pale river with broad flat sandbanks, flat level horizon: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides stands still and empty on an earth road, its long front engine cover lifted up like the lid of a box, the dark oily engine showing inside, a wisp of steam rising from the engine, mild dry sunny January day in Bengal, green trees, pale dusty ground",
+     "p": "Golden misty morning beside a wide shallow pale river with broad flat sandbanks, flat level horizon: an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides has stopped at the side of an earth road, standing still, the driver's cab empty, a white cloud of steam rising from its front radiator grille, mild dry sunny January day in Bengal, green trees, pale dusty ground",
      "move": "push",
      "focus": [
       0.5,
@@ -205,7 +205,7 @@
    "shots": [
     {
      "id": "s06",
-     "p": "Evening in a small plain clubroom in a Bengal town, 1974: the youth Nontu sits behind a wooden table laughing with his eyes shut, both forearms folded flat on the table in front of him, one hurricane lantern glowing at his side, bare lime-washed wall behind him",
+     "p": "Evening in a small plain clubroom in a Bengal town, 1974: the youth Nontu sits behind a wooden table laughing with his eyes shut, both forearms folded flat on the table in front of him, bare lime-washed wall behind him in warm yellow light",
      "chars": [
       "NONTU"
      ],
@@ -836,7 +836,7 @@
    "shots": [
     {
      "id": "s25",
-     "p": "Close side profile of the grandmother Thakuma against a bright wide winter river, eyes closed, calm and happy, a light wind lifting the edge of her grey shawl, 1974",
+     "p": "Close side profile of the old woman Thakuma against a bright wide pale river with golden sandbanks and green trees far away, eyes closed, calm, a small closed-lip smile, a light wind lifting the edge of her grey shawl, warm morning sun",
      "chars": [
       "THAKUMA"
      ],
@@ -925,14 +925,17 @@
    "shots": [
     {
      "id": "s28",
-     "p": "Close portrait in warm sunlight on a river bank, 1974: the old woman Thakuma sits in a cane armchair holding out a round green leaf plate of soft yellow khichuri with both hands, smiling warmly with closed lips, her eyes shining",
+     "p": "Close portrait in warm sunlight on a sandy river bank, 1974: the old woman Thakuma, in her white sari and grey shawl, sits in a cane armchair holding a round green leaf plate of soft yellow khichuri in her lap with both hands, smiling warmly with closed lips, looking up, the shining river behind her",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "cy": 0.5,
-     "crop_fy": 0.5
+     "crop_fy": 0.5,
+     "chars": [
+      "THAKUMA"
+     ]
     },
     {
      "id": "s28b",
@@ -1055,7 +1058,7 @@
    "shots": [
     {
      "id": "s32",
-     "p": "Bright mild dry sunny January day in Bengal, green trees, pale dusty ground, 1975: the youth Nontu walks across pale river sand towards us, laughing, carrying a big round blackened cooking pot in both arms; far behind him an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides stands parked on the river road",
+     "p": "Bright sunny morning on a wide pale river sandbank, 1975: the youth Nontu walks across the sand towards us, laughing, carrying a big round blackened cooking pot in both arms, the calm river and green trees behind him",
      "chars": [
       "NONTU"
      ],
@@ -1342,10 +1345,9 @@
   {
    "id": "t3",
    "chars": [
-    "TUKU",
-    "ANWAR"
+    "TUKU"
    ],
-   "p": "On the right, large: the girl Tuku stands in front looking straight at us with wide puzzled eyes; behind her the lorry driver Anwar holds up both palms black with soot beside the raised bonnet of an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain pale misty winter river, Winter 1974, Bengal"
+   "p": "On the right, large, waist up, close to us: the girl Tuku in her red sweater looks straight at us with wide puzzled eyes, one finger on her chin; a little behind her an old long-nosed dark green 1960s Indian goods lorry with two round headlamps and an open back with wooden plank sides. The left half of the background is a plain pale misty river and sandbank in soft golden light, mild dry sunny January day in Bengal, green trees, pale dusty ground"
   }
  ],
  "youtube": {
