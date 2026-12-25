@@ -1,0 +1,1381 @@
+{
+ "title": "বাংলার প্রথম রেলগাড়ি",
+ "title_sub": "হাওড়া · ১৮৫৪",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "keyword": "বাংলার প্রথম রেলগাড়ি",
+ "endcard": "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+ "style": "Realistic classical oil painting, warm natural colours, soft monsoon and golden light, fine visible brushwork, true-to-life faces and proportions",
+ "setting": "Bengal, India, 1854 and 1855, a documentary about the first railway from Howrah to Hooghly; ticket office scenes in the 1860s; young Tagore in 1873; two scenes today",
+ "paint_setting": "Everything in the picture belongs to its own time and place, handmade and simple",
+ "characters": {
+  "RABI": "Rabi, a slim Bengali boy of eleven, light brown skin, large dark eyes, close-cropped black hair, wearing a long dark blue coat buttoned to the neck and a round maroon velvet cap with gold thread work",
+  "FATHER": "Debendranath, a tall dignified Bengali man of fifty-five, long grey-white beard, grey hair, wearing a long cream robe and a brown woollen shawl",
+  "HODGSON": "Hodgson, a British engineer of forty, pale skin, brown side whiskers, wearing an 1850s black frock coat, grey waistcoat and white neckcloth",
+  "MOTA": "the round holy man, a very fat dark-skinned Bengali Vaishnav man of fifty with a shaved head and a small topknot, wearing a saffron cotton wrap and a string of wooden beads",
+  "ROGA": "the thin holy man, a very thin tall Bengali Vaishnav man of forty-five with rough hair, wearing a thick faded brown wrap and a string of wooden beads"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/prothom_rail",
+ "seed": 185,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "লাইন পাতা শেষ। বাংলার প্রথম রেলগাড়ি এবার ছাড়লেই হয়। শুধু ছোট্ট একটা মুশকিল। কামরাগুলো খোয়া গেছে সমুদ্রে। আর ইঞ্জিন চলে গেছে অস্ট্রেলিয়া!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "wind",
+   "amb_gain": 0.2,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "A stormy dark sea at dusk, 1854: a three-masted wooden sailing ship leans hard in high waves, one very large load wrapped in tarpaulin and ropes on its open deck, rain and white spray",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s01b",
+     "reuse": "s01",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ],
+   "chapter": "কামরা সমুদ্রে, ইঞ্জিন অস্ট্রেলিয়ায়"
+  },
+  {
+   "id": 1,
+   "narration_bn": "বানিয়ে বলছি না। আঠারোশো চুয়ান্ন সালের এই কাণ্ড লেখা আছে রেলের ইতিহাসে। অথচ সেই বছরই হাওড়া থেকে যাত্রী নিয়ে রেল ছাড়লো! কীভাবে?",
+   "mood": "reveal",
+   "gap": 3.4,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "Wide view under grey monsoon clouds, Bengal, 1854: one new railway line, two shining iron rails on wooden sleepers, runs straight away from us through flat bright green rice fields to the far horizon, everything still and empty",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s02b",
+     "reuse": "s02",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ],
+   "texts": [
+    {
+     "text": "১৮৫৪",
+     "say": "আঠারোশো চুয়ান্ন",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "তার প্রায় উনিশ বছর পরেও রেল নিয়ে সে কী ভয়! একটা ছেলেকে সাবধান করা হচ্ছে, খুব জোর করে বসবি! নইলে এমন ধাক্কা দেবে, কে কোথায় ছিটকে পড়বি, তার ঠিকানা থাকবে না!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "On the wide pillared verandah of an old Calcutta mansion, 1873: on the left a Bengali boy of thirteen in a white dhoti and white tunic stands with both arms spread wide, telling something with great drama; on the right a slim Bengali boy of eleven with close-cropped black hair, in a white tunic and dhoti, listens with wide eyes, his hands at his sides",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s03b",
+     "reuse": "s03",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "এগারো বছরের সেই ছেলেটার নাম রবীন্দ্রনাথ ঠাকুর! প্রথমবার রেলে চড়ে তাঁর মন খারাপ হয়ে গিয়েছিল। কেন? শুনলে হেসে ফেলবেন। সেটা বলবো একদম শেষে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "the boy Rabi stands on a railway platform, seen from the side, looking uneasily at a cloud of white steam drifting towards him, 1873",
+     "chars": [
+      "RABI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s04b",
+     "reuse": "s04",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "আগে চলুন সেই চুয়ান্ন সালে। দূরে যাওয়া মানে তখন গোরুর গাড়ি, পালকি, নৌকা, নয়তো নিজের দুটো পা। হাওড়া থেকে হুগলি চব্বিশ মাইল। হাঁটলে গোটা দিন কাবার।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "A muddy country road between palm trees in Bengal, 1850s, early morning: a covered bullock cart with one driver goes slowly along, and behind it one barefoot man in a dhoti walks with a cloth bundle on his head",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s05b",
+     "reuse": "s05",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "এমন সময় খবর ছড়ালো, মাঠের ওপর লোহা পাতা হচ্ছে। সেই লোহার ওপর দিয়ে গাড়ি ছুটবে। গোরু টানবে না, ঘোড়াও না। তাহলে টানবে কে? আগুন আর জল!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Flat rice fields in Bengal, 1854: one long iron rail lies on a fresh bank of brown earth in front; behind it two farmers in short white dhotis stand looking down at it with puzzled faces, their arms at their sides",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s06b",
+     "reuse": "s06",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "আপনি হলে বিশ্বাস করতেন? তবু মাটির বাঁধ উঠলো। খালের ওপর পুল হলো। লাইন পৌঁছে গেল হুগলি। সব তৈরি। বাকি শুধু একটা জিনিস। গাড়িটাই!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "A small new red brick railway bridge with one arch over a narrow canal in green Bengal, 1854; a long country boat with one boatman passes under the arch, soft morning light on the water",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s07b",
+     "reuse": "s07",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "কামরা আসছিল বিলেত থেকে, পালতোলা জাহাজে। জাহাজের নাম গুডউইন। আধখানা পৃথিবী পেরিয়ে এলো সে। তারপর একেবারে বাংলার দোরগোড়ায়, গঙ্গার মোহনার কাছে, বালির চড়ায় সব শেষ!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "A wide flat pale sandbank at the mouth of a great river, 1854, grey morning: the broken wooden hull of a sailing ship lies tilted on the sand, and in front of it one big iron spoked carriage wheel is half buried in wet sand",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s08b",
+     "reuse": "s08",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ইঞ্জিনের কপাল আরও মজার। শোনা যায়, তার জাহাজ পথ ভুলে সোজা গিয়ে উঠেছিল অস্ট্রেলিয়ায়! এদিকে লোকে পথ চেয়ে বসে, আর বাংলার ইঞ্জিন ঘুরছে ক্যাঙারুর দেশে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "A calm sunny blue bay in Australia, 1854: a wooden sailing ship lies at anchor with a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform tied with ropes on its deck; on the flat dry grass of the shore in front stand two brown kangaroos looking at it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s09b",
+     "reuse": "s09",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "তাহলে উপায়? রেলের সাহেব জন হজসন ঠিক করলেন, আর বসে থাকা নয়। কামরা হবে এখানেই, কলকাতায়! কিন্তু দেখে দেখে বানানোর জো কোথায়? নমুনা তো গেছে জাহাজের সঙ্গেই!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "the engineer Hodgson stands alone at a tall window with green wooden shutters in Calcutta, 1854, his hands behind his back, looking out at the masts of ships on the river",
+     "chars": [
+      "HODGSON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s10b",
+     "reuse": "s10",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ],
+   "chapter": "মন থেকে আঁকা কামরা"
+  },
+  {
+   "id": 10,
+   "narration_bn": "হজসন তাই আঁকতে বসলেন মন থেকে। স্মৃতিটুকুই সম্বল! তারপর ডাক পড়লো কাদের জানেন? কলকাতার দুই কোম্পানির, যারা বানাতো ঘোড়ার গাড়ি!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Night in a Calcutta office, 1854, the warm light of a brass oil lamp: the engineer Hodgson bends over a wooden desk, a pencil in his right hand, his left hand resting on a large sheet of paper with a simple pencil drawing of a small railway carriage",
+     "chars": [
+      "HODGSON"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s11b",
+     "reuse": "s11",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "করাতের ঘসঘস, হাতুড়ির ঠকঠক। কাল অবধি যেখানে জুড়িগাড়ি তৈরি হতো, সেখানেই গড়ে উঠলো বাংলার প্রথম রেলের কামরা। একেবারে কলকাতার হাতের কাজ!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 1.5,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "p": "An open thatched workshop in Calcutta, 1854, warm daylight: one Bengali carpenter in a white dhoti, bare-chested, pushes a wooden plane along a plank with both hands; beside him stands a half-built small wooden railway carriage on iron wheels, a black horse carriage in the shade behind, curls of wood shavings on the floor",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s12b",
+     "reuse": "s12",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "ওদিকে এতটা সমুদ্র ঘুরে ইঞ্জিনও হাজির! জুন মাসের শেষে তার পরীক্ষা। কামরা নেই, যাত্রী নেই। একা ইঞ্জিন ছুটলো পাণ্ডুয়ার দিকে। ভুস! ভুস! ভুস!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Wide view, Bengal, June 1854: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform runs alone along a single track through flat flooded green rice fields, a long white trail of steam streaming behind it, dark monsoon clouds",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s13b",
+     "reuse": "s13",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "ধরুন, আপনি সেদিন মাঠে। হাতে লাঙল। হঠাৎ মাটি কাঁপছে! ধোঁয়া ছেড়ে, সিটি দিয়ে, কী একটা ছুটে গেল সামনে দিয়ে। আর আপনার বলদদুটো? তারা ততক্ষণে পাশের গ্রামে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "A flooded rice field in Bengal, June 1854: in front, seen from the side, one lean farmer in a short white dhoti stands staring with his mouth open, one hand on his wooden plough; on the left his two white bullocks run away splashing, tails up; far behind a small dark green steam engine passes with white steam",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s14b",
+     "reuse": "s14",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "শহরে তখন হইহই। প্রথম দিনের রেলে চড়তে চেয়ে দরখাস্ত পড়লো তিন হাজারেরও বেশি! আর গাড়ি? যাত্রীদের জন্য মোটে আটখানা। বেশির ভাগেরই সেদিন আর চড়া হলো না।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 1,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s15",
+     "p": "An office in old Calcutta, 1854: a tired Bengali clerk of forty in a white dhoti and white shawl sits behind a wooden table piled very high with folded blank papers tied in bundles, his cheek resting on one hand",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s15b",
+     "reuse": "s15",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ],
+   "chapter": "টিকিটঘরের কাণ্ড"
+  },
+  {
+   "id": 15,
+   "narration_bn": "এবার একটা ধাঁধা। রেল ছাড়বে হাওড়া থেকে। টিকিট কাটবেন কোথায়? হাওড়ায়? উঁহু! টিকিটঘর গঙ্গার এপারে, কলকাতার আর্মানি ঘাটে। হাওড়ার পুল তখনও হয়নি। স্টিমারে নদী পেরোনোর ভাড়া ধরা থাকতো রেলের টিকিটেই।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.13,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "The Calcutta bank of the wide calm Hooghly river in flat green Bengal, 1854: a white paddle steamer with one tall black chimney waits at a wooden jetty; two passengers in white dhotis with cloth bundles on their shoulders walk towards it, seen from behind",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s16b",
+     "reuse": "s16",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ],
+   "texts": [
+    {
+     "text": "টিকিটঘর কোথায়?",
+     "say": "টিকিট কাটবেন কোথায়",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "ক'বছর পরে সেই টিকিটঘরের দারুণ একটা ছবি এঁকেছেন হুতোম প্যাঁচা, কলমে। রেলে চড়ে কাশী যাবেন দুই বাবাজি। একজনের ভুঁড়ি মস্ত তাকিয়ার মতো। অন্যজন রোগা, যেন কঞ্চি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "On a river landing in Calcutta, 1860s, warm light: the round holy man stands on the left, the thin holy man stands on the right, side by side, looking at each other",
+     "chars": [
+      "MOTA",
+      "ROGA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s17b",
+     "reuse": "s17",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.15,
+     "crop_fy": 0.15
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "টুনুনাং টাং! স্টিমারের ঘণ্টা বাজছে। টিকিটের জানলায় ঠেলাঠেলি। মশাই, শ্রীরামপুর! বালি, বালি! আমার বর্ধমানেরটা দিন না!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.4,
+     "gain": 0.2
+    },
+    {
+     "kind": "crowd",
+     "at": 2,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "A big brass bell hangs from a wooden post at a river jetty in Calcutta, 1860s, bright morning; behind it, softly blurred, a plank ticket booth with a small square window and the backs of a waiting crowd in white and coloured clothes",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "জানলার ওপারে কেরানিবাবু। মাথায় কম্ফর্টার, মুখে শিস। দিব্যি গান ধরেছেন! এপারে মোটা বাবাজি চেঁচাচ্ছেন, টিকিটটা দিন মশাই, স্টিমার যে ছেড়ে দিলো!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Inside a small wooden ticket booth, 1860s: in front a Bengali clerk of thirty with a grey woollen scarf wrapped round his head and ears sits at his desk whistling with round lips, looking up happily; behind him, through a small square window, the worried face of the round holy man",
+     "chars": [
+      "MOTA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s19b",
+     "reuse": "s19",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "হলোও তাই। বাবাজিরা ঘাটে, স্টিমার মাঝগঙ্গায়! শেষে পাশের ঘাট থেকে আর একটা ধরে তবে রক্ষে। টিকিটের লাইনে মাথা গরম, এ রোগ তাহলে আজকের নয়!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.13,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Seen from behind on a wooden river jetty, 1860s: the round holy man and the thin holy man stand side by side watching a white paddle steamer with a black chimney move away on the wide river",
+     "chars": [
+      "MOTA",
+      "ROGA"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s20b",
+     "reuse": "s20",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "এবার সেই দিন। পনেরোই আগস্ট! তিরানব্বই বছর পরে এই তারিখেই দেশ স্বাধীন হবে, তখন কে জানতো? সকাল সাড়ে আটটা। হাওড়া স্টেশন মানে একটাই লাইন, একটাই প্ল্যাটফর্ম, মাথায় টিনের ছাউনি।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Morning at a very small new railway station in Bengal, 1854: a plain low red brick shed with an iron-sheet roof beside one single track and one low platform; a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform with three small dark red wooden railway carriages like horse coaches on iron wheels stands waiting, light steam, golden light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s21b",
+     "reuse": "s21",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ],
+   "chapter": "পনেরোই আগস্ট, সকাল সাড়ে আটটা"
+  },
+  {
+   "id": 21,
+   "narration_bn": "ভাড়া কত? সবচেয়ে দামি কামরায় তিন টাকা, সবচেয়ে সস্তায় সাত আনা। সাত আনায় কেমন গাড়ি জুটতো? পুরোনো বিবরণে তাকে কামরাও বলেনি। বলেছে, ট্রাক!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "A very simple open-sided wooden railway wagon with a flat plank roof on posts, Bengal, 1854: two men in white dhotis sit on its plank floor with cloth bundles on their laps, looking out, green fields behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s22b",
+     "reuse": "s22",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "ঘণ্টা পড়লো। সিটি বাজলো। একটা হ্যাঁচকা টান, ঘটাং! আস্তে আস্তে গড়াতে শুরু করলো চাকা। বাংলার প্রথম রেলযাত্রীরা চললেন হুগলির পথে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.3,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Close view of one large spoked iron wheel of an 1850s steam engine on a shining rail, its thick steel rod beside it, white steam rolling low over the wet ground, morning light",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.55
+    },
+    {
+     "id": "s23b",
+     "reuse": "s23",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.55,
+     "crop_fy": 0.55
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "জানলা দিয়ে কী দেখছিলেন তাঁরা? মনে মনে সাজিয়ে নিন। লাইনের ধারে কোলে বাচ্চা নিয়ে মা, লাঠি হাতে বুড়ো, গাছের ডালে ছেলের দল। সবাই হাঁ করে তাকিয়ে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Beside a railway line in a green field in Bengal, 1854: on the left a young mother in a white cotton sari with a red border holds a baby on her hip; on the right an old man with a white beard leans on a stick; both look in wonder at white steam blowing past from the left",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s24b",
+     "reuse": "s24",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "বালি। শ্রীরামপুর। চন্দননগর। তারপর হুগলি! সময় লাগলো একানব্বই মিনিট। গোটা দিনের হাঁটাপথ, দেড় ঘণ্টায় শেষ!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Wide view along the wide calm Hooghly river in flat green Bengal, 1854: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform pulls four small dark red wooden railway carriages like horse coaches on iron wheels along the green bank, past tall coconut palms and one old white house with arches, white steam in the blue sky",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ],
+   "texts": [
+    {
+     "text": "৯১ মিনিট!",
+     "say": "একানব্বই মিনিট",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "আচ্ছা, আজকের লোকালে ওইটুকু যেতে কতক্ষণ? মোটামুটি পঞ্চাশ মিনিট। একশো সত্তর বছরে বাঁচলো মোটে চল্লিশ মিনিট! অবশ্য আজকের লোকাল মাঝপথে থামে চোদ্দোবার। তখন থামতো তিন জায়গায়।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "Present day: a modern green and cream Indian suburban electric train stands at a clean sunny open platform in West Bengal, palm trees behind, blue sky",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s26b",
+     "reuse": "s26",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "তবে আসল চমকটা দিলেন যাত্রীরা। আগে অনেকেই মাথা নেড়েছিলেন, এ দেশের লোক রেলে চড়বে না। চেনা-অচেনা, উঁচু-নিচু, সবাই গায়ে গা লাগিয়ে বসবে? অসম্ভব!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "A wood-panelled office in Calcutta, 1853: two British gentlemen with side whiskers in black frock coats sit at a polished table with one rolled map between them; the one on the left rests his chin on his hand with a doubtful look, the other leans back with folded arms",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s27b",
+     "reuse": "s27",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ],
+   "chapter": "যা কেউ ভাবেনি"
+  },
+  {
+   "id": 27,
+   "narration_bn": "কী হলো শেষে? প্রথম ষোলো সপ্তাহে রেলে চড়লেন এক লাখ ন'হাজার ছ'শো চৌত্রিশ জন! সবচেয়ে ভিড় কোথায়? সেই সাত আনার ট্রাকে। তিরাশি হাজারেরও বেশি মানুষ!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 2,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Wide view from far away, Bengal, 1854, bright sunshine: a long open-sided wooden railway wagon with a plank roof is packed with small distant passengers in white dhotis, coloured saris and turbans, running through flat green rice fields",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s28b",
+     "reuse": "s28",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ],
+   "texts": [
+    {
+     "text": "১,০৯,৬৩৪ জন!",
+     "say": "এক লাখ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "ভাবুন একবার। পণ্ডিতমশাইয়ের পাশে জেলে, জেলের পাশে মৌলবি সাহেব, তাঁর পাশে ছেলে কোলে এক মা। চার রকম জীবন। আর চোখের সামনে একই ধানখেত।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "Three Bengali passengers sit side by side on a plank bench in an open-sided wooden railway wagon, 1854, all looking out to the left at green fields: an old Hindu pandit with white hair and a white shawl, a lean dark fisherman of thirty in a checked cloth, and a white-bearded Muslim scholar in a white cap and long white tunic",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s29b",
+     "reuse": "s29",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "পরের ফেব্রুয়ারিতে লাইন খুললো রানিগঞ্জ পর্যন্ত। সেদিন রীতিমতো উৎসব! ফুলে-পাতায় ঢাকা পথ দিয়ে অতিথিরা উঠলেন সাজানো স্টিমারে। আর বর্ধমানে? তাঁবু খাটিয়ে সাতশো লোকের ভোজ!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s30",
+     "p": "A long arched walkway covered with orange marigold garlands and green leaves leads down to a wide river, 1855, sunny winter morning; at its far end waits a white paddle steamer hung with flower garlands",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s30b",
+     "reuse": "s30",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "সেই আঠারোশো পঞ্চান্ন সালেরই একটা ইঞ্জিন আজও টিকে আছে। নাম ফেয়ারি কুইন। একদিন হাওড়া-রানিগঞ্জ লাইনে ডাকগাড়ি টানতো। বুড়ো বয়সে নাম তুলেছিল গিনেসের খাতায়, নিয়মিত চলা সবচেয়ে পুরোনো বাষ্পীয় ইঞ্জিন হিসেবে!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "In a quiet museum hall, soft window light: a beautifully kept small green 1855 steam engine with a very tall thin black chimney, polished brass dome and big spoked wheels stands alone on a short piece of track",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s31b",
+     "reuse": "s31",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "রেল ঢুকে পড়লো মনের ভেতরেও। কাঁথায় এতদিন ফুটতো পদ্ম, হাতি, মাছ। এবার ছুঁচ-সুতোয় ফুটলো ইঞ্জিন আর কামরা! ফোঁড়ে ফোঁড়ে ধোঁয়া!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Close view of an old white Bengal kantha quilt with running stitches: in the middle a simple folk-art steam engine with two carriages embroidered in red and blue thread, stitched curls of smoke, one red lotus flower beside it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s32b",
+     "reuse": "s32",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "আর অপু-দুর্গা? পথের পাঁচালীতে রেলের রাস্তা দেখবে বলে মাঠ-বিল ভেঙে ছুটেছিল দুই ভাইবোন। পথ হারিয়ে সেদিন আর দেখাই হলো না। বাড়ি ফিরে পিঠ বাঁচাতে দিদি বললো ঝুড়ি ঝুড়ি মিথ্যে!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "wind",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Seen from behind on a wide flat winter field of tall dry grass in Bengal, 1910s: a thin girl of eleven in a simple faded sari and her small brother in a short dhoti run hand in hand towards the far horizon",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s33b",
+     "reuse": "s33",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "এবার সেই তুলে রাখা গল্পটা। আঠারোশো তিয়াত্তর সাল। বাবার সঙ্গে বোলপুর চলেছে এগারো বছরের রবি। মাথায় জরির কাজ করা টুপি, বুকে ভয়। পা ফসকালেই নাকি আর রক্ষে নেই!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "A railway platform near Calcutta, 1873: the bearded father Debendranath stands on the left, the boy Rabi stands close beside him on the right looking up at a dark red wooden train carriage behind them, soft steam",
+     "chars": [
+      "FATHER",
+      "RABI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s34b",
+     "reuse": "s34",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.15,
+     "crop_fy": 0.15
+    }
+   ],
+   "chapter": "জানলার ধারের ছেলেটা"
+  },
+  {
+   "id": 34,
+   "narration_bn": "ছেলেটা পা তুললো। উঠে বসলো। কিচ্ছু হলো না! এত সহজ? তার সন্দেহ হলো, রেলে ওঠার আসল ব্যাপারটা নিশ্চয়ই এখনও বাকি!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "Inside a wooden railway carriage, 1873: the boy Rabi sits very stiff and upright on a plain wooden bench, eyes wide, both hands resting on his knees",
+     "chars": [
+      "RABI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "তারপর গাড়ি ছাড়লো। কোথায় ধাক্কা, কোথায় ছিটকে পড়া? বিপদের এতটুকু আভাস নেই! রবীন্দ্রনাথ নিজেই লিখেছেন, তাইতেই তাঁর মনটা গেল খারাপ হয়ে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Close portrait beside the open window of a wooden railway carriage, 1873: the boy Rabi pouts, let down and a little cross, eyebrows drawn up, green fields outside",
+     "chars": [
+      "RABI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s36b",
+     "reuse": "s36",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.15,
+     "crop_fy": 0.15
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "হঠাৎ চোখ গেল বাইরে। সবুজ-নীল গাছের সারি, বিরাট মাঠ, ছায়ায় ঢাকা গ্রাম। সব ছুটছে! রেলের দু'ধারে যেন দুটো ছবির ঝরনা। মন খারাপ আর কতক্ষণ টেকে?",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "wind",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Seen from behind inside a wooden railway carriage, 1873: the boy Rabi leans at the wide open window; outside, flat bright green fields, blue-green rows of trees and a shady village of thatched huts rush past in golden light",
+     "chars": [
+      "RABI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s37b",
+     "reuse": "s37",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "হাওড়ার সেই টিনের ছাউনি আর নেই। এখন লাল ইটের বিরাট স্টেশন। শুধু ঝরনাটা বদলায়নি। আজও ট্রেন ছাড়লে কোনো এক খুদে জানলায় নাক ঠেকিয়ে বসে। আর পাশের দাদুও আড়চোখে তাকান সেদিকেই!",
+   "mood": "farewell",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "Present day, inside an Indian train, warm light: a small Bengali child of five in a yellow shirt sits with nose close to the window, looking out at green fields; beside the child a grandfather of seventy with white hair and glasses, in a white panjabi, smiles at the same view",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s38b",
+     "reuse": "s38",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "আপনার জীবনের প্রথম রেলযাত্রা কোন স্টেশন থেকে কোন স্টেশন? সঙ্গে কে ছিলেন? কমেন্টে স্টেশনদুটোর নাম লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "Golden evening, flat rice fields of Bengal: a train seen from far away curves gently towards a tiny country station with one big banyan tree, long warm light, birds in the wide sky",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s39b",
+     "reuse": "s39",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "On the right, very large, coming straight at us along a track: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform, thick white steam round its wheels; in front of it at the edge of the track, seen from behind, one small village boy in a white dhoti stands staring up at it. The left background is plain flat bright green rice field under a pale sky, Bengal, 1854"
+  },
+  {
+   "id": "t2",
+   "p": "On the right, very large: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform tied with thick ropes on the wooden deck of a sailing ship; on the shore in front of it one brown kangaroo looks up at the engine in surprise. The left background is a plain calm bright blue sea and pale sky, 1854"
+  }
+ ],
+ "youtube": {
+  "title": "ইঞ্জিন গেল অস্ট্রেলিয়া, কামরা গেল সমুদ্রে! তবু বাংলার প্রথম রেল চললো কীভাবে? | First Train 1854",
+  "comment": "আপনার জীবনের প্রথম রেলযাত্রা কোন স্টেশন থেকে কোন স্টেশন? সঙ্গে কে ছিলেন? লিখে জানান 🚂",
+  "tags": [
+   "বাংলার প্রথম রেলগাড়ি",
+   "প্রথম রেল ১৮৫৪",
+   "হাওড়া স্টেশন",
+   "হাওড়া স্টেশনের ইতিহাস",
+   "ভারতীয় রেলের ইতিহাস",
+   "রেলের ইতিহাস",
+   "পুরোনো কলকাতা",
+   "রবীন্দ্রনাথের ছোটবেলা",
+   "সেকালের গল্প",
+   "বাংলার ইতিহাস",
+   "অজানা ইতিহাস",
+   "first train in bengal",
+   "howrah station history",
+   "indian railways history",
+   "east indian railway",
+   "bengali documentary",
+   "bangla itihas",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "কামরা খোয়া গেল সমুদ্রে। ইঞ্জিন ঘুরে এলো অস্ট্রেলিয়া। তবু ১৮৫৪ সালের ১৫ আগস্ট হাওড়া থেকে ছাড়লো বাংলার প্রথম রেলগাড়ি! কীভাবে?\n\nটিকিটঘরের কাণ্ড, সাত আনার ট্রাক, আর এগারো বছরের রবীন্দ্রনাথের প্রথম রেলে চড়া। বাংলার প্রথম রেলের গল্প।\n\nCHAPTERS\n\n📚 তথ্যসূত্র: G. Huddleston, History of the East Indian Railway (1906); Indian Railways Fan Club (IRFCA); FIBIS; Illustrated London News (১৮৫৫, Victorian Web); হুতোম প্যাঁচার নকশা (কালীপ্রসন্ন সিংহ); রবীন্দ্রনাথ ঠাকুর (জীবনস্মৃতি); বিভূতিভূষণ বন্দ্যোপাধ্যায় (পথের পাঁচালী)। কামরার জাহাজ ডুবেছিল না চড়ায় আটকেছিল, তা নিয়ে বিবরণে তফাত আছে। ইঞ্জিন অস্ট্রেলিয়া ঘুরে এসেছিল বলে একাধিক বিবরণে আছে; জাহাজ পথ ভুলেছিল, এটা প্রচলিত কাহিনি। মাঠের চাষি, লাইনের ধারের দর্শক আর পাশাপাশি বসা চার যাত্রী কল্পনার।\n\nRELATED\n\nআপনার জীবনের প্রথম রেলযাত্রা কোন স্টেশন থেকে কোন স্টেশন? কমেন্টে লিখুন।\nSUBSCRIBE\n\nBengal's first train, 1854: the carriages were lost at sea and the engine travelled by way of Australia, yet the first passenger train left Howrah for Hooghly on 15 August 1854. Bengali history documentary.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#বাংলারইতিহাস #প্রথমরেলগাড়ি #হাওড়াস্টেশন #ভারতীয়রেল #সেকালেরগল্প #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1
+  ],
+  "title": "ইঞ্জিন গেল অস্ট্রেলিয়া! তবু চললো বাংলার প্রথম রেল 😲"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean"
+}
