@@ -10,7 +10,7 @@ K = {
 }
 P = {
 "s07b": ([], "Golden winter morning in a small-town Bengal lane, 1974, seen from behind: a dark green goods lorry with an open wooden back drives slowly away down the lane, its back crowded with cheerful men in sweaters and mufflers and women in shawls, seen from behind and waving, thin dust in the sunlight"),
-"s09b": (["JETHU"], "Winter morning in a small-town Bengal lane, 1974, waist-up view: Jethu stands very straight with both hands behind his back, a stern schoolmaster look over his glasses, one eyebrow raised, old tiled houses and soft mist behind him"),
+"s09b": (["SUDHIR"], "Winter morning in a small-town Bengal lane, 1974, waist-up view: Sudhir stands very straight with both hands behind his back, a stern schoolmaster look over his glasses, one eyebrow raised, old tiled houses and soft mist behind him"),
 "s14b": ([], "Close view on pale river sand, winter morning, 1974: an open school exercise book lying on the sand, on its page a child's simple pencil drawing of a long dam with a row of arches and wavy water, one stub of a pencil beside it, a jute sack of potatoes behind"),
 "s26b": ([], "Close still life, sunny pale river sand, winter noon, 1974: a neat row of round stitched brown-green sal leaf plates on a long mat, each with steaming white rice, dark red mutton curry with potato, a spoon of red tomato chutney and one round crisp papad"),
 "s29b": ([], "Golden late afternoon on an earth road along a river, Bengal, 1974, seen from behind: a cycle-rickshaw goes away under green trees; a thin rickshaw driver in a checked lungi sits on the bicycle saddle in front, pedalling; an old grey-haired woman in a white sari sits on the seat behind him under a folded black hood"),
