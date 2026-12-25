@@ -1,0 +1,77 @@
+{
+ "badge": "",
+ "variants": [
+  {
+   "art": "tools/longform/saban_shampoo/t1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text_side": "left",
+   "text_w": 0.52,
+   "badge": null,
+   "lines": [
+    [
+     "সাবান নেই!",
+     "yellow"
+    ],
+    [
+     "শ্যাম্পু নেই!",
+     "white"
+    ]
+   ],
+   "title": "সাবান নেই, শ্যাম্পু নেই! ১৫০ বছর আগে বাঙালি চুল আর কাপড় ধুতো কীভাবে? | Life Before Soap and Shampoo",
+   "text_top": 34,
+   "pill": "তাহলে কী?",
+   "pill_w": 250
+  },
+  {
+   "art": "tools/longform/saban_shampoo/t1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text_side": "left",
+   "text_w": 0.52,
+   "badge": null,
+   "lines": [
+    [
+     "শ্যাম্পুর গলি",
+     "yellow"
+    ],
+    [
+     "কলকাতায়!",
+     "white"
+    ]
+   ],
+   "title": "কলকাতায় ছিল শ্যাম্পুর গলি! সাবান আসার আগে বাঙালির স্নানের গল্প | Old Bengal Bathing Secrets",
+   "text_top": 34,
+   "pill": "১৫০ বছর আগে",
+   "pill_w": 250
+  },
+  {
+   "art": "tools/longform/saban_shampoo/t2.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "text_side": "left",
+   "text_w": 0.52,
+   "badge": null,
+   "lines": [
+    [
+     "ছাই দিয়ে",
+     "yellow"
+    ],
+    [
+     "কাপড় সাদা!",
+     "white"
+    ]
+   ],
+   "title": "কলাগাছের ছাইয়ে ধবধবে কাপড়! ১৫০ বছর আগে সাবান ছাড়া চলতো কীভাবে? | Bengal Before Soap",
+   "text_top": 34,
+   "pill": "সাবান ছাড়া",
+   "pill_w": 250
+  }
+ ]
+}
