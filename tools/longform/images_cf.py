@@ -343,7 +343,20 @@ def _old_year(setting: str) -> bool:
     return any(int(y) < 1950 for y in re.findall(r"\b(1[0-9]{3})\b", setting or ""))
 
 
+def lean_prompt(sh: dict, spec: dict) -> str:
+    """Only what should be seen, said once. FLUX has no negative prompt: the shared rules above ("no glass panes, no
+    snow, no moon, no shirts, no extra hands, except tulsi beads") put just those things into 30 of 43 pictures of
+    purono_rannaghar (25 Dec 2026). An episode opts in with "prompt_mode": "lean"."""
+    chars, names = spec.get("characters", {}), sh.get("chars", [])
+    who = "".join(f"Image {i + 1} is {chars[n]}. Keep this same face, age and clothing. " for i, n in enumerate(names))
+    style, place = sh.get("style") or spec["style"], spec.get("paint_setting", spec.get("setting", ""))
+    kind = "A bright, bold YouTube thumbnail painting. " if sh.get("thumb") else ""
+    return f"{kind}{style}. {who}{sh['p']}. {place}.".replace("..", ".")
+
+
 def shot_prompt(sh: dict, spec: dict, out: Path) -> str:
+    if spec.get("prompt_mode") == "lean":
+        return lean_prompt(sh, spec)
     style, chars, props = sh.get("style") or spec["style"], spec.get("characters", {}), spec.get("props", {})
     names = sh.get("chars", [])
     pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]

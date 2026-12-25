@@ -27,3 +27,12 @@ def test_a_shot_abroad_drops_the_bengal_rule_and_an_old_shot_can_ask_for_the_per
     assert images_cf.CULTURE not in lake and images_cf.ANATOMY in lake
     ghat = images_cf.shot_prompt({"id": "s2", "period": True, "p": "a porter on the ghat in 1833"}, spec, Path("."))
     assert images_cf.CULTURE in ghat and images_cf.PERIOD in ghat
+
+
+def test_lean_prompt_names_only_what_should_be_seen():
+    """25 Dec 2026: "no glass window panes", "no snow", "except tulsi beads" painted exactly those things."""
+    spec = {"prompt_mode": "lean", "style": "Oil painting", "paint_setting": "Rural Bengal, 1926",
+            "characters": {"T": "Thakuma, sixty-five, in a white sari"}, "scenes": []}
+    p = images_cf.shot_prompt({"id": "a", "chars": ["T"], "p": "Thakuma sits by the oven"}, spec, None)
+    assert "Image 1 is Thakuma" in p and "sits by the oven" in p and "1926" in p
+    assert not any(w in p.lower() for w in (" no ", "never", "without", "moon", "snow", "glass", "beads"))
