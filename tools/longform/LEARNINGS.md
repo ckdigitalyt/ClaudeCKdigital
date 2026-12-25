@@ -425,3 +425,8 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
   review had looked at people, hands and food, not at walls, windows, wrists and the horizon: check those four places on every
   picture. Fixed free with OpenCV instead of repainting; retouched files go in `tools/longform/retouched/EPISODE/` and
   `fill_from_sheets.sh` puts them over the cached ones.
+
+## 25 Dec 2026: painting a 1970s story (choruibhati)
+- "winter" in a prompt puts snow in Bengal: write "mild dry sunny January day, green trees". "bonnet open" lifts the cab roof; leave it out.
+- One raised hand plus an undescribed second arm gives three arms: say what both hands do. A named person needs its `chars` entry, or the clothes change.
+- Heads are cut at the default framing: for waist-up pictures set `cy` 0 to 0.2, and check with framing.py before the build.
