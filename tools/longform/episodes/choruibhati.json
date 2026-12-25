@@ -1352,46 +1352,6 @@
   {
    "id": "t2",
    "p": "On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain wide winter river in warm morning light, Winter 1974, Bengal"
-  },
-  {
-   "id": "uc1",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft golden morning side light, gentle warm film tones, every face in crisp sharp focus",
-   "p": "Image 1 is the picture to follow: keep its exact layout, the parked lorry with the wooden body, river sand, two black pots on the brick fire, the big plate of rice and mutton curry at the lower left, the empty pale sky at the upper left and the warm light. The people are now exactly four, a little larger, all Bengali from West Bengal with brown skin and clear, sharply focused, well-formed faces and soft closed-lip smiles: in the cane armchair a grandmother of sixty-five with neat grey hair, plain borderless white cotton sari, grey shawl and bare wrists; standing behind her chair her son, a thin schoolmaster of forty-five with black-rimmed glasses, thick black moustache, white panjabi and brown sleeveless sweater; by the lorry a stocky round-faced clean-shaven driver with short black hair, khaki shirt and red checked cotton muffler; next to him a woman of forty in a printed cotton sari with a green blouse, her face turned to us",
-   "props": [
-    "PICNIC_B"
-   ]
-  },
-  {
-   "id": "uc2",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft golden morning side light, gentle warm film tones, every face in crisp sharp focus",
-   "p": "Image 1 is the picture to follow: keep its exact layout, the parked lorry with the wooden body, river sand, two black pots on the brick fire, the big plate of rice and mutton curry at the lower left, the empty pale sky at the upper left and the warm light. The people are now exactly four, a little larger, all Bengali from West Bengal with brown skin and clear, sharply focused, well-formed faces and soft closed-lip smiles: in the cane armchair a grandmother of sixty-five with neat grey hair, plain borderless white cotton sari, grey shawl and bare wrists; standing behind her chair her son, a thin schoolmaster of forty-five with black-rimmed glasses, thick black moustache, white panjabi and brown sleeveless sweater; by the lorry a stocky round-faced clean-shaven driver with short black hair, khaki shirt and red checked cotton muffler; next to him a woman of forty in a printed cotton sari with a green blouse, her face turned to us",
-   "props": [
-    "PICNIC_B"
-   ]
-  },
-  {
-   "id": "uc3",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft golden morning side light, gentle warm film tones, every face in crisp sharp focus",
-   "p": "Image 1 is the picture to follow: keep its exact layout, the parked lorry with the wooden body, river sand, two black pots on the brick fire, the big plate of rice and mutton curry at the lower left, the empty pale sky at the upper left and the warm light. The people are now exactly four, a little larger, all Bengali from West Bengal with brown skin and clear, sharply focused, well-formed faces and soft closed-lip smiles: in the cane armchair a grandmother of sixty-five with neat grey hair, plain borderless white cotton sari, grey shawl and bare wrists; standing behind her chair her son, a thin schoolmaster of forty-five with black-rimmed glasses, thick black moustache, white panjabi and brown sleeveless sweater; by the lorry a stocky round-faced clean-shaven driver with short black hair, khaki shirt and red checked cotton muffler; next to him a woman of forty in a printed cotton sari with a green blouse, her face turned to us",
-   "props": [
-    "PICNIC_B"
-   ]
-  },
-  {
-   "id": "uc4",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft golden morning side light, gentle warm film tones, every face in crisp sharp focus",
-   "p": "Image 1 is the picture to follow: keep its exact layout, the parked lorry with the wooden body, river sand, two black pots on the brick fire, the big plate of rice and mutton curry at the lower left, the empty pale sky at the upper left and the warm light. The people are now exactly four, a little larger, all Bengali from West Bengal with brown skin and clear, sharply focused, well-formed faces and soft closed-lip smiles: in the cane armchair a grandmother of sixty-five with neat grey hair, plain borderless white cotton sari, grey shawl and bare wrists; standing behind her chair her son, a thin schoolmaster of forty-five with black-rimmed glasses, thick black moustache, white panjabi and brown sleeveless sweater; by the lorry a stocky round-faced clean-shaven driver with short black hair, khaki shirt and red checked cotton muffler; next to him a woman of forty in a printed cotton sari with a green blouse, her face turned to us",
-   "props": [
-    "PICNIC_B"
-   ]
-  },
-  {
-   "id": "uc5",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, soft golden morning side light, gentle warm film tones, every face in crisp sharp focus",
-   "p": "Image 1 is the picture to follow: keep its exact layout, the parked lorry with the wooden body, river sand, two black pots on the brick fire, the big plate of rice and mutton curry at the lower left, the empty pale sky at the upper left and the warm light. The people are now exactly four, a little larger, all Bengali from West Bengal with brown skin and clear, sharply focused, well-formed faces and soft closed-lip smiles: in the cane armchair a grandmother of sixty-five with neat grey hair, plain borderless white cotton sari, grey shawl and bare wrists; standing behind her chair her son, a thin schoolmaster of forty-five with black-rimmed glasses, thick black moustache, white panjabi and brown sleeveless sweater; by the lorry a stocky round-faced clean-shaven driver with short black hair, khaki shirt and red checked cotton muffler; next to him a woman of forty in a printed cotton sari with a green blouse, her face turned to us",
-   "props": [
-    "PICNIC_B"
-   ]
   }
  ],
  "youtube": {
@@ -1429,11 +1389,5 @@
   "title": "পরপর তিন বছর একই জায়গায় লরি খারাপ! কেন? 😲"
  },
  "extra_shorts": [],
- "prompt_mode": "lean",
- "props": {
-  "PICNIC_B": {
-   "img": "tools/longform/drafts/2026-12-25/picnic_B_original.jpg",
-   "desc": "the picnic picture to follow"
-  }
- }
+ "prompt_mode": "lean"
 }
