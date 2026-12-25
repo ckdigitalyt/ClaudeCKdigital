@@ -1521,6 +1521,41 @@
    "chars": [],
    "id": "t19",
    "p": "A realistic vintage colour film photograph, 35mm look, fine grain, natural skin texture, sharp focus on the face. Winter night before dawn in an open field in Bengal, 1790s, deep blue mist and a clear starry sky. Close view of one Bengali village woman of forty in a coarse off-white cotton sari with a dark red border drawn over her head and a brown cotton shawl, in the left half of the picture, kneeling. She lifts a thin round sheet of clear ice, like a pane of glass, out of a shallow red clay saucer with both hands and looks at it in wonder; warm orange light from a small brass oil lamp on the ground shines through the ice onto her face. Behind her hundreds of small shallow red clay saucers stand in long rows on yellow straw into the dark. The upper right side of the picture is empty dark blue sky."
+  },
+  {
+   "chars": [],
+   "id": "t20",
+   "p": "Kolkata river ghat before dawn, 1833. Close view, head and shoulders, left half of the picture: one lean Bengali porter of forty, black moustache, dark red cotton turban, plain collarless off-white handwoven cotton tunic. He jumps back in shock, eyes wide, mouth open, staring down at the ice. One hand is raised beside his cheek, palm open towards us, five straight spread fingers. His other arm hangs down out of the picture. Bottom centre: a big clear block of ice glowing pale blue, white cold mist rising from it. Right half: empty dark blue misty river.",
+   "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t21",
+   "p": "Kolkata river ghat before dawn, 1833. Close view, left half of the picture: one lean Bengali porter of forty, black moustache, dark red cotton turban, plain collarless off-white handwoven cotton tunic. He has touched ice for the first time and pulls back in shock, eyes wide, mouth open, looking at the ice. He clutches his right fist tightly in his left hand against his chest. Bottom centre: a big clear block of ice glowing pale blue, white cold mist rising from it. Right half: empty dark blue misty river.",
+   "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t22",
+   "p": "Kolkata river ghat before dawn, 1833. Very close view of the face, left half of the picture: one lean Bengali porter of forty, black moustache, dark red cotton turban, plain collarless off-white handwoven cotton tunic, shouting in shock, eyes wide, leaning away from the ice, chest and shoulders only, arms down out of the picture. Lower centre: a big clear block of ice glowing pale blue, white cold mist rising from it, lighting his chin cool blue. Right half: empty dark blue misty river.",
+   "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t23",
+   "p": "Kolkata river ghat before dawn, 1833. Close view, left half of the picture: one lean Bengali porter of forty, black moustache, dark red cotton turban, plain collarless off-white handwoven cotton tunic. He stretches one arm to a big clear block of ice glowing pale blue, white cold mist rising from it at the bottom centre and touches its top with the tip of one pointing finger; his head pulls back, eyes wide, mouth open in shock. Right half: empty dark blue misty river.",
+   "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t24",
+   "p": "Shady Kolkata lane, 1833. Close view, left half of the picture: one Bengali house servant of fifty, grey moustache, white cotton turban, collarless long white cotton tunic, red cloth sash. He holds one lump of clear ice on his two cupped palms in front of his chest and looks down at it, worried and tender. Water drips from his hands. The ice shines pale blue. Right half: empty dark shade.",
+   "style": "Real colour film photograph, a still from a beautifully shot Bengali period film, 35mm lens, natural skin with fine lifelike detail, warm amber light on the face against deep blue night, the face in crisp sharp focus",
+   "prompt_mode": "lean"
   }
  ],
  "lane": "food",
