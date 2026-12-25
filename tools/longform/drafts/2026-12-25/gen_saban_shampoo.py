@@ -109,6 +109,11 @@ for q in sc:
         if h['id'] in CY and not h.get('archive'): h['cy']=h['crop_fy']=CY[h['id']]
         if h['id']=='s09b': h['focus']=[.68,.4]
         if h['id']=='s22b': h['zoom']=1.05
+ARF=dict(s35b=([.5,.5],[.82,.86],.5),s36=([.5,.5],[.82,.85],.5),s36b=([.5,.5],[.82,.85],.5))
+for q in sc:
+    for h in q['shots']:
+        if h['id'] in ARF: h['focus'],h['zoom'],h['cy']=ARF[h['id']]; h['crop_fy']=.8
+        if h['id']=='s39b': h['cy']=.42; h['crop_fy']=.4; h['zoom']=.95; h['focus']=[.5,.42]
 ep=dict(title="সাবান-শ্যাম্পুর আগে",title_sub="বাংলা · ১৫০ বছর আগে",series='sekal',format='documentary',lane='history',keyword='সাবান শ্যাম্পুর আগে',
  style="Realistic classical oil painting, warm earthy reds and browns, soft natural light, fine visible brushwork, true-to-life faces and proportions",
  setting="Bengal, India, 1810 to 1930, a documentary about washing before soap and shampoo: village ponds, river ghats, north Calcutta houses and lanes about 1875; one scene in Brighton, England, 1822",

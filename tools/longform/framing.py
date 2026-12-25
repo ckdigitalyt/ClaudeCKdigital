@@ -25,6 +25,8 @@ def shots_of(ep: dict) -> list:
         for x in s["shots"]:
             d = {k: v for k, v in x.items() if k not in ("p", "chars", "reuse", "light", "archive")}
             d["img"] = f'{ep["img_dir"]}/{x.get("reuse", x["id"])}.jpg'
+            if x.get("archive"):  # the real old picture is what the viewer sees (its head was cut off in saban_shampoo, 25 Dec)
+                d["img"] = x["archive"]
             if isinstance(d.get("zoom"), (int, float)):
                 d["zoom"] = [float(d["zoom"]), float(d["zoom"]) + 0.08]
             d["t0"] = t

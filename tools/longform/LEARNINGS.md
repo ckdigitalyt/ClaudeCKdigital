@@ -430,3 +430,5 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - "winter" in a prompt puts snow in Bengal: write "mild dry sunny January day, green trees". "bonnet open" lifts the cab roof; leave it out.
 - One raised hand plus an undescribed second arm gives three arms: say what both hands do. A named person needs its `chars` entry, or the clothes change.
 - Heads are cut at the default framing: for waist-up pictures set `cy` 0 to 0.2, and check with framing.py before the build.
+- Real archive pictures (archive_frame.py) need zoom about [.82, .85] with cy .5 and crop_fy .8, or the head and the Bengali label are cut
+  (saban_shampoo's first upload). framing.py now shows the archive picture itself. Lanes must be bhoot, food or history (tested).
