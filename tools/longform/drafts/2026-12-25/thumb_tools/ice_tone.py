@@ -17,12 +17,12 @@ words[608:714, 419:777] = 1
 words = blur(words, 1.0)
 # ice: the block itself, by shape and by its blue
 box = np.zeros((H, W), np.uint8)
-cv2.fillPoly(box, [np.int32([(150, 500), (330, 484), (960, 486), (1180, 508), (1200, 540), (1195, 719), (112, 719), (112, 520)])], 1)
+cv2.fillPoly(box, [np.int32([(135, 535), (200, 516), (420, 510), (960, 512), (1150, 520), (1190, 545), (1195, 719), (112, 719), (118, 550)])], 1)
 cold = (b > r - 6).astype(np.uint8)
 cold = cv2.morphologyEx(cv2.morphologyEx(cold, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)), cv2.MORPH_CLOSE, np.ones((25, 25), np.uint8))
 ice = blur(box * cold, 3)
 t = a @ np.float32([.35, .5, .15])
-t = np.clip((t - t.mean()) * 1.05 + t.mean(), 0, 255) / 255
+t = np.clip((t - t.mean()) * 1.18 + t.mean(), 0, 255) / 255
 t = t + .30 * t * (1 - t) ** 2 * 2  # lift the dark faces
 s = np.stack([t ** .74 * 255, t ** 1.02 * 206, t ** 1.42 * 134], -1)  # warm brown, not grey (owner, 25 Dec)
 s += np.random.default_rng(1).normal(0, 4.5, t.shape)[..., None]
