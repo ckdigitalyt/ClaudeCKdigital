@@ -404,3 +404,12 @@ Thumbnail and views: runner in full sprint, robbers watching from the trees, "�
 postman reading a letter, "100 साल पहले चिट्ठी कैसे पहुँचती थी?" 138k (Krishna Docs); "রানারের মাইনে কত?" 41k; still runner with a tiger
 behind, "डाक पहुँची... डाकिया नहीं!" 39k (61x that channel's average); "বাঘের মুখে চিঠি!" with a leaping tiger 24k; "ডাক-রানারের এক রাত!" 20k.
 Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (Kolkata). Drawn thumbnails should match a drawn film (owner).
+
+## 25 Dec 2026: "no X" in a picture prompt paints X (purono_rannaghar)
+- FLUX has no negative prompt. The shared rules ("no glass panes, no snow, no moon, no shirts, except tulsi beads") put just
+  those things into about 30 of the first 43 kitchen pictures: panes, snow, hills, bulbs, beads, third arms.
+- `"prompt_mode": "lean"` in an episode sends only style + who + scene + place, about 700 characters, everything stated
+  positively. Most pictures passed after one repaint. Use it for every new painted episode.
+- Also learnt: "firelight"/"oil lamp" in the style paints fire in every pot; "YouTube thumbnail" paints fake lettering;
+  "bare mud wall behind" removes windows; for two people name them by looks and side ("on the left the moustached man
+  Jethu"), left person first in "chars"; say where BOTH hands are; "both hands raised", not one, stops a third hand.
