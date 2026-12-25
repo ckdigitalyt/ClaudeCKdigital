@@ -104,7 +104,7 @@ A Bengali winter picnic story, 1974: three years running, the picnic lorry break
 W="Winter 1974, Bengal"
 THA=[dict(id='t1',chars=['ANWAR'],p=f"On the right, large, waist up: {AN} faces us holding up both open palms black with soot, lips pressed together, trying not to smile; behind him {LORRY} with its bonnet raised open. The left background is a plain pale misty winter river, {W}"),
  dict(id='t2',p=f"On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them {LORRY}. The left background is a plain wide winter river in warm morning light, {W}"),
- dict(id='t3',chars=['TUKU'],p=f"On the right, large: {TK} stands in front looking straight at us with wide puzzled eyes; behind her {AN} holds up both palms black with soot beside the raised bonnet of {LORRY}. The left background is a plain pale misty winter river, {W}")]
+ ]
 FIX=json.load(open('/tmp/claude-0/s/380597085091/scratchpad/picnic/fix.json'))
 for h in [h for s in sc for h in s['shots']]+THA:
     if h['id'] in FIX: h['p']=FIX[h['id']]
@@ -112,6 +112,13 @@ for q in sc:
     if q['id']==27: q['shots'][1:]=[dict(id='s28b',reuse='s27',move='push',focus=[.66,.4],zoom=1.36,cy=.2,crop_fy=.2)]
 for h in [h for s in sc for h in s['shots']]:
     if h['id']=='s28': h['chars']=['THAKUMA']
+CYS=dict(s01=.6,s02=.75,s02b=.1,s05=.8,s05b=.8,s07=0,s07b=0,s09=0,s09b=0,s12=.05,s13=0,s13b=0,s15=0,s15b=0,s17=.02,s17b=.08,s18=.1,s18b=.1,s19=0,s19b=.2,s21=0,s21b=0,s23=.05,s23b=.05,s25=0,s25b=0,s28=.2,s28b=0,s27=0,s27b=0,s29=0,s29b=0,s30=.75,s32=.2,s32b=.2,s33=.2,s33b=.25,s34=0,s34b=0,s35=0,s35b=0,s36=.12,s36b=.15,s37=0,s37b=0,s38=.18,s38b=.2)
+for q in sc:
+    if q['id']==9: q['shots']=[dict(id='s10b',p="Early misty morning, 1974: an old dark green goods lorry drives along a dusty red-earth road beside a wide pale river, dust rising behind its wheels",move='pan_left',focus=[.5,.5],cy=.6,crop_fy=.6)]+q['shots'][:1]; q['sfx']=[dict(kind='fire',at=8,gain=.13)]
+    if q['id']==11: q['shots'].append(dict(id='s12b',reuse='s12',move='push',focus=[.5,.7],zoom=1.36,cy=.85,crop_fy=.85))
+    if q['id']==37 and len(q['shots'])>1: q['shots'][1]['focus']=[.45,.4]
+    for h in q['shots']:
+        if h['id'] in CYS: h['cy']=h['crop_fy']=CYS[h['id']]
 ep=dict(title="শীতের চড়ুইভাতি",title_sub="সিউড়ি · শীত ১৯৭৪",series='sekal',format='story',lane='nostalgia',keyword='সেকালের চড়ুইভাতি',
  style="Realistic classical oil painting, warm golden morning light, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
  setting="Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",
@@ -120,7 +127,7 @@ ep=dict(title="শীতের চড়ুইভাতি",title_sub="সিউ
   tags=["চড়ুইভাতি","শীতের পিকনিক","সেকালের পিকনিক","বনভোজন","পুরোনো দিনের কথা","বাংলা গল্প","নস্টালজিয়া","ছোটবেলার স্মৃতি","ঠাকুমার গল্প","মশানজোড়","সিউড়ি","বীরভূম","ময়ূরাক্ষী","শালপাতা","পাড়ার পিকনিক","bengali picnic","bengali nostalgia story","bangla golpo","golpo janla","গল্পজানলা"],description=desc),
  short=dict(scenes=[0,1],title="পরপর তিন বছর একই জায়গায় লরি খারাপ! কেন? 😲"),extra_shorts=[],prompt_mode='lean')
 json.dump(ep,open(R+'episodes/choruibhati.json','w'),ensure_ascii=False,indent=1)
-bl=lambda a,b,c:[dict(t=a,at=[36,30],w=520,h=130,c='yellow'),dict(t=b,at=[36,196],w=480,h=180,c='white'),dict(t=c,at=[36,412],w=320,h=80,c='white',bg='red')]
+bl=lambda a,b,c:[dict(t=a,at=[36,30],w=520,h=130,c='yellow'),dict(t=b,at=[36,196],w=480,h=180,c='white'),dict(t=c,at=[36,604],w=300,h=76,c='white',bg='red')]
 vb=lambda art,a,b,c,title:dict(art=f'tools/longform/choruibhati/{art}.jpg',focus=[.5,.5],badge=None,title=title,blocks=bl(a,b,c))
-json.dump(dict(badge='',variants=[vb('t1','আবার খারাপ','লরি!','১৯৭৪-এর পিকনিক',T[0]),vb('t2','পিকনিকের লরিতে','চেয়ার কেন?','শীত, ১৯৭৪',T[1]),vb('t3','লরি থামলো','কেন?','১৯৭৪-এর পিকনিক',T[2])]),open(R+'episodes/choruibhati_thumb.json','w'),ensure_ascii=False,indent=1)
+json.dump(dict(badge='',variants=[vb('t1','আবার খারাপ','লরি!','১৯৭৪-এর পিকনিক',T[0]),vb('t2','পিকনিকের লরিতে','চেয়ার কেন?','শীত, ১৯৭৪',T[1]),vb('s02','লরি থামলো','কেন?','১৯৭৪-এর পিকনিক',T[2])]),open(R+'episodes/choruibhati_thumb.json','w'),ensure_ascii=False,indent=1)
 sh=[h for s in sc for h in s['shots']]; print(len(sc),len(sh),'painted',sum('p' in h for h in sh),[len(x) for x in T],sum(map(len,N.values())))
