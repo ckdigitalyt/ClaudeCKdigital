@@ -45,3 +45,13 @@
 - Weak: ১৮৫৪ / হাওড়া থেকে হুগলি / "ঐতিহাসিক যাত্রা" titles: 2,271 (jxrl6mi27fs), 1,241, 1,034, 851. Even the Australia hook failed with a dark crowd thumbnail: 758 (fzyb1LPAe5U);
   with "৩ টাকা বনাম ৭ আনা!" it reached 110,472 (WXeCOtEO2Fc).
 - Pattern: "N বছর আগে ... প্রথম রেলগাড়ি কীভাবে চলেছিল" + huge plain words "প্রথম রেলগাড়ি" + the engine in a strange or startling scene, bright daylight. Copies of it also failed (AqH4n7nbkTg 1,896).
+
+## Picnic packaging (read 25 Dec 2026; owner rejected the "আবার খারাপ লরি!" driver thumbnail)
+- "শীতের পিকনিক" in title and on the picture: cartoons 2,493,506 / 724,905 / 570,575 / 377,397. Remembered family: 4PfaSW8ADek 471K (title lists lorry, place, songs, meat pot).
+  P3V9tsRa2A8 136,915: people round a cooking fire, food in front. wo4Stnz8LnY 245,733: warm parent-child moment.
+- Weak: "১০০ বছর আগের" picnic 3,874 / 3,431; a near copy of P3V9tsRa2A8's title 226; Anu's 1980 picnic 9,992.
+- Proposed: title "৫০ বছর আগের শীতের পিকনিক: মাঝপথে থামা লরি, মাংসের হাঁড়ি আর ঠাকুমার গোপন ইচ্ছে"; thumb_choruibhati_new.jpg (scene 27).
+## Soap packaging
+- ftmFPcAcC3M 11,675,764 and J-BvqJ1Rwsw 2,383,033 (Hindi), zyIUIwBk2W8 161,107 in 3 days (Bengali: soap, shampoo, toothpaste did not exist; how did Bengalis stay clean 150 years ago).
+  Picture: washing long hair, bowls of the materials in front; words "no soap". Weak: "history of soap/shampoo" titles 842-5,044; exact copies of the Hindi thumbnail 1,264-3,147.
+- The "শ্যাম্পুর গলি" title has no proven match. Proposed: "ঘরে সাবান ছিল না, শ্যাম্পুও না! ১৫০ বছর আগে বাঙালি স্নান করতো কীভাবে?"; thumb_saban_shampoo_new.jpg (scenes 10-19).
