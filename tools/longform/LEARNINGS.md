@@ -419,3 +419,9 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
   below the frame. Set "cy" (0 = top edge, 1 = bottom) and the same "crop_fy" on a shot: people 0-0.35, food 0.6-1.
 - Before every painted build run `python tools/longform/framing.py NAME` (8 s) and look at the sheets: first and last
   frame of every shot, instead of finding it after a 75-minute build.
+
+- **25 Dec 2026, modern things in the background.** The review of purono_rannaghar's check build at full size found overhead
+  wires, a wristwatch, a wall pipe, a stove chimney, glazing bars in a village window and hills in flat Bengal. The picture
+  review had looked at people, hands and food, not at walls, windows, wrists and the horizon: check those four places on every
+  picture. Fixed free with OpenCV instead of repainting; retouched files go in `tools/longform/retouched/EPISODE/` and
+  `fill_from_sheets.sh` puts them over the cached ones.

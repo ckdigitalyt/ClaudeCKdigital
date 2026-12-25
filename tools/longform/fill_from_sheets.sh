@@ -7,6 +7,13 @@
 set -u
 E="$1"; D="$2"
 [ -n "$E" ] && [ -n "$D" ] || exit 0
+# Pictures retouched by hand (tools/longform/retouched/<episode>/) win over every cache and every reviewed copy.
+retouched() {
+  local src; src="$(dirname "$0")/retouched/$E"
+  [ -d "$src" ] || return 0
+  mkdir -p "$D" && cp "$src"/*.jpg "$D"/ && echo "used $(ls "$src"/*.jpg | wc -l) retouched pictures for $E"
+}
+trap retouched EXIT
 for k in 1 2 3; do git fetch -q --depth 1 origin voice-test-results && break; sleep 5; done || exit 0
 T=$(mktemp -d)
 git archive FETCH_HEAD "sheets/$E" 2>/dev/null | tar -x -C "$T" 2>/dev/null || { echo "no reviewed pictures for $E"; exit 0; }
