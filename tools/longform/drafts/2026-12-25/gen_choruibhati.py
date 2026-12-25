@@ -119,7 +119,7 @@ for q in sc:
     if q['id']==37 and len(q['shots'])>1: q['shots'][1]['focus']=[.45,.4]
     for h in q['shots']:
         if h['id'] in CYS: h['cy']=h['crop_fy']=CYS[h['id']]
-ep=dict(title="শীতের চড়ুইভাতি",title_sub="সিউড়ি · শীত ১৯৭৪",series='sekal',format='story',lane='nostalgia',keyword='সেকালের চড়ুইভাতি',
+ep=dict(title="শীতের চড়ুইভাতি",title_sub="সিউড়ি · শীত ১৯৭৪",series='sekal',format='story',lane='history',keyword='সেকালের চড়ুইভাতি',
  style="Realistic classical oil painting, warm golden morning light, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
  setting="Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",
  paint_setting="Everything in the picture belongs to small-town West Bengal of its own year, simple and worn",characters=CHARS,voice_cast={},img_dir='tools/longform/choruibhati',seed=174,scenes=sc,thumb_art=THA,
