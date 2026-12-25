@@ -1,0 +1,1387 @@
+{
+ "title": "শীতের চড়ুইভাতি",
+ "title_sub": "সিউড়ি · শীত ১৯৭৪",
+ "series": "sekal",
+ "format": "story",
+ "lane": "nostalgia",
+ "keyword": "সেকালের চড়ুইভাতি",
+ "style": "Realistic classical oil painting, warm golden winter light, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
+ "setting": "Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",
+ "paint_setting": "Everything in the picture belongs to small-town West Bengal of its own year, simple and worn",
+ "characters": {
+  "TUKU": "Tuku, a thin Bengali girl of nine, medium brown skin, black hair in two short plaits tied with red ribbons, in a red hand-knitted woollen sweater over a plain blue cotton frock, white canvas shoes",
+  "THAKUMA": "Thakuma, a small gentle Bengali grandmother of sixty-five, dark brown skin, fine wrinkles, grey hair in a neat low bun, in a crisp plain all-white cotton sari with an ash-grey woollen shawl round her shoulders, bare forehead, bare neck, bare ears and bare wrists",
+  "SUDHIR": "Sudhir, a tall thin straight-backed Bengali schoolmaster of forty-five, medium brown skin, black-rimmed glasses, thick black moustache, neat short black hair, in a white dhoti, a white panjabi and a brown sleeveless sweater",
+  "ANWAR": "Anwar, a stocky Bengali lorry driver of thirty, round friendly clean-shaven face, brown skin, short black hair, in a khaki shirt and grey trousers with a red and white checked muffler round his neck",
+  "NONTU": "Nontu, a lanky Bengali youth of twenty, a big mop of black hair, in a mustard yellow sweater and brown bell-bottom trousers",
+  "TUKUMA": "Tuku grown up, a Bengali woman of thirty-four, medium brown skin, one long black plait, in a green cotton sari with a brown woollen shawl",
+  "OLDANWAR": "old Anwar, a stocky Bengali man of fifty-five, round friendly face, short white hair, short white beard, in a plain white shirt with a red and white checked muffler round his neck"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/choruibhati",
+ "seed": 174,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "পরপর তিন বছর। একই পাড়ার পিকনিক, একই লরি। আর ঠিক একই জায়গায় এসে, ঘড়ঘড়, ঘড়ঘড়, ঘড়াৎ! লরি খারাপ।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "wind",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Misty winter morning beside a wide shallow pale winter river with broad flat sandbanks in the level red-earth country of Birbhum, Bengal: an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides stands still on a narrow earth road, its bonnet raised open, white mist drifting round the wheels, the pale river behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "যে লরি থেমে যেতো"
+  },
+  {
+   "id": 1,
+   "narration_bn": "অথচ মিস্ত্রি আসতো না, একটা নাটও খোলা হতো না। সন্ধে হলেই সেই লরি আবার একবারে স্টার্ট! কী হতো গাড়িটার? নয় বছরের টুকু উত্তরটা পেয়েছিল পঁচিশ বছর পরে।",
+   "mood": "mystery",
+   "gap": 3.4,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "Dusk beside a winter river: an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides seen from the front, both round headlamps glowing warm through the evening mist; in front of it the girl Tuku stands seen from behind, small, looking up at it",
+     "chars": [
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s02b",
+     "reuse": "s02",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ],
+   "texts": [
+    {
+     "text": "২৫ বছর পরে!",
+     "say": "পঁচিশ বছর পরে",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "প্রথমবারটা উনিশশো চুয়াত্তর সাল। বীরভূমের সিউড়ি শহর, জানুয়ারির ভোর। মোড়ের মাথায় লরির হর্ন, প্যাঁ প্যাঁ! আর টুকু তখনও একপাটি জুতো খুঁজে পাচ্ছে না!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "Grey winter dawn in a simple small-town Bengali bedroom, 1974: the girl Tuku kneels on the red cement floor beside a high wooden bed, bending down to look underneath it, one white shoe on the floor beside her, a window with wooden shutters behind",
+     "chars": [
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s03b",
+     "reuse": "s03",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ],
+   "texts": [
+    {
+     "text": "সিউড়ি, ১৯৭৪",
+     "say": "উনিশশো চুয়াত্তর",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "জুতো ছিল খাটের তলায়। এক দৌড়ে লরি! হাঁড়ি, কড়াই, আলুর বস্তা। আর ত্রিপলের তলা থেকে উঁকি দিচ্ছে চারটে বেতের পায়া। পিকনিকে আবার চেয়ার? কার?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Close view of the wooden floor of an open goods lorry at dawn, 1974: big blackened cooking pots, an iron wok, a jute sack of potatoes, and a heavy brown canvas sheet with the four slim legs of a cane armchair sticking out from under it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s04b",
+     "reuse": "s04",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ],
+   "texts": [
+    {
+     "text": "চেয়ার কার?",
+     "say": "পিকনিকে আবার চেয়ার",
+     "pos": "top_left",
+     "dur": 2.6
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "যাওয়া হচ্ছে মশানজোড়। প্রায় চল্লিশ কিলোমিটার দূরে, ময়ূরাক্ষী নদীর ওপর মস্ত বাঁধ। টুকু কোনোদিন বাঁধ দেখেনি। এক মাস ধরে খাতায় শুধু তারই ছবি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "Close still life on a woven floor mat, Bengal, 1974: an open school drawing book with a child's simple crayon drawing of a long grey dam, a big blue lake and a yellow sun, short wax crayons scattered around it, soft window light",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.55
+    },
+    {
+     "id": "s05b",
+     "reuse": "s05",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.55,
+     "crop_fy": 0.55
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "পাড়ার মিটিংয়ে কে একজন কাছের নদীর ধারের কথা তুলেছিলেন। নন্টুদা হেসেই উড়িয়ে দিলো। ঘরের পাশে আবার পিকনিক হয় নাকি! হাত তুলে ভোট হলো। জিতলো মশানজোড়।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Evening in a small plain clubroom in a Bengal town, 1974, one hurricane lantern glowing on a wooden table: the youth Nontu sits behind the table laughing with his head tilted back, one hand raised, bare lime-washed wall behind him",
+     "chars": [
+      "NONTU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s06b",
+     "reuse": "s06",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "সবাই উঠলো লরিতে। শুধু একজন বাদে। ঠাকুমা। বয়স পঁয়ষট্টি, দুই হাঁটুতে বাত। অত উঁচু লরিতে উঠবেন কী করে? দরজায় দাঁড়িয়ে হাত নাড়ছেন, মুখে মিটিমিটি হাসি।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "Early winter morning, 1974: a small grandmother of sixty-five, grey hair in a neat bun, in a soft plain all-white cotton sari, bare forehead and bare wrists, stands alone in the open wooden doorway of an old single-storey brick house in a small Bengal town, one hand raised in a wave, a gentle closed-lip smile, the long verandah beside her empty",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s07b",
+     "reuse": "s07",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ],
+   "chapter": "যিনি রয়ে গেলেন"
+  },
+  {
+   "id": 7,
+   "narration_bn": "মুখে বলতেন, ওসব হইচই আমার ভালো লাগে না বাপু! অথচ প্রতি বছর পিকনিকের রাতে টুকুকে কাছে টেনে একটাই প্রশ্ন। হ্যাঁ রে, নদীর জলটা কি খুব ঠান্ডা ছিল?",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Night, warm light of a hurricane lantern in a small Bengal bedroom, 1974: a grandmother of sixty-five with grey hair in a bun, in a plain white sari, and the girl Tuku sit side by side in bed under one red patchwork quilt, the grandmother leaning close to ask her something, both faces tender",
+     "chars": [
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s08b",
+     "reuse": "s08",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "টুকু ভাবতো, এত কিছু থাকতে জলের কথা কেন? ততক্ষণে সামনে থেকে হাঁক। আর দেরি নয়! সুধীরজেঠু। টুকুর বাবার বড়দা, স্কুলের মাস্টারমশাই। তাঁর ধমকে গোটা পাড়া সোজা।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Early misty morning in a small-town Bengal street, 1974: the tall man Sudhir stands very straight beside an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides, one finger raised, a stern look, an old wrist-watch on his other arm hanging at his side",
+     "chars": [
+      "SUDHIR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s09b",
+     "reuse": "s09",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "লরি ছাড়লো। হু হু হাওয়া, কান জমে যায়। তবু গান থামে না কারও। কোথা থেকে ভেসে এলো খেজুর রস জ্বাল দেওয়ার গন্ধ। আহা!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 5,
+     "gain": 0.13
+    }
+   ],
+   "amb": "wind",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Winter dawn at a village roadside in Birbhum, Bengal, 1974: a wide shallow round pan of golden-brown date-palm juice boils over a long clay oven with orange fire, thick white steam rising, slim date palms with small clay pots tied under their crowns in the mist behind",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.55
+    },
+    {
+     "id": "s10b",
+     "reuse": "s01",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ],
+   "chapter": "ঘড়ঘড়, ঘড়াৎ!"
+  },
+  {
+   "id": 10,
+   "narration_bn": "দশ মিনিটও হয়নি। তিলপাড়ার কাছে, নদীর ধার। হঠাৎ একটা ঝাঁকুনি। ঘড়ঘড়, ঘড়ঘড়, ঘড়াৎ! লরি থেমে গেলো। গানও।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Early morning beside a wide shallow pale winter river with broad flat sandbanks in the level red-earth country of Birbhum, Bengal, 1974, wide view: an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides has stopped at the side of an earth road high on the bank; far away across the water the long low line of a river barrage in the mist",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "ড্রাইভার আনোয়ার নেমে বনেট তুললো। উঁকিঝুঁকি দিলো। তারপর দুটো কালো হাত তুলে মাথা নাড়লো। আজ আর হবে না, বাবু।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "the lorry driver Anwar stands in front of an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides with its bonnet raised open, facing us, holding up both his open palms black with soot, a helpless look on his round face, misty river behind",
+     "chars": [
+      "ANWAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "সুধীরজেঠু রেগে আগুন! এই তোমার গাড়ি? এতগুলো লোকের আনন্দ মাটি! আর কোনোদিন তোমার লরি নেবো না! আনোয়ার মাথা নিচু করে রইলো। টুকুর মনে হলো, লোকটা কি হাসছে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Beside a green lorry on a misty river road, 1974: on the left the tall man Sudhir scolds, one finger pointed, brows drawn together; on the right the lorry driver Anwar stands with his head bowed and hands behind his back, the corner of his mouth turned up in a hidden smile",
+     "chars": [
+      "SUDHIR",
+      "ANWAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s13b",
+     "reuse": "s13",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "হাসির কী আছে! মশানজোড় হলো না। টুকু ভ্যাঁ করে কেঁদে ফেললো। আর নন্টুদা মাথায় হাত দিয়ে বসে পড়লো আলুর বস্তার ওপর।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "On a sandy river bank in winter morning light, 1974: the youth Nontu sits on a full jute sack of potatoes, his forehead resting in both hands; beside him the girl Tuku stands crying, rubbing one eye with her fist",
+     "chars": [
+      "NONTU",
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "তখন মুখ খুললেন রান্নার ঠাকুর। বাবু, মাংস তো আর বাঁধ চেনে না। উনুনটা এখানেই পাতি? কে একজন ফিক করে হেসে ফেললো। তারপর সবাই।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "On a sandy river bank in winter morning light, 1974: a jolly bald Bengali cook of fifty in a white sleeveless vest and white dhoti, a red-checked cotton cloth over one shoulder, stands beside a very big empty blackened cooking pot, holding a long iron ladle upright, smiling",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s15b",
+     "reuse": "s15",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "ইট সাজিয়ে উনুন হলো। পটপট করে জ্বলে উঠলো শুকনো কাঠ। ধোঁয়া উঠলো নদীর দিকে। হাতে হাতে গরম চা, মুচমুচে ফুলুরি।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.13
+    }
+   ],
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Close view on river sand, winter morning, Bengal, 1974: a low oven of loose red bricks with bright orange fire and crackling wood, a wide iron pan on it full of small round golden-brown fritters frying in oil, a blackened kettle and small clay cups beside it, blue smoke drifting towards the pale river",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ],
+   "chapter": "নদীর ধারে"
+  },
+  {
+   "id": 16,
+   "narration_bn": "জেঠু গম্ভীর মুখে বললেন, টুকু তো কেঁদেই চলেছে। মাকে একবার আনা দরকার। ঠাকুমা ছাড়া এ মেয়ে থামবে না। টুকু অবাক! সে তো কখন থেমে গেছে। হাতে তার তিন নম্বর ফুলুরি।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Close portrait on a sunny river bank, 1974: the girl Tuku looks up in surprise with wide dry eyes and full round cheeks, holding one golden-brown fritter in her hand near her chin, blurred pale river behind",
+     "chars": [
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s17b",
+     "reuse": "s17",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "নন্টুদা ছুটলো। খানিক পরে, ক্রিং ক্রিং! রিকশা থেকে নামলেন ঠাকুমা। পরিপাটি চুল, পাটভাঙা শাড়ি, ভালো শালটা গায়ে, হাতে এক কৌটো নারকেল নাড়ু। যেন নেমন্তন্ন বাড়ি যাচ্ছেন!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18",
+     "p": "Sunny winter morning on an earth road along a river, 1974: the grandmother Thakuma sits upright and pleased in the seat of a cycle-rickshaw with a folded-back hood, a round tin box in her lap, seen from the side; the rickshaw stands still, its puller, a thin man in a checked lungi, standing at the handlebars",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s18b",
+     "reuse": "s18",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "নেমেই প্রশ্ন, কী রে সুধীর, গাড়ির কী হলো? খারাপ হয়ে গেলো, মা। ঠাকুমা একবার লরির দিকে তাকালেন, একবার ছেলের দিকে। শুধু বললেন, হুঁ।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "On a sunny river bank, 1974, a green lorry behind them: on the left the grandmother Thakuma looks up with a knowing sideways glance and closed lips; on the right the tall man Sudhir looks away towards the river, his hands clasped behind his back",
+     "chars": [
+      "THAKUMA",
+      "SUDHIR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s19b",
+     "reuse": "s19",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "বসবেন কোথায়? ত্রিপল সরিয়ে বেরোলো সেই বেতের চেয়ার। শীতের রোদে, নদীর দিকে মুখ করে পাতা হলো। টুকুর কেমন চেনা চেনা লাগলো চেয়ারটা।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "One empty old cane armchair with a round woven back stands alone on sunlit pale sand facing a wide shallow pale winter river with broad flat sandbanks in the level red-earth country of Birbhum, Bengal, long soft shadow, sparkling water, winter 1974",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s20b",
+     "reuse": "s20",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "ততক্ষণে মাঠ জমে গেছে। কেউ খেলছে পিট্টু, কেউ ব্যাডমিন্টন। দমকা হাওয়ায় শাটলকক পড়লো সোজা ঠাকুমার কোলে। তিনি টুক করে ছুড়ে দিলেন ফেরত। হাততালি আর থামে না!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 6,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s21",
+     "p": "the grandmother Thakuma sits in a cane armchair on a sunny sandy river bank, laughing softly, one hand raised holding a white feathered shuttlecock, the other hand resting in her lap, winter 1974",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s21b",
+     "reuse": "s21",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "ওদিকে হাঁড়িতে টগবগ করছে মাংস। কী গন্ধ! নন্টুদা চারবার চেখে বলেছে, আর একটু বাকি। রান্নার ঠাকুর হাতা কেড়ে নিলেন। আর একবার চাখলে, বাবু, হাঁড়িটাই বাকি থাকবে!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 0.5,
+     "gain": 0.13
+    }
+   ],
+   "shots": [
+    {
+     "id": "s22",
+     "p": "Close view, winter noon on a river bank, Bengal, 1974: a very big blackened cooking pot of bubbling red-brown mutton curry with large halves of potato, thick steam rising, a long iron ladle resting in it, orange fire between red bricks underneath",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.55
+    },
+    {
+     "id": "s22b",
+     "reuse": "s22",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.55,
+     "crop_fy": 0.55
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "ঠাকুমা আস্তে করে ডাকলেন, টুকু, আমায় একটু ধরবি? জলের কাছে যাবো। টুকুর কাঁধে হাত রেখে, ঠান্ডা বালির ওপর দিয়ে, এক পা, এক পা।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Seen from behind on wide pale sand, soft winter light, 1974: the grandmother Thakuma walks barefoot slowly towards the shining shallow river, one hand resting on the shoulder of the girl Tuku who walks beside her",
+     "chars": [
+      "THAKUMA",
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s23b",
+     "reuse": "s23",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "জলটা কি খুব ঠান্ডা?"
+  },
+  {
+   "id": 23,
+   "narration_bn": "পায়ের পাতা ডুবলো জলে। ঠাকুমা চোখ বুজলেন। অনেকক্ষণ। টুকু বললো, খুব ঠান্ডা, না? ঠাকুমা মাথা নাড়লেন। না রে। ঠিক যেমনটা ভেবেছিলাম।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.18,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Close view of an old woman's two bare brown feet standing in clear shallow river water over rippled golden sand, the plain white hem of her cotton sari lifted just above the water, small bright ripples round her ankles, winter sun",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.55
+    },
+    {
+     "id": "s24b",
+     "reuse": "s24",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.55,
+     "crop_fy": 0.55
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "বাড়ি থেকে দশ মিনিটের নদী। অথচ কত বছর আসা হয়নি তাঁর! ইচ্ছে যে করে, সে কথাটা কাউকে বলেনওনি কোনোদিন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Close side profile of the grandmother Thakuma against a bright wide winter river, eyes closed, calm and happy, a light wind lifting the edge of her grey shawl, 1974",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "দুপুর গড়িয়ে পাত পড়লো। সারি সারি শালপাতা। ধোঁয়া ওঠা ভাত, মাংসের ঝোল, টমেটোর চাটনি, পাঁপড়। খিদের চোটে কারও মুখে আর কথা নেই।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "Close view from above on a cloth spread over river sand, Bengal, 1974: a round plate of stitched green-brown sal leaves holding a mound of steaming white rice, mutton curry with potato, a spoon of dark red tomato chutney and one crisp round papad, a small clay cup of water beside it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s26b",
+     "reuse": "s26",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ],
+   "chapter": "প্রথম পাত"
+  },
+  {
+   "id": 26,
+   "narration_bn": "সারাজীবন ঠাকুমা সবাইকে খাইয়ে তবে খেয়েছেন। সেদিন প্রথম পাতটা তাঁর। ঠাকুমা নিরামিষ খান। তাই আলাদা ছোট হাঁড়িতে তাঁর খিচুড়ি। কিন্তু মশানজোড়ের লরিতে সে হাঁড়ি এলো কোথা থেকে? আর পরিবেশন করছেন কে! কোমরে গামছা, সুধীরজেঠু!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Winter noon on a sunny river bank, 1974: the tall man Sudhir, a red-checked cotton cloth tied round his waist, bends forward and serves yellow khichuri with a ladle from a small shiny pot onto a leaf plate on a low wooden stool in front of the grandmother Thakuma, who sits in a cane armchair looking up at him with shining eyes",
+     "chars": [
+      "SUDHIR",
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s27b",
+     "reuse": "s27",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "আর একটু দিই, মা? এতদিন এ কথার একটাই জবাব ছিল। না না, তোরা খা। সেদিন ঠাকুমা হাসলেন। বললেন, দে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Close view, warm winter sun, 1974: a ladle of soft yellow khichuri with green peas held over a round plate of stitched sal leaves that already holds a yellow mound of khichuri, steam rising, the white sari and grey shawl of an old woman out of focus behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s28b",
+     "reuse": "s27",
+     "move": "push",
+     "focus": [
+      0.66,
+      0.4
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "রোদ পড়তে রিকশা এলো। যাওয়ার আগে ঠাকুমা আনোয়ারের হাতে দুটো নাড়ু দিলেন। তারপর কানে কানে কী যেন বললেন। আনোয়ার লজ্জায় জিভ কাটলো! কী বললেন? টুকু অনেক সেধেও জানতে পারেনি।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "Late golden afternoon beside a green lorry on a river bank, 1974: the grandmother Thakuma leans close to whisper into the ear of the lorry driver Anwar, who bends down to listen with wide embarrassed eyes, two round white coconut sweets in his open palm",
+     "chars": [
+      "THAKUMA",
+      "ANWAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s29b",
+     "reuse": "s29",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "অন্ধকার নামছে। এবার বাড়ি ফেরা হবে কী করে? জেঠু বললেন, দেখো তো আনোয়ার, একবার শেষ চেষ্টা। গর্জে উঠলো লরি। একবারেই! টুকু তো হাঁ।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Nightfall on a river bank, 1974: an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides seen from the front, its two round headlamps throwing strong warm beams through the evening mist, the last red embers of a brick oven glowing on the sand in front",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s30b",
+     "reuse": "s30",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "সে রাতে ঠাকুমা আর জিজ্ঞেস করলেন না, জল কেমন ছিল। সে রাতে নদীর গল্প বললেন তিনি। টুকু শুনলো।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Night, warm light of a hurricane lantern, 1974: a grandmother of sixty-five with grey hair in a bun, in a plain white sari, sits in bed under a red patchwork quilt telling a story, one hand lifted, her face glowing; the girl Tuku beside her listens with her chin on her knees",
+     "chars": [
+      "TUKU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "পরের শীতে আবার মশানজোড়! আবার সেই আনোয়ারের লরি, যা নাকি আর নেওয়াই হবে না। তিলপাড়ায় এসে, ঘড়ঘড়, ঘড়াৎ! কেউ রাগলো না। হাসতে হাসতে সবাই নেমে পড়লো। তার পরের বছরও তাই! নন্টুদা চোখ টিপে বলতো, জায়গাটায় ভূত আছে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 6,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Bright winter morning beside a wide shallow pale winter river with broad flat sandbanks in the level red-earth country of Birbhum, Bengal, 1975: an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides stands at the side of the road with its bonnet raised; the youth Nontu walks away from it towards the sand, laughing, a big cooking pot held in both arms",
+     "chars": [
+      "NONTU"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s32b",
+     "reuse": "s32",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ],
+   "chapter": "পঁচিশ বছর পরে"
+  },
+  {
+   "id": 32,
+   "narration_bn": "পঁচিশ বছর পার। টুকু নিজেই এখন মা। মেয়েকে নিয়ে বাসে চলেছে সেই মশানজোড়। তিলপাড়ায় চায়ের দোকানে বাস থামলো। টুকু মেয়েকে বললো, জানিস, ঠিক এইখানে আমাদের লরি খারাপ হয়েছিল!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Winter morning, 1999: a small roadside tea stall with bamboo posts, a thatched roof and a clay oven, on a road above a wide pale river; the woman Tuku stands in front of it holding the hand of a little girl of seven with short black hair in a yellow sweater, pointing towards the river with her other hand",
+     "chars": [
+      "TUKUMA"
+     ],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s33b",
+     "reuse": "s33",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "খারাপ? চা ছাঁকতে ছাঁকতে হেসে উঠলেন বুড়ো দোকানি। আমার গাড়ি জীবনে খারাপ হয়নি, দিদি! গলায় সেই চেক মাফলার। আনোয়ার! আর হাতের সেই কালি? ও তো রান্নার হাঁড়ির তলার!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Winter morning, 1999: the old man Anwar stands behind the wooden counter of a small roadside tea stall, pouring steaming brown tea through a cloth strainer into a small clay cup, smiling warmly, a blackened kettle on a clay oven beside him",
+     "chars": [
+      "OLDANWAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s34b",
+     "reuse": "s34",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "আনোয়ার বললেন, পিকনিকের আগের রাতে একজন এসেছিলেন আমার কাছে। বলেন কী, কাল তিলপাড়ায় তোমার গাড়ি খারাপ হবে, ভাই। আর আমি তোমাকে খুব বকবো। কিছু মনে কোরো না। টুকু অবাক। সুধীরজেঠু?",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "Night in a small-town lane, 1974, lit only by one hurricane lantern: on the left the tall man Sudhir holds the lantern low in one hand, his face earnest and pleading; on the right the lorry driver Anwar listens, surprised, beside the dark side of a parked lorry",
+     "chars": [
+      "SUDHIR",
+      "ANWAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.22,
+     "crop_fy": 0.22
+    },
+    {
+     "id": "s35b",
+     "reuse": "s35",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.22,
+     "crop_fy": 0.22
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "হ্যাঁ। রাতের সেই জলের প্রশ্নটা পাশের ঘর থেকে তিনিও শুনতেন। তাই মিটিংয়ে কাছের নদীর কথাটা তুলেছিলেন। সবাই হাসলো, মায়ের কথাটা আর বলা হলো না। আর মা জানলে? আসতেনই না। বলতেন, আমার জন্যে এত লোকের আনন্দ মাটি করবি?",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.08,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Night in an empty plain clubroom, 1974: the tall man Sudhir sits alone on a long wooden bench, his hands resting in his lap, looking down in thought, one hurricane lantern burning low on the table beside him",
+     "chars": [
+      "SUDHIR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s36b",
+     "reuse": "s36",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "টুকুর গলা ধরে এলো। ঠাকুমা তাহলে কিছুই জানতেন না? আনোয়ার চোখ মুছলেন। কানে কানে কী বলেছিলেন, জানো? বলেছিলেন, ভোরে উঠেই দেখি, বারান্দায় আমার চেয়ারটা নেই। তোমরা যেতেই ভালো শাড়িটা পরে বসে আছি, বাবা। কখন ডাক আসে!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Winter dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, a round tin box held in her lap with both hands, a secret closed-lip smile, first golden light on her face",
+     "chars": [
+      "THAKUMA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s37b",
+     "reuse": "s37",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "বাস হর্ন দিলো। টুকু উঠলো না। মেয়ের হাত ধরে নেমে গেলো নদীতে। মা, জলটা কি খুব ঠান্ডা? টুকু চোখ বুজলো। না রে। ঠিক যেমনটা মনে ছিল।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.15,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "Seen from behind in soft golden winter light, 1999: the woman Tuku and a little girl of seven with short black hair in a yellow sweater stand hand in hand, their feet in the clear shallow water of a wide pale river with sandbanks",
+     "chars": [
+      "TUKUMA"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s38b",
+     "reuse": "s38",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "আপনার ছোটবেলার পিকনিকে এমন কেউ ছিলেন, যিনি দরজায় দাঁড়িয়ে শুধু হাত নাড়তেন? কোথায় যেতেন, কে রাঁধতো, কমেন্টে লিখবেন। আমরা পড়বো। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "Golden sunset on a wide river bank, Bengal: one empty old cane armchair with a round woven back on the sand facing the shining river, an ash-grey woollen shawl over its arm, a thin line of blue smoke rising from the ashes of a small brick oven beside it",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s39b",
+     "reuse": "s39",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "chars": [
+    "ANWAR"
+   ],
+   "p": "On the right, large, waist up: the lorry driver Anwar faces us holding up both open palms black with soot, lips pressed together, trying not to smile; behind him an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides with its bonnet raised open. The left background is a plain pale misty winter river, Winter 1974, Bengal"
+  },
+  {
+   "id": "t2",
+   "p": "On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain wide winter river in warm morning light, Winter 1974, Bengal"
+  },
+  {
+   "id": "t3",
+   "chars": [
+    "TUKU",
+    "ANWAR"
+   ],
+   "p": "On the right, large: the girl Tuku stands in front looking straight at us with wide puzzled eyes; behind her the lorry driver Anwar holds up both palms black with soot beside the raised bonnet of an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain pale misty winter river, Winter 1974, Bengal"
+  }
+ ],
+ "youtube": {
+  "title": "পরপর তিন বছর একই জায়গায় খারাপ হলো পিকনিকের লরি! কেন? | সেকালের শীতের চড়ুইভাতি",
+  "comment": "আপনার ছোটবেলার পিকনিকে এমন কেউ ছিলেন, যিনি দরজায় দাঁড়িয়ে শুধু হাত নাড়তেন? কোথায় যেতেন, কে রাঁধতেন? লিখুন 🌿",
+  "tags": [
+   "চড়ুইভাতি",
+   "শীতের পিকনিক",
+   "সেকালের পিকনিক",
+   "বনভোজন",
+   "পুরোনো দিনের কথা",
+   "বাংলা গল্প",
+   "নস্টালজিয়া",
+   "ছোটবেলার স্মৃতি",
+   "ঠাকুমার গল্প",
+   "মশানজোড়",
+   "সিউড়ি",
+   "বীরভূম",
+   "ময়ূরাক্ষী",
+   "শালপাতা",
+   "পাড়ার পিকনিক",
+   "bengali picnic",
+   "bengali nostalgia story",
+   "bangla golpo",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "পরপর তিন বছর। একই পাড়ার পিকনিক, একই লরি, আর ঠিক একই জায়গায় এসে গাড়ি খারাপ! কেন? ছোট্ট টুকু উত্তরটা পেয়েছিল পঁচিশ বছর পরে।\n\nখোলা লরি, ইটের উনুন, শালপাতায় মাংসভাত আর শীতের নদী। সেকালের এক চড়ুইভাতির গল্প।\n\nCHAPTERS\n\n📚 তথ্যসূত্র: রঞ্জন রায়ের স্মৃতিকথা (পরবাস), Millennium Post (তিলপাড়া ব্যারেজ), Wikipedia (Mayurakshi River, Suri), Tripoto (সিউড়ি থেকে মশানজোড়), GetBengal (শালপাতার থালা), Inscript (পিকনিকের একাল-সেকাল), Sahapedia (বাঙালি মেয়েদের খাওয়াদাওয়া), The Better India (খেজুর গুড়ের মরশুম)। টুকু, ঠাকুমা, সুধীরজেঠু, আনোয়ার, নন্টুদা এবং এই গল্পটি সম্পূর্ণ কাল্পনিক; সেকালের পিকনিকের খুঁটিনাটি ওপরের সূত্র থেকে নেওয়া।\n\nRELATED\n\nআপনার ছোটবেলার পিকনিক কোথায় হতো? কে রাঁধতেন? কমেন্টে লিখুন।\nSUBSCRIBE\n\nA Bengali winter picnic story, 1974: three years running, the picnic lorry breaks down at the same bend of the river. Why? A fictional story with real details of old Bengal picnics.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#চড়ুইভাতি #পিকনিক #সেকালেরগল্প #বাংলাগল্প #শীতকাল #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1
+  ],
+  "title": "পরপর তিন বছর একই জায়গায় লরি খারাপ! কেন? 😲"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean"
+}
