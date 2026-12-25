@@ -1,7 +1,7 @@
 """Living pictures: free, local animation of a still painting (owner approved the demo, 23 Dec 2026).
 
 The people in a picture are cut out (rembg) and breathe and sway a fraction of a degree over an inpainted
-background; their eyes blink (MediaPipe face landmarks); lantern and lamp flames flicker; dust drifts. A shot
+background; their eyes can blink (MediaPipe face landmarks; off unless asked for, owner 25 Dec 2026); lantern and lamp flames flicker; dust drifts. A shot
 marked "tremble" (a terrified, paralysed close-up) shakes slightly and does not blink.
 Mouths never move (owner, 23 Dec 2026: animated talking mouths do not look good).
 
@@ -181,8 +181,9 @@ class Living:
     def __init__(self, img, people: bool = True, tremble: float = 0.0, seed: int = 7, lights: bool = True,
                  birds: bool = False, parallax: float = 1.0, water: bool = False, wind: bool = False,
                  stars: bool = False, fog: bool = False, fireflies: bool = False, ghost: bool = False,
-                 sway: bool = False, window=None, dusk: bool = False):
+                 sway: bool = False, window=None, dusk: bool = False, blinking: bool = False):
         cv2 = _cv2()
+        self.blinking = blinking  # off: the owner found the painted eyes shutting unnatural (25 Dec 2026)
         self.img = np.asarray(img.convert("RGB")).copy()
         self.rng = np.random.default_rng(seed)
         self.tremble = float(tremble)
@@ -426,7 +427,7 @@ class Living:
             roi = fr[y0:y1, x0:x1].astype(np.float32)
             fr[y0:y1, x0:x1] = (roi * (1 - m) + g * m).astype(np.uint8)
             offsets.append(((x0, y0, x1, y1), M))
-        if not self.tremble:
+        if self.blinking and not self.tremble:
             for lm, bl in zip(self.lms, self.blinks):
                 d = np.abs(bl - t).min() if len(bl) else 9
                 amt = max(0.0, 1 - d / 0.09) * 1.3

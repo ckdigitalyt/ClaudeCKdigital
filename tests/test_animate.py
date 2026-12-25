@@ -95,3 +95,9 @@ def test_archive_pictures_are_framed_and_exist():
         for sh in (x for s in ep.get("scenes", []) for x in s.get("shots", [])):
             if sh.get("archive"):
                 assert sh.get("reuse") and (root / sh["archive"]).exists(), (f.name, sh["id"])
+
+
+def test_no_blinking_unless_asked():
+    """Owner, 25 Dec 2026: the blinking eyes looked wrong."""
+    a = np.full((360, 640, 3), 120, np.uint8)
+    assert animate.Living(Image.fromarray(a), people=False).blinking is False

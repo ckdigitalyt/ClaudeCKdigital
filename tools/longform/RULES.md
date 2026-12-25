@@ -40,6 +40,9 @@ this page wins if they disagree.
 - One style per episode: no photo-realistic picture in a painted episode.
 - Nothing out of period: no taps, sinks, pipes, door knobs, glass windows, shirts on 1890s villagers, plastic.
 - No crescent moon; no hills or mountains in Bengal scenes; no text in pictures.
+- **No eye blinks** (owner, 25 Dec: they look wrong). **No picture held longer than about 7 seconds**: a longer scene gets a
+  second, different picture, not a closer crop of the same one. Count fingers AND toes in every picture, zoomed in; a vehicle
+  that carries people shows them; widows wear no bangles (check wrists).
 - No animated mouths; no AI video except the free Wan2.2 trial on shots with no people (owner, 24 Dec).
 - After the review run `python tools/longform/mark_reviewed.py EPISODE`: the upload check blocks any picture
   that was repainted or never reviewed.
