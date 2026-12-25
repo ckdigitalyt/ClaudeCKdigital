@@ -1,0 +1,1303 @@
+{
+ "title": "সাবান-শ্যাম্পুর আগে",
+ "title_sub": "বাংলা · ১৫০ বছর আগে",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "keyword": "সাবান শ্যাম্পুর আগে",
+ "style": "Realistic classical oil painting, warm earthy reds and browns, soft natural light, fine visible brushwork, true-to-life faces and proportions",
+ "setting": "Bengal, India, 1810 to 1930, a documentary about washing before soap and shampoo: village ponds, river ghats, north Calcutta houses and lanes about 1875; one scene in Brighton, England, 1826",
+ "paint_setting": "Everything in the picture belongs to its own time and place, handmade and simple",
+ "characters": {},
+ "voice_cast": {},
+ "img_dir": "tools/longform/saban_shampoo",
+ "seed": 163,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "কলকাতায় একটা গলি ছিল। তার নামটার মানে করলে দাঁড়ায়, শ্যাম্পুর গলি! অথচ শ্যাম্পুর শিশি তখন কোনো বাঙালি বাড়িতে ঢোকেইনি।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Early golden morning in a narrow lane of old north Calcutta in the 1870s between tall brick houses with green wooden shutters: a small open spice shop on the right, wide cane baskets heaped with dried brown roots, bark and seeds on its wooden ledge, a shopkeeper of fifty in a white dhoti and a cream cotton shawl sitting cross-legged behind them; a woman in a white cotton sari with a red border walks away down the lane",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s01b",
+     "reuse": "s01",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ],
+   "chapter": "শ্যাম্পুর গলি"
+  },
+  {
+   "id": 1,
+   "narration_bn": "দেড়শো বছর আগের কথা। বেশির ভাগ বাঙালির ঘরে সাবান নেই। শ্যাম্পু নেই। তাহলে কোমর-ছাপানো চুল পরিষ্কার হতো কী দিয়ে? কাদামাখা ধুতিই বা আবার সাদা হতো কীসে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "Seen from behind, a woman sits on the stone steps of a village pond in Bengal, 1870s, wearing a white cotton sari with a red border that covers her back and shoulders, her loosened glossy black hair falling straight down past her waist, soft morning light on the still green water, banana plants on the far bank",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s02b",
+     "p": "Close view on a grey stone slab beside a village pond in Bengal, 1870s: a crumpled heap of unbleached white cotton cloth splashed with brown field mud, a round brass water pot standing beside it, green water behind",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.8
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "একটা উত্তর লুকিয়ে ছিল কলাগাছে। একটা তেলের ঘানিতে। আর একটা, নদীর পাড়ের মাটিতে! তবে সবচেয়ে বড় চমকটা আছে শ্যাম্পু শব্দটার ভেতরেই। সেটা ভাঙবো একদম শেষে।",
+   "mood": "reveal",
+   "gap": 3.4,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "Close still life on an old wooden plank in soft window light, Bengal, 1870s, three things side by side with space between them: on the left a thick pale green cut piece of banana stem showing its layered rings, in the middle a flat dark brown hard round cake of pressed mustard seed, on the right a smooth wet lump of grey-brown river clay",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s03b",
+     "reuse": "s03",
+     "move": "push",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "আগে একটা ভুল ভাঙি। সাবান কিন্তু বাংলায় তৈরি হতো। আঠারোশো চল্লিশের একটা বই বলছে, ঢাকার সাবান জাহাজে চেপে যেতো সেই মরিশাস পর্যন্ত!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "A river landing at Dhaka in eastern Bengal, 1840, bright morning: a porter of thirty in a white dhoti carries on his head one round cane basket piled with plain cream-coloured round balls of soap, walking towards a wooden country boat with a curved bamboo-mat hood moored at the muddy bank, a few old brick houses with arches along the flat riverbank",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s04b",
+     "reuse": "s04",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "তেল দিয়ে শুরু"
+  },
+  {
+   "id": 4,
+   "narration_bn": "কিন্তু সে সাবান লাগতো মসলিন ধোয়ার মতো কাজে। গেরস্তের স্নানের ঘাটে তার চল ছিল না। কেউ কেউ তো সাবানকে অশুদ্ধই ভাবতেন।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "A wide level green meadow beside a broad river near Dhaka in Bengal, 1840: many very long strips of fine sheer white muslin spread flat on the grass in neat parallel rows, shining in the sun; one washerman of forty in a white dhoti bends to straighten the edge of a strip",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "তাহলে স্নান শুরু হতো কী দিয়ে? জল দিয়ে নয়। তেল দিয়ে! ঘাটের সিঁড়িতে বসে, হাতের তেলোয় খাঁটি সর্ষের তেল। কী ঝাঁঝ! নাকের কাছে আনলেই চোখে জল।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Very close view in warm morning sun, Bengal, 1870s: one cupped brown palm holding a small pool of clear golden mustard oil, a small round red clay oil pot standing on the mossy brick step below, sparkling green water behind out of focus",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s06b",
+     "reuse": "s06",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "মাথায়, পিঠে, পায়ে। নাকে আর কানেও দু'ফোঁটা! রেভারেন্ড লালবিহারী দে লিখেছেন, গ্রামের চাষি আগে সারা গায়ে তেল মাখতো, তারপর নামতো পুকুরে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "A lean Bengali farmer of forty-five with short greying hair and a moustache, in a white dhoti, sits on the grassy bank of a village pond in the 1870s, his right hand rubbing shining oil on his left forearm, a round brass water pot and a folded red-checked cotton cloth on the grass beside him, coconut palms behind the pond",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    },
+    {
+     "id": "s07b",
+     "reuse": "s07",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "বেশ, তেল তো মাখা হলো। এবার সেই তেল উঠবে কী করে? যে ঘানি তেল দিতো, তেল তোলার জিনিসটাও দিতো সে-ই!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Inside an open thatched shed in a Bengal village, 1870s: a traditional wooden oil press, a massive upright wooden mortar with a slanting heavy wooden pestle and a long horizontal beam; one sturdy brown bullock with a cloth over its eyes, seen from the side, is harnessed to the beam and walks round the mortar; golden dust in the light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "ক্যাঁচ, ক্যাঁচ, ক্যাঁচ। বলদ ঘুরছে, সর্ষে পিষছে। তেল বেরিয়ে গেলে পড়ে থাকতো শক্ত কালচে চাপড়া। খোল! তাই জলে ভিজিয়ে গায়ে ঘষতেন গরিব মানুষেরা। এক ডেলা খোল, স্নান সারা।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "texts": [
+    {
+     "text": "খোল!",
+     "say": "খোল",
+     "pos": "top_left",
+     "dur": 2.4
+    }
+   ],
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Close view, Bengal, 1870s: two brown hands breaking a hard flat dark brown cake of pressed mustard seed in half above a wide red clay bowl of water, crumbs falling into the bowl, a few more dark cakes stacked on the mud floor beside it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s09b",
+     "reuse": "s08",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.35,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "এ কথা লিখে গেছেন মহেন্দ্রনাথ দত্ত। স্বামী বিবেকানন্দের ছোটভাই। আঠারোশো সত্তরের দশকে কলকাতায় তাঁর ছেলেবেলা। লিখেছেন, তখনকার দিনে সাবানের চলন ছিল না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "An old Bengali scholar of seventy with short white hair and a trimmed white beard, wrapped in a plain white cotton shawl over a white dhoti, sits on the floor at a low wooden writing desk in a north Calcutta house about 1920, writing with a steel-nib pen in his right hand, a tall arched doorway to a sunny brick courtyard behind him",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s10b",
+     "reuse": "s10",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ],
+   "chapter": "ময়দা, জাফরান, কমলালেবু"
+  },
+  {
+   "id": 10,
+   "narration_bn": "ছোট ছেলেদের তাহলে পরিষ্কার করা হতো কী দিয়ে? ময়দা আর জাফরান! একসঙ্গে গুলে একটা নরম তাল। মহেন্দ্রনাথের মা সেটা অনেকক্ষণ ধরে ঘষতেন ছেলেদের গায়ে। তারপর স্নান।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "On the shaded inner verandah of a north Calcutta brick house, 1870s: a mother of thirty in a white cotton sari with a red border sits on a low wooden stool, rubbing soft pale yellow dough along the forearm of her son, a boy of six in a white cotton tunic and white dhoti who stands before her with a scrunched-up face; a brass bowl of the same dough beside her",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s11b",
+     "reuse": "s11",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "চামড়া হতো নরম, মসৃণ। মহেন্দ্রনাথের মতে, এ বিদ্যে মোগল বেগমদের! আবার কোনোদিন আসতো বেসন, দইয়ে কিংবা দুধে গোলা। ভাঁড়ারঘরের জিনিসই তখন স্নানের জিনিস।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s12",
+     "p": "Very close view on a dark wooden table by a window, Bengal, 1870s: a wide brass bowl of soft pale yellow flour paste with thin deep-red saffron threads lying on top, a few threads falling from fingertips above, a small bowl of white curd and a heap of golden gram flour beside it",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s12b",
+     "reuse": "s12",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "এবার চলুন জোড়াসাঁকোর ঠাকুরবাড়িতে। ছোট্ট রবীন্দ্রনাথ সকালে কুস্তি লড়েন। ফেরেন সারা গায়ে মাটি মেখে। মায়ের মহা ভয়, ছেলের রঙটা বুঝি মেটে হয়ে গেল!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "A slim Bengali boy of ten in a knee-length white cotton dhoti and a white cotton tunic, both smeared with brown earth, his arms and cheeks dusty with earth, walks smiling into the large pillared inner courtyard of a grand old Calcutta mansion with green shutters, 1871, early morning light",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s13b",
+     "reuse": "s13",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "তাই রবিবার সকালে বারান্দায় বসিয়ে চলতো দলাইমলাই। ঘরে তৈরি এক মলম দিয়ে। তাতে থাকতো বাদামবাটা, দুধের সর, আর কমলালেবুর খোসা!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "Close still life on a stone verandah floor, Calcutta, 1870s: a heavy round grey stone mortar filled with thick cream-white almond paste, a brass cup of milk cream, a small pile of peeled brown almonds and curling strips of bright orange peel, soft Sunday morning light",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s14b",
+     "reuse": "s14",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "ছেলে অবশ্য ছটফট করতো, কখন ছাড়া পাবে। বড় হয়ে মজা করে লিখেছেন, মলমের পুরো হিসেবটা জানা থাকলে বেগম-বিলাস নাম দিয়ে ব্যবসা করতেন। সন্দেশের দোকানের চেয়ে কম আয় হতো না!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Playful still life on a wooden shelf in warm light, Calcutta, 1870s: a neat row of five small round red clay jars, each mouth covered with white cloth tied with string, and in front of them a brass plate of small pale round milk sweets",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s15b",
+     "reuse": "s13",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.35,
+     "cy": 0.0,
+     "crop_fy": 0.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "গায়ের কথা হলো। কিন্তু আসল মুশকিল তো চুলে। কোমর পর্যন্ত লম্বা, তার ওপর নারকেল তেলে চপচপে। এ চুল কি শুধু জলে পরিষ্কার হয়?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "In a sunny brick courtyard in Calcutta, 1870s, a woman of twenty-eight in a white cotton sari with a red border sits on a mat with her back to us; behind her an older woman of fifty in a white sari with a thin green border kneels and draws a wooden comb down through the seated woman's shining, oiled, waist-long black hair",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s16b",
+     "reuse": "s16",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ],
+   "chapter": "চুল ধোয়ার গোপন কথা"
+  },
+  {
+   "id": 16,
+   "narration_bn": "গ্রামে উত্তরটা থাকতো পায়ের কাছেই। মাটি! দীনেন্দ্রকুমার রায় শীতের দুপুরে নদীর ঘাটের ছবি এঁকেছেন। কাঠের ওপর পা ছড়িয়ে বসে দু'তিনজন বৃদ্ধা। মাটি দিয়ে মাথা ঘষছেন।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "Winter midday on broad worn brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s: an elderly Bengali woman of sixty-five in a plain white cotton sari sits on a big weathered log near the water, her head bent forward, both hands working wet grey clay into her loose silver hair, a round brass pot beside her",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s17b",
+     "reuse": "s17",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "মাটি দিয়ে মাথা পরিষ্কার! শুনতে উলটো লাগছে? অথচ মিহি কাদামাটি তেল শুষে নেয়। আজও কত দামি ফেসপ্যাকের কৌটো খুললে দেখবেন, ভেতরে সেই মাটিই!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "Extreme close view: smooth shining wet grey-brown river clay on the fingers of one open brown hand, clear water trickling over it, soft sunlight, blurred green river behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s18b",
+     "reuse": "s18",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "আর শহরে? শহরের বউরা শুভকাজের আগে চুল ঘষতেন বেসন আর নানা মশলা দিয়ে। সেই মশলার একটা নাম ছিল। এমন নাম, শুনেই বোঝা যায় কাজটা কী।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Close view from slightly above, Bengal, 1870s: a wide round brass tray on a dark wooden floor with seven small separate heaps of dried herbs, pale roots, brown bark, black seeds, dried rose petals, golden flour and green leaves, a small stone pestle beside it, low side light",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s19b",
+     "reuse": "s19",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "মাথাঘষা! সেকালের বাংলায় শ্যাম্পুর নাম। রবীন্দ্রনাথের যোগাযোগ উপন্যাসেও আছে। ভিজে চুল থেকে ভেসে আসছে মাথাঘষা মশলার মৃদু গন্ধ।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "texts": [
+    {
+     "text": "মাথাঘষা!",
+     "say": "মাথাঘষা",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "p": "A calm Bengali woman of thirty in a cream cotton sari with a dark red border stands at a tall open window with green wooden shutters in an old Calcutta house, about 1900, drying her long damp black hair with a white cotton cloth held in both hands, soft evening light on her face",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.15,
+     "crop_fy": 0.15
+    },
+    {
+     "id": "s20b",
+     "reuse": "s20",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.15,
+     "crop_fy": 0.15
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "আর কলকাতায় সে মশলা কিনতে হলে যেতে হতো জোড়াসাঁকোর একটা গলিতে। গলির নাম? মাথাঘষা গলি! আমাদের সেই শ্যাম্পুর গলি।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Close view at a small open spice shop in a narrow lane of old north Calcutta in the 1870s between tall brick houses with green wooden shutters: a shopkeeper of fifty in a white dhoti and cream cotton shawl sits on the ledge holding up a small brass hand balance with dried roots in one pan; a woman of forty in a white cotton sari with a red border stands before him watching the scales, baskets of herbs between them",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "গলিটা আজও ওই নামে আছে কি না, আমরা নিশ্চিত হতে পারিনি। জোড়াসাঁকোর দিকে যাঁদের বাড়ি, একটু জানাবেন তো!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s22",
+     "reuse": "s01",
+     "move": "pan_left",
+     "focus": [
+      0.75,
+      0.7
+     ],
+     "zoom": 1.4,
+     "cy": 0.8,
+     "crop_fy": 0.8
+    },
+    {
+     "id": "s22b",
+     "reuse": "s21",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.8
+     ],
+     "zoom": 1.4,
+     "cy": 0.9,
+     "crop_fy": 0.9
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "চুল শুকোলে কাঠের চিরুনি। তার নাম কাঁকুই। তারপর মশলার গন্ধ দেওয়া নারকেল তেল। মহেন্দ্রনাথদের সে গন্ধ দু'চক্ষের বিষ! মাখাতে এলেই ছোটরা জুড়ে দিতো কান্না।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Close view on a red cement floor in an old Calcutta house, 1870s: a wide-toothed dark wooden comb, a small round brass bowl of clear coconut oil, an open half of a coconut and a few cloves and small green cardamoms, bright morning light from one side",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s23b",
+     "reuse": "s16",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "zoom": 1.35,
+     "cy": 0.1,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "এবার সবচেয়ে শক্ত কাজ। কাপড়। মাঠের কাদা, গায়ের ঘাম, রান্নাঘরের তেলকালি। সাবান ছাড়া এ জিনিস সাদা হবে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s24",
+     "reuse": "s02b",
+     "move": "push",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.4,
+     "cy": 0.9,
+     "crop_fy": 0.9
+    },
+    {
+     "id": "s24b",
+     "p": "Close view in a Bengal village kitchen yard, 1870s: a plain white cotton cloth stained with dark cooking soot and yellow turmeric hangs over a bamboo pole, a low clay oven with a round soot-black pot behind it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "chapter": "ছাইয়ে কাচা কাপড়"
+  },
+  {
+   "id": 24,
+   "narration_bn": "হতো। আর তার চাবিকাঠি ছিল কলাগাছ! দুশো বছর আগে উইলিয়াম ওয়ার্ড লিখেছেন, বাংলার ধোপারা একসময় সাবানের ব্যবহারই জানতেন না। কলাগাছ পোড়া ছাই দিয়ে কাপড় কাচতেন।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 5,
+     "gain": 0.14
+    }
+   ],
+   "texts": [
+    {
+     "text": "কলাগাছের ছাই!",
+     "say": "কলাগাছ পোড়া ছাই",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "In a village yard in Bengal, about 1810: a washerman of forty in a white dhoti squats beside a shallow earthen pit in which dry brown banana stems burn slowly down to soft white ash, thin smoke rising, tall green banana plants behind him",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s25b",
+     "reuse": "s25",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ছাই-গোলা জলে কাপড় সেদ্ধ। টগবগ করে ফুটছে হাঁড়ি। তারপর জলের ধারে পাটার ওপর, ধপাস! ধপাস! ধপাস!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "fire",
+     "at": 1,
+     "gain": 0.14
+    }
+   ],
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s26",
+     "p": "A big round soot-black pot of white cotton cloth boiling in cloudy grey water over a wood fire on a riverbank in Bengal, 1870s, thick white steam, a long wooden stick resting across its mouth",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s26b",
+     "p": "A strong Bengali washerman of thirty-five in a white dhoti stands knee-deep at the edge of a wide river, 1870s, both hands gripping one twisted wet white cloth raised high above his head, a slanting grooved wooden washing board before him, water drops flying in the sunlight, flat green far bank",
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "ছাইয়ে কাপড় তো কালো হওয়ার কথা! হতো না কেন? ছাইয়ের ভেতরে থাকে ক্ষার। সেই ক্ষার-জল তেলচিটে ময়লা আলগা করে দেয়। তাই নাম ছিল, ক্ষারে কাচা।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Close view, Bengal village, 1870s: clear pale amber water dripping through a piece of white cloth filled with grey-white ash and tied over the mouth of one red clay pot, a second clay pot of clean water tilted above it, mud wall behind",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s27b",
+     "reuse": "s26",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.35,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "ঢাকার চাষিদের আবার আর এক কায়দা। কুসুমফুলের পাপড়ি দিয়ে রাঙানো হতো কাপড়। আর গাছটার ডাঁটা-পাতা পুড়িয়ে যে ছাই, তা দিয়ে কাপড় কাচা! একই গাছে রঙও, সাবানও।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Close still life in a Dhaka village, 1840: a round cane basket full of bright orange-yellow safflower blossoms, a folded cotton cloth dyed soft rose-orange beside it, and a small clay bowl of pale grey ash, on a mud floor in sunlight",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s28b",
+     "reuse": "s28",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "আর গ্রামের সবচেয়ে সস্তা সাবান? একটু হাসবেন। ছাইয়ের সঙ্গে গোমূত্র! লালবিহারী দে লিখেছেন, চাষির বউ মাসে একদিন তাতেই কাপড় ফরসা করতেন।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "A sunny village yard in Bengal, 1870s: a farmer's wife of thirty in a white cotton sari with a red border spreads a clean bright white cloth over a low bamboo fence with both hands, smiling softly; one brown cow stands calmly beside a thatched shed behind her",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s29b",
+     "reuse": "s29",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "এবার একটা হিসেব মেলান। সাবান বানাতে কী লাগে? তেল আর ক্ষার। বাঙালি গায়ে মাখছে তেল, কাপড়ে দিচ্ছে ক্ষার। দুটোই ঘরে মজুত। শুধু এক হাঁড়িতে মেলানোটাই বাকি!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Close still life on a mud floor against a smooth mud wall, Bengal, 1870s: two round red clay pots side by side, the left one brimming with clear golden mustard oil, the right one filled with cloudy pale grey water, an empty soot-black iron pot standing between and behind them, warm side light",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7
+    },
+    {
+     "id": "s30b",
+     "reuse": "s30",
+     "move": "push",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "তারপর জাহাজে এলো বিলিতি সাবান। মিষ্টি গন্ধ, চকচকে মোড়ক। আঠারোশো আশির গোড়াতেই দেখছি, দুর্গাপুজোর বাজারের ফর্দে সাবান ঢুকে পড়েছে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 1,
+     "gain": 0.09
+    }
+   ],
+   "shots": [
+    {
+     "id": "s31",
+     "p": "A festive market stall in Calcutta, early 1880s, warm lamplight: on the counter small oval cakes of pink, cream and pale green soap stacked in little pyramids beside wooden combs and round hand mirrors; a Bengali man of thirty-five in a white dhoti and cream shawl holds one soap cake near his nose, smelling it with pleasure",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.45
+    },
+    {
+     "id": "s31b",
+     "reuse": "s31",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.45,
+     "crop_fy": 0.45
+    }
+   ],
+   "chapter": "শ্যাম্পু কথাটা কোথাকার"
+  },
+  {
+   "id": 31,
+   "narration_bn": "স্বদেশী হাওয়ায় বাঙালিও নামলো আসরে। ক্যালকাটা কেমিক্যাল বানালো নিমের সাবান, মার্গো। প্রায় একশো বছর পরেও সে দোকানে আছে। আর চুপিচুপি বিদায় নিলো মাথাঘষা, কাঁকুই, ক্ষারে কাচা।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Inside a small brick workshop in Calcutta, 1920s: a Bengali workman of thirty in a white dhoti and white cotton vest stacks plain smooth dark green bars of soap on an open wooden rack, a bunch of fresh neem leaves lying on the table beside him, light from a high window",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.35
+    },
+    {
+     "id": "s32b",
+     "reuse": "s32",
+     "move": "pull",
+     "focus": [
+      0.64,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.35,
+     "crop_fy": 0.35
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "এবার সেই তুলে রাখা কথাটা। যে শ্যাম্পু এসে মাথাঘষাকে ভুলিয়ে দিলো, সেই শব্দটা এলো কোন দেশ থেকে? বিলেত?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s33",
+     "p": "Still life on a wooden windowsill, about 1900: one plain clear glass bottle with a cork, filled with pale golden liquid, standing alone, and behind it through the open window a bright misty sea",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "উঁহু। আমাদের এই দেশ থেকেই! হিন্দিতে চাঁপো মানে, টেপো, মালিশ করো। সাহেবদের জিভে সেই চাঁপো হয়ে গেল শ্যাম্পু!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "texts": [
+    {
+     "text": "চাঁপো = শ্যাম্পু!",
+     "say": "চাঁপো মানে",
+     "pos": "top_left",
+     "dur": 3.0
+    }
+   ],
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Under a great banyan tree in northern India, late eighteenth century: a barber of forty in a white dhoti, tunic and small white turban stands behind a man of fifty who sits on a low stool in a white tunic, pressing the seated man's shoulders with both hands; the seated man's eyes are closed in relief",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.25
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "আর বিলেতে শব্দটাকে বিখ্যাত করলেন কে? পাটনার ছেলে, শেখ দীন মহম্মদ। ইংল্যান্ডে, ব্রাইটনের সমুদ্রের ধারে, খুলে বসলেন স্নানঘর। গরম জলের ভাপ, আর দেশি হাতের মালিশ।",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "The seafront of Brighton in England, 1820s: an elderly Indian gentleman of sixty-five with a clean-shaven kind face and short grey hair, in a long richly patterned Indian silk coat with a sash and white trousers, stands at the open door of an elegant cream-coloured bath-house, one hand held out in welcome, a grey-green sea and pebble beach beside it",
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3
+    },
+    {
+     "id": "s35b",
+     "reuse": "s35",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "আঠারোশো ছাব্বিশে ছাপা হলো তাঁর বই। বইয়ের নামই শ্যাম্পুইং! উৎসর্গ করলেন স্বয়ং ইংল্যান্ডের রাজাকে। তখনও কিন্তু শ্যাম্পু মানে মালিশ। চুল ধোয়ার মানেটা জুড়েছে আরও কয়েক দশক পরে।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Close still life in a bath-house room in England, 1826: a small brown leather-bound book with a plain cover lying closed on a polished table, beside it a white china basin of steaming water and a stack of folded white towels, soft grey daylight",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s36b",
+     "reuse": "s34",
+     "move": "push",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "zoom": 1.4,
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "তার মানে, যাকে বিলিতি জিনিস ভেবে ঘরে তুললাম, তার নামটা গিয়েছিল আমাদের ঘর থেকেই! সাত সমুদ্র ঘুরে শ্যাম্পু আবার ফিরে এলো বাড়ি।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.14,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "A three-masted sailing ship with cream sails glides up the wide calm Hooghly river towards Calcutta at sunset, 1850s, a long flat riverbank with palms and low pale pillared buildings in the distance, golden light on the water",
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5
+    },
+    {
+     "id": "s37b",
+     "reuse": "s37",
+     "move": "pull",
+     "focus": [
+      0.36,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.5,
+     "crop_fy": 0.5
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "কাল স্নানের সময় শিশিটা হাতে নিয়ে একবার মনে করবেন। শীতের দুপুর, নদীর ঘাট, ভিজে মাটির গন্ধ। আর রোদে চুল শুকোতে শুকোতে কত গল্প।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "Winter afternoon sun on broad worn brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s: three Bengali women in white cotton saris with coloured borders sit apart on the steps, their long damp black hair spread over their backs to dry, talking and smiling together",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s38b",
+     "reuse": "s17",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.3,
+     "cy": 0.3,
+     "crop_fy": 0.3
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "আপনার ঠাকুমা বা দিদিমা চুলে কী মাখতেন? রিঠে, বেসন, নাকি এমন কিছু, যার নাম আমরা জানিই না? কমেন্টে জিনিসটার নাম লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "In winter morning sun on the verandah of a village house in Bengal, 1950s: a silver-haired grandmother of sixty-five in a plain white cotton sari sits behind her granddaughter of nine, who wears a simple blue cotton frock, gently combing the girl's long black hair with a wooden comb, both smiling softly",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.2
+    },
+    {
+     "id": "s39b",
+     "reuse": "s20",
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "zoom": 1.3,
+     "cy": 0.1,
+     "crop_fy": 0.1
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "On the right, large, a Bengali woman of thirty in a white cotton sari with a wide red border sits on river steps, turned towards us with a calm curious closed-lip look, both hands pressing smooth wet grey clay into her very long loose black hair that falls over one shoulder. In front along the bottom, very close and large: a brass bowl of pale yellow paste, a dark brown round cake of pressed mustard seed and strips of orange peel on a wooden plank. The left background is a plain calm deep green river in shade, Bengal, 1870s"
+  },
+  {
+   "id": "t2",
+   "p": "On the right, large, a strong Bengali washerman of thirty-five in a white dhoti stands in a river with one snow-white wet cloth raised in both hands, bright water drops flying in the sun. In front along the bottom, very close and large: a heap of soft white ash and a thick cut pale green banana stem on a wooden plank. The left background is plain dark green water in shade, Bengal, 1870s"
+  }
+ ],
+ "youtube": {
+  "title": "সাবান নেই, শ্যাম্পু নেই! ১৫০ বছর আগে বাঙালি চুল আর কাপড় ধুতো কীভাবে? | Life Before Soap and Shampoo",
+  "comment": "আপনার ঠাকুমা বা দিদিমা চুলে কী মাখতেন? রিঠে, বেসন, নাকি অন্য কিছু? জিনিসটার নাম লিখে জানান 🌿",
+  "tags": [
+   "সাবান শ্যাম্পুর আগে",
+   "১৫০ বছর আগে",
+   "সেকালের গল্প",
+   "পুরোনো কলকাতা",
+   "বাংলার ইতিহাস",
+   "শ্যাম্পুর ইতিহাস",
+   "সাবানের ইতিহাস",
+   "মাথাঘষা",
+   "কলাগাছের ছাই",
+   "সর্ষের তেল",
+   "রিঠা",
+   "পুরোনো দিনের কথা",
+   "গ্রাম বাংলা",
+   "before soap and shampoo",
+   "history of shampoo",
+   "bengali history",
+   "old kolkata",
+   "bangla documentary",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "সাবান নেই, শ্যাম্পু নেই। তবু ১৫০ বছর আগে বাঙালি চুল, গা আর কাপড় পরিষ্কার রাখতো কী দিয়ে?\n\nকলাগাছের ছাই, তেলের ঘানির খোল, নদীর মাটি আর কলকাতার এক আশ্চর্য গলি। আর শেষে জানুন, শ্যাম্পু শব্দটা এসেছে কোন দেশ থেকে।\n\nএই ভিডিওতে:\n• স্নানের আগে সর্ষের তেল কেন?\n• ময়দা, জাফরান, বেসন আর কমলালেবুর খোসার রূপটান\n• মাথাঘষা: সেকালের বাংলার শ্যাম্পু\n• কলাগাছের ছাইয়ে কাপড় সাদা হতো কীভাবে\n• চাঁপো থেকে শ্যাম্পু\n\nCHAPTERS\n\n📚 তথ্যসূত্র: মহেন্দ্রনাথ দত্ত (কলিকাতার পুরাতন কাহিনী ও প্রথা), রবীন্দ্রনাথ ঠাকুর (ছেলেবেলা, যোগাযোগ, সে), দীনেন্দ্রকুমার রায় (পল্লীবৈচিত্র্য), James Taylor (1840), William Ward, Lal Behari Day, Shib Chunder Bose (1881), Sake Deen Mahomed (1826), Hobson-Jobson। মাথাঘষা গলি আজও ওই নামে আছে কি না, যাচাই করা যায়নি।\n\nRELATED\n\nআপনার ঠাকুমা বা দিদিমা চুলে কী মাখতেন? কমেন্টে জিনিসটার নাম লিখে জানান।\nSUBSCRIBE\n\nHow did people in Bengal wash their hair, skin and clothes before soap and shampoo? Plantain ash, mustard cake, river clay, the spice lane of old Calcutta, and the Indian word behind \"shampoo\". Bengali history documentary.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#বাংলারইতিহাস #সেকালেরগল্প #শ্যাম্পু #সাবান #পুরোনোকলকাতা #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1,
+   2
+  ],
+  "title": "কলকাতায় ছিল শ্যাম্পুর গলি! অথচ শ্যাম্পু তখনও আসেনি 😲"
+ },
+ "extra_shorts": [
+  {
+   "scenes": [
+    24,
+    25,
+    26
+   ],
+   "title": "ছাই দিয়ে কাপড় সাদা! ১৫০ বছর আগে কীভাবে হতো? 😲"
+  },
+  {
+   "scenes": [
+    32,
+    33
+   ],
+   "title": "শ্যাম্পু শব্দটা এসেছে কোন দেশ থেকে? 😲"
+  }
+ ],
+ "prompt_mode": "lean"
+}
