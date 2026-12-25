@@ -2,10 +2,10 @@
  "badge": "",
  "variants": [
   {
-   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "art": "tools/longform/purono_rannaghar/t6.jpg",
    "focus": [
     0.5,
-    0.6
+    0.5
    ],
    "text_side": "left",
    "text_w": 0.58,
@@ -26,10 +26,10 @@
    "pill_w": 290
   },
   {
-   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "art": "tools/longform/purono_rannaghar/t7.jpg",
    "focus": [
     0.5,
-    0.6
+    0.5
    ],
    "text_side": "left",
    "text_w": 0.5,
@@ -48,10 +48,10 @@
    "text_top": 34
   },
   {
-   "art": "tools/longform/purono_rannaghar/t1.jpg",
+   "art": "tools/longform/purono_rannaghar/t6.jpg",
    "focus": [
     0.5,
-    0.6
+    0.5
    ],
    "text_side": "left",
    "text_w": 0.58,
