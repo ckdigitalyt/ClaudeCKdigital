@@ -1,13 +1,13 @@
 # 3. বাংলার প্রথম রেলগাড়ি, ১৮৫৪ (Bengal's first train)
 
 ## Titles
-1. **RECOMMENDED:** ইঞ্জিন গেল অস্ট্রেলিয়া, কামরা গেল সমুদ্রে! তবু বাংলার প্রথম রেল চললো কীভাবে? | First Train 1854
-2. আটখানা ছোট গাড়ি, তিন হাজার দরখাস্ত! হাওড়া থেকে বাংলার প্রথম রেলযাত্রা | First Train from Howrah
-3. হাওড়া থেকে হুগলি ৯১ মিনিট! বাংলার প্রথম রেলগাড়ির দিনটা কেমন ছিল? | 15 August 1854
+1. **RECOMMENDED:** ১৭২ বছর আগে বাংলার প্রথম রেলগাড়ি কীভাবে চলেছিল? ইঞ্জিন অস্ট্রেলিয়ায়, কামরা সমুদ্রে! 😲
+2. ইঞ্জিন অস্ট্রেলিয়ায়, কামরা সমুদ্রে! তবু ১৭২ বছর আগে প্রথম রেলগাড়ি চললো কীভাবে?
+3. হাওড়া থেকে প্রথম রেলগাড়ি: ১৭২ বছর আগে সেদিন কী হয়েছিল? অবাক করা ইতিহাস!
 
 ## Thumbnail
-Headline (3 words): **বাংলার প্রথম রেল!** Small red strip: **ইঞ্জিন অস্ট্রেলিয়ায়?**
-Picture: a small dark green 1850s engine with a tall chimney coming straight at us through flat green monsoon paddy, white steam; at the side of the track, large, one village boy in a dhoti staring at it, seen from behind. One person. No lettering or number on the engine, no hills.
+Headline: **বাংলার প্রথম রেলগাড়ি!** Small red strip: **১৭২ বছর আগে**
+Picture A: the engine comes at us through paddy, a farmer startled, bullocks bolting. Picture B: the engine tied on a ship, kangaroos on the shore.
 
 ## Chapters
 1. কামরা সমুদ্রে, ইঞ্জিন অস্ট্রেলিয়ায় (scenes 1-9)
