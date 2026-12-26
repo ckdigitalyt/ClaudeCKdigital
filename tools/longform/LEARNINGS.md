@@ -473,5 +473,5 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   The runner and ice were our weakest topic choices. Soap/shampoo: 199k in 4 days for a channel with about 600 subscribers (22 Dec).
 - The same words repeat among hits: "N বছর আগে ... ছাড়া/ছিল না ... কীভাবে". Fresh copies fade: the winter hits were posted 2-9 Dec, a 20 Dec one has 43k.
 - 10-20 minute history videos passed 10k more often than 8-10 minute ones (24-26% v 16%); no proof of cause.
-- Our own faults: seven ghost videos first, then history (mixed audience); the feast promised 800 years ago and opened in 1955 Kolkata (52% gone
+- Our own faults: 6 of our 10 public long videos are ghost stories, mixed in between history (mixed audience; inference, not proven); the feast promised 800 years ago and opened in 1955 Kolkata (52% gone
   at 10%). RULE: the first picture and first sentence must show exactly what title and thumbnail promise.
