@@ -102,6 +102,33 @@ def missing_takes(ep: dict, out: Path) -> int:
 PAUSES = {"sentence": 0.5, "question": 0.6, "clause": 0.22, "semicolon": 0.35}
 
 
+def apply_voice_patches(name: str, ep: dict, out: Path, root: Path | None = None) -> list[int]:
+    """Put repaired scene recordings (voice_patch/<episode>/<scene id>.wav + .json, same words) over the cached takes."""
+    import shutil
+    from bvg.config import load_config
+    from bvg.tts import _scene_files
+    cfg = load_config(None)
+    cfg["tts"]["pauses"] = dict(PAUSES)
+    cfg["_voice_cast"] = ep.get("voice_cast", {})
+    done = []
+    for sc in ep["scenes"]:
+        src = (root or Path(__file__).resolve().parent / "voice_patch") / name / f"{sc['id']}.wav"
+        if not src.exists():
+            continue
+        _, wav, meta = _scene_files(sc, "eleven", cfg, out / "clips")
+        info = json.loads(src.with_suffix(".json").read_text())
+        if info["text"] != sc["narration_bn"]:
+            raise SystemExit(f"{name}: the voice patch of scene {sc['id']} was made for other words")
+        wav.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(src, wav)
+        meta.write_text(json.dumps({"wav": str(wav), "duration": info["duration"], "engine": "eleven",
+                                    "sentences": info["sentences"]}, ensure_ascii=False))
+        done.append(sc["id"])
+    if done:
+        print(f"  repaired recordings used for scenes {done}", flush=True)
+    return done
+
+
 def voice(ep, out: Path):
     from bvg.config import load_config
     from bvg.tts import synthesize
@@ -525,6 +552,7 @@ def main():
             if weak := topic_check(ep_path.stem):
                 raise SystemExit(f"{ep_path.stem}: the topic gate stops the voicing (owner, 26 Dec 2026):\n- " + "\n- ".join(weak))
         if not os.environ.get("TTS_ENGINES"):
+            apply_voice_patches(ep_path.stem, ep, out)
             check_voice_lock(ep_path.stem, ep, missing_takes(ep, out))
         voiced = voice(ep, out)
         if not os.environ.get("TTS_ENGINES"):
