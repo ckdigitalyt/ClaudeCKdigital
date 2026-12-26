@@ -80,6 +80,7 @@ picture stays up 9-12 s. Fixes made: the writer's first-minute rules (write_epis
 before 1:00, first eerie event before 0:50, 2-3 on-screen word callouts) and the build's opening pace
 (build_episode.quicken: no picture longer than ~4.5 s in the first 75 s). Check the retention table in
 reports/latest.md after every release: the target is 60%+ still watching at 10% of the video.
+- **Ended 26 Dec 2026: one subject only, no ghost stories for now (RULES.md, "What we publish and why").** Old text:
 - **Two lanes from 23 Dec 2026 (owner approved): ghost stories and Bengali food history.** The ghost-only rule
   (22 Dec) is ended: the food-history video (biyer_bhoj, "রসগোল্লা তখনও জন্মায়নি!…") made 214 views in its first
   day, 3x our best ghost video's five days, and ROOTS বাংলা's biggest videos are food history too. Food-history

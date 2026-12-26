@@ -14,6 +14,22 @@ this page wins if they disagree.
 - Shorts are off for now (22 Dec).
 - Optimise for views, by honest means only: no bought views, bots or rule evasion.
 
+## What we publish and why (owner agreed, 26 Dec 2026, after a study of 184 new Bengali channels: LEARNINGS.md)
+These lines replace every older plan that alternates ghost stories and history (PLAYBOOK, topics.txt, queue.txt, scheduled writer task).
+1. **One subject: how Bengalis lived 50-150 years ago** (winter, food, bathing, travel, weddings, a day in a life). No ghost stories for now.
+2. **Topics by evidence, not by taste.** At least three small channels (under 50k subscribers) passed 10,000 views on the theme in the last
+   45 days, and most tries did not fail; count the flops too. One big hit is not proof: that is how the ice video was chosen. Runner,
+   letters and ice are weak themes.
+3. **The first picture and first sentence show exactly what the title and thumbnail promise**: same time, same place, same thing. (The feast
+   promised 800 years ago and opened in 1955: half the viewers left in the first minute.) Check it again on the built video.
+4. **Be early.** Research a theme again right before its script; if its hits are more than about three weeks old and new copies get little, skip it.
+   Seasonal videos come out at the start of the season.
+5. **Follow a hit fast:** two or three close follow-ups within a week, each with its own hook, never a long run. A first hit does lift the next
+   videos: in 14 of 18 channels the five after it did better than the five before (middle value 3 times).
+6. **Leave title and thumbnail alone** for at least 3 days after release unless something is wrong; judge on data (impressions and click-through).
+7. Compare us with ordinary new channels, not only with the winners, and tell the owner plainly when a forecast was wrong.
+`topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
+
 ## Stories (scripts, titles and narration are written and reviewed on Opus only: CLAUDE.md)
 - **One clear topic per video** (24 Dec): title, thumbnail and script must be about the same thing. A food-history
   video has no zamindar in front; a zamindar video is about zamindars.

@@ -59,6 +59,10 @@ def greenlit() -> set[str]:
 VOICE_LOCK = Path(__file__).resolve().parent / "voice_locked.json"
 
 
+def voiced_before() -> set[str]:
+    return set(json.loads(VOICE_LOCK.read_text())) if VOICE_LOCK.exists() else set()
+
+
 def script_hash(ep: dict) -> str:
     """What the voice actually reads: narration, speaker turns and cast. Titles and pictures are not part of it."""
     import hashlib
@@ -515,6 +519,11 @@ def main():
         if ep_path.stem not in greenlit() and not os.environ.get("TTS_ENGINES"):  # a voice test sets TTS_ENGINES
             raise SystemExit(f"{ep_path.stem} is not in tools/longform/greenlit.txt: no ElevenLabs credits are spent "
                              "on an episode before its deep topic and script review (owner, 24 Dec 2026)")
+        if not os.environ.get("TTS_ENGINES") and ep_path.stem not in voiced_before():  # a new episode, not yet paid for
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            from topic_gate import check as topic_check
+            if weak := topic_check(ep_path.stem):
+                raise SystemExit(f"{ep_path.stem}: the topic gate stops the voicing (owner, 26 Dec 2026):\n- " + "\n- ".join(weak))
         if not os.environ.get("TTS_ENGINES"):
             check_voice_lock(ep_path.stem, ep, missing_takes(ep, out))
         voiced = voice(ep, out)
