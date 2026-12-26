@@ -481,3 +481,17 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - 10-20 minute history videos passed 10k more often than 8-10 minute ones (24-26% v 16%); no proof of cause.
 - Our own faults: 6 of our 10 public long videos are ghost stories, mixed in between history (mixed audience; inference, not proven); the feast promised 800 years ago and opened in 1955 Kolkata (52% gone
   at 10%). RULE: the first picture and first sentence must show exactly what title and thumbnail promise.
+
+## 26 Dec 2026: being early - seasons, Hindi leads, frequency, hour, length (tools/research: lead_search.py, refresh.py, channel_starts.py)
+- **Season = searches, not weather.** YouTube searches in West Bengal by month (Google Trends, 5 years): winter peaks in NOVEMBER, picnic 25-31 Dec, pithe and
+  Gangasagar 8-14 Jan, Saraswati Puja in its own week, AC climbs in March and peaks in April, kalbaishakhi and mango April-May, hilsa August.
+  Bengali winter-history videos: uploads of 2-13 Dec hit; the 50 of 14-26 Dec have a median of 110-240. Old hits still collect the winter audience.
+- **Hindi often leads Bengali.** First Hindi hit to first Bengali hit: night 9 days, inn/hotel 10, winter 11, pilgrimage 13, soap 33, kitchen about 40. Bengali was
+  first with the wedding feast and the zamindar's day. So check Hindi every week. Hindi flops exist too (soap: 1 hit, then 10+ copies near 1,000).
+- **A theme stays open, a title does not.** Copies with the same title die (night in the village: 323k, its copy 984; 1826 hotel: 367k, copies 2,890 and 253).
+  Share of new tries passing 10k: weeks 1-2 after the first Bengali hit 46%, weeks 4-5 about 21% (small numbers).
+- **Length:** same channel, within 10 days: 10+ minutes beat under 10 in 95 of 154 channels (1.2x), 12+ beat under 12 in 84 of 133 (1.3x). 15-30 v 8-12: 51 of 86 (1.3x).
+- **Release hour matters little:** 1-5 PM beat 5-9 PM in 77 of 129 channels (1.17x). Weekday: no clear effect. views-watch.yml measures when they watch.
+- **Pace:** channels with 2-4 uploads a week: 86% have a 10k+ video, 43% a 100k+; 7+ a week 38% and 12%. But daily works where every video is good
+  (অতীতনামা, 7 a week, 23 of 58 over 50k). Within a channel the gap changes little: 1.5-3.5 days 1.07x, daily 0.91x. Links, not proven causes.
+- **Budget decides pace x length:** 121k ElevenLabs credits a month = 3 videos a week of 13 minutes (~105k), or one a day of only 6 minutes.

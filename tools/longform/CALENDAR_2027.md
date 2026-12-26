@@ -1,0 +1,20 @@
+# January-June 2027: DRAFT, not approved by the owner (research of 26 Dec 2026; final numbers on 28 Dec)
+
+No script, voice or picture starts from this file until the owner approves. Every topic is re-checked with fresh data right before its script.
+"Hits" = Bengali channels under 50k subscribers since 11 Nov: tries / passed 10,000 / stayed under 1,000.
+
+| Out by | Topic (one everyday thing, 50-150 years ago) | Evidence | Confidence |
+|---|---|---|---|
+| ~4 Jan | After dark in a village with no electricity | 15 / 5 / 7; 323k; a 199-subscriber channel 57k in 2 days and rising; Hindi 1.76M (7 Dec) | good |
+| ~7 Jan | The boat journey to Gangasagar (mela expected 10-17 Jan, bath 14-15 Jan) | one hit of 190k (30 Nov); Hindi pilgrimages 851k and 325k. Fails our own three-proofs gate: a seasonal bet, owner decides | low-medium |
+| ~11 Jan | A day of the eldest wife in a joint family (warm tone) | 43 / 13 / 11; 250k, 162k, 66k | good |
+| ~15 Jan | The groom's party on the road and at the bride's house (weddings start again in Magh) | 40 / 13 / 16; 690k, 179k, 124k; our own best video is the wedding feast | good |
+| ~1 Feb | Saraswati Puja (11 Feb) as our grandparents kept it: school, first writing, the kul rule | searches peak in puja week; Hindi "festival 100 years ago" passed 1M for 5 festivals, but 49 Bengali Durga Puja videos: none over 50k | low-medium |
+| **10-15 Mar** | **Summer nights without fan or electricity** | the winter formula turned round; AC searches climb in March and peak in April; Hindi 1.16M (10 Apr 2026) | the main prize of spring |
+| late Mar-Apr | Cold water and food without a fridge; then mangoes and the summer holiday at mother's father's house | Hindi 454k (Jul), 701k (Jun) | medium |
+| ~1 Apr | Halkhata and the Bengali new year (15 Apr) | searches only in the two weeks before; no history hit found | low |
+| early Jun | Weeks of rain in a mud house | Bengali 96k, 97k, 69k | medium |
+
+Not now (more than half the tries stayed under 1,000 views): market prices, eating out, lost jobs. First train, first people of Bengal and
+zamindar's day: the latest copies get little. Watch, one hit each so far: bicycle licence (Hindi 217k in 3 days), why no chicken in Hindu homes.
+One slot a week stays open for whatever is rising that week.
