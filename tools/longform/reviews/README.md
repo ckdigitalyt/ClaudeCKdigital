@@ -1,5 +1,8 @@
 # Deep topic and script reviews
 
+**Since 26 Dec 2026 every new review needs the lines described in `tools/longform/topic_gate.py`** (lane, reviewed, proof x3, failed, promise,
+opens on). The voicing stops without them. The GO/HOLD table below is older and does not count as evidence any more.
+
 One file per episode, written before it is voiced (see greenlit.txt and RULES.md).
 
 How to read them (review of 24 Dec 2026): views come from reports/competitors.md (23-24 Dec) and the viral.py report

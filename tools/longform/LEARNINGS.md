@@ -467,7 +467,13 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   their first nine: median 413; 7 of 61 passed 3k. Our best (feast, 3,020) is in that top group. All 27 channels with a 10k+ FIRST video were in
   the most-viewed sample: "success from video one" is real but is what one sees when looking at winners.
 - Of 71 channels with a 10k+ video, 56 got it within their first five long videos: small channels do get shown when the topic lands.
-- A hit does not carry the channel: Lukano Atit had about 45 flops, then 704k with "১৯২০ সালের শীতে লেপ কাঁথা ছাড়া", then mostly under 3k again.
+- After a first 50k+ hit the next five videos beat the five before it in 14 of 18 channels (middle ratio 3x). Not automatic: Lukano Atit had
+  about 45 flops, then 704k, then mostly under 3k. (First written here as "a hit does not carry the channel", from that one channel: wrong.)
+- Each channel compared with itself (109 history-style channels, 1,893 videos): everyday-life topic better in 22 of 30 (2.0x), a number of
+  years in the title 30 of 42 (1.9x), 10+ minutes 27 of 44 (1.3x), 12+ minutes 26 of 38 (1.45x). Weak: posted before 1 PM 27 of 42 (1.5x).
+  No clear effect: 6-8 PM, weekday, emoji, "!", question titles, English words. These are links, not proven causes.
+- Uploads a week: channels with 2-4 had a 10k+ video most often (77%), 7+ least (27%). About half a channel's views come from its best video.
+- A typical channel here gets one subscriber per about 370 views (we: 480), so few subscribers at our size is normal.
 - Topic decides more than craft. Videos of these channels, 10 Nov-23 Dec, share passing 10k / 100k (all: 22% / 11%): winter 38/21, train 39/17,
   day in the life 38/15, old Calcutta 36/9, food 29/14, wedding 23/13, runner and post 23/4 (median 600), ice only 3 videos (best 22k).
   The runner and ice were our weakest topic choices. Soap/shampoo: 199k in 4 days for a channel with about 600 subscribers (22 Dec).
