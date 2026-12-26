@@ -41,7 +41,7 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4,
+     "crop_fy": 1.0,
      "place": "Inside an old straw harvesters' hut at night, golden woven straw walls"
     },
     {
@@ -78,7 +78,7 @@
       0.45
      ],
      "cy": 0.2,
-     "crop_fy": 0.2,
+     "crop_fy": 0.0,
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
@@ -1150,6 +1150,19 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4
+    },
+    {
+     "id": "s33c",
+     "p": "Before dawn on a wide calm river in white mist, seen from the bank: one long narrow wooden ferry boat with a small seated boatman wrapped in a pale cloth, a tiny red glow of embers beside him reflected in the dark water, deep blue sky with the first faint light",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Old rural Bengal, India, a wide level river; the horizon is one straight low line of dark trees"
     }
    ],
    "chapter": "ভোররাতের গান"
@@ -1185,6 +1198,19 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4
+    },
+    {
+     "id": "s34c",
+     "p": "Before dawn, dark blue air, seen from inside a dark hut through its open low door: two small sleepy Bengali children wrapped from head to ankle in thick cotton sheets step out into the courtyard, one rubbing an eye with a small fist, golden light of a clay oil flame on the swept earth outside",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Old rural Bengal, India, deep night: smooth plain mud walls, straw thatch, handwoven cotton"
     }
    ]
   },
@@ -1280,6 +1306,19 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4
+    },
+    {
+     "id": "s37c",
+     "p": "Before dawn, close view: a folded thick old white cotton kantha with red running stitches lies on a heap of golden straw in a dark hut, one small clay saucer with a tiny oil flame on the earth floor well in front of it, soft golden light on the stitches",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton"
     }
    ]
   },
