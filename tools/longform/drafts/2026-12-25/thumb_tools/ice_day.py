@@ -22,14 +22,15 @@ def blue(a, box):
     return Image.composite(b, a, m)
 
 
-def make(name, pic, crop, lines, boxes=(), ice=None):
+def make(name, pic, crop, lines, boxes=(), ice=None, plain=False):
     a = Image.open(D / f"{pic}.jpg").convert("RGB")
     if ice:
         a = blue(a, ice)
     W, H = a.size
     x, y, w = crop
     a = a.crop((int(x * W), int(y * H), int((x + w) * W), int(y * H + w * W * 9 / 16))).resize((1280, 720), Image.LANCZOS)
-    a = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(a).enhance(1.06)).enhance(1.08)).enhance(1.08)
+    if not plain:
+        a = ImageEnhance.Color(ImageEnhance.Contrast(ImageEnhance.Brightness(a).enhance(1.06)).enhance(1.08)).enhance(1.08)
     a = a.filter(ImageFilter.UnsharpMask(1.4, 50, 2)).convert("RGBA")
     lay, sh = Image.new("RGBA", a.size), Image.new("RGBA", a.size)
     d, ds = ImageDraw.Draw(lay), ImageDraw.Draw(sh)
@@ -61,3 +62,6 @@ make("day_porter", "t7", (0, 0, 1), [("বরফ আসতো", 24, 24, 420, WH)
 make("day_crowd_ice", "s01ice", (0, 0, 1), [("বরফ আসতো", 24, 26, 390, WH), ("আমেরিকা", 850, 24, 400, Y), ("থেকে!", 900, 170, 290, Y)], [("১৮৩৩ সাল", 24, 160, 270, 78)])
 make("day_porters_ice", "t42", (.02, .0, .96), [("বরফ আসতো", 24, 30, 500, WH), ("আমেরিকা", 860, 26, 396, Y), ("থেকে!", 900, 168, 290, Y)], [("১৮৩৩ সাল", 24, 176, 270, 78)])
 make("day_porters_two", "t45", (.05, .06, .9), [("বরফ আসতো", 24, 30, 420, WH), ("আমেরিকা", 850, 26, 406, Y), ("থেকে!", 895, 168, 290, Y)], [("১৮৩৩ সাল", 24, 168, 270, 78)])
+for n in ("natural", "brown"):                       # graded by ice_oldphoto.py
+    if (D / f"{n}.jpg").exists():
+        make(f"old_{n}", n, (.05, .06, .9), [("বরফ আসতো", 24, 30, 420, WH), ("আমেরিকা", 850, 26, 406, Y), ("থেকে!", 895, 168, 290, Y)], [("১৮৩৩ সাল", 24, 168, 270, 78)], plain=True)

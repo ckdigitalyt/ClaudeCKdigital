@@ -453,3 +453,8 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - Framing: things on the floor (lamp, bed, pot, stove) need `crop_fy` 1 and `cy` .95; a face high in the picture needs .15 to .4. A push-in
   that starts low cuts heads at the END of the shot: look at both frames in framing.py.
 - framing.py also lists holds over about 7 s: paint the third picture before the build, not after.
+
+## 26 Dec 2026: what the owner means by "sepia" (ice thumbnail)
+- Not a yellow sky, and not black-and-white: a realistic old photograph. Take the yellow cast out of the light parts, fade the colours by about
+  a third to a half, keep soft brown in the shadows, keep the one cold or bright object in colour (`thumb_tools/ice_oldphoto.py`).
+- Greedy-ghost layout for funny food ghosts (2.18M rival): ghost big and eating, a heap of the food in front, shocked family beside it, bright kitchen.
