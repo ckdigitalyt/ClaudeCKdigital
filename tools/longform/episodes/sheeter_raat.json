@@ -123,8 +123,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -143,8 +143,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     },
     {
@@ -155,8 +155,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -175,7 +175,7 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
+     "cy": 0.15,
      "crop_fy": 0.2,
      "chars": [],
      "place": "An old brick house in Bengal, India, long ago: lime-plastered walls, dark wooden furniture, handwoven cotton"
@@ -218,8 +218,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
@@ -262,8 +262,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     }
@@ -283,8 +283,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -296,8 +296,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.95,
+     "crop_fy": 1.0
     }
    ]
   },
@@ -328,8 +328,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -361,8 +361,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.45,
+     "crop_fy": 0.45,
      "chars": []
     }
    ]
@@ -382,7 +382,7 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4,
+     "crop_fy": 0.6,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -394,8 +394,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ],
@@ -415,8 +415,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     },
     {
@@ -447,8 +447,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.7,
+     "crop_fy": 0.8,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -460,8 +460,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.05,
+     "crop_fy": 0.0,
      "chars": []
     }
    ]
@@ -480,8 +480,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2,
+     "cy": 0.45,
+     "crop_fy": 0.6,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -514,8 +514,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2,
+     "cy": 0.4,
+     "crop_fy": 0.55,
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
@@ -547,8 +547,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.15,
-     "crop_fy": 0.15,
+     "cy": 0.4,
+     "crop_fy": 0.5,
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels",
      "chars": []
     },
@@ -560,8 +560,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -581,7 +581,7 @@
       0.45
      ],
      "cy": 0.15,
-     "crop_fy": 0.15,
+     "crop_fy": 0.2,
      "chars": [],
      "place": "An old brick house in Bengal, India, long ago: lime-plastered walls, dark wooden furniture, handwoven cotton"
     },
@@ -622,7 +622,7 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4,
+     "crop_fy": 0.6,
      "chars": [],
      "place": "Old Calcutta, India, 1870s: thick lime-plastered walls, tall green wooden shutters, dark wooden furniture, handwoven cotton and wool"
     },
@@ -634,8 +634,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.6,
+     "crop_fy": 0.8
     }
    ],
    "chapter": "কলকাতার হাড়কাঁপানো শীত"
@@ -686,8 +686,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.5,
+     "crop_fy": 0.75,
      "chars": [],
      "place": "Old Calcutta, India, 1870s: thick lime-plastered walls, tall green wooden shutters, dark wooden furniture, handwoven cotton and wool"
     },
@@ -699,8 +699,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Old Calcutta, India, 1870s: thick lime-plastered walls, tall green wooden shutters, dark wooden furniture, handwoven cotton and wool"
     }
@@ -735,8 +735,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Old Calcutta, India, 1870s: thick lime-plastered walls, tall green wooden shutters, dark wooden furniture, handwoven cotton and wool"
     }
@@ -759,8 +759,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.2,
+     "crop_fy": 0.15,
      "place": "Old Calcutta, India, 1870s: thick lime-plastered walls, tall green wooden shutters, dark wooden furniture, handwoven cotton and wool"
     },
     {
@@ -790,8 +790,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     },
     {
@@ -823,8 +823,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.95,
+     "crop_fy": 1.0
     },
     {
      "id": "s24b",
@@ -834,8 +834,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -865,8 +865,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -894,8 +894,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.6,
+     "crop_fy": 0.65
     },
     {
      "id": "s26b",
@@ -946,7 +946,7 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4,
+     "crop_fy": 0.6,
      "chars": []
     }
    ]
@@ -1069,8 +1069,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.3,
-     "crop_fy": 0.3,
+     "cy": 0.4,
+     "crop_fy": 0.7,
      "place": "Inside an old straw harvesters' hut: golden straw walls without openings, handwoven cotton, a clay pot"
     },
     {
@@ -1102,8 +1102,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     },
     {
@@ -1114,8 +1114,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -1136,8 +1136,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.3,
-     "crop_fy": 0.3,
+     "cy": 0.4,
+     "crop_fy": 0.6,
      "chars": []
     },
     {
@@ -1160,8 +1160,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.7,
+     "crop_fy": 0.7,
      "place": "Old rural Bengal, India, a wide level river; the horizon is one straight low line of dark trees"
     }
    ],
@@ -1184,8 +1184,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2
+     "cy": 0.6,
+     "crop_fy": 0.5
     },
     {
      "id": "s34b",
@@ -1208,8 +1208,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.7,
+     "crop_fy": 0.8,
      "place": "Old rural Bengal, India, deep night: smooth plain mud walls, straw thatch, handwoven cotton"
     }
    ]
@@ -1241,8 +1241,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -1262,8 +1262,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.15,
-     "crop_fy": 0.15
+     "cy": 0.4,
+     "crop_fy": 0.45
     },
     {
      "id": "s36b",
@@ -1273,8 +1273,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": []
     }
    ]
@@ -1293,8 +1293,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.7,
+     "crop_fy": 0.8
     },
     {
      "id": "s37b",
@@ -1304,8 +1304,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.95,
+     "crop_fy": 1.0
     },
     {
      "id": "s37c",
@@ -1316,8 +1316,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton"
     }
    ]
@@ -1336,8 +1336,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -1349,8 +1349,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
@@ -1383,8 +1383,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.2,
-     "crop_fy": 0.2,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "chars": [],
      "place": "A present-day home in a small Bengal town, sunny and simple"
     },
