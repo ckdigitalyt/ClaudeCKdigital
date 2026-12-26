@@ -1682,6 +1682,27 @@
    "p": "Kolkata riverside ghat in 1833, golden sunny day, seen from behind a crowd: a tall old wooden three-masted sailing ship with bare masts stands on the wide flat Hooghly river in the middle of the picture, small enough to be seen whole. In front, large at the lower middle, four lean porters carry one huge clear rectangular block of ice, pale bright blue, wet and shining, hung by ropes from a bamboo pole on their shoulders. On both sides a dense crowd of Bengali men in white dhotis, some with cotton turbans, bare backs or cotton wraps on the shoulders, stand facing the ice and the ship, amazed. Flat green far bank, wide pale golden sky, the top left and top right corners empty.",
    "style": "Realistic classical oil painting, warm golden daylight, rich natural colours, fine visible brushwork, true-to-life people, the ice cold bright blue against the warm scene",
    "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t43",
+   "p": "Kolkata riverside ghat in 1833, golden sunny day: a tall old wooden three-masted sailing ship with bare masts, large and seen whole, stands on the wide flat Hooghly river in the middle of the picture. In front of the ship, large at the lower middle on bare earth, one huge clear rectangular block of ice, pale bright blue, wet and shining, hangs by two ropes from one long thick bamboo pole. One strong Bengali porter stands at the left end of the pole and one at the right end, each in a long white dhoti and a white cotton turban, bare back, barefoot, the pole resting on his shoulder and both his hands holding the pole. On the far left and the far right a dense crowd of Bengali men in long white dhotis, some with white cotton turbans, bare backs, stand facing the ice, seen from behind. Flat green far bank, wide pale golden sky, the top left and top right corners empty.",
+   "style": "Realistic classical oil painting, warm golden daylight, rich natural colours, fine visible brushwork, true-to-life people, the ice cold bright blue against the warm scene",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t44",
+   "p": "Kolkata riverside ghat in 1833, golden sunny day: a tall old wooden three-masted sailing ship with bare masts, large and seen whole, stands on the wide flat Hooghly river in the middle of the picture. In front of the ship, large at the lower middle on stone steps, one huge clear rectangular block of ice, pale bright blue, wet and shining, lies on a low wooden sledge. One strong Bengali porter on the left side and one on the right side, each in a long white dhoti and a white cotton turban, bare back, barefoot, lean forward and push the block with both hands flat on it. On the far left and the far right a dense crowd of Bengali men in long white dhotis, some with white cotton turbans, bare backs, stand facing the ice, seen from behind. Flat green far bank, wide pale golden sky, the top left and top right corners empty.",
+   "style": "Realistic classical oil painting, warm golden daylight, rich natural colours, fine visible brushwork, true-to-life people, the ice cold bright blue against the warm scene",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t45",
+   "p": "Kolkata riverside ghat in 1833, golden sunny day: a tall old wooden three-masted sailing ship with bare masts, large and seen whole, stands on the wide flat Hooghly river in the middle of the picture. In front of the ship, large at the lower middle on bare earth, one huge clear rectangular block of ice, pale bright blue, wet and shining, hangs by two ropes from one long thick bamboo pole. Two strong Bengali porters at the left end and two at the right end carry the pole on their shoulders, walking, seen from the side, each in a knee-length white dhoti and a white cotton turban, bare chest, barefoot, one hand on the pole and the other arm hanging down. On the far left and the far right a dense crowd of Bengali men in long white dhotis, some with white cotton turbans, bare backs, stand facing the ice, seen from behind. Flat green far bank, wide pale golden sky, the top left and top right corners empty.",
+   "style": "Realistic classical oil painting, warm golden daylight, rich natural colours, fine visible brushwork, true-to-life people, the ice cold bright blue against the warm scene",
+   "prompt_mode": "lean"
   }
  ],
  "lane": "food",
