@@ -442,3 +442,14 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
   Views also depend on topic, title and channel size: this is a pattern, not proof.
 - Rule: before a thumbnail, line up the rivals on the same story and avoid the group that failed; take the strangest TRUE line
   of the script (here "পুড়ে গেলো!", said on touching ice) as the words.
+
+## 26 Dec 2026: painting a 150-year-old village at night (sheeter_raat), six rounds
+- The style line touches every picture: "winter air" and "lamp light" there put snowy glass windows and electric lamps in most of them.
+  Keep the style line to medium and colour only.
+- Set the place per shot with `"place"` (replaces paint_setting for that shot): indoors "smooth plain mud walls without openings",
+  outdoors "the horizon is one straight low line of dark trees" (without it: hills). Night fields: leave "green" out, or daylight comes back.
+- Light: "a small open clay saucer with a tiny oil flame", never "lamp". Kantha: "thin soft old white cotton with rows of small red running
+  stitches"; "patched" turns into crochet. Wide night skies can bring a crescent moon: brush it out in `retouched/`.
+- Framing: things on the floor (lamp, bed, pot, stove) need `crop_fy` 1 and `cy` .95; a face high in the picture needs .15 to .4. A push-in
+  that starts low cuts heads at the END of the shot: look at both frames in framing.py.
+- framing.py also lists holds over about 7 s: paint the third picture before the build, not after.
