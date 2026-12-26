@@ -53,3 +53,6 @@ b = Image.open(D / "t6.jpg").convert("RGB")
 W, H = b.size
 b = b.crop((int(.04 * W), int(.06 * H), int(.96 * W), int(.06 * H) + int(.92 * W * 9 / 16))).resize((1280, 720), Image.LANCZOS)
 words(b, "caught", [("দশটা পিঠে", 24, 24, 500, WH), ("উধাও!", 330, 560, 330, Y)])
+if (D / "join.jpg").exists():
+    c = Image.open(D / "join.jpg").convert("RGB").resize((1280, 717), Image.LANCZOS).resize((1280, 720))
+    words(c, "greedy", [("পেটুক", 560, 20, 330, WH), ("ভূত!", 940, 20, 270, Y)])
