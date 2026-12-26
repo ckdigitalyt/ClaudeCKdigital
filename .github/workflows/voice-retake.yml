@@ -1,0 +1,26 @@
+name: Retake one spoken line (ElevenLabs; buys only the words given)
+# A mispronounced few seconds in an approved recording (owner, 27 Dec 2026: "Don't recreate entire audio, only these few seconds").
+# Gives a few takes as an artifact; the chosen one is spliced into the old take and kept in tools/longform/voice_patch/.
+on:
+  workflow_dispatch:
+    inputs:
+      texts: {description: "spoken words; variants separated by ||", required: true}
+      takes: {description: "takes of each (max 4)", default: "3"}
+permissions:
+  contents: read
+jobs:
+  retake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TEXTS: ${{ inputs.texts }}
+      TAKES: ${{ inputs.takes }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q -r requirements.txt requests soundfile
+      - run: python tools/longform/voice_retake.py /tmp/takes
+      - uses: actions/upload-artifact@v4
+        with: {name: retakes, path: /tmp/takes, retention-days: 14}
