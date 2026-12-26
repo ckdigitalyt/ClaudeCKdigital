@@ -1,8 +1,8 @@
 {
  "date": "2026-12-26",
  "channel": {
-  "viewCount": 3365,
-  "subscriberCount": 7,
+  "viewCount": 3394,
+  "subscriberCount": 8,
   "videoCount": 26
  },
  "videos": [
@@ -13,8 +13,8 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 581,
-   "views": 5,
-   "likes": 0,
+   "views": 23,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -22,7 +22,7 @@
    "title": "গায়ে লেপ নেই, কম্বলও নেই! ১৫০ বছর আগে শীতের রাতে বাঙালি ঘুমোতো কীভাবে?",
    "published": "2026-12-26T04:25:15Z",
    "privacy": "private",
-   "publishAt": "2026-12-28T12:30:00Z",
+   "publishAt": "2026-12-27T12:30:00Z",
    "secs": 560,
    "views": 1,
    "likes": 0,
@@ -33,7 +33,7 @@
    "title": "৫০ বছর আগের শীতের পিকনিক: মাঝপথে থামা লরি, মাংসের হাঁড়ি আর ঠাকুমার গোপন ইচ্ছে",
    "published": "2026-12-25T16:03:48Z",
    "privacy": "private",
-   "publishAt": "2026-12-29T12:30:00Z",
+   "publishAt": "2026-12-28T12:30:00Z",
    "secs": 538,
    "views": 0,
    "likes": 0,
@@ -46,7 +46,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 535,
-   "views": 9,
+   "views": 7,
    "likes": 2,
    "comments": 1
   },
@@ -66,9 +66,9 @@
    "title": "১০০ বছর আগে বাঘের জঙ্গল পেরিয়ে চিঠি পৌঁছত কীভাবে? | ডাক হরকরার একটা রাত",
    "published": "2026-12-24T16:14:20Z",
    "privacy": "private",
-   "publishAt": "2026-12-27T12:30:00Z",
+   "publishAt": "2026-12-29T12:30:00Z",
    "secs": 515,
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0
   },
@@ -304,7 +304,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 584,
-   "views": 3020,
+   "views": 3058,
    "likes": 18,
    "comments": 2,
    "a_views": 956,
@@ -1029,7 +1029,7 @@
    "privacy": "public",
    "publishAt": null,
    "secs": 126,
-   "views": 16,
+   "views": 18,
    "likes": 4,
    "comments": 1,
    "a_views": 15,
@@ -1215,7 +1215,7 @@
   ],
   [
    "2026-12-22",
-   155,
+   154,
    154,
    0
   ],
