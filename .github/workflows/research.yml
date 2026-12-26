@@ -27,5 +27,6 @@ jobs:
           IFS=';' read -ra Q <<< "$QUERIES"
           if [ "$STUDY" = starts ]; then T=channel_starts; else T=yt_search; fi
           python "tools/research/$T.py" /tmp/research.json "$DAYS" "${Q[@]}"
-      - uses: actions/upload-artifact@v4
+      - if: always()
+        uses: actions/upload-artifact@v4
         with: {name: research, path: /tmp/research.json, retention-days: 1}
