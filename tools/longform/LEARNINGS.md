@@ -458,3 +458,5 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - Not a yellow sky, and not black-and-white: a realistic old photograph. Take the yellow cast out of the light parts, fade the colours by about
   a third to a half, keep soft brown in the shadows, keep the one cold or bright object in colour (`thumb_tools/ice_oldphoto.py`).
 - Greedy-ghost layout for funny food ghosts (2.18M rival): ghost big and eating, a heap of the food in front, shocked family beside it, bright kitchen.
+- Applied the same day to kitchen, soap and picnic: always start from the colour painting (kept as `thumbs/<ep>/colour_a.jpg`) and fade it with
+  `thumb_tools/oldphoto.py`; never tone the whole picture brown. Sky, water and white cloth must read as neutral.
