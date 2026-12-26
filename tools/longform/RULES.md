@@ -30,6 +30,12 @@ These lines replace every older plan that alternates ghost stories and history (
 7. Compare us with ordinary new channels, not only with the winners, and tell the owner plainly when a forecast was wrong.
 8. **Plan 3-6 weeks ahead** (owner, 26 Dec: "we were late by few weeks"): season dates from search data, and once a week what is rising in Hindi and on
    small Bengali channels (`tools/research/lead_search.py`). Never reuse a hit's title: same theme, own angle. Draft plan: CALENDAR_2027.md.
+9. **Packaging and opening** (owner, 26 Dec, after checking MrBeast's advice against our data):
+   a. The owner approves the title and a thumbnail sketch before any script is written.
+   b. One-second test: a thumbnail that cannot be understood in one second is dropped.
+   c. The first 5 seconds show exactly what the title promises (tightens rule 3).
+   d. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
+   Titles need not be short (under 50 characters did no better in our data), but the strongest words come first.
 `topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
 
 ## Stories (scripts, titles and narration are written and reviewed on Opus only: CLAUDE.md)
