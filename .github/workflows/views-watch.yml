@@ -1,0 +1,27 @@
+name: Research - views now, every two hours (when do our kind of viewers watch; stops itself on 31 Dec 2026)
+on:
+  schedule: [{cron: "23 */2 * * *"}]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - id: due
+        run: if [ "$(date -u +%Y%m%d)" -lt 20261231 ]; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.due.outputs.go
+        uses: actions/checkout@v4
+      - if: steps.due.outputs.go
+        uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - if: steps.due.outputs.go
+        run: pip install -q -r requirements.txt && python tools/research/refresh.py tools/longform/drafts/2026-12-26/watch_ids.txt /tmp/views.json
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - if: steps.due.outputs.go
+        uses: actions/upload-artifact@v4
+        with: {name: views, path: /tmp/views.json, retention-days: 6}
