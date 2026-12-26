@@ -28,6 +28,8 @@ These lines replace every older plan that alternates ghost stories and history (
    videos: in 14 of 18 channels the five after it did better than the five before (middle value 3 times).
 6. **Leave title and thumbnail alone** for at least 3 days after release unless something is wrong; judge on data (impressions and click-through).
 7. Compare us with ordinary new channels, not only with the winners, and tell the owner plainly when a forecast was wrong.
+8. **Plan 3-6 weeks ahead** (owner, 26 Dec: "we were late by few weeks"): season dates from search data, and once a week what is rising in Hindi and on
+   small Bengali channels (`tools/research/lead_search.py`). Never reuse a hit's title: same theme, own angle. Draft plan: CALENDAR_2027.md.
 `topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
 
 ## Stories (scripts, titles and narration are written and reviewed on Opus only: CLAUDE.md)
