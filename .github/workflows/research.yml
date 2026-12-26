@@ -4,7 +4,7 @@ on:
     inputs:
       days: {description: "published in the last N days", default: "45"}
       queries: {description: "searches separated by ;", required: true}
-      study: {description: "videos = top videos; starts = how channels began; refresh = views now of a list (queries = its path)", default: "videos"}
+      study: {description: "videos = top videos; starts = how channels began; refresh = views now of a list, lead = searches from a plan file (queries = its path)", default: "videos"}
 permissions:
   contents: read
 jobs:
@@ -26,6 +26,7 @@ jobs:
         run: |
           IFS=';' read -ra Q <<< "$QUERIES"
           if [ "$STUDY" = refresh ]; then python tools/research/refresh.py "$QUERIES" /tmp/research.json; exit 0; fi
+          if [ "$STUDY" = lead ]; then python tools/research/lead_search.py "$QUERIES" /tmp/research.json; exit 0; fi
           if [ "$STUDY" = starts ]; then T=channel_starts; else T=yt_search; fi
           python "tools/research/$T.py" /tmp/research.json "$DAYS" "${Q[@]}"
       - if: always()
