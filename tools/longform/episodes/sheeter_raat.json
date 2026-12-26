@@ -33,7 +33,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Inside a straw hut at night, soft orange firelight: a great soft heap of dry light brown husk fills the picture, and out of its top shows only the round sleeping face of a Bengali boy of five with short black hair, the husk heaped up to his chin over his whole body",
+     "p": "Very close view at night in soft orange firelight: the peaceful sleeping face of a small brown-skinned Bengali boy of five with short black hair, lying on his back; dry loose light brown husk flakes are heaped all over him right up to his chin and round his ears, so that nothing but his face shows; dark straw wall behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -41,11 +41,12 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4
+     "crop_fy": 0.4,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s01b",
-     "p": "Deep blue starry night over a wide flat bare harvested field, white mist low on the ground: one small round straw hut stands alone, its low dark opening glowing faintly orange, the field empty and silent",
+     "p": "Deep blue starry night over a wide flat bare harvested field, white mist low on the ground: one small round hut made only of straw stands alone, its low dark opening glowing faintly orange, the field empty and silent",
      "move": "pull",
      "focus": [
       0.5,
@@ -53,7 +54,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India, deep night: straw thatch, handwoven cotton; the horizon is one straight low line of dark trees"
     }
    ],
    "chapter": "শুধু মুখটুকু বাইরে"
@@ -66,7 +68,7 @@
    "shots": [
     {
      "id": "s02",
-     "p": "Night at the low opening of a small straw hut, orange firelight on his face: the old harvester sits with his brown cotton wrap closed round his whole body, his arms and hands hidden inside it, laughing kindly with bright eyes, a dark flat field and stars behind him",
+     "p": "Night, orange firelight on his face, close view: the old harvester sits before a wall of golden straw with his brown cotton wrap closed round his whole body, his arms and hands hidden inside it, laughing kindly with bright eyes",
      "chars": [
       "BURO"
      ],
@@ -76,7 +78,8 @@
       0.45
      ],
      "cy": 0.2,
-     "crop_fy": 0.2
+     "crop_fy": 0.2,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s02b",
@@ -179,7 +182,7 @@
     },
     {
      "id": "s05b",
-     "p": "Inside a rich old Bengal house at night: a big carved dark wooden four-post bed with a thick red cotton quilt and two plump white pillows, a brass standing oil lamp with one small open flame, plain lime-plastered wall, polished dark red floor",
+     "p": "Inside a rich old Bengal house at night: a big carved dark wooden four-post bed with a thick quilted red cotton cover and two plump white pillows fills the picture, golden light, plain lime-plastered wall behind, polished dark red floor",
      "move": "pull",
      "focus": [
       0.5,
@@ -188,7 +191,7 @@
      "cy": 0.4,
      "crop_fy": 0.4,
      "chars": [],
-     "place": "An old brick house in Bengal, India, long ago: lime-plastered walls, dark wooden furniture, handwoven cotton"
+     "place": "A rich old brick house in Bengal, India, 1840: lime-plastered walls, dark carved wood, handwoven cotton"
     }
    ],
    "chapter": "খড়ের বিছানা",
@@ -209,7 +212,7 @@
    "shots": [
     {
      "id": "s06",
-     "p": "A simple bed on an earth floor in golden evening light from an open doorway: a thick layer of golden straw, a reed mat over it, one small plain white pillow and one folded old cotton cover with running stitches, a smooth solid mud wall behind",
+     "p": "A simple bed on an earth floor in golden evening light: a thick layer of loose golden straw, a reed mat over it, one small plain white pillow and one folded old white cotton cover with red running stitches",
      "move": "push",
      "focus": [
       0.5,
@@ -217,7 +220,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s06b",
@@ -252,7 +256,7 @@
     },
     {
      "id": "s07b",
-     "p": "Low close view along an earth floor at night: a thick soft layer of golden rice straw with a reed mat laid over it, golden light glowing between the stalks from a small open clay saucer with a tiny oil flame standing safely apart on the bare floor, smooth solid mud wall behind",
+     "p": "Low close view along an earth floor: a thick soft layer of loose golden rice straw with a reed mat laid over it, golden evening light glowing between the stalks, cool blue shadow on the bare floor in front",
      "move": "push",
      "focus": [
       0.5,
@@ -260,7 +264,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     }
    ]
   },
@@ -272,7 +277,7 @@
    "shots": [
     {
      "id": "s08",
-     "p": "Late golden afternoon in a mud courtyard: a bare-backed Bengali farmer of forty in a short white dhoti, seen from behind, walks towards a dark hut doorway carrying one big sheaf of golden rice straw on his head, both arms raised to hold it; a huge round straw stack beside him",
+     "p": "Late golden afternoon in a mud courtyard: a lean bare-backed Bengali farmer of forty in a short white dhoti, seen from behind, walks towards a dark hut doorway with one long tied sheaf of golden rice straw across his shoulder; behind him a tall dome-shaped straw stack as high as the thatched roof",
      "move": "push",
      "focus": [
       0.5,
@@ -280,7 +285,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s08b",
@@ -303,7 +309,7 @@
    "shots": [
     {
      "id": "s09",
-     "p": "Seen from above in soft golden light: three Bengali children lie side by side on their backs in one bed of golden straw, all three covered to the chin by a large soft old off-white cotton kantha with rows of small red running stitches, faded blue and red cloth patches and one red lotus in the middle; only their three faces and black hair show; the boy in the middle grins happily, a girl on the left and a boy on the right turn their eyes to him crossly",
+     "p": "Seen from above at night in soft golden lamplight: three Bengali children lie side by side on their backs on a mat over golden straw, all three covered to the chin by one thin soft old off-white cotton kantha with rows of small red running stitches and one red stitched lotus in the middle; only their three faces and black hair show; the boy in the middle grins happily, a girl on the left and a boy on the right turn their eyes to him crossly; deep brown shadow round the bed",
      "move": "push",
      "focus": [
       0.5,
@@ -311,7 +317,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s09b",
@@ -335,7 +342,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "Close low view from the foot of a bed of golden straw on the floor: two small bare feet, five toes each, peep out from under a large soft old off-white cotton kantha with rows of small red running stitches, faded blue and red cloth patches and one red lotus in the middle; at the far end, small and side by side on one pillow, one child's laughing face and one child's surprised face, golden light, smooth solid mud wall behind",
+     "p": "Night, golden lamplight, close view of two Bengali children lying side by side in a bed of golden straw, one thin soft old off-white cotton kantha with rows of small red running stitches and one red stitched lotus in the middle pulled up to their chins: the boy on the left laughs mischievously, the girl on the right cries out with round surprised eyes, her mouth open; only their two faces and black hair show",
      "move": "push",
      "focus": [
       0.5,
@@ -343,7 +350,8 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "chars": []
+     "chars": [],
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s10b",
@@ -367,7 +375,7 @@
    "shots": [
     {
      "id": "s11",
-     "p": "Sunny open veranda of a mud house: several old soft cotton saris, white, faded blue and faded red, lie spread flat one on top of another on a reed mat, their edges showing as many thin layers; a Bengali woman of fifty in a coarse handwoven cotton sari drawn over her hair and wrapped closely round both shoulders and arms kneels behind them, smoothing the cloth with one palm, a bright courtyard beyond",
+     "p": "Sunny earth veranda: several old soft cotton saris, white, faded blue and faded red, lie spread flat one on top of another on a reed mat, their edges showing as many thin layers; behind them kneels a Bengali woman of fifty in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms, plain white with a thin blue border, looking down at the cloth with a quiet smile",
      "move": "push",
      "focus": [
       0.5,
@@ -375,7 +383,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s11b",
@@ -432,7 +441,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "Bright noon in a mud courtyard beside a thatched hut, wide view: four Bengali village women, each in a coarse handwoven cotton sari drawn over her hair and wrapped closely round both shoulders and arms, white, yellow, blue and red-bordered, sit round one large white cotton kantha spread over a reed mat, bent over their sewing, smiling at a story, long soft shadows",
+     "p": "Bright noon in a mud courtyard in front of a thatched hut: four Bengali village women sit round one large white cotton kantha spread over a reed mat, bent over their sewing, smiling at a story; each wears one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms, one white, one yellow, one pale blue, one with a red border; long soft shadows, a tall straw stack behind them",
      "move": "push",
      "focus": [
       0.5,
@@ -440,7 +449,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s13b",
@@ -464,7 +474,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "Morning light at the door of a mud hut: a Bengali mother of twenty-eight in a coarse handwoven cotton sari drawn over her hair and wrapped closely round both shoulders and arms sits on the earth step and smiles down at the baby in her arms, the baby wrapped to the chin in a small soft old cotton kantha, one small round black dot on the side of the baby's forehead",
+     "p": "Morning light at the door of a mud hut: a Bengali mother of twenty-eight in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms, off-white with a red border, sits on the earth step before the dark doorway and smiles down at the baby in her arms, the baby wrapped to the chin in a small soft old white kantha, one small round black dot on the side of the baby's forehead",
      "move": "push",
      "focus": [
       0.5,
@@ -472,7 +482,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s14b",
@@ -496,7 +507,7 @@
    "shots": [
     {
      "id": "s15",
-     "p": "Night in a mud hut, soft bright golden light: a Bengali boy of seven sleeps under a large soft old off-white cotton kantha with rows of small red running stitches, faded blue and red cloth patches and one red lotus in the middle, only his face showing; beside him sits a small Bengali grandmother of sixty-five, grey hair, in a plain white cotton sari drawn over her head and wrapped round her shoulders and arms, looking down at him with a tender closed-lip smile",
+     "p": "Night, close view in soft golden light from a small clay oil flame: a Bengali boy of seven sleeps on a straw bed under one thin soft old off-white cotton kantha with rows of small red running stitches and one red stitched lotus in the middle, only his face showing; beside him sits a Bengali grandmother of sixty-five, grey hair, in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms, plain white, looking down at him with a tender closed-lip smile",
      "chars": [],
      "move": "push",
      "focus": [
@@ -504,11 +515,12 @@
       0.45
      ],
      "cy": 0.2,
-     "crop_fy": 0.2
+     "crop_fy": 0.2,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     },
     {
      "id": "s15b",
-     "p": "Evening, golden light inside a mud house: three Bengali women of one family sit close together on a mat, smiling gently, each in a coarse handwoven cotton sari drawn over her hair and wrapped closely round both shoulders and arms: a mother of thirty in yellow, an aunt of forty in faded blue, a grandmother of sixty-five with grey hair in plain white; smooth solid mud wall behind",
+     "p": "Evening, golden light: three Bengali women of one family sit close together on a mat, smiling gently, each in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms: a mother of thirty in yellow, an aunt of forty in faded blue, a grandmother of sixty-five with grey hair in plain white",
      "move": "push",
      "focus": [
       0.5,
@@ -516,7 +528,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     }
    ]
   },
@@ -528,14 +541,16 @@
    "shots": [
     {
      "id": "s16",
-     "p": "Night, Bengal, 1880s: a young woman of twenty-five in a white sari with a blue border sits by a clay oil lamp, her head bent over a finely worked white kantha that covers her lap, a needle in her right hand, deep in thought",
+     "p": "Night: a young Bengali woman of twenty-five in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms, white with a blue border, sits by a small open clay saucer with a tiny oil flame, her head bent low over a large finely stitched white cotton kantha that covers her whole lap and spreads over the mat, sewing it with a tiny fine needle, deep in thought",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "cy": 0.15,
-     "crop_fy": 0.15
+     "crop_fy": 0.15,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels",
+     "chars": []
     },
     {
      "id": "s16b",
@@ -572,7 +587,7 @@
     },
     {
      "id": "s17b",
-     "p": "Golden evening light, seen from behind: a young Bengali woman in a white cotton sari with a blue border, drawn over her hair and round her shoulders, stands in the open doorway of an old mud house, looking down an empty village road between fields and palms",
+     "p": "Golden evening light, seen from behind: a young Bengali woman in one long unstitched white cotton sari with a broad blue border, the cloth covering her hair, back and shoulders and falling to her ankles, stands in the open doorway of an old mud house, looking down an empty earth road between fields and palms",
      "move": "pull",
      "focus": [
       0.5,
@@ -580,7 +595,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     }
    ]
   },
@@ -664,7 +680,7 @@
    "shots": [
     {
      "id": "s20",
-     "p": "Night in a high old Calcutta bedroom, golden light: a wide shallow clay bowl of dull red embers stands on the bare stone floor in front; well back from it two Bengali children, each wrapped in a thick shawl from neck to knee, stand beside a big wooden bed with a red quilt, looking at the glow and smiling",
+     "p": "Night in a high old Calcutta bedroom, golden light: a wide shallow clay bowl of dull red embers stands on the bare stone floor in front; well back from it two barefoot Bengali boys, each wrapped in a thick plain shawl from neck to ankle, stand close together beside a big wooden bed with a red quilt, looking at the glow and smiling",
      "move": "push",
      "focus": [
       0.5,
@@ -700,7 +716,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "Close view in a big wooden bed, golden light: a thin Bengali boy of eight with close-cropped black hair lies on a white pillow under a thick red quilt pulled right up over his nose; only his wide eyes, forehead and hair show",
+     "p": "Very close view at night in golden lamplight: a thin Bengali boy of eight with close-cropped black hair lies on a white pillow under a thick smooth quilted red cotton cover pulled right up over his nose; only his wide eyes, forehead and hair show, a dark carved wooden headboard behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -910,7 +926,7 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Night in a village courtyard, seen from the side: a stout cheerful Bengali man of fifty with a moustache, wrapped from neck to knee in a coarse cotton sheet, sits with his back to a low fire of leaves and straw, eyes closed in bliss, orange light along his back, a straw stack and stars behind",
+     "p": "Night, close side view by a low fire of leaves and straw: a stout cheerful Bengali man of fifty with a black moustache, a thick white cotton sheet wrapped round his head, both shoulders and whole body, sits with his back turned to the fire, eyes closed, smiling in bliss, orange light along his back, a dark straw stack behind",
      "move": "push",
      "focus": [
       0.5,
@@ -918,7 +934,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.2,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India, deep night: straw thatch, handwoven cotton; the horizon is one straight low line of dark trees"
     },
     {
      "id": "s27b",
@@ -944,14 +961,16 @@
    "shots": [
     {
      "id": "s28",
-     "p": "Night in a village courtyard: a grandfather of seventy with a white beard, wrapped in a grey shawl, leans forward telling a story with wide eyes, his face lit from below by a small heap of dying embers",
+     "p": "Night in a village courtyard: a Bengali grandfather of seventy with a long white beard, a grey shawl wrapped round his whole body with his arms and hands inside it, leans forward telling a story with wide eyes and raised eyebrows, his face lit from below by a small heap of glowing embers",
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
      "cy": 0.2,
-     "crop_fy": 0.2
+     "crop_fy": 0.2,
+     "place": "Old rural Bengal, India, deep night: straw thatch, handwoven cotton; the horizon is one straight low line of dark trees",
+     "chars": []
     },
     {
      "id": "s28b",
@@ -1176,7 +1195,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "Close view of a dark swept earth courtyard before dawn: a round patch of sprinkled white rice flour, four small round brown dung balls set on it, each with a dab of red vermilion powder and three short blades of green grass on top, a small open clay saucer with a tiny oil flame burning beside them",
+     "p": "Very close view from above of dark swept earth at night: a round patch of sprinkled white rice flour, four small round brown dung balls set on it, each with a dab of red vermilion powder and three short blades of green grass on top, a small open clay saucer with a tiny oil flame burning beside them, deep darkness all round",
      "move": "push",
      "focus": [
       0.5,
@@ -1184,7 +1203,8 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "An old Bengal courtyard in deep night, bare dark earth"
     },
     {
      "id": "s35b",
@@ -1270,7 +1290,7 @@
    "shots": [
     {
      "id": "s38b",
-     "p": "Morning still life in a sunny mud courtyard: a tall round bamboo granary with a thatched roof, a wide cane basket heaped with golden rice grain, and in front a clay plate of white half-moon rice cakes steaming beside a low clay oven, green banana plants behind",
+     "p": "Morning still life in a sunny mud courtyard: a tall round bamboo granary with a thatched roof, a wide cane basket heaped with golden rice grain, and in front a clay plate with a neat row of flat white folded crescent rice pancakes, soft steam rising, green banana plants behind",
      "move": "pan_left",
      "focus": [
       0.5,
@@ -1278,11 +1298,12 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s38c",
-     "p": "Before dawn on the earth step of a mud hut, close view: a small open clay saucer whose flame has just gone out, a thin curl of white smoke rising from the black wick, the first pale gold light behind a thatched roof",
+     "p": "Before dawn, close view: a small shallow clay saucer stands on the earth step of a mud hut, dark and unlit, its black wick smoking, one thin curl of white smoke rising in the still blue air; the first pale gold light in the sky behind a thatched roof",
      "move": "pull",
      "focus": [
       0.5,
@@ -1290,11 +1311,12 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "chars": []
+     "chars": [],
+     "place": "Old rural Bengal, India: smooth plain mud walls, straw thatch, bamboo, handwoven cotton; the horizon is one straight line of dark trees"
     },
     {
      "id": "s38",
-     "p": "First golden light through an open doorway: a Bengali girl of nine with short black plaits and a woman of thirty-five sleep side by side on a bed of golden straw on the floor, both covered to the chin by a large soft old off-white cotton kantha with rows of small red running stitches, faded blue and red cloth patches and one red lotus in the middle, only their two peaceful faces showing, a small smile on the girl's lips",
+     "p": "First soft golden light: a Bengali girl of nine and a Bengali woman of thirty-five lie asleep side by side on their backs in a bed of golden straw, heads on one long white pillow, eyes closed, one thin soft old off-white cotton kantha with rows of small red running stitches and one red stitched lotus in the middle covering both up to the chin; only their two peaceful faces and black hair show, a small smile on the girl's lips",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1302,7 +1324,8 @@
       0.45
      ],
      "cy": 0.4,
-     "crop_fy": 0.4
+     "crop_fy": 0.4,
+     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
     }
    ]
   },
@@ -1377,6 +1400,20 @@
    "chars": [],
    "id": "t6",
    "p": "Close shot at the right of the frame: a Bengali mother of thirty in an off-white cotton sari with a red border drawn over her hair, a Bengali boy of eight with short black hair in the middle, and a Bengali grandmother of sixty-five with grey hair in a plain white cotton sari drawn over her head huddle close together, one thick old patchwork kantha of off-white, dull red and indigo cloth round all three up to the chin, hands hidden inside, faces lit bright gold by a wide shallow clay bowl of glowing embers at the lower left, looking at the glow with quiet happy closed-lip smiles. Behind them deep blue starry night over a flat misty village with thatched huts. The upper left of the frame is empty dark blue sky.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set a hundred and fifty years ago, natural skin with fine lifelike detail, golden amber light on the faces, deep blue night behind, gentle nostalgic mood, every face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t7",
+   "p": "Close shot at the right of the frame, two large faces close together: a Bengali grandmother of sixty-five with grey hair, a plain white cotton sari over her head, and her grandson of eight with short black hair, wrapped together in one thin soft old off-white cotton kantha with rows of small red running stitches and a few faded red and indigo cloth patches up to their chins, their hands hidden inside it. Their faces are lit bright gold by a wide shallow clay bowl of glowing embers at the lower left; they look at the glow with quiet happy closed-lip smiles. Golden straw round them. Behind, deep blue starry night over a flat misty village with thatched huts and one straight line of dark trees. The upper left of the frame is empty dark blue sky.",
+   "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set a hundred and fifty years ago, natural skin with fine lifelike detail, golden amber light on the faces, deep blue night behind, gentle nostalgic mood, every face in crisp sharp focus",
+   "prompt_mode": "lean"
+  },
+  {
+   "chars": [],
+   "id": "t8",
+   "p": "Close shot at the right of the frame, three large faces close together: a Bengali mother of thirty in an off-white sari with a red border over her hair, her son of eight with short black hair in the middle, and a Bengali grandmother of sixty-five with grey hair, a plain white cotton sari over her head, all three wrapped together in one thin soft old off-white cotton kantha with rows of small red running stitches and a few faded red and indigo cloth patches up to their chins, their hands hidden inside it. Their faces are lit bright gold by a wide shallow clay bowl of glowing embers at the lower left; they smile quietly with closed lips. Golden straw round them. Behind, deep blue starry night over a flat misty village with thatched huts and one straight line of dark trees. The upper left of the frame is empty dark blue sky.",
    "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set a hundred and fifty years ago, natural skin with fine lifelike detail, golden amber light on the faces, deep blue night behind, gentle nostalgic mood, every face in crisp sharp focus",
    "prompt_mode": "lean"
   }
