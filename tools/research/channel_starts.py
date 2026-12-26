@@ -54,10 +54,13 @@ def main(out: str, days: str, *queries: str) -> None:
             continue
         for k in range(0, len(vids), 50):
             for v in yt.videos().list(part="snippet,statistics,contentDetails", id=",".join(vids[k:k + 50])).execute().get("items", []):
+                if "duration" not in v["contentDetails"]:  # a planned or running live stream
+                    continue
                 row["videos"].append([v["snippet"]["publishedAt"][:16], int(v["statistics"].get("viewCount", 0)),
                                       secs(v["contentDetails"]["duration"]), v["id"], v["snippet"]["title"],
                                       int(v["statistics"].get("likeCount", 0))])
         row["videos"].sort()
+        Path(out).write_text(json.dumps(rows, ensure_ascii=False))  # what is read so far survives a later failure
     Path(out).write_text(json.dumps(rows, ensure_ascii=False))
     print(len(rows), "channels,", sum(bool(r["videos"]) for r in rows), "read in full")
 
