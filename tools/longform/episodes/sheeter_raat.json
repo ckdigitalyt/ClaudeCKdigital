@@ -33,7 +33,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Very close view at night in soft orange firelight: the peaceful sleeping face of a small brown-skinned Bengali boy of five with short black hair, lying on his back; dry loose light brown husk flakes are heaped all over him right up to his chin and round his ears, so that nothing but his face shows; dark straw wall behind",
+     "p": "Night, soft warm orange light: one huge soft mound of dry loose light brown husk flakes fills the whole lower half of the picture from edge to edge; a small brown-skinned Bengali boy of five with short black hair sleeps deep inside the mound, only his round peaceful face lying on its side on the husk is visible, everything below his chin is buried under the flakes; dark woven straw wall behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -42,7 +42,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "place": "Inside an old Bengal village hut: smooth plain mud walls without openings, straw thatch, handwoven cotton, clay vessels"
+     "place": "Inside an old straw harvesters' hut at night, golden woven straw walls"
     },
     {
      "id": "s01b",
@@ -520,7 +520,7 @@
     },
     {
      "id": "s15b",
-     "p": "Evening, golden light: three Bengali women of one family sit close together on a mat, smiling gently, each in one long unstitched coarse cotton sari that covers her hair, both shoulders and both arms: a mother of thirty in yellow, an aunt of forty in faded blue, a grandmother of sixty-five with grey hair in plain white",
+     "p": "Evening, golden light: three Bengali women of one family sit close together on a mat, a big old white kantha with red running stitches spread over all their laps and hands, smiling gently at each other; each wears one long unstitched coarse cotton sari that covers her hair and both shoulders and arms: a mother of thirty in yellow, an aunt of forty in faded blue, a grandmother of sixty-five with grey hair in plain white",
      "move": "push",
      "focus": [
       0.5,
@@ -796,7 +796,7 @@
     },
     {
      "id": "s23b",
-     "p": "Sunny afternoon on the brick steps of an old Calcutta house: a jolly old Bengali man of seventy-five with a white moustache, wrapped in a plain brown shawl with his arms inside, tells a story with raised eyebrows; three small children wrapped in cotton sheets sit on the step below him, seen from behind",
+     "p": "Sunny afternoon, close view: a jolly old Bengali man of seventy-five with a big white moustache, wrapped in a plain brown shawl with his arms inside it, sits on the high brick step of an old Calcutta house telling a story with raised eyebrows and twinkling eyes; in front of him, seen from behind, the heads and shoulders of three small black-haired children wrapped in cotton sheets",
      "move": "push",
      "focus": [
       0.5,
@@ -926,7 +926,7 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Night, close side view by a low fire of leaves and straw: a stout cheerful Bengali man of fifty with a black moustache, a thick white cotton sheet wrapped round his head, both shoulders and whole body, sits with his back turned to the fire, eyes closed, smiling in bliss, orange light along his back, a dark straw stack behind",
+     "p": "Night in a village courtyard: a stout cheerful Bengali man of fifty with a black moustache sits facing us, a thick white cotton sheet wrapped round his head and whole body with his arms inside it, eyes closed, smiling in bliss; a low fire of leaves and straw burns on the ground behind his back, its orange light glowing round his shoulders and head; a dark straw stack beyond",
      "move": "push",
      "focus": [
       0.5,
@@ -968,7 +968,7 @@
       0.45
      ],
      "cy": 0.2,
-     "crop_fy": 0.2,
+     "crop_fy": 0.0,
      "place": "Old rural Bengal, India, deep night: straw thatch, handwoven cotton; the horizon is one straight low line of dark trees",
      "chars": []
     },
@@ -1062,7 +1062,7 @@
    "shots": [
     {
      "id": "s31",
-     "p": "Inside a small straw hut at night, soft orange firelight: a Bengali mother of twenty-eight in a faded yellow handwoven cotton sari drawn over her hair and wrapped round both shoulders kneels beside a big heap of dry brown husk and looks down tenderly at her sleeping boy of five, who is buried in the husk to the chin, only his round face showing",
+     "p": "Night, close view in soft orange firelight: a small Bengali boy of five lies asleep on his back, buried up to his chin in a big heap of dry loose light brown husk, only his peaceful round face showing; beside the heap kneels his mother, a Bengali woman of twenty-eight in one long unstitched faded yellow cotton sari that covers her hair, shoulders and arms, her hands folded in her lap, looking down at him with a tender smile",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1070,7 +1070,8 @@
       0.45
      ],
      "cy": 0.3,
-     "crop_fy": 0.3
+     "crop_fy": 0.3,
+     "place": "Inside an old straw harvesters' hut: golden straw walls without openings, handwoven cotton, a clay pot"
     },
     {
      "id": "s31b",
