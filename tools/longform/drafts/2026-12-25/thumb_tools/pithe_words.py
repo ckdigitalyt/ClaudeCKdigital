@@ -13,17 +13,17 @@ O.mkdir(parents=True, exist_ok=True)
 Y, WH = (255, 214, 0), (255, 255, 255)
 
 
-def words(a, name, lines):
+def words(a, name, lines, size=None):
     a = ImageEnhance.Color(ImageEnhance.Brightness(a).enhance(1.12)).enhance(1.08).convert("RGBA")
     lay, sh = Image.new("RGBA", a.size), Image.new("RGBA", a.size)
     d, ds = ImageDraw.Draw(lay), ImageDraw.Draw(sh)
     for t, x0, top, width, c in lines:
-        s = 260
-        while font(s).getbbox(t)[2] - font(s).getbbox(t)[0] > width:
+        s = size or 260
+        while not size and font(s).getbbox(t)[2] - font(s).getbbox(t)[0] > width:
             s -= 2
         f = font(s)
         b = f.getbbox(t)
-        p = (x0 - b[0], top - b[1])
+        p = (x0 - b[0], top if size else top - b[1])
         ds.text((p[0] + 6, p[1] + 8), t, font=f, fill=(0, 0, 0, 230), stroke_width=14, stroke_fill=(0, 0, 0, 230))
         d.text(p, t, font=f, fill=c, stroke_width=11, stroke_fill=(0, 0, 0))
     a.alpha_composite(sh.filter(ImageFilter.GaussianBlur(7)))
@@ -55,4 +55,4 @@ b = b.crop((int(.04 * W), int(.06 * H), int(.96 * W), int(.06 * H) + int(.92 * W
 words(b, "caught", [("দশটা পিঠে", 24, 24, 500, WH), ("উধাও!", 330, 560, 330, Y)])
 if (D / "join.jpg").exists():
     c = Image.open(D / "join.jpg").convert("RGB").resize((1280, 717), Image.LANCZOS).resize((1280, 720))
-    words(c, "greedy", [("পেটুক", 560, 20, 330, WH), ("ভূত!", 940, 20, 270, Y)])
+    words(c, "greedy", [("পেটুক", 545, -14, 0, WH), ("ভূত!", 912, -14, 0, Y)], size=132)   # one size: both words hang from one line
