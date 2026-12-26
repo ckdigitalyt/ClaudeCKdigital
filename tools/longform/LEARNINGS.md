@@ -460,3 +460,18 @@ Lost-jobs lists do better than any runner video: 760k (Dhaka, 6 jobs) and 582k (
 - Greedy-ghost layout for funny food ghosts (2.18M rival): ghost big and eating, a heap of the food in front, shocked family beside it, bright kitchen.
 - Applied the same day to kitchen, soap and picnic: always start from the colour painting (kept as `thumbs/<ep>/colour_a.jpg`) and fade it with
   `thumb_tools/oldphoto.py`; never tone the whole picture brown. Sky, water and white cloth must read as neutral.
+
+## 26 Dec 2026: how new Bengali channels really start (184 channels created since August; tools/research/channel_starts.py)
+Sample: 10 searches in our field, top-viewed AND newest. Views are today's totals; deleted uploads are invisible; the sample leans to winners.
+- Ordinary channels (found only by the newest-first search, n=61): first long video median 118 views, 4 of 61 passed 1k, none 10k. Best of
+  their first nine: median 413; 7 of 61 passed 3k. Our best (feast, 3,020) is in that top group. All 27 channels with a 10k+ FIRST video were in
+  the most-viewed sample: "success from video one" is real but is what one sees when looking at winners.
+- Of 71 channels with a 10k+ video, 56 got it within their first five long videos: small channels do get shown when the topic lands.
+- A hit does not carry the channel: Lukano Atit had about 45 flops, then 704k with "১৯২০ সালের শীতে লেপ কাঁথা ছাড়া", then mostly under 3k again.
+- Topic decides more than craft. Videos of these channels, 10 Nov-23 Dec, share passing 10k / 100k (all: 22% / 11%): winter 38/21, train 39/17,
+  day in the life 38/15, old Calcutta 36/9, food 29/14, wedding 23/13, runner and post 23/4 (median 600), ice only 3 videos (best 22k).
+  The runner and ice were our weakest topic choices. Soap/shampoo: 199k in 4 days for a channel with about 600 subscribers (22 Dec).
+- The same words repeat among hits: "N বছর আগে ... ছাড়া/ছিল না ... কীভাবে". Fresh copies fade: the winter hits were posted 2-9 Dec, a 20 Dec one has 43k.
+- 10-20 minute history videos passed 10k more often than 8-10 minute ones (24-26% v 16%); no proof of cause.
+- Our own faults: seven ghost videos first, then history (mixed audience); the feast promised 800 years ago and opened in 1955 Kolkata (52% gone
+  at 10%). RULE: the first picture and first sentence must show exactly what title and thumbnail promise.
