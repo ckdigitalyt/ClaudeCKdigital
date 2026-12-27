@@ -505,3 +505,4 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Vehicles: check that every wheel stands on its rail or road and that the track runs at the same angle as the engine (owner, 27 Dec: "off the track";
   redrawn with `thumb_tools/rail_track.py`).
 - A track, road or river must also run on into the distance, never stop behind the vehicle (owner, 27 Dec).
+- A train picture shows its carriages, not the engine alone (owner, 27 Dec; added with `thumb_tools/rail_cars.py`, run after `rail_track.py`).
