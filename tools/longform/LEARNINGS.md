@@ -506,3 +506,5 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   redrawn with `thumb_tools/rail_track.py`).
 - A track, road or river must also run on into the distance, never stop behind the vehicle (owner, 27 Dec).
 - A train picture shows its carriages, not the engine alone (owner, 27 Dec; added with `thumb_tools/rail_cars.py`, run after `rail_track.py`).
+- Old-photo tone also means low contrast and gentle colour: no near-black shadows, no strong skin or red (owner, 27 Dec: "contrast and
+  saturation too high"). Run `thumb_tools/soften.py` after `oldphoto_dark.py`; target: contrast (L sd) about 19, 95th percentile colour about 26.
