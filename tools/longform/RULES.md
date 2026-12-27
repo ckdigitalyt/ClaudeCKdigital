@@ -6,9 +6,10 @@ this page wins if they disagree.
 
 ## Publishing
 - Nothing goes public without the owner's confirmation; builds upload PRIVATE (22 Dec).
-- When a video is made public, post it to Facebook too (blocked: on 24 Dec Facebook answered code 200 "Cannot call API for app on behalf of user", so check the app and
-  the person's role in it before making a new token; test with release.yml action=facebook_check. The code posts only
-  Shorts, which are off: a teaser for Facebook needs the owner's choice).
+- When a video is made public, post it to Facebook too. **Works since 27 Dec 2026 through the vidIQ connector** (the Golpo Janla Page is connected, 0
+  credits): `vidiq_social_account_list` for the Page id, `vidiq_social_post_draft_create` (short Bengali text + YouTube link + the comment
+  question), show the owner the draft, `vidiq_social_post_publish` only after their yes, then `vidiq_social_post_status`. First post: kitchen,
+  27 Dec. Our own route (`release.yml` action=facebook) is still blocked (24 Dec, code 200) and posts only Shorts, which are off.
 - Rebuilding an episode deletes its replaced private copy; public videos are never deleted or re-uploaded.
 - Don't change published videos unless the owner asks (24 Dec: not even to re-voice them).
 - Shorts are off for now (22 Dec).
