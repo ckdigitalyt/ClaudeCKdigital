@@ -508,3 +508,14 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - A train picture shows its carriages, not the engine alone (owner, 27 Dec; added with `thumb_tools/rail_cars.py`, run after `rail_track.py`).
 - Old-photo tone also means low contrast and gentle colour: no near-black shadows, no strong skin or red (owner, 27 Dec: "contrast and
   saturation too high"). Run `thumb_tools/soften.py` after `oldphoto_dark.py`; target: contrast (L sd) about 19, 95th percentile colour about 26.
+
+## 27 Dec 2026: vidIQ connector tried on the January topics (free plan, 150 credits, next refill 8 Jan; 8 paid lookups = 40 credits)
+- Works for Bengali: `vidiq_trending_videos` with a Bengali `titleQuery`, `videoTitleLanguage: "all"`, `subscriberCountMax: 50000`, `videoPublishedAfter`.
+  Returns days-old rivals with views and channel size, but pads the list with unrelated videos. Outliers has no Bengali, Hindi works. Keyword search is
+  no use for our phrases (nearly all "<750"). It does not show failures, so it cannot replace our own tries/hits count.
+- 10 of the 15 rival videos checked were already in our files. New to us: Nawab's poison taster 97k (21 Dec, 846 subscribers), Bapuji cake 60k (20 Dec, 203),
+  roof-beating songs 18k in 17 h (26 Dec), Darjeeling 100 years ago 23k in 1.5 days (25 Dec), Hindi rain and flood 100 years ago 324k (9 Dec).
+- Village without electricity: the 78-subscriber copy of 24 Dec is at 94k: topic stronger. Village market: 44k from a channel vidIQ lists at 10
+  subscribers (23 Dec): one hit against the "not now" verdict, recount. Winter night of 24 Dec: 67k, so late winter videos are not all dead.
+- Nothing found for the groom's party since 10 Dec or for a Gangasagar history (only a 2027 travel guide, 14k in 18 h): absence here is weak evidence.
+- Use: one or two lookups a week for the open slot. No paid plan.
