@@ -295,8 +295,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.5,
-     "crop_fy": 0.5
+     "cy": 0.95,
+     "crop_fy": 0.95
     },
     {
      "id": "s09b",
@@ -1186,8 +1186,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
+     "cy": 0.95,
+     "crop_fy": 0.95,
      "p": "Close low view on a railway platform, 1873: two small feet of a child in black leather shoes and white cotton trousers stand still before the narrow wooden step under the open door of a dark red wooden railway carriage, a thin veil of white steam, warm morning light",
      "chars": [
       "RABI"
@@ -1365,10 +1365,6 @@
   {
    "id": "t1",
    "p": "On the right, very large, coming straight towards us along a railway track: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform, dark smoke rising from the chimney and white steam round its wheels. Low in the left corner, small, a Bengali farmer in a white cotton tunic and white dhoti hurries away along the field path, looking back over his shoulder at the engine in astonishment, and two white bullocks trot ahead of him. The whole upper left half is plain bright sky over flat green rice fields, Bengal, 1854, golden light"
-  },
-  {
-   "id": "t2",
-   "p": "On the right, very large: the wooden deck of a three-masted sailing ship at a quay, with a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome, large spoked iron wheels and an open driver's platform standing on the deck, tied down with thick ropes. Low in the left corner, on dry golden grass, one brown kangaroo sits upright on its two big hind legs and tail, its two small front paws held at its chest, looking up at the engine. The whole upper left half is plain bright blue sky over a calm blue sea, 1854, strong sunny light"
   }
  ],
  "youtube": {
