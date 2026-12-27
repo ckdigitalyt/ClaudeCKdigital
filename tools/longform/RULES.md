@@ -81,6 +81,9 @@ These lines replace every older plan that alternates ghost stories and history (
   Still ask before re-voicing a whole episode or paying for top-ups.
 - ElevenLabs connector (MCP): half the credits until 31 Dec 2026, tested 27 Dec (130 characters = 65 credits, `eleven_v4`, our narrator).
   Always pass `generations_count: 1` (the default 2 charges twice). The API, which our workflows use, gets no discount.
+  **Use it for all new voicing while it is half price** (owner, 27 Dec: "makes sense to use from now onwards"): `voice_takes.py list NAME`
+  gives each line with its voice and settings, `save` keeps the recording, then run `voice-episode.yml` as usual (it buys only
+  what is missing). From 1 Jan check the price with `estimate_only`; if it is no longer cheaper, go back to the workflow alone.
 - Never force-push or re-create the branch `voice-test-results` (it holds the Cloudflare spend counter).
 
 ## Before every upload (automatic: `tools/longform/preflight.py`)

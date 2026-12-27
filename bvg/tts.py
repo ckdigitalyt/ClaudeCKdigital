@@ -268,10 +268,24 @@ def _role_fx(path: Path, fx: dict):
         log.warning("voice effect skipped (ffmpeg rubberband): %s", r.stderr[-200:])
 
 
+_TAKES = Path(__file__).resolve().parents[1] / "tools" / "longform" / "voice_takes"
+_TAKES_USED: set[Path] = set()
+
+
+def take_key(voice_id: str, model: str, text: str) -> str:
+    return hashlib.sha1(f"{voice_id}|{model}|{text}".encode()).hexdigest()[:16]
+
+
+def _bought_take(voice_id: str, model: str, text: str) -> Path | None:
+    """A line already recorded through the ElevenLabs connector (voice_takes.py). A retry of a bad take gets a new one."""
+    f = next(iter(sorted(_TAKES.glob(f"*/{take_key(voice_id, model, text)}.mp3"))), None)
+    if f is None or f in _TAKES_USED:
+        return None
+    _TAKES_USED.add(f)
+    return f
+
+
 def e_eleven(text, cfg, out: Path, role: str | None = None, tone: str | None = None):
-    key = os.environ.get("ELEVENLABS_API_KEY")
-    if not key:
-        raise EngineUnavailable("ELEVENLABS_API_KEY not set")
     t = cfg["tts"].get("eleven", {})
     cast = _eleven_cast()
     role = role if role in cast else "NARRATOR"
@@ -286,6 +300,18 @@ def e_eleven(text, cfg, out: Path, role: str | None = None, tone: str | None = N
     if tone and tone in TONES:  # ElevenLabs v3/v4 audio tag: acted, not read aloud
         text = f"[{tone}] {text}"
     body = {"text": text, "model_id": t.get("model", "eleven_v4"), "language_code": "bn", "voice_settings": vs}
+
+    def finish():
+        _role_fx(out, _eleven_fx().get(role, {}))
+        if role in ("GHOST",) or role in t.get("fx_ghost", []):
+            _write_wav(out, _ghost_fx(_to_float(out)))
+
+    if take := _bought_take(cast[role], body["model_id"], text):
+        _write_wav(out, _to_float(take))
+        return finish()
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if not key:
+        raise EngineUnavailable("ELEVENLABS_API_KEY not set")
     import time
     for attempt in range(5):
         r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{cast[role]}", json=body, timeout=300,
@@ -300,10 +326,7 @@ def e_eleven(text, cfg, out: Path, role: str | None = None, tone: str | None = N
             raise EngineUnavailable(f"elevenlabs {r.status_code}: {r.text[:200]}")
         r.raise_for_status()
         _pcm_to_file(r.content, 24000, out)
-        _role_fx(out, _eleven_fx().get(role, {}))
-        if role in ("GHOST",) or role in t.get("fx_ghost", []):
-            _write_wav(out, _ghost_fx(_to_float(out)))
-        return
+        return finish()
     raise RuntimeError(f"elevenlabs failed: {r.status_code} {r.text[:200]}")
 
 
