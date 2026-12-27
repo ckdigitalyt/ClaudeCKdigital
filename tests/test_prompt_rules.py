@@ -36,3 +36,10 @@ def test_lean_prompt_names_only_what_should_be_seen():
     p = images_cf.shot_prompt({"id": "a", "chars": ["T"], "p": "Thakuma sits by the oven"}, spec, None)
     assert "Image 1 is Thakuma" in p and "sits by the oven" in p and "1926" in p
     assert not any(w in p.lower() for w in (" no ", "never", "without", "moon", "snow", "glass", "beads"))
+
+
+def test_prompt_risks_flag_unnumbered_groups_and_big_counts_only():
+    assert images_cf.prompt_risks("A ferry full of passengers on the river")
+    assert images_cf.prompt_risks("three horse carriages stand in a row")
+    assert not images_cf.prompt_risks("two farmers in white dhotis stand looking at one iron rail")
+    assert not images_cf.prompt_risks("one boatman at the stern oar, flat green bank")
