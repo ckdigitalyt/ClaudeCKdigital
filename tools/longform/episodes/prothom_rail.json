@@ -165,7 +165,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "Seen from behind on a muddy country road between palm trees in Bengal, 1850s, early morning: a slow bullock cart with a round woven bamboo cover and two big wooden wheels rolls away from us, and a barefoot man in a white dhoti walks behind it with a cloth bundle on his head",
+     "p": "Side view on a muddy country road between palm trees in Bengal, 1850s, early morning mist: two white humped bullocks, both facing left, pull a wooden cart with a round woven bamboo cover and two big spoked wheels to the left; the driver in a white cotton wrap sits at the front of the cart just behind the animals",
      "move": "pan_left",
      "focus": [
       0.5,
@@ -183,7 +183,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Morning on the wide calm Hooghly river, Bengal, 1850s, seen from the side: one single long wooden country boat with a low round cane roof in the middle glides along, one boatman in a white dhoti stands at the back end holding one long steering oar, flat green bank with coconut palms far off"
+     "p": "Morning on the wide calm Hooghly river, Bengal, 1850s, seen from far away: three long wooden country boats with big square brown patched sails glide along one behind another, small on the wide shining water, flat green bank with coconut palms"
     }
    ]
   },
@@ -227,7 +227,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "A small new red brick railway bridge with one arch over a narrow canal in green Bengal, 1854; a long narrow country boat passes under the arch, one bare-chested Bengali boatman in a white dhoti stands on it with a long bamboo pole, soft morning light on the water",
+     "p": "A small new red brick railway bridge with one arch over a narrow canal in green Bengal, 1854, wide view; two shining iron rails run across the top of it, one empty long wooden country boat is tied to the grassy bank in front, soft morning light on the still water",
      "move": "push",
      "focus": [
       0.5,
@@ -289,7 +289,7 @@
    "shots": [
     {
      "id": "s09",
-     "p": "A calm sunny blue bay in Australia, 1854: a wooden sailing ship lies at anchor with a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome and large spoked iron wheels tied with ropes on its deck; on the dry grass of the shore in front two brown kangaroos stand upright on their strong hind legs, small front paws held at the chest, long thick tails on the ground, looking at the ship",
+     "p": "A calm sunny blue bay in Australia, 1854: a wooden sailing ship lies at anchor with a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome and large spoked iron wheels tied with ropes on its deck; in front two brown kangaroos look out of very tall dry golden grass that hides them up to the chest, ears up, only their heads, necks and shoulders showing",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -374,7 +374,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Morning in front of an open workshop in old Calcutta, 1854: one elegant black horse-drawn phaeton carriage with four big thin wooden spoked wheels, an open seat and a folded leather hood stands on the earth yard, one brown horse tied to a post beside it"
+     "p": "Morning in front of an open workshop in old Calcutta, 1854: one elegant black carriage with four big thin wooden spoked wheels, an open leather seat and a folded leather hood stands alone on the earth yard, a leather harness hanging on the wall behind"
     }
    ]
   },
@@ -453,7 +453,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "A flooded rice field in Bengal, June 1854, seen from the side: one lean bare-chested farmer in a short white dhoti stands ankle deep in water, staring to the left with his mouth open, both hands on the handle of his simple wooden plough; far behind on the flat horizon a tiny dark green steam engine passes with a long trail of white steam",
+     "p": "A flooded green rice field in Bengal, June 1854: one lean bare-chested farmer in a short white dhoti stands on the grassy earth ridge between two fields, seen from behind, both hands raised to his head in surprise; far away on the flat horizon a tiny dark green steam engine passes with a long trail of white steam",
      "move": "push",
      "focus": [
       0.5,
@@ -717,7 +717,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "Golden morning, Bengal, 1854, seen from the side: a small dark green 1850s steam engine with a very tall thin black chimney, a round polished brass dome and large spoked iron wheels stands still on a single track, pulling three small dark red wooden railway carriages like horse coaches behind it, thin white steam rising straight up; behind the train a plain low red brick station shed with a tiled roof and coconut palms",
+     "p": "Wide side view in golden morning light, Bengal, 1854: a small dark green 1850s steam engine with a very tall thin black chimney at the front on the left, a round polished brass dome and large spoked iron wheels, and coupled behind it on the right three small dark red wooden railway carriages like horse coaches, stands ready on one straight single track, white steam rising, coconut palms behind",
      "move": "pan_right",
      "focus": [
       0.5,
@@ -863,7 +863,7 @@
     },
     {
      "id": "s25b",
-     "p": "Bright noon at a small country railway halt in flat green Bengal, 1854: under a big banyan tree village men and women in white and red cotton stand together, seen from behind, looking at one small dark red wooden railway carriage like a horse coach that has just stopped on the single track in front of them, white steam drifting",
+     "p": "Bright noon at a small country halt in flat green Bengal, 1854: seen from behind, a group of village women in white cotton saris with red borders drawn over their hair and village men in white dhotis stand close together in the shade of a big banyan tree and look at a cloud of white steam drifting over the green fields",
      "move": "pull",
      "focus": [
       0.5,
@@ -908,7 +908,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Inside a modern Indian suburban electric train today, sunny: on the left a young woman in a yellow sari sits by the window, next to her a college boy in a blue shirt and jeans holds a backpack on his knees, across from them an older man in a white shirt; green fields outside the window"
+     "p": "Inside a modern Indian suburban electric train today, sunny: a smiling young woman in a yellow sari and a cheerful college boy in a blue shirt with a backpack on his knees sit side by side by the big open window and look out at green rice fields, wind in their hair"
     }
    ]
   },
@@ -1136,7 +1136,7 @@
    "shots": [
     {
      "id": "s33",
-     "p": "Seen from behind on a wide flat autumn field of tall white feathery kash grass in Bengal, 1910s: a thin barefoot girl of eleven with a loose black plait, in a short plain faded grey sari, runs ahead, and her small bare-chested brother of six in a short white dhoti runs after her, towards a far thin line of black smoke on the horizon",
+     "p": "Seen from behind on a wide flat autumn field of tall white feathery kash grass in Bengal, 1910s: a thin girl of eleven with a loose black plait, wrapped in a plain faded ankle-length red cotton sari with its end flying behind her, and her small bare-chested brother of six in a short white dhoti run through grass as high as their waists towards a thin line of black smoke on the level horizon",
      "move": "push",
      "focus": [
       0.5,
@@ -1188,7 +1188,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Seen from the side on a low railway platform, 1873: the boy Rabi, brown-skinned, in his velvet cap, stands very still and looks down anxiously at the narrow wooden step under the open door of a dark red wooden railway carriage, green palm trees and warm morning sky behind",
+     "p": "Close low view on a railway platform, 1873: two small feet of a child in black leather shoes and white cotton trousers stand still before the narrow wooden step under the open door of a dark red wooden railway carriage, a thin veil of white steam, warm morning light",
      "chars": [
       "RABI"
      ]
@@ -1293,7 +1293,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Close portrait, 1873: the boy Rabi, brown-skinned Bengali child with a round face, sits beside the open window of a wooden railway carriage, shining eyes and a happy smile, wind in his hair, flat green rice fields and palm trees to a level horizon outside",
+     "p": "Close portrait, 1873: the boy Rabi, a brown-skinned Bengali child of eleven with a round soft childish face and very short black hair under his cap, sits beside the open window of a wooden railway carriage, shining eyes and a happy smile, flat green rice fields and palm trees to a level horizon outside",
      "chars": [
       "RABI"
      ]
