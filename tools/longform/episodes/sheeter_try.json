@@ -6,51 +6,39 @@
  "prompt_mode": "lean",
  "characters": {},
  "img_dir": "tools/longform/sheeter_try",
- "seed": 523,
+ "seed": 641,
  "scenes": [
   {
    "id": 0,
    "narration_bn": "পরীক্ষা।",
    "shots": [
     {
-     "id": "e1",
-     "p": "Change only the cover: it is a deep loose heap of dry loose light brown husk flakes, small, thin and papery, thousands of separate flakes piled softly around his neck and chin, over his shoulders and over the edges of the cloth, a few flakes on his hair. Give his closed mouth a faint happy smile. Keep the sleeping boy's face, the pillow and the light exactly the same.",
+     "id": "g1",
+     "p": "Lower the husk around the boy's face so that his whole mouth, chin and neck are free, his mouth closed with a faint happy smile, his whole face clearly lit by warm firelight. Keep the deep heap of husk over his body, the pillow, the straw wall and the light the same. Remove the signature.",
      "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
      "chars": [],
-     "edit_of": "tools/longform/drafts/2026-12-27/a1.jpg"
+     "edit_of": "tools/longform/drafts/2026-12-27/e2.jpg"
     },
     {
-     "id": "e2",
-     "p": "Replace the brown blanket and the wooden bed with one big deep soft heap of dry loose light brown husk flakes, small, thin and papery, lying on the earth floor. The heap covers the boy completely from his chin to past his feet and spreads wide to both sides. Keep the sleeping boy's head, the pillow, the straw wall and the light exactly the same.",
+     "id": "g2",
+     "p": "Remove the woman. In her place show the golden woven straw wall of the hut and more of the wide deep heap of husk. Keep the sleeping boy's face, the grey cloth under his head and the husk heap exactly the same.",
      "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
      "chars": [],
-     "edit_of": "tools/longform/drafts/2026-12-27/b1.jpg"
+     "edit_of": "tools/longform/drafts/2026-12-27/e4.jpg"
     },
     {
-     "id": "e3",
-     "p": "Replace the brown blanket with one big deep soft heap of dry loose light brown husk flakes, small, thin and papery, lying on the earth floor. The heap covers the boy completely from his chin to past his feet, hides his arm and spreads wide. Draw the end of the woman's yellow sari over her hair and round her arms. Keep the sleeping boy's head, the pillow, the woman's face and pose, the straw wall and the light exactly the same.",
+     "id": "g3",
+     "p": "Draw the end of the woman's sari over her hair like a soft hood and make the sari a faded old pale yellow handwoven cotton. Keep her face, her smile, the sleeping boy and the husk heap exactly the same.",
      "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
      "chars": [],
-     "edit_of": "tools/longform/drafts/2026-12-27/c1.jpg"
+     "edit_of": "tools/longform/drafts/2026-12-27/e4.jpg"
     },
     {
-     "id": "e4",
-     "p": "Zoom out a little and show the young mother, a Bengali woman of twenty-eight in a faded yellow cotton sari drawn over her hair, bending in from the right side and looking down at the sleeping boy with a tender smile. The boy's cover is a deep loose heap of dry loose light brown husk flakes, small, thin and papery. Keep the sleeping boy's face and pillow the same.",
+     "id": "g4",
+     "p": "Move closer: the sleeping boy's face is larger, turned a little towards the viewer, mouth closed with a faint happy smile, chin and neck free, his head on the pillow; the deep soft heap of small light brown husk flakes begins just below his chin and covers all of his body and the floor. Same straw wall, same warm firelight. Remove the signature.",
      "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
      "chars": [],
-     "edit_of": "tools/longform/drafts/2026-12-27/a1.jpg"
-    },
-    {
-     "id": "f1",
-     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
-     "chars": [],
-     "p": "Close portrait seen from above at night in soft warm firelight: the peaceful round face of a small brown-skinned Bengali boy of five with short black hair, sound asleep, eyes closed, a faint smile, head tilted gently to one side on a small folded grey cotton cloth in the upper left; from his chin downwards the whole rest of the picture is one deep soft drift of thousands of dry loose light brown husk flakes, small, thin and papery, a few flakes on his hair"
-    },
-    {
-     "id": "f2",
-     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
-     "chars": [],
-     "p": "Seen from above at night in soft warm firelight: on the left the peaceful round face of a small brown-skinned Bengali boy of five with short black hair, sound asleep, eyes closed, his head on a small folded grey cotton cloth, from his chin downwards covered by one deep soft drift of thousands of dry loose light brown husk flakes, small, thin and papery, which fills the lower half of the picture; on the right his mother, a Bengali woman of twenty-eight in one long faded yellow cotton sari drawn over her hair and wrapped round her shoulders and arms, sits close beside his head and looks down at him with a tender smile, her hands in her lap"
+     "edit_of": "tools/longform/drafts/2026-12-27/e2.jpg"
     }
    ]
   }
