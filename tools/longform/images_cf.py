@@ -347,6 +347,26 @@ THUMB_DOC = (". Realistic oil painting, natural body proportions, bright and cle
              "colour, high contrast, sharp detail on the face and eyes")
 
 
+# Wording that made the painter draw the wrong number of figures or animals: this week's first-train repaints (Dec 2026)
+# replaced "passengers", "children", "three carriages in a row" and "one cook with a boat" by exact counts and positions.
+_VAGUE_GROUP = ("passengers", "villagers", "children", "bystanders", "onlookers", "a crowd", "a few", "several", "some people",
+                "many people", "boatmen")
+_BIG_COUNT = ("three", "four", "five", "six", "seven", "eight", "nine", "ten")
+
+
+def prompt_risks(text: str) -> list:
+    """Warnings for a picture prompt whose wording often gives extra, missing or duplicated figures. Advice only: nothing is blocked."""
+    import re
+    t = text.lower()
+    out = []
+    for w in _VAGUE_GROUP:
+        if re.search(rf"(?<![\w-]){re.escape(w)}(?![\w-])", t) and not re.search(rf"\b(one|two|{'|'.join(_BIG_COUNT)}|\d+)\s+(\w+\s+){{0,2}}{re.escape(w)}", t):
+            out.append(f"'{w}' without a number: say exactly how many")
+    if re.search(rf"\b({'|'.join(_BIG_COUNT)})\b[^.;:]*\b(in a row|standing|sitting|walking|passengers|carriages|bullocks|boats)\b", t):
+        out.append("three or more figures or vehicles: the painter loses count; paint two, or one wide view with every one placed")
+    return out
+
+
 def shows_people(sh: dict) -> bool:
     import re
     t = re.sub(r"\b(no|without) (other )?(people|person|persons|men|women|children|faces?|figures?|crowd)\b", " ", sh["p"].lower())
@@ -505,6 +525,8 @@ def main():
         # repaint only when the shot's own text changed, not when a rule shared by every shot was edited
         if f.exists() and not force and (not side.exists() or sh["p"] in side.read_text()):
             continue
+        for w in prompt_risks(sh["p"]):
+            print(f"WARNING {sh['id']}: {w}", flush=True)
         names = sh.get("chars", [])
         pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
         refs = [out / "chars" / f"{n}.png" for n in names] + [ROOT / props[k]["img"] for k in pnames]

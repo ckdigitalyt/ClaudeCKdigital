@@ -536,3 +536,17 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Speaks to the viewer with a "ভাবুন তো" question about every two minutes (7 times); one tense stretch (the child's fever, 8:55 to 12:01).
 - Ends on today against then, without calling the past golden, and asks for the oldest night story heard from grandparents.
 - One video is one example: read two or three more hits before treating this as a pattern.
+
+## 2026-12-27 — Weekly pipeline review #2 (20-27 Dec; scheduled task, run on Sonnet 5.5: the owner's rule asks Opus 5.6 medium, a session cannot switch itself)
+- **Repaints**: prothom_rail 6 commits touching its pictures (#399, #401, #402, #403 and two earlier), sheeter_raat/sheeter_try 3-4, saban_shampoo 3. paint-episode.yml: 40+ runs,
+  all green, 0-9 min. The first-train rewrites show the pattern: groups and counts the painter loses ("passengers", "three horse carriages in a row", "children", "a boat with one boatman"
+  became exact counts, side views and one empty wide shot), plus period slips (lamps for candles, modern office wall). Existing shared rules (PERIOD, NO_MOON, ONCE) held: no moon/hills/tap repeats this week.
+  **Change**: `images_cf.prompt_risks()` prints a WARNING at paint time for unnumbered groups and 3+ figures or vehicles in a prompt (advice only, blocks nothing; 113 of 1,408 existing prompts match);
+  test in tests/test_prompt_rules.py. Use the warnings when writing a prompt, before the first paint, not after the review.
+- **Builds**: longform-daily.yml 40-78 min when it builds (one 90), 1-2 min when nothing is ready; almost all time is "Make and upload the episode" (52 min on 27 Dec; model download 50 s, packages 33 s, nothing worth cutting).
+  Failures: 27 Dec 01:37 prothom_rail, upload check "t2 changed since review": correct, the picture was repainted after its review; the next run (02:36) passed after re-review. 25 Dec 05:22 `KeyError: 'nostalgia'` and 23 Dec `card_t` None were fixed the same day. No check weakened.
+- **Cloudflare** (cf_usage.json, period from 19 Dec): 21.9k, 37.7k, 29.6k, 8.4k, 38.4k, 52.4k, 99.5k, 37.8k, 37.1k (27 Dec so far). Overage over the free 10k/day = 274k neurons = $3.02 + $5 plan = about $8.02 of the $10 limit
+  (the task text says $7; RULES.md says $10 since 25 Dec). Code cap 432k overage: 158k left, about 5 days at the 31k/day average. Painting stops about 1-2 Jan unless repaints slow; the period resets on 19 Jan. Fresh episodes fit in the free 10k; repaints cost.
+- **ElevenLabs** (estimate, ~1 credit per character): built this week dak_harkara_raat 5.1k, choruibhati 5.6k, sheeter_raat 5.8k (rebuilt three times, changed scenes only), prothom_rail 5.7k = about 22k plus retakes. About 4 episodes a week = 90-100k a month, inside 121k. Half price via the connector until 31 Dec.
+- **Queue**: owner_ok.txt is empty, every owner-approved episode is published (18 on published.json). Waiting for the owner's OK: harano_khabar and alu_lonka_age (greenlit and reviewed). 24 names in queue.txt are old, not the evidence-based plan of 26 Dec. The writer has produced no new script in 7 days; the next video needs a topic and title approved first (RULES 9a).
+- Note: `python -m pytest -q` needs opencv (`pip install opencv-python-headless`) in a fresh session.
