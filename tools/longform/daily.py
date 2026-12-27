@@ -290,6 +290,10 @@ def main():
     missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]
     if missing:
         sys.exit(f"images missing (Cloudflare quota or errors): {missing}; re-run tomorrow")
+    if "--no-upload" not in sys.argv and not ep.get("film"):  # stop here, not after a 50-minute render (27 Dec 2026)
+        from preflight import check_pictures
+        if fails := check_pictures(name, ep, ROOT / ep["img_dir"]):
+            sys.exit("upload check would fail, nothing rendered:\n  " + "\n  ".join(fails))
     # 2-4. voice, render, captions, metadata
     subprocess.run([sys.executable, str(LF / "build_episode.py"), str(ep_file), str(out)], check=True)
     if ep.get("film"):  # its thumbnail is drawn and reviewed beforehand
