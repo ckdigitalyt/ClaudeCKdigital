@@ -531,6 +531,11 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Picture test, 27 Dec: 2 pictures through the ElevenLabs connector (190 credits in all). Hands, faces and period clothes came out right in the
   one viewed at full size (two people grinding soap nuts). Video there: 1,454 to 14,003 credits a clip (estimates). Owner: too expensive.
 
+- Thumbnail check, 27 Dec (owner sent c4BXY4GyCYY, bright cartoon, 12.5k views): the same channel's five hits (174k-370k) are warm, dark, realistic scenes
+  with lamp or fire; the weak one is the bright cartoon (topic differs too, so not proof). On our winter subject the 67k video (PYfaWaYbBos) shows
+  problem and answer at once ("লেপ ছিল না, ছিল কাঁথা!"); ours shows only comfort, no cold. One alternative (sheeter_raat t9) is to be painted 28 Dec;
+  decide 30 Dec from impressions and click rate. Early views: winter 7 at 2.5 h; kitchen 5 at 1.5 h, 23 at 7 h, 41 at 27 h; feast 214 at 29 h.
+
 ### What the 94k village-night video does (qdWoQFjQukA, 78-subscriber channel, about 16 min), from its transcript. Structure only, never copy.
 - 0:00 puts the viewer inside the night (no phone, no switch, one kupi), then three questions (illness, snakes, how people had fun).
 - 0:38 promises two payoffs: one person met midway (the chowkidar, 7:39) and one for the very end (how the night songs were saved, 12:19).

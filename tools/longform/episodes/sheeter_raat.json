@@ -36,7 +36,10 @@
      "p": "Night, soft warm orange light, seen from the side and a little above: a small brown-skinned Bengali boy of five with short black hair lies stretched out on his back along the picture, sound asleep, his head on a small folded grey cotton cloth at the left, his peaceful face turned up; a thick soft drift of dry loose light brown husk flakes is heaped over him like a quilt from his chin down to his feet, the rounded shape of his chest, knees and feet rising under it towards the right; dark woven straw wall behind",
      "chars": [],
      "move": "push",
-     "focus": [0.4, 0.5],
+     "focus": [
+      0.4,
+      0.5
+     ],
      "cy": 0.45,
      "crop_fy": 0.8,
      "place": "Inside an old straw harvesters' hut at night, golden woven straw walls"
@@ -1062,7 +1065,10 @@
      "p": "Night, soft orange firelight, seen from the side: a small Bengali boy of five lies stretched out on his back along the earth floor, asleep, his head on a small folded cotton cloth at the left, his face turned up; a long thick drift of dry loose light brown husk is heaped over him like a quilt from his chin down to his feet, the shape of his small body rising under it; behind him kneels his mother, a Bengali woman of twenty-eight in one long unstitched faded yellow cotton sari that covers her hair, shoulders and arms, her hands folded in her lap, looking down at his face with a tender smile",
      "chars": [],
      "move": "push",
-     "focus": [0.45, 0.5],
+     "focus": [
+      0.45,
+      0.5
+     ],
      "cy": 0.45,
      "crop_fy": 0.0,
      "place": "Inside an old straw harvesters' hut: golden straw walls without openings, handwoven cotton, a clay pot"
@@ -1450,6 +1456,11 @@
    "p": "Close shot at the right of the frame, three large faces close together: a Bengali mother of thirty in an off-white sari with a red border over her hair, her son of eight with short black hair in the middle, and a Bengali grandmother of sixty-five with grey hair, a plain white cotton sari over her head, all three wrapped together in one thin soft old off-white cotton kantha with rows of small red running stitches and a few faded red and indigo cloth patches up to their chins, their hands hidden inside it. Their faces are lit bright gold by a wide shallow clay bowl of glowing embers at the lower left; they smile quietly with closed lips. Golden straw round them. Behind, deep blue starry night over a flat misty village with thatched huts and one straight line of dark trees. The upper left of the frame is empty dark blue sky.",
    "style": "Real colour film photograph, one wide continuous shot, a still from a beautifully shot Bengali period film set a hundred and fifty years ago, natural skin with fine lifelike detail, golden amber light on the faces, deep blue night behind, gentle nostalgic mood, every face in crisp sharp focus",
    "prompt_mode": "lean"
+  },
+  {
+   "id": "t9",
+   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, gentle faded muted film tones, every face in crisp sharp focus",
+   "p": "A realistic vintage colour film photograph, 35mm look, fine grain, natural skin texture, sharp focus on the faces. A freezing winter night inside a poor mud-walled hut in rural Bengal, 1870s, cold muted grey-blue night air in the background, a small warm orange glow on the faces. Exactly two Bengali people, large in the right half of the frame. A boy of about 8 with short black hair sits on a thick bed of golden straw on the floor, shivering, shoulders hunched up, eyes wide, his breath a small white cloud, a thin plain coarse cotton wrapper around his shoulders. Close beside him his grandmother of about 65, grey hair, kind worried face, wearing a plain white borderless cotton sari over her head and wrapped fully around both shoulders, no jewellery at all, spreads a big thick patchwork kantha of faded red, blue and cream old saris around him with her two hands, one hand at each top edge of it. The boy's hands are hidden under the kantha. In the lower left corner a round red clay pot of glowing embers with a little smoke. Both faces large, clear and evenly lit, dark brown Bengali skin. The upper left third is a plain empty dark mud wall with nothing on it. No window, no moon, no bed frame, no lamp, no electric light, no modern clothes, no text."
   }
  ],
  "youtube": {
