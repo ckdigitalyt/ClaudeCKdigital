@@ -36,12 +36,9 @@
      "p": "Night, soft warm orange light, seen from the side and a little above: a small brown-skinned Bengali boy of five with short black hair lies stretched out on his back along the picture, sound asleep, his head on a small folded grey cotton cloth at the left, his peaceful face turned up; a thick soft drift of dry loose light brown husk flakes is heaped over him like a quilt from his chin down to his feet, the rounded shape of his chest, knees and feet rising under it towards the right; dark woven straw wall behind",
      "chars": [],
      "move": "push",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "cy": 0.4,
-     "crop_fy": 1.0,
+     "focus": [0.4, 0.5],
+     "cy": 0.45,
+     "crop_fy": 0.8,
      "place": "Inside an old straw harvesters' hut at night, golden woven straw walls"
     },
     {
@@ -1065,12 +1062,9 @@
      "p": "Night, soft orange firelight, seen from the side: a small Bengali boy of five lies stretched out on his back along the earth floor, asleep, his head on a small folded cotton cloth at the left, his face turned up; a long thick drift of dry loose light brown husk is heaped over him like a quilt from his chin down to his feet, the shape of his small body rising under it; behind him kneels his mother, a Bengali woman of twenty-eight in one long unstitched faded yellow cotton sari that covers her hair, shoulders and arms, her hands folded in her lap, looking down at his face with a tender smile",
      "chars": [],
      "move": "push",
-     "focus": [
-      0.5,
-      0.45
-     ],
-     "cy": 0.4,
-     "crop_fy": 0.7,
+     "focus": [0.45, 0.5],
+     "cy": 0.45,
+     "crop_fy": 0.0,
      "place": "Inside an old straw harvesters' hut: golden straw walls without openings, handwoven cotton, a clay pot"
     },
     {
