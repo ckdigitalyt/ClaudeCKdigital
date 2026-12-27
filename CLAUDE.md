@@ -3,6 +3,8 @@
 ## Model use (owner's rule, 19 Dec 2026: keep Pro usage low without lowering quality)
 - **Newest rule (owner, 25 Dec 2026): Opus 5.6 at medium effort for all tasks**, helper agents included
   (`model: "opus"`, `effort: "medium"`). Where a line below names another model, this line wins.
+- **Exception, story scripts (owner, 27 Dec 2026): always Opus 5.6 at extra effort** (`model: "opus"`, `effort: "xhigh"`) for writing,
+  rewriting and reviewing episode scripts, narration and titles, reviewer subagents included. Everything else stays at medium.
 - **Sonnet 5.5** (`claude-sonnet-5-5`) by default: routine coding and fixes, tests, docs, small changes, daily checks,
   picture reviews, reports, comment replies, ops.json updates.
 - **Opus 5.5** (`claude-opus-5-5`) only where deeper reasoning changes the result: architecture, hard debugging
