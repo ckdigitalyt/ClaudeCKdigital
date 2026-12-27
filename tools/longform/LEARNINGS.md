@@ -528,6 +528,8 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   Facebook Pages posting (0 credits per post; NOT tested; needs the owner to connect the Page). Backup for Facebook: Upload-Post free
   plan (10 uploads a month, says it covers Facebook; not tested).
 - The free yt-dlp route used by the video-watching plugins offered no Bengali original captions for the video below, only "English (Original)".
+- Picture test, 27 Dec: 2 pictures through the ElevenLabs connector (190 credits in all). Hands, faces and period clothes came out right in the
+  one viewed at full size (two people grinding soap nuts). Video there: 1,454 to 14,003 credits a clip (estimates). Owner: too expensive.
 
 ### What the 94k village-night video does (qdWoQFjQukA, 78-subscriber channel, about 16 min), from its transcript. Structure only, never copy.
 - 0:00 puts the viewer inside the night (no phone, no switch, one kupi), then three questions (illness, snakes, how people had fun).
