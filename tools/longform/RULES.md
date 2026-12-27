@@ -10,7 +10,7 @@ this page wins if they disagree.
   credits): `vidiq_social_account_list` for the Page id, `vidiq_social_post_draft_create` (short Bengali text + YouTube link + the comment
   question), show the owner the draft, `vidiq_social_post_publish` only after their yes, then `vidiq_social_post_status`. First post: kitchen,
   27 Dec. **Always attach the thumbnail** (`vidiq_upload_image` with the i.ytimg.com maxresdefault link, then `media`): a link alone shows no
-  picture. Put the YouTube link in the second paragraph. The `postUrl` it returns does not open in the Facebook app: tell the owner to open the
+  picture. With a picture Facebook shows only about two lines before "See more": one short hook line, then the YouTube link on line 2. The `postUrl` it returns does not open in the Facebook app: tell the owner to open the
   Page itself. The Page is public (checked 27 Dec from the owner's own account); posts cannot be deleted from here. Our own route (`release.yml` action=facebook) is still blocked (24 Dec, code 200) and posts only Shorts, which are off.
 - Rebuilding an episode deletes its replaced private copy; public videos are never deleted or re-uploaded.
 - Don't change published videos unless the owner asks (24 Dec: not even to re-voice them).
