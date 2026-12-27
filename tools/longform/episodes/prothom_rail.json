@@ -353,7 +353,7 @@
    "shots": [
     {
      "id": "s11",
-     "p": "Night in a Calcutta office, 1854, the warm light of a brass oil lamp: the engineer Hodgson bends over a wooden desk, a pencil in his right hand, his left hand resting on a large sheet of paper with a simple pencil drawing of a small railway carriage",
+     "p": "Night in a Calcutta office, 1854, the warm light of two tall white candles in brass candlesticks: the engineer Hodgson bends over a wooden desk, a pencil in his right hand, his left hand resting on a large sheet of paper with a simple pencil drawing of a small railway carriage",
      "chars": [
       "HODGSON"
      ],
@@ -490,7 +490,7 @@
    "shots": [
     {
      "id": "s15",
-     "p": "An office in old Calcutta, 1854: a tired Bengali clerk of forty in a white dhoti and white shawl sits behind a wooden table piled very high with folded blank papers tied in bundles, his cheek resting on one hand",
+     "p": "An office in old Calcutta, 1854: a tired Bengali clerk of forty in a white dhoti and white shawl sits behind a wooden table piled very high with folded blank papers tied in bundles, his cheek resting on one hand; close view, behind him only a plain bare whitewashed wall",
      "move": "push",
      "focus": [
       0.5,
@@ -594,7 +594,7 @@
      ],
      "cy": 0.4,
      "crop_fy": 0.4,
-     "p": "Evening in an old Calcutta room, 1860s: a Bengali writer of twenty-five with a thin moustache, in a white tunic and shawl, sits writing by an oil lamp, an amused smile on his face"
+     "p": "Evening in an old Calcutta room, 1860s: a Bengali writer of twenty-five with a thin moustache, in a white tunic and shawl, sits writing by the light of a tall white candle in a brass candlestick, an amused smile on his face"
     }
    ]
   },
