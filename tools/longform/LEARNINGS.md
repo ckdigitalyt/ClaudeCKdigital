@@ -535,6 +535,11 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   with lamp or fire; the weak one is the bright cartoon (topic differs too, so not proof). On our winter subject the 67k video (PYfaWaYbBos) shows
   problem and answer at once ("লেপ ছিল না, ছিল কাঁথা!"); ours shows only comfort, no cold. One alternative (sheeter_raat t9) is to be painted 28 Dec;
   decide 30 Dec from impressions and click rate. Early views: winter 7 at 2.5 h; kitchen 5 at 1.5 h, 23 at 7 h, 41 at 27 h; feast 214 at 29 h.
+- Why the 1.4M winter video beat ours (transcript read 27 Dec; aSrAzLHHjwI, 15.1k subscribers, uploaded 12 Dec; ours 27 Dec, 13 views at 8 h):
+  (1) timing: we came after the wave, see "being early"; (2) title = danger ("কতটা ভয়ংকর"), thumbnail = one hard fact with frightened faces (five under one
+  kantha), ours = comfort; (3) it opens inside a Bengal hut in 1855, asks the title's question at 0:25 and promises one answer (the biggest "heater", still in
+  your kitchen) paid at 8:34 (rice); ours opens in a novel set in Bihar. That channel's own median is ~800 views, so it is one of three hits in 52.
+  RULES for January: open inside the title's scene; ONE promised answer kept for the last quarter; thumbnail shows the problem, not the comfort.
 
 ### What the 94k village-night video does (qdWoQFjQukA, 78-subscriber channel, about 16 min), from its transcript. Structure only, never copy.
 - 0:00 puts the viewer inside the night (no phone, no switch, one kupi), then three questions (illness, snakes, how people had fun).
