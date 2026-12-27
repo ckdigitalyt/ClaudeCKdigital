@@ -540,6 +540,9 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   kantha), ours = comfort; (3) it opens inside a Bengal hut in 1855, asks the title's question at 0:25 and promises one answer (the biggest "heater", still in
   your kitchen) paid at 8:34 (rice); ours opens in a novel set in Bihar. That channel's own median is ~800 views, so it is one of three hits in 52.
   RULES for January: open inside the title's scene; ONE promised answer kept for the last quarter; thumbnail shows the problem, not the comfort.
+- Winter thumbnail changed to c on 27 Dec 21:00 UTC (13 views before; owner: "Follow the successful video and do like them"): frightened faces, cold blue night,
+  shiver lines, number + brush lettering (thumb_tools/night_brush.py). Old one had bangles on the widow and a sweater: check thumbnails like any picture.
+  Compare impressions and click rate from 28 Dec; leave it alone until 30 Dec evening at least.
 
 ### What the 94k village-night video does (qdWoQFjQukA, 78-subscriber channel, about 16 min), from its transcript. Structure only, never copy.
 - 0:00 puts the viewer inside the night (no phone, no switch, one kupi), then three questions (illness, snakes, how people had fun).
