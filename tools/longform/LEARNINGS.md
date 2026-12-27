@@ -502,3 +502,5 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   makes a video look like it belongs, it does not make it a hit. No old-train video in the sample passed 20k with history as its subject.
 - Our first train thumbnail was the outlier (lightness 66, 24% strong colour: sunny, modern). Now 53 and 8%.
 - Tool: `drafts/2026-12-25/thumb_tools/oldphoto_dark.py` for bright paintings (sky neutral, people and engine lifted), then `"grade": "soft"`.
+- Vehicles: check that every wheel stands on its rail or road and that the track runs at the same angle as the engine (owner, 27 Dec: "off the track";
+  redrawn with `thumb_tools/rail_track.py`).
