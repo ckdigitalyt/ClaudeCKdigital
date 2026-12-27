@@ -1,0 +1,73 @@
+{
+ "title": "শীতের রাত",
+ "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
+ "setting": "Rural Bengal and old Calcutta, India, winters between 1830 and 1920; the husk hut in eastern Bihar; the last scene today",
+ "paint_setting": "Rural Bengal, India, long ago: smooth plain mud walls, straw thatch, bamboo, handwoven cotton, clay vessels, level green land",
+ "prompt_mode": "lean",
+ "characters": {},
+ "img_dir": "tools/longform/sheeter_try",
+ "seed": 311,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "পরীক্ষা।",
+   "shots": [
+    {
+     "id": "a1",
+     "p": "Close portrait seen from straight above at night in soft warm firelight: the peaceful round face of a small brown-skinned Bengali boy of five with short black hair, sound asleep, eyes closed, face turned straight up, his head resting on a small folded grey cotton cloth near the top of the picture; from his chin downwards the whole rest of the picture is one thick smooth blanket of loose light brown husk flakes",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "a2",
+     "p": "Night, soft warm firelight, seen from the foot of the bed at a low angle: a small brown-skinned Bengali boy of five with short black hair sleeps on his back, eyes closed, his head on a small folded cotton pillow, tucked up to the chin under a very deep heavy heap of loose light brown husk flakes that fills the whole lower two thirds of the picture",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "a3",
+     "p": "Night, soft warm firelight: a small brown-skinned Bengali boy of five with short black hair sleeps on his side with his cheek on a small white cotton pillow, eyes closed, a faint smile, tucked in snugly up to the chin; his thick cover is a deep mound of loose light brown husk flakes that fills the rest of the picture from edge to edge",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "b1",
+     "p": "Night, soft warm firelight, seen from the side: a small brown-skinned Bengali boy of five with short black hair sleeps on his back in a low bed on the earth floor, his head on a small cotton pillow at the left, eyes closed, tucked up to the chin under one very thick puffy plain light brown quilt that covers everything else down past his feet and spreads wide on the floor",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "c1",
+     "p": "Night, soft warm firelight, seen from the side: a small brown-skinned Bengali boy of five with short black hair sleeps on his back on the earth floor, his head on a small cotton pillow at the left, eyes closed, tucked up to the chin under one very thick puffy plain light brown quilt that covers everything else and spreads wide on the floor; behind him kneels his mother, a Bengali woman of twenty-eight in one long faded yellow cotton sari drawn over her hair and wrapped round her shoulders and arms, hands folded in her lap, looking down at him with a tender smile",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "c2",
+     "p": "Night, soft warm firelight: a young Bengali mother of twenty-eight in one long faded yellow cotton sari drawn over her hair and wrapped round her shoulders and arms bends tenderly over her sleeping son, a small brown-skinned Bengali boy of five with short black hair; he lies with his head on a small cotton pillow, eyes closed, tucked up to the chin under a very deep wide heap of loose light brown husk flakes that fills the lower half of the picture",
+     "place": "Inside an old straw harvesters' hut at night in rural Bengal, golden woven straw walls",
+     "chars": []
+    },
+    {
+     "id": "d1",
+     "p": "First soft golden light, seen from straight above: a Bengali mother of thirty-five and her daughter of nine sleep close together, heads touching, on one long white pillow laid on golden straw, eyes closed, faint smiles, tucked up to their chins under one single wide old off-white cotton kantha with rows of small red running stitches and one large red stitched lotus in its middle, which fills the whole lower half of the picture",
+     "place": "Inside an old Bengal village hut: smooth plain mud walls, straw thatch, handwoven cotton",
+     "chars": []
+    },
+    {
+     "id": "d2",
+     "p": "First soft golden light, seen from the foot of a straw bed: a Bengali mother of thirty-five and her daughter of nine sleep on their backs close side by side, both faces turned up, eyes closed, on one long white pillow; one single wide old off-white cotton kantha with rows of small red running stitches covers both of them up to the chin like one smooth sheet",
+     "place": "Inside an old Bengal village hut: smooth plain mud walls, straw thatch, handwoven cotton",
+     "chars": []
+    },
+    {
+     "id": "d3",
+     "p": "Change only the quilt: make it one single wide off-white cotton quilt with rows of small red running stitches and one red stitched lotus in the middle, pulled up to both chins so that it completely covers the shoulders, necks and clothes of the woman and the girl. Keep both faces, the pillows, the straw and the pots exactly the same.",
+     "place": "Inside an old Bengal village hut: smooth plain mud walls, straw thatch, handwoven cotton",
+     "chars": [],
+     "edit_of": "tools/longform/drafts/2026-12-27/two_quilts.jpg"
+    }
+   ]
+  }
+ ]
+}
