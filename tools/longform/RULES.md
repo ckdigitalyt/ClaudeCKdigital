@@ -35,12 +35,12 @@ These lines replace every older plan that alternates ghost stories and history (
    b. One-second test: a thumbnail that cannot be understood in one second is dropped.
    c. Old-photo tone on every history thumbnail (owner, 26-27 Dec): muted, realistic colours, neutral grey-blue sky, never yellow, sunny-modern or
       black-and-white; people and the main object stay clear, lettering stays bright (`thumb_tools/oldphoto.py`, `oldphoto_dark.py`).
-   c. The first 5 seconds show exactly what the title promises (tightens rule 3).
-   d. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
+   d. The first 5 seconds show exactly what the title promises (tightens rule 3).
+   e. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
    Titles need not be short (under 50 characters did no better in our data), but the strongest words come first.
 `topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
 
-## Stories (scripts, titles and narration are written and reviewed on Opus only: CLAUDE.md)
+## Stories (scripts, titles and narration are written and reviewed on Opus 5.6 at extra effort (xhigh) only: CLAUDE.md)
 - **One clear topic per video** (24 Dec): title, thumbnail and script must be about the same thing. A food-history
   video has no zamindar in front; a zamindar video is about zamindars.
 - Proven themes only, varied, never copied. Episodes are 8–9 min; the cartoon format is a ~4-min exception.
