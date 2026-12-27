@@ -33,6 +33,8 @@ These lines replace every older plan that alternates ghost stories and history (
 9. **Packaging and opening** (owner, 26 Dec, after checking MrBeast's advice against our data):
    a. The owner approves the title and a thumbnail sketch before any script is written.
    b. One-second test: a thumbnail that cannot be understood in one second is dropped.
+   c. Old-photo tone on every history thumbnail (owner, 26-27 Dec): muted, realistic colours, neutral grey-blue sky, never yellow, sunny-modern or
+      black-and-white; people and the main object stay clear, lettering stays bright (`thumb_tools/oldphoto.py`, `oldphoto_dark.py`).
    c. The first 5 seconds show exactly what the title promises (tightens rule 3).
    d. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
    Titles need not be short (under 50 characters did no better in our data), but the strongest words come first.
