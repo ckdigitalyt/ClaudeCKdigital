@@ -32,15 +32,15 @@
     },
     {
      "id": "s01b",
-     "reuse": "s01",
-     "move": "pull",
+     "p": "Close view in golden morning light, old Calcutta, 1870s: wide cane baskets heaped with dried brown soap-nut pods, pale roots, bark and dried rose petals on a wooden shop plank, a small brass hand scale hanging above them",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.5,
-     "crop_fy": 0.5
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ],
    "chapter": "শ্যাম্পুর গলি"
@@ -94,10 +94,22 @@
     },
     {
      "id": "s03b",
-     "reuse": "s03",
-     "move": "push",
+     "p": "Close view of clear golden mustard oil running in a thin shining stream from the wooden spout of an old Bengal oil press into a round red clay pot, 1870s, warm light",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
+    },
+    {
+     "id": "s03c",
+     "reuse": "s03",
+     "move": "pull",
+     "focus": [
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -125,15 +137,15 @@
     },
     {
      "id": "s04b",
-     "reuse": "s04",
-     "move": "pull",
+     "p": "Wide bright view of the Bay of Bengal, 1840: a three-masted wooden sailing ship under full cream sails on a blue sea seen from the side, round cane baskets tied on its deck",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ],
    "chapter": "তেল দিয়ে শুরু"
@@ -154,6 +166,18 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.6
+    },
+    {
+     "id": "s05b",
+     "p": "Close view of a very fine sheer white muslin cloth floating in clear shallow river water over smooth stones, Bengal, 1840, a round cane basket with plain cream-coloured cakes of soap on the bank beside it",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -178,15 +202,15 @@
     },
     {
      "id": "s06b",
-     "reuse": "s06",
-     "move": "push",
+     "p": "Close view on brick bathing steps by a green pond, Bengal, 1870s, morning sun: a lean bare-chested Bengali man of forty in a short white dhoti sits rubbing golden oil on his left forearm with his right hand, a small clay bowl of oil beside him",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
      "cy": 0.6,
-     "crop_fy": 0.6
+     "crop_fy": 0.6,
+     "move": "push"
     }
    ]
   },
@@ -211,15 +235,15 @@
     },
     {
      "id": "s07b",
-     "reuse": "s07",
-     "move": "pull",
+     "p": "Close view at a village pond in Bengal, 1870s: clear drops of water and golden oil shimmer on the still green pond surface among round lily leaves, soft rings spreading, low morning sun",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.25,
-     "crop_fy": 0.25
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -239,6 +263,18 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5
+    },
+    {
+     "id": "s08b",
+     "p": "Close view in a Bengal village shed, 1870s: a wide cane tray heaped with tiny round dark mustard seeds beside a round red clay pot of golden mustard oil, a sheaf of yellow mustard flowers lying in front",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -269,15 +305,27 @@
     },
     {
      "id": "s09b",
-     "reuse": "s08",
-     "move": "push",
+     "p": "Seen from the side in a Bengal village, 1870s: one brown humped bullock with a cloth over its eyes walks in a circle, a long wooden beam behind it joined to a thick round wooden oil mortar, thatched shed roof above",
+     "chars": [],
      "focus": [
-      0.68,
-      0.4
+      0.5,
+      0.45
      ],
-     "zoom": 1.35,
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
+    },
+    {
+     "id": "s09c",
+     "reuse": "s09",
+     "move": "pull",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.7,
+     "crop_fy": 0.7
     }
    ]
   },
@@ -300,10 +348,22 @@
     },
     {
      "id": "s10b",
+     "p": "Morning in a narrow lane of north Calcutta, 1870s: a tall old red brick family house with green wooden shutters and a pillared doorway, an ox cart standing in front, soft golden light",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
+    },
+    {
+     "id": "s10c",
      "reuse": "s10",
      "move": "pull",
      "focus": [
-      0.64,
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -332,15 +392,27 @@
     },
     {
      "id": "s11b",
+     "p": "Very close view of a hand kneading a soft pale yellow ball of flour dough streaked with deep red saffron in a wide shining brass bowl, old Calcutta, 1870s, warm light",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
+    },
+    {
+     "id": "s11c",
      "reuse": "s11",
      "move": "pull",
      "focus": [
-      0.36,
+      0.6,
       0.45
      ],
      "zoom": 1.36,
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.05,
+     "crop_fy": 0.05
     }
    ]
   },
@@ -363,10 +435,22 @@
     },
     {
      "id": "s12b",
-     "reuse": "s12",
-     "move": "push",
+     "p": "Close view in an old Bengali kitchen, 1870s: thin white milk pours from a small brass jug into a brass bowl of golden gram flour, a few long purple aubergines lying beside it on the dark stone floor",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
+    },
+    {
+     "id": "s12c",
+     "reuse": "s12",
+     "move": "pull",
+     "focus": [
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -394,10 +478,22 @@
     },
     {
      "id": "s13b",
+     "p": "Early misty morning in the earth wrestling yard of an old Calcutta mansion, 1870s: a square of soft dug brown earth under a neem tree, two heavy wooden exercise clubs standing beside it, a folded white cloth on a low wall",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
+    },
+    {
+     "id": "s13c",
      "reuse": "s13",
      "move": "pull",
      "focus": [
-      0.36,
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -425,15 +521,15 @@
     },
     {
      "id": "s14b",
-     "reuse": "s14",
-     "move": "pull",
+     "p": "Close still life in morning sun on an old Calcutta verandah, 1870s: bright curls of fresh orange peel drying on a cane tray, a small brass bowl of thick white cream and a handful of brown almonds beside it",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.7,
-     "crop_fy": 0.7
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -456,15 +552,15 @@
     },
     {
      "id": "s15b",
-     "reuse": "s13",
-     "move": "push",
+     "p": "A slim Bengali boy of ten, bare-chested in a white dhoti, sits on a low wooden stool on a sunny pillared verandah of an old Calcutta mansion, 1870s, looking longingly at the green garden outside, chin on his hand",
+     "chars": [],
      "focus": [
       0.5,
-      0.35
+      0.45
      ],
-     "zoom": 1.35,
-     "cy": 0.0,
-     "crop_fy": 0.0
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
     }
    ]
   },
@@ -487,15 +583,15 @@
     },
     {
      "id": "s16b",
-     "reuse": "s16",
-     "move": "pull",
+     "p": "Close view from behind of very long shining black hair hanging loose down to the waist over a white cotton sari, a woman sitting on a mat in a sunny brick courtyard in Calcutta, 1870s; only her hair, back and shoulders are seen",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ],
    "chapter": "চুল ধোয়ার গোপন কথা"
@@ -521,15 +617,15 @@
     },
     {
      "id": "s17b",
-     "reuse": "s17",
-     "move": "pull",
+     "p": "Wide winter midday view of a calm river in the flat green plain of Bengal, 1870s: worn earthen bank with a big wooden log at the water's edge, one brass water pot standing on it, mustard fields in yellow bloom behind",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -554,15 +650,15 @@
     },
     {
      "id": "s18b",
-     "reuse": "s18",
-     "move": "push",
+     "p": "Close view of a smooth layered bank of wet grey-brown river clay in low sun, Bengal, with one lump of clean clay resting on a green leaf in front, sparkling river behind",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
      "cy": 0.6,
-     "crop_fy": 0.6
+     "crop_fy": 0.6,
+     "move": "push"
     }
    ]
   },
@@ -585,15 +681,15 @@
     },
     {
      "id": "s19b",
-     "reuse": "s19",
-     "move": "pull",
+     "p": "A big sunny inner courtyard of an old Calcutta house prepared for a wedding, 1870s: orange marigold garlands on the pillars, a white rice-paste pattern on the floor, brass pots with mango leaves, nobody there",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
      "cy": 0.6,
-     "crop_fy": 0.6
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -624,15 +720,15 @@
     },
     {
      "id": "s20b",
-     "reuse": "s20",
-     "move": "pull",
+     "p": "Close still life on an old wooden windowsill in Calcutta, 1870s: an open palm-leaf packet of ground brown hair spice, a small brass bowl of water and a few dried rose petals, thin curtain moving in soft morning light",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.15,
-     "crop_fy": 0.15
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -652,6 +748,18 @@
      ],
      "cy": 0.3,
      "crop_fy": 0.3
+    },
+    {
+     "id": "s21b",
+     "p": "Wide view into a long narrow lane of old north Calcutta, 1870s, late afternoon sun: tall brick houses with green shutters on both sides, small open spice shops with cane baskets in front, a few people in white dhotis and shawls walking far away, seen from behind",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -663,27 +771,27 @@
    "shots": [
     {
      "id": "s22",
-     "reuse": "s01",
-     "move": "pan_left",
+     "p": "Close view on the wooden plank of an old Calcutta spice shop, 1870s: many small packets of brown spice wrapped in green sal leaves and tied with white thread, piled up in a neat heap beside a ball of thread",
+     "chars": [],
      "focus": [
-      0.75,
-      0.7
+      0.5,
+      0.45
      ],
-     "zoom": 1.4,
-     "cy": 0.8,
-     "crop_fy": 0.8
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pan_left"
     },
     {
      "id": "s22b",
-     "reuse": "s21",
-     "move": "push",
+     "p": "Evening in an old Calcutta street before Durga Puja, 1870s: rows of small clay oil lamps glow along shop fronts, orange marigold garlands hang above the open doors, a crowd in white dhotis and coloured shawls seen from behind",
+     "chars": [],
      "focus": [
       0.5,
-      0.8
+      0.45
      ],
-     "zoom": 1.05,
-     "cy": 0.1,
-     "crop_fy": 0.1
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
     }
    ]
   },
@@ -706,15 +814,15 @@
     },
     {
      "id": "s23b",
-     "reuse": "s16",
-     "move": "pull",
+     "p": "Inside an old Calcutta house, 1870s: a Bengali boy of six in a white dhoti turns his face away with a pout and folded arms, sitting on a grass mat, a small brass bowl of coconut oil standing in front of him",
+     "chars": [],
      "focus": [
       0.5,
-      0.3
+      0.45
      ],
-     "zoom": 1.35,
-     "cy": 0.1,
-     "crop_fy": 0.1
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -726,15 +834,15 @@
    "shots": [
     {
      "id": "s24",
-     "reuse": "s02b",
-     "move": "push",
+     "p": "Late afternoon in a rice field in Bengal, 1870s: a white cotton dhoti and a checked cloth, splashed with brown mud, hang over a bamboo fence beside the wet field, a wooden plough leaning next to them",
+     "chars": [],
      "focus": [
-      0.4,
-      0.6
+      0.5,
+      0.45
      ],
-     "zoom": 1.4,
-     "cy": 0.9,
-     "crop_fy": 0.9
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
     },
     {
      "id": "s24b",
@@ -784,15 +892,15 @@
     },
     {
      "id": "s25b",
-     "reuse": "s25",
-     "move": "pull",
+     "p": "Close view of soft pale grey-white ash in a wide red clay bowl, a few pieces of dry brown banana stem beside it, tall green banana leaves behind, Bengal, about 1810, morning light",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.4,
-     "crop_fy": 0.4
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -854,15 +962,15 @@
     },
     {
      "id": "s27b",
-     "reuse": "s26",
-     "move": "pan_left",
+     "p": "Close view of a white cotton cloth being lifted with a long wooden stick out of a round black pot of cloudy steaming water in a village yard in Bengal, 1870s, clean water dripping from it",
+     "chars": [],
      "focus": [
       0.5,
-      0.4
+      0.45
      ],
-     "zoom": 1.35,
-     "cy": 0.3,
-     "crop_fy": 0.3
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pan_left"
     }
    ]
   },
@@ -885,15 +993,15 @@
     },
     {
      "id": "s28b",
-     "reuse": "s28",
-     "move": "pull",
+     "p": "Wide view of a field of bright orange-yellow safflowers in bloom in flat eastern Bengal, 1840, a thatched village far behind, morning sun",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.7,
-     "crop_fy": 0.7
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -916,15 +1024,15 @@
     },
     {
      "id": "s29b",
-     "reuse": "s29",
-     "move": "pull",
+     "p": "Many clean white cotton cloths dry in the wind on long bamboo poles in a sunny village yard in Bengal, 1870s, a brown cow standing under a tree behind, thatched mud huts",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -947,10 +1055,22 @@
     },
     {
      "id": "s30b",
-     "reuse": "s30",
-     "move": "push",
+     "p": "Close view of clear golden mustard oil pouring from a small brass jug into a round red clay pot of cloudy grey water, golden drops floating on the surface, dark mud wall behind, Bengal, 1870s",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "push"
+    },
+    {
+     "id": "s30c",
+     "reuse": "s30",
+     "move": "pull",
+     "focus": [
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -985,15 +1105,15 @@
     },
     {
      "id": "s31b",
-     "reuse": "s31",
-     "move": "pull",
+     "p": "Wide view of the Calcutta riverfront, 1880s, bright morning: a big iron steamship with one tall black funnel lies at the landing, porters in white dhotis carry wooden crates on their heads down a plank, seen from far away",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.05,
-     "crop_fy": 0.05
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ],
    "chapter": "শ্যাম্পু কথাটা কোথাকার"
@@ -1017,10 +1137,22 @@
     },
     {
      "id": "s32b",
+     "p": "Close still life on an old wooden shelf in Bengal, evening light: a worn dark wooden comb, an empty palm-leaf packet and a dry clay pot with a little grey ash, covered with a fine layer of dust",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
+    },
+    {
+     "id": "s32c",
      "reuse": "s32",
      "move": "pull",
      "focus": [
-      0.64,
+      0.6,
       0.45
      ],
      "zoom": 1.36,
@@ -1045,6 +1177,18 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5
+    },
+    {
+     "id": "s33b",
+     "p": "Close view through an old window, about 1900: a grey misty English harbour with tall sailing ships and brick houses with chimneys, soft rain on the glass",
+     "chars": [],
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -1075,15 +1219,15 @@
     },
     {
      "id": "s34b",
-     "reuse": "s34",
-     "move": "pull",
+     "p": "Close view of two strong brown hands pressing the shoulders of a man in a white cotton tunic, seen from behind, northern India, late eighteenth century, green shade of a banyan tree",
+     "chars": [],
      "focus": [
-      0.64,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -1208,15 +1352,15 @@
     },
     {
      "id": "s37b",
-     "reuse": "s37",
-     "move": "pull",
+     "p": "Close view of the wooden bow of an old sailing ship cutting through golden water at sunset near the flat palm-lined bank of the Hooghly river, 1850s",
+     "chars": [],
      "focus": [
-      0.36,
+      0.5,
       0.45
      ],
-     "zoom": 1.36,
-     "cy": 0.5,
-     "crop_fy": 0.5
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   },
@@ -1241,15 +1385,27 @@
     },
     {
      "id": "s38b",
-     "reuse": "s17",
-     "move": "pull",
+     "p": "Golden winter afternoon on a wide calm river in Bengal, 1870s: worn brick steps with three wet brass water pots standing in a row, a folded white sari with a red border beside them, soft light on the water",
+     "chars": [],
      "focus": [
       0.5,
-      0.4
+      0.45
      ],
-     "zoom": 1.3,
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
+    },
+    {
+     "id": "s38c",
+     "reuse": "s38",
+     "move": "pull",
+     "focus": [
+      0.6,
+      0.45
+     ],
+     "zoom": 1.36,
+     "cy": 0.4,
+     "crop_fy": 0.4
     }
    ]
   },
@@ -1272,15 +1428,15 @@
     },
     {
      "id": "s39b",
-     "reuse": "s38",
-     "move": "pull",
+     "p": "Close still life on the verandah floor of a Bengal village house, 1950s, winter sun: a small clay bowl of soaked brown soap-nut pods with white foam, a wooden comb and a brass water pot",
+     "chars": [],
      "focus": [
       0.5,
-      0.42
+      0.45
      ],
-     "zoom": 0.95,
-     "cy": 0.42,
-     "crop_fy": 0.4
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "move": "pull"
     }
    ]
   }
