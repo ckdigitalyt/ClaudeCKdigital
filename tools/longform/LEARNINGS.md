@@ -495,3 +495,10 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - **Pace:** channels with 2-4 uploads a week: 86% have a 10k+ video, 43% a 100k+; 7+ a week 38% and 12%. But daily works where every video is good
   (অতীতনামা, 7 a week, 23 of 58 over 50k). Within a channel the gap changes little: 1.5-3.5 days 1.07x, daily 0.91x. Links, not proven causes.
 - **Budget decides pace x length:** 121k ElevenLabs credits a month = 3 videos a week of 13 minutes (~105k), or one a day of only 6 minutes.
+
+## 27 Dec 2026: thumbnail colour tone of the "N years ago" field (tone of 310 saved thumbnails, 6 of them old-train videos)
+- 100k+ videos (51) v under 2k (114): lightness 42 v 47, strongly coloured area 9.6% v 11.6%, yellow in the light parts 24 v 28. The field as a
+  whole is muted, earthy or black-and-white with bright lettering. The gap between hits and flops is small and other things differ too: the tone
+  makes a video look like it belongs, it does not make it a hit. No old-train video in the sample passed 20k with history as its subject.
+- Our first train thumbnail was the outlier (lightness 66, 24% strong colour: sunny, modern). Now 53 and 8%.
+- Tool: `drafts/2026-12-25/thumb_tools/oldphoto_dark.py` for bright paintings (sky neutral, people and engine lifted), then `"grade": "soft"`.

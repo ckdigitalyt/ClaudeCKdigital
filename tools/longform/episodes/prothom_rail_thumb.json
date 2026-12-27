@@ -2,7 +2,7 @@
  "badge": "",
  "variants": [
   {
-   "art": "tools/longform/prothom_rail/t1.jpg",
+   "art": "tools/longform/thumbs/prothom_rail/art_a.jpg",
    "focus": [
     0.5,
     0.5
@@ -41,49 +41,8 @@
      "c": "white",
      "bg": "red"
     }
-   ]
-  },
-  {
-   "art": "tools/longform/prothom_rail/t2.jpg",
-   "focus": [
-    0.5,
-    0.5
    ],
-   "badge": null,
-   "title": "১৭২ বছর আগে বাংলার প্রথম রেলগাড়ি কীভাবে চলেছিল? ইঞ্জিন অস্ট্রেলিয়ায়, কামরা সমুদ্রে! 😲",
-   "blocks": [
-    {
-     "t": "বাংলার প্রথম",
-     "at": [
-      30,
-      22
-     ],
-     "w": 470,
-     "h": 112,
-     "c": "white"
-    },
-    {
-     "t": "রেলগাড়ি!",
-     "at": [
-      30,
-      142
-     ],
-     "w": 560,
-     "h": 140,
-     "c": "yellow"
-    },
-    {
-     "t": "অস্ট্রেলিয়ায়?",
-     "at": [
-      36,
-      604
-     ],
-     "w": 330,
-     "h": 80,
-     "c": "white",
-     "bg": "red"
-    }
-   ]
+   "grade": "soft"
   }
  ]
 }
