@@ -504,3 +504,4 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Tool: `drafts/2026-12-25/thumb_tools/oldphoto_dark.py` for bright paintings (sky neutral, people and engine lifted), then `"grade": "soft"`.
 - Vehicles: check that every wheel stands on its rail or road and that the track runs at the same angle as the engine (owner, 27 Dec: "off the track";
   redrawn with `thumb_tools/rail_track.py`).
+- A track, road or river must also run on into the distance, never stop behind the vehicle (owner, 27 Dec).
