@@ -76,6 +76,11 @@ These lines replace every older plan that alternates ghost stories and history (
 ## Money
 - Cloudflare: at most $10 a month (owner, 25 Dec; was $7), enforced in code (`images_cf.py`). More needs the owner's approval.
 - ElevenLabs: Creator plan, 121k credits a month (~6k per episode). Pay-as-you-go top-ups only with the owner's OK.
+- **Do not ask before small ElevenLabs spends** (owner, 27 Dec: "Why are you asking my permission everytime"): voice tests and fixing a
+  few wrong seconds, up to about 500 credits a time; do it and report the cost. Voicing an approved, reviewed script needs no second OK.
+  Still ask before re-voicing a whole episode or paying for top-ups.
+- ElevenLabs connector (MCP): half the credits until 31 Dec 2026, tested 27 Dec (130 characters = 65 credits, `eleven_v4`, our narrator).
+  Always pass `generations_count: 1` (the default 2 charges twice). The API, which our workflows use, gets no discount.
 - Never force-push or re-create the branch `voice-test-results` (it holds the Cloudflare spend counter).
 
 ## Before every upload (automatic: `tools/longform/preflight.py`)
