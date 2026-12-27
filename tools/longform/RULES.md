@@ -9,7 +9,9 @@ this page wins if they disagree.
 - When a video is made public, post it to Facebook too. **Works since 27 Dec 2026 through the vidIQ connector** (the Golpo Janla Page is connected, 0
   credits): `vidiq_social_account_list` for the Page id, `vidiq_social_post_draft_create` (short Bengali text + YouTube link + the comment
   question), show the owner the draft, `vidiq_social_post_publish` only after their yes, then `vidiq_social_post_status`. First post: kitchen,
-  27 Dec. Our own route (`release.yml` action=facebook) is still blocked (24 Dec, code 200) and posts only Shorts, which are off.
+  27 Dec. **Always attach the thumbnail** (`vidiq_upload_image` with the i.ytimg.com maxresdefault link, then `media`): a link alone shows no
+  picture. Put the YouTube link in the second paragraph. The `postUrl` it returns does not open in the Facebook app: tell the owner to open the
+  Page itself. The Page is public (checked 27 Dec from the owner's own account); posts cannot be deleted from here. Our own route (`release.yml` action=facebook) is still blocked (24 Dec, code 200) and posts only Shorts, which are off.
 - Rebuilding an episode deletes its replaced private copy; public videos are never deleted or re-uploaded.
 - Don't change published videos unless the owner asks (24 Dec: not even to re-voice them).
 - Shorts are off for now (22 Dec).
