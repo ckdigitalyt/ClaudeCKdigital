@@ -519,3 +519,20 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   subscribers (23 Dec): one hit against the "not now" verdict, recount. Winter night of 24 Dec: 67k, so late winter videos are not all dead.
 - Nothing found for the groom's party since 10 Dec or for a Gangasagar history (only a 2027 travel guide, 14k in 18 h): absence here is weak evidence.
 - Use: one or two lookups a week for the open slot. No paid plan.
+
+## 27 Dec 2026: whole plugin list reviewed (do not repeat without a new need)
+- Read: the two published lists (2,425 different plugins, lists dated 16 and 18 Dec): every name, plus the descriptions of the 317 that
+  touch video, pictures, voice, social posting, research or token cost. The live catalogue is newer and only searchable, so it was sampled.
+- Result: nothing to install. Picture, video and voice plugins resell paid models; YouTube numbers and memory are already in our own code.
+- Worth using, already connected: vidIQ `vidiq_video_transcript` (5 credits, returns full Bengali with times) and vidIQ's
+  Facebook Pages posting (0 credits per post; NOT tested; needs the owner to connect the Page). Backup for Facebook: Upload-Post free
+  plan (10 uploads a month, says it covers Facebook; not tested).
+- The free yt-dlp route used by the video-watching plugins offered no Bengali original captions for the video below, only "English (Original)".
+
+### What the 94k village-night video does (qdWoQFjQukA, 78-subscriber channel, about 16 min), from its transcript. Structure only, never copy.
+- 0:00 puts the viewer inside the night (no phone, no switch, one kupi), then three questions (illness, snakes, how people had fun).
+- 0:38 promises two payoffs: one person met midway (the chowkidar, 7:39) and one for the very end (how the night songs were saved, 12:19).
+- One invented family carries the whole night from dusk to dawn, and the video says openly that the family is fictional.
+- Speaks to the viewer with a "ভাবুন তো" question about every two minutes (7 times); one tense stretch (the child's fever, 8:55 to 12:01).
+- Ends on today against then, without calling the past golden, and asks for the oldest night story heard from grandparents.
+- One video is one example: read two or three more hits before treating this as a pattern.
