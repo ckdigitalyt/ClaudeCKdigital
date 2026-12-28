@@ -1,0 +1,29 @@
+{
+ "title": "গ্রামের রাত",
+ "title_sub": "বাংলা · ১০০ বছর আগে",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, muted faded film tones, deep blue night with one warm lamp, every face in crisp sharp focus",
+ "setting": "Rural Bengal, India, 1926",
+ "paint_setting": "Rural Bengal, India, 1926",
+ "img_dir": "tools/longform/gramer_raat",
+ "seed": 211,
+ "prompt_mode": "lean",
+ "characters": {},
+ "scenes": [],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "Night at the open door of a mud-walled thatched hut in rural Bengal, India, 1926. On the right, large, seen from the waist up, a Bengali father of thirty-five, medium brown skin, short black hair, a thin moustache, wrapped in a coarse off-white cotton shawl, holds one lit hurricane lantern up beside his face and stares out into the dark, eyes wide with worry, lips parted. Behind his shoulder, smaller, inside the hut, a young Bengali mother in a plain off-white cotton sari with a narrow red border sits on a mat and presses a wet cloth on the forehead of her small sick son lying under a patchwork kantha. The whole left third of the picture is empty dark blue night over a mud lane and black bamboo"
+  },
+  {
+   "id": "t2",
+   "p": "Night on a mud lane between thatched mud huts in rural Bengal, India, 1926. On the right, very large, seen from the chest up, a Bengali village watchman of fifty, medium brown skin, deep lines, grey moustache, a plain white cloth turban, a coarse dark brown woollen shawl, one tall bamboo staff in his hand, lifts one lit hurricane lantern beside his face and looks sharply to the left into the dark, eyes wide, alert. The whole left half of the picture is empty dark blue night, one closed wooden door faintly lit"
+  },
+  {
+   "id": "t3",
+   "p": "Night at the open door of a mud-walled thatched hut in rural Bengal, India, 1926. On the right, very large, seen from the chest up, a Bengali father of thirty-five, medium brown skin, short black hair, a thin moustache, wrapped in a coarse off-white cotton shawl, holds one lit hurricane lantern up beside his face and stares out into the dark, eyes wide with worry, lips parted. Behind his shoulder, smaller, inside the hut, a young Bengali mother in a plain off-white cotton sari with a narrow red border sits on a mat and presses a wet cloth on the forehead of her small sick son lying under a patchwork kantha. The whole left third of the picture is empty dark blue night over a mud lane and black bamboo"
+  }
+ ]
+}

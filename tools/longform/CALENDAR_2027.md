@@ -5,7 +5,7 @@ No script, voice or picture starts from this file until the owner approves. Ever
 
 | Out by | Topic (one everyday thing, 50-150 years ago) | Evidence | Confidence |
 |---|---|---|---|
-| ~4 Jan | After dark in a village with no electricity | 15 / 5 / 7; 323k; a 199-subscriber channel 57k in 2 days and rising; Hindi 1.76M (7 Dec) | good |
+| 4 Jan, topic and title APPROVED 28 Dec (thumbnail sketch next, then the script): বিদ্যুৎ নেই, টর্চও নেই! ১০০ বছর আগে রাতে বিপদ হলে মানুষ কী করতো? | After dark in a village with no electricity | 15 / 5 / 7; 323k; a 199-subscriber channel 57k in 2 days and rising; Hindi 1.76M (7 Dec) | good |
 | ~7 Jan | The boat journey to Gangasagar (mela expected 10-17 Jan, bath 14-15 Jan) | one hit of 190k (30 Nov); Hindi pilgrimages 851k and 325k. Fails our own three-proofs gate: a seasonal bet, owner decides | low-medium |
 | ~11 Jan | A day of the eldest wife in a joint family (warm tone) | 43 / 13 / 11; 250k, 162k, 66k | good |
 | ~15 Jan | The groom's party on the road and at the bride's house (weddings start again in Magh) | 40 / 13 / 16; 690k, 179k, 124k; our own best video is the wedding feast | good |
@@ -18,3 +18,8 @@ No script, voice or picture starts from this file until the owner approves. Ever
 Not now (more than half the tries stayed under 1,000 views): market prices, eating out, lost jobs. First train, first people of Bengal and
 zamindar's day: the latest copies get little. Watch, one hit each so far: bicycle licence (Hindi 217k in 3 days), why no chicken in Hindu homes.
 One slot a week stays open for whatever is rising that week.
+
+**28 Dec check for 4 January** (one vidIQ search, thumbnails looked at): the topic is still rising: the 24 Dec Bengali copy is at 219k (94k a day before), a Bengali one of
+Sep 253k; Hindi 1.77M (7 Dec) and 409k (19 Dec), both one large frightened face with a lantern and the word "why were they afraid"-type danger; the same
+Hindi channel's calm watchman and dacoit versions 3k and 18k. Bengali tries with general "life without electricity" words: 57, 165, 577. So: one big
+worried face, one lantern, one danger; not a calm family scene.
