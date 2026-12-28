@@ -5,7 +5,7 @@
  "format": "story",
  "lane": "history",
  "keyword": "সেকালের চড়ুইভাতি",
- "style": "Realistic classical oil painting, warm golden morning light, soft natural colours, fine visible brushwork, true-to-life Bengali faces and proportions",
+ "style": "Realistic classical oil painting, clear natural winter daylight, clean neutral whites, muted realistic colours, fine brushwork, true-to-life Bengali faces with calm natural expressions",
  "setting": "Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",
  "paint_setting": "Everything in the picture belongs to small-town West Bengal of its own year, simple and worn",
  "characters": {
@@ -1386,6 +1386,42 @@
   {
    "id": "t2",
    "p": "On the right, large: one empty old cane armchair on golden river sand facing the shining water, and beside it a very big blackened cooking pot steaming over a red brick oven with bright orange fire; behind them an old 1960s Indian goods lorry with a rounded dark green bonnet and cab, round headlamps and a high open back with weathered wooden plank sides. The left background is a plain wide winter river in warm morning light, Winter 1974, Bengal"
+  },
+  {
+   "id": "l1",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "p": "Reference picture of one 1960s Indian Tata goods lorry of Bengal, plain dark green paint, long rounded bonnet in front of an upright two-window driver's cab, one big round headlamp on each front mudguard, a tall narrow vertical-bar radiator grille, a plain straight steel bumper, and behind the cab a long open cargo back with sides of five horizontal weathered wooden planks at chest height, no roof over the back, large double rear wheels, all four corners of the body straight and square; three-quarter front view from the left, whole vehicle in the picture from bumper to tail, parked empty on level pale ground against a plain light grey misty background"
+  },
+  {
+   "id": "l2",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "p": "Reference picture of one 1960s Indian Tata goods lorry of Bengal, plain dark green paint, long rounded bonnet in front of an upright two-window driver's cab, one big round headlamp on each front mudguard, a tall narrow vertical-bar radiator grille, a plain straight steel bumper, and behind the cab a long open cargo back with sides of five horizontal weathered wooden planks at chest height, no roof over the back, large double rear wheels, all four corners of the body straight and square; three-quarter front view from the right, whole vehicle in the picture from bumper to tail, parked empty on level pale ground against a plain light grey misty background"
+  },
+  {
+   "id": "l3",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "p": "Reference picture of one 1960s Indian Tata goods lorry of Bengal, plain dark green paint, long rounded bonnet in front of an upright two-window driver's cab, one big round headlamp on each front mudguard, a tall narrow vertical-bar radiator grille, a plain straight steel bumper, and behind the cab a long open cargo back with sides of five horizontal weathered wooden planks at chest height, no roof over the back, large double rear wheels, all four corners of the body straight and square; three-quarter front view from the left, whole vehicle in the picture from bumper to tail, parked empty on level pale ground against a plain light grey misty background"
+  },
+  {
+   "id": "l4",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "p": "Reference picture of one 1960s Indian Tata goods lorry of Bengal, plain dark green paint, long rounded bonnet in front of an upright two-window driver's cab, one big round headlamp on each front mudguard, a tall narrow vertical-bar radiator grille, a plain straight steel bumper, and behind the cab a long open cargo back with sides of five horizontal weathered wooden planks at chest height, no roof over the back, large double rear wheels, all four corners of the body straight and square; three-quarter front view from the right, whole vehicle in the picture from bumper to tail, parked empty on level pale ground against a plain light grey misty background"
   }
  ],
  "youtube": {
@@ -1423,5 +1459,14 @@
   "title": "পরপর তিন বছর একই জায়গায় লরি খারাপ! কেন? 😲"
  },
  "extra_shorts": [],
- "prompt_mode": "lean"
+ "prompt_mode": "lean",
+ "char_version": {
+  "TUKU": "2",
+  "THAKUMA": "2",
+  "SUDHIR": "2",
+  "ANWAR": "2",
+  "NONTU": "2",
+  "TUKUMA": "2",
+  "OLDANWAR": "2"
+ }
 }

@@ -21,7 +21,7 @@ mkdir -p "$D"
 R="$(dirname "$0")/reviewed/$E.json"
 n=0
 for f in "$T/sheets/$E"/*; do
-  b=$(basename "$f"); [ "$b" = "_sheet.jpg" ] && continue
+  b=$(basename "$f"); { [ "$b" = "_sheet.jpg" ] || [ -d "$f" ]; } && continue
   # a picture approved at review (reviewed/<episode>.json holds its sha1) always wins over whatever a cache holds
   ok=0; [ "${b##*.}" = jpg ] && grep -qs "$(sha1sum < "$f" | cut -d' ' -f1)" "$R" && ok=1
   if [ ! -e "$D/$b" ] || { [ $ok = 1 ] && ! cmp -s "$f" "$D/$b"; }; then cp "$f" "$D/$b"; n=$((n+1)); fi

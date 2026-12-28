@@ -386,6 +386,10 @@ def lean_prompt(sh: dict, spec: dict) -> str:
     purono_rannaghar (25 Dec 2026). An episode opts in with "prompt_mode": "lean"."""
     chars, names = spec.get("characters", {}), sh.get("chars", [])
     who = "".join(f"Image {i + 1} is {chars[n]}. Keep this same face, age and clothing. " for i, n in enumerate(names))
+    props = spec.get("props", {})
+    pnames = [k for k in sh.get("props", []) if k in props][: max(0, 4 - len(names))]
+    who += "".join(f"Image {len(names) + i + 1} is {props[k]['desc']}. Keep exactly this same one: same shape, colour and parts. "
+                   for i, k in enumerate(pnames))
     style = sh.get("style") or spec["style"]
     place = sh.get("place") or spec.get("paint_setting", spec.get("setting", ""))  # "place": a town shot in a village film
     # a thumbnail with its own "style" (a film photograph, 25 Dec 2026) must not be pushed to harsh contrast
@@ -510,7 +514,7 @@ def main():
         else:
             refs = [out / "chars" / f"{base}.png"] if base else []
             lead = "Image 1 shows the same person; keep her face exactly. " if base else ""
-        img = run(f"{lead}Character reference portrait, upper body, facing the viewer, plain warm ochre background. "
+        img = run(f"{lead}Character reference portrait, upper body, facing the viewer, plain light grey background, neutral daylight. "
                   f"{desc}. Style: {style}", refs, 768, 768)
         img.save(f)
         if ver:
