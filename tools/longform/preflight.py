@@ -9,6 +9,9 @@ What it checks, and why each is here:
             the sha1 of each reviewed picture (tools/longform/mark_reviewed.py writes it after a review). A picture
             repainted after the review, or never reviewed, blocks the upload. On 24 Dec a girl with four hands
             reached the owner.
+  the set   all pictures were also looked at together, side by side, against SET_CHECKS below, and that set has not
+            changed since. On 28 Dec the picnic video went public with a lorry that changed shape in every scene,
+            European-looking faces and men with bindis: single pictures had passed, the set had not.
   cards     the end card is in the video, and the title card unless the episode sets "no_title_card".
   video     1920x1080, an audio track, not silent, and long enough for its format.
 """
@@ -22,11 +25,40 @@ from pathlib import Path
 
 LF = Path(__file__).resolve().parent
 sys.path.insert(0, str(LF))
+SET_CHECKS = {  # each one a fault that reached a public video (picnic, 28 Dec 2026)
+    "faces": "every face Bengali, the same person the same in every picture; ages right (a child is a child)",
+    "clothes": "clothes and jewellery right for the time and person: no bindi on a man, no bangles, chain or bindi on a widow",
+    "vehicles": "every vehicle, boat or recurring object is the same one in all its pictures, wheels and rails right",
+    "place": "season, trees, houses and river are Bengal's in that month; no hills, no bare European trees, one colour tone",
+    "food": "food looks like the dish named, on a period plate",
+    "hands": "hands, fingers, feet and toes counted zoomed in, every person",
+    "strangers": "nobody in a picture who is not in the line; empty scenes are empty",
+    "text": "no letters, signs or painter's signature; nothing modern, no wire on a lantern",
+    "feeling": "calm natural expressions, nobody grimacing or laughing wide",
+}
 MIN_SECONDS = {"cartoon": 150, "default": 360}
 
 
 def sha1(p: Path) -> str:
     return hashlib.sha1(p.read_bytes()).hexdigest()
+
+
+def set_sha(ep: dict, seen: dict) -> str:
+    """One fingerprint for all the video's reviewed pictures together: repainting any one asks for a new look at the set."""
+    ids = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse")]
+    return hashlib.sha1("".join(f"{i}:{seen.get(i)};" for i in sorted(ids)).encode()).hexdigest()
+
+
+def check_set(name: str, ep: dict) -> list[str]:
+    rf = LF / "reviewed" / f"{name}.json"
+    seen = json.loads(rf.read_text()) if rf.exists() else {}
+    if ep.get("film"):
+        return []
+    s = seen.get("_set", {})
+    if s.get("sha") != set_sha(ep, seen):
+        return ["set: the pictures were not reviewed side by side since the last change (mark_reviewed.py NAME --set ...)"]
+    left = [k for k in SET_CHECKS if k not in s.get("passed", [])]
+    return [f"set: not passed: {', '.join(left)}"] if left else []
 
 
 def picture_ids(ep: dict) -> list[str]:
@@ -110,7 +142,7 @@ def check_video(ep: dict, out: Path) -> list[str]:
 
 
 def check(name: str, ep: dict, out: Path, img_dir: Path) -> list[str]:
-    return check_voice(out) + check_pictures(name, ep, img_dir) + check_cards(ep, out) + check_video(ep, out)
+    return check_voice(out) + check_pictures(name, ep, img_dir) + check_set(name, ep) + check_cards(ep, out) + check_video(ep, out)
 
 
 if __name__ == "__main__":

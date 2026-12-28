@@ -79,7 +79,14 @@ These lines replace every older plan that alternates ghost stories and history (
   second, different picture, not a closer crop of the same one. Count fingers AND toes in every picture, zoomed in; a vehicle
   that carries people shows them; widows wear no bangles (check wrists).
 - No animated mouths; no AI video except the free Wan2.2 trial on shots with no people (owner, 24 Dec).
-- After the review run `python tools/longform/mark_reviewed.py EPISODE`: the upload check blocks any picture
+- **Poor pictures never reach a public video** (owner, 28 Dec 2026: "not acceptable"; the picnic video was taken down and repainted).
+  Two reviews, both enforced in code: (1) each picture alone at full size, hands and feet zoomed, marked by name; (2) the whole
+  video's pictures side by side against the nine `SET_CHECKS` in `preflight.py` (faces, clothes, vehicles, place, food, hands,
+  strangers, text, feeling), then `mark_reviewed.py EPISODE --set ...`. A repaint undoes (2). No build and no release without both.
+  "Good enough" is a fail: repaint it. If in doubt, imagine the owner pausing on it.
+- A vehicle or object seen in several pictures gets one fixed reference (`"props"`), a main character one checked portrait
+  (`"char_img"`); look at the portraits before painting any scene.
+- After the review run `python tools/longform/mark_reviewed.py EPISODE ID ID ...`: the upload check blocks any picture
   that was repainted or never reviewed.
 
 ## Money

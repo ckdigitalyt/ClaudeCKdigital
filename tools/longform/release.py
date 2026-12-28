@@ -136,6 +136,10 @@ def main(argv: list[str]) -> None:
         v["held"] = True
         v.pop("release_at", None)
     elif action == "release":
+        if (epf := LF / "episodes" / f"{name}.json").exists():  # owner, 28 Dec 2026: poor pictures never go public
+            from preflight import check_set
+            if fails := check_set(name, json.loads(epf.read_text())):
+                sys.exit("not released:\n  " + "\n  ".join(fails))
         now = dt.datetime.now(IST)
         if "--at" in argv:
             t = dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST)

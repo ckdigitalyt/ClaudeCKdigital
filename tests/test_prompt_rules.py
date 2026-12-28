@@ -43,3 +43,10 @@ def test_prompt_risks_flag_unnumbered_groups_and_big_counts_only():
     assert images_cf.prompt_risks("three horse carriages stand in a row")
     assert not images_cf.prompt_risks("two farmers in white dhotis stand looking at one iron rail")
     assert not images_cf.prompt_risks("one boatman at the stern oar, flat green bank")
+
+
+def test_empty_scenes_ask_for_no_faces():
+    """28 Dec 2026: "true-to-life Bengali faces" in the style line put stray men into twelve empty picnic scenes."""
+    spec = {"prompt_mode": "lean", "style": "Oil painting, soft light, true-to-life Bengali faces", "characters": {}, "scenes": []}
+    assert "face" not in images_cf.shot_prompt({"id": "a", "p": "an empty cane chair on pale sand"}, spec, None).lower()
+    assert "Bengali faces" in images_cf.shot_prompt({"id": "b", "p": "one old man on pale sand"}, spec, None)
