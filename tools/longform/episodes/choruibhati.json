@@ -9,11 +9,11 @@
   "setting": "Suri town and the Mayurakshi river bank near Tilpara, Birbhum, West Bengal, India, winter 1974; the last part in 1999",
   "paint_setting": "Everything in the picture belongs to small-town West Bengal of its own year, simple and worn",
   "characters": {
-    "TUKU": "Tuku, a slim Bengali schoolgirl of nine, long-limbed, narrow face, medium brown skin, lively dark eyes, black hair in two short plaits tied with red ribbons, in a red hand-knitted woollen sweater over a plain blue cotton frock that covers the knees, white canvas shoes",
-    "THAKUMA": "Thakuma, a small kind elderly Bengali widow of sixty-five, soft rounded cheeks, medium brown skin, plain smooth skin between her eyebrows, fine smile lines round warm eyes, a gentle closed-lip smile, grey hair in a neat low bun, in a crisp plain all-white cotton sari with an ash-grey woollen shawl round her shoulders, bare neck, bare ears and bare wrists",
+    "TUKU": "Tuku, a tall slim Bengali schoolgirl of eleven, long arms and legs, narrow face, medium brown skin, lively dark eyes, black hair in exactly two short plaits tied with red ribbons, in a red hand-knitted woollen sweater with long sleeves and a plain blue skirt below the knees, white canvas shoes",
+    "THAKUMA": "Thakuma, a small kind elderly Bengali widow of sixty-five, soft rounded cheeks, medium brown skin, fine smile lines, grey hair in a neat low bun, in a plain all-white cotton sari that reaches her ankles, a white blouse and an ash-grey woollen shawl, bare wrists",
     "SUDHIR": "Sudhir, a tall thin straight-backed Bengali schoolmaster of forty-five, medium brown skin, black-rimmed glasses, thick black moustache, neat short black hair, in a white dhoti, a white panjabi and a brown sleeveless sweater",
-    "ANWAR": "Anwar, a stocky Bengali lorry driver of thirty, round friendly clean-shaven face, brown skin, short black hair, in a khaki shirt and grey trousers with a red and white checked muffler round his neck",
-    "NONTU": "Nontu, a lanky grown Bengali young man of twenty-two, long face with a strong jaw and a thin young moustache, medium brown skin, a thick mop of wavy black hair over the ears in the 1970s way, in a mustard yellow sweater and brown bell-bottom trousers",
+    "ANWAR": "Anwar, a stocky Bengali lorry driver of thirty, round friendly face, a neat black moustache, brown skin, short black hair, in a khaki shirt and grey trousers with a red and white checked muffler round his neck",
+    "NONTU": "Nontu, a cheerful lanky young Bengali man of twenty, smooth young face, a thin young moustache, medium brown skin, thick wavy black hair cut above the collar with a side parting, flat chest, in a mustard yellow sweater and brown bell-bottom trousers",
     "TUKUMA": "Tuku grown up, a Bengali woman of thirty-four, medium brown skin, a small red bindi, one long black plait, in a plain dark green cotton sari with a thin border and a brown woollen shawl",
     "OLDANWAR": "old Anwar, a stocky Bengali man of fifty-five, round friendly face, short white hair, short white beard, in a plain white shirt with a red and white checked muffler round his neck"
   },
@@ -31,7 +31,7 @@
       "shots": [
         {
           "id": "s01",
-          "p": "Early misty morning on a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank, wide view: the green lorry from the reference stands still at the roadside, seen from the front left, a soft white cloud of steam rising from its grille, the cab and the back empty, leafy green trees behind",
+          "p": "Early misty morning on a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky, wide view: the green lorry stands still and empty at the roadside, seen from the front left, a soft white cloud of steam rising from its grille, leafy green trees behind",
           "move": "push",
           "focus": [
             0.5,
@@ -85,7 +85,7 @@
             0.5,
             0.45
           ],
-          "p": "Dusk on an empty pale earth road, close view of the front of the green lorry: its long bonnet, tall grille and two round headlamps, the lamps glowing softly in thin blue mist, leafy trees dark behind",
+          "p": "Dusk on an empty pale earth road, blue misty light: the green lorry stands still and empty, seen from the front left, one front axle and one rear axle, its two round headlamps glowing softly, leafy trees dark behind",
           "props": [
             "LORRY"
           ]
@@ -150,7 +150,7 @@
       "shots": [
         {
           "id": "s04",
-          "p": "Close view of the wooden floor of an open goods lorry in soft morning light: on the left one big blackened round cooking pot, one iron wok and one jute sack of potatoes; on the right a cane armchair hidden under a heavy brown canvas sheet, only its four short cane legs showing below the edge of the canvas",
+          "p": "View from above into the open wooden cargo back of a lorry in soft morning daylight, weathered grey planks: on the left one big blackened round cooking pot, one iron wok and one closed jute sack; on the right a large shape hidden completely under a heavy brown canvas sheet tied with rope, four short round cane chair legs showing below its edge",
           "move": "pan_right",
           "focus": [
             0.5,
@@ -166,7 +166,7 @@
             0.5,
             0.45
           ],
-          "p": "Early morning in a narrow lane of a small Bengal town, 1974, plain lime-washed houses, seen from behind: the girl Tuku runs down the lane towards the green lorry waiting at the far end, her plaits flying",
+          "p": "Early morning in a narrow lane of a small Bengal town, 1974, plain lime-washed houses, seen from behind: the girl Tuku runs down the lane, two plaits flying, towards the green lorry waiting far away at the end of the lane",
           "chars": [
             "TUKU"
           ],
@@ -208,7 +208,7 @@
             0.5,
             0.45
           ],
-          "p": "Wide calm morning view: a long low grey concrete dam with a row of arched gates across a broad blue lake, low green wooded banks, a pale clear sky, four white egrets on the shore"
+          "p": "Wide calm morning view: a long low grey concrete dam with a row of arched gates across a broad blue lake, low flat green banks, a pale clear sky, four white egrets standing at the water's edge"
         }
       ]
     },
@@ -220,7 +220,7 @@
       "shots": [
         {
           "id": "s06",
-          "p": "Evening in a small plain clubroom in a Bengal town, 1974, soft lamplight: the young man Nontu sits behind a wooden table, both forearms folded on the table, smiling with amused raised eyebrows, plain lime-washed wall behind him",
+          "p": "Evening in a small plain clubroom in a Bengal town, 1974, soft lamplight, waist-up view: the young man Nontu sits behind a wooden table, both forearms folded on the table, a light amused smile, looking to one side, plain lime-washed wall behind him",
           "chars": [
             "NONTU"
           ],
@@ -251,7 +251,7 @@
       "shots": [
         {
           "id": "s07",
-          "p": "Early morning, 1974: the grandmother Thakuma stands in the open wooden doorway of an old brick house in a small Bengal town, seen from the waist up; her right hand is raised beside her shoulder in a small wave, her left hand rests on the wooden door frame, a wistful closed-lip smile",
+          "p": "Early morning, 1974: the grandmother Thakuma stands in the open wooden doorway of an old lime-washed house in a small Bengal town, seen from the waist up; her right hand is raised beside her shoulder with the open palm towards us and all five fingers straight, waving goodbye, her left hand rests on the wooden door frame, bare wrists, a wistful closed-lip smile",
           "move": "pull",
           "focus": [
             0.5,
@@ -288,7 +288,7 @@
       "shots": [
         {
           "id": "s08",
-          "p": "Night, a hurricane lantern glowing in a small Bengal bedroom, 1974: the grandmother Thakuma and the girl Tuku sit side by side in bed under one red patchwork quilt, the grandmother leaning close to ask her something, both faces tender",
+          "p": "Night in a small Bengal bedroom, 1974, one hurricane lantern glowing on a small table: the grandmother Thakuma and the girl Tuku lie propped on white pillows side by side in a wooden bed, covered to the chest by one red patchwork quilt, the grandmother turning her face to the girl with a tender questioning look, the girl looking back at her",
           "chars": [
             "THAKUMA",
             "TUKU"
@@ -308,7 +308,7 @@
             0.5,
             0.45
           ],
-          "p": "Night in a small Bengal bedroom, 1974: a wooden window with vertical iron bars, dark blue night outside, a hurricane lantern glowing low on a small wooden table beside it, a folded red patchwork quilt on the edge of a wooden bed"
+          "p": "Night in a small Bengal bedroom, 1974: a wooden window with vertical iron bars, dark blue night outside, an old kerosene hurricane lantern glowing low on a small wooden table beside it, a folded red patchwork quilt on the edge of a wooden bed, plain wall"
         }
       ]
     },
@@ -320,7 +320,7 @@
       "shots": [
         {
           "id": "s09",
-          "p": "Early misty morning in a small-town Bengal street, 1974, waist-up view: the tall man Sudhir stands very straight in front of the wooden plank side of the green lorry, arms folded across his chest, a stern look",
+          "p": "Early misty morning in a small-town Bengal street, 1974, waist-up view: the tall man Sudhir stands very straight, both arms folded across his chest, in a brown sleeveless sweater over a long-sleeved white panjabi, a stern look; behind him the wooden plank side of the green lorry",
           "chars": [
             "SUDHIR"
           ],
@@ -368,7 +368,7 @@
       "shots": [
         {
           "id": "s10b",
-          "p": "Early misty morning, wide view: the green lorry, a little further away, drives towards us along a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank, thin dust behind its wheels. The heads and shoulders of three bareheaded Bengali men of the town with medium brown skin and short black hair, in white dhotis and shirts with plain grey or brown shawls round their shoulders show above the top plank of the open back",
+          "p": "Early misty morning, wide view: the green lorry drives towards us along a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky, thin dust behind its wheels. Three bareheaded Bengali men of the town with medium brown skin and short black hair, in white shirts with plain grey shawls round their shoulders stand in the open back behind the cab, seen from the chest up above the top plank",
           "move": "pan_left",
           "focus": [
             0.5,
@@ -382,7 +382,7 @@
         },
         {
           "id": "s10",
-          "p": "Dawn at a village in Bengal, 1974: a wide shallow round iron pan of brown date-palm juice boils on a long low clay oven with orange fire, white steam rising; behind it in the mist stand three wild date palms with rough trunks and short feathery green crowns, a small round clay pot tied to each trunk just under the crown",
+          "p": "Dawn at a quiet empty village edge in Bengal, 1974: a wide shallow round iron pan of brown date-palm juice boils on a long low clay oven with orange fire, white steam rising; behind it in the mist stand three wild date palms with rough trunks and short feathery green crowns, one small round clay pot tied to each trunk just under the crown",
           "move": "pan_right",
           "focus": [
             0.5,
@@ -435,7 +435,7 @@
       "shots": [
         {
           "id": "s12",
-          "p": "Close view from the waist up on a misty river road: the lorry driver Anwar holds up both open palms side by side in front of his chest, palms and fingers black with soot, a helpless sorry look; behind him the grille and one round headlamp of the green lorry",
+          "p": "Close view from the waist up on a misty river road: the lorry driver Anwar raises both hands beside his shoulders with open palms facing us, five straight fingers on each hand, the palms black with soot, a helpless sorry look, mouth closed; behind him the grille and one round headlamp of the green lorry",
           "chars": [
             "ANWAR"
           ],
@@ -472,7 +472,7 @@
       "shots": [
         {
           "id": "s13",
-          "p": "Misty river road, 1974, waist-up view, the wooden plank side of the green lorry behind them: on the left the tall man Sudhir scolds, one finger pointed, brows drawn together; on the right the lorry driver Anwar stands with head bowed and hands behind his back, the corner of his mouth turned up in a hidden smile",
+          "p": "Misty river road, 1974, waist-up view: on the left the tall man Sudhir, in side view facing right, scolds and points his right finger at the other man, brows drawn together; on the right the lorry driver Anwar, in side view facing left, stands with head bowed and hands behind his back, a small hidden smile; behind them the wooden plank side of the green lorry",
           "chars": [
             "SUDHIR",
             "ANWAR"
@@ -495,9 +495,12 @@
             0.5,
             0.45
           ],
-          "p": "Close portrait on a misty river road, 1974: the girl Tuku looks sideways with narrowed curious eyes and closed lips, as if she has noticed something; blurred dark green lorry behind her",
+          "p": "Close portrait on a misty river road, 1974: the girl Tuku looks sideways with narrowed curious eyes and closed lips, as if she has noticed something; behind her, blurred, the green lorry",
           "chars": [
             "TUKU"
+          ],
+          "props": [
+            "LORRY"
           ]
         }
       ]
@@ -510,7 +513,7 @@
       "shots": [
         {
           "id": "s14",
-          "p": "On a pale sandy river bank in morning light, 1974: the young man Nontu sits on a full jute sack of potatoes, his forehead resting in both hands; beside him the girl Tuku stands crying, rubbing one eye with her fist, her other arm hanging down",
+          "p": "On a pale sandy river bank in soft morning daylight, 1974: on the left the young man Nontu sits on a full jute sack, elbows on his knees, his chin resting on both fists, a gloomy look; on the right the girl Tuku stands crying quietly, rubbing one eye with her right hand, her left arm hanging down",
           "chars": [
             "NONTU",
             "TUKU"
@@ -525,7 +528,7 @@
         },
         {
           "id": "s14b",
-          "p": "Close view on pale river sand, morning: an open school exercise book lying on the sand, on its page a child's simple pencil drawing of a long dam with arches and wavy water, one stub of a pencil beside it, a jute sack of potatoes behind",
+          "p": "Close view from above on smooth clean pale sand: an open school exercise book, on its page a child's simple pencil drawing of a long dam with arches and wavy water, one short pencil beside it, the corner of a jute sack behind",
           "focus": [
             0.5,
             0.45
@@ -544,7 +547,7 @@
       "shots": [
         {
           "id": "s15",
-          "p": "On a pale sandy river bank, 1974, waist-up view: a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest, a red-checked cotton cloth over one shoulder, holds a long iron ladle upright in his right fist, a wise small smile; in front of him the wide rim of one big blackened cooking pot",
+          "p": "On a pale sandy river bank, 1974, waist-up view: a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest and a white dhoti, a red-checked cotton cloth over one shoulder, holds a long iron ladle upright in his right fist, a wise small closed-lip smile; in front of him the wide rim of one big empty blackened cooking pot",
           "move": "push",
           "focus": [
             0.5,
@@ -560,7 +563,7 @@
             0.5,
             0.45
           ],
-          "p": "Morning on pale river sand, 1974, chest-up view: four Bengali picnic neighbours stand together smiling gently at each other: a man of forty in a brown shawl, a woman of thirty-five in a maroon cotton sari, a man of fifty in a grey sweater, a boy of ten in a blue sweater; behind them a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank"
+          "p": "Morning on pale river sand, 1974, waist-up view: four Bengali neighbours with medium brown skin and black hair stand together smiling gently at each other: a man of forty in a white shirt and brown shawl, a woman of thirty-five in a maroon cotton sari with a small red bindi, a man of fifty in a grey sweater, a thin brown-skinned Bengali boy of eleven with straight black hair in a blue sweater; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky"
         }
       ]
     },
@@ -579,7 +582,7 @@
       "shots": [
         {
           "id": "s16",
-          "p": "Close still life on pale river sand, morning, 1974: one round iron wok of small round golden-brown fritters frying in oil, set on a low oven of loose red bricks with orange wood fire; beside it a blackened tea kettle and four small clay cups of milky tea; thin blue smoke drifting towards a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank",
+          "p": "Close still life on pale river sand, 1974: one round iron wok of small round golden-brown fritters frying in oil, set on a low oven of loose red bricks with orange wood fire; beside it one blackened round tea kettle with a lid, a handle and a spout, and four small plain clay cups of milky tea; thin blue smoke drifting towards a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "move": "push",
           "focus": [
             0.5,
@@ -590,7 +593,7 @@
         },
         {
           "id": "s16b",
-          "p": "On a pale sandy river bank, 1974: a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest, a red-checked cotton cloth over one shoulder, squats behind an iron wok on a low red brick oven, one hand holding a long slotted ladle in the wok, the other resting on his knee, a contented look",
+          "p": "On a pale sandy river bank, 1974, open sky: a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest and a white dhoti, a red-checked cotton cloth over one shoulder, sits on a low wooden stool behind an iron wok on a low red brick oven with a wood fire, stirring small round fritters with a long slotted ladle in his right hand, his left hand resting on his knee, a contented look; behind him a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "move": "pull",
           "focus": [
             0.5,
@@ -610,7 +613,7 @@
       "shots": [
         {
           "id": "s17",
-          "p": "Close portrait on a sunny river bank, 1974: the girl Tuku looks up in mild surprise, lips closed, one cheek a little full, holding one small round golden-brown fritter in front of her chest with the fingers of one hand; blurred pale river behind",
+          "p": "Close portrait on a river bank, 1974, chest-up view: the girl Tuku looks up in mild surprise, lips closed, one cheek full of food, her right hand holding one round golden-brown fritter the size of a walnut near her chin; blurred pale river behind",
           "chars": [
             "TUKU"
           ],
@@ -629,7 +632,7 @@
             0.5,
             0.45
           ],
-          "p": "River bank, 1974, waist-up view: on the left the tall man Sudhir stands with a grave face, his hands behind his back, speaking; on the right the young man Nontu listens to him, arms at his sides",
+          "p": "River bank, 1974, waist-up view: on the left the tall man Sudhir stands with a grave face, his hands behind his back; on the right the young man Nontu, a thin moustache, flat chest, stands listening to him, arms at his sides",
           "cy": 0.12,
           "crop_fy": 0.12,
           "chars": [
@@ -690,7 +693,7 @@
       "shots": [
         {
           "id": "s19",
-          "p": "On a sunny river bank, 1974, waist-up view: on the left the grandmother Thakuma, reaching only to the man's shoulder, looks up at him with a knowing sideways smile, lips closed; on the right the tall man Sudhir looks away towards the river, embarrassed, his hands behind his back",
+          "p": "On a river bank, 1974, waist-up view: on the left the grandmother Thakuma, a head shorter than the man, her hands folded in front of her, looks up at him with a knowing sideways smile, lips closed; on the right the tall man Sudhir looks away from her, embarrassed, his hands behind his back; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "THAKUMA",
             "SUDHIR"
@@ -710,7 +713,7 @@
             0.5,
             0.45
           ],
-          "p": "Morning, wide view of a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank: the green lorry stands at the roadside, and a cycle-rickshaw with a black folding hood is parked by itself a little behind it",
+          "p": "Morning, wide view of a level pale earth road beside a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky: the green lorry stands empty at the roadside; a little behind it an empty cycle-rickshaw with a black folding hood and a red seat stands by itself",
           "props": [
             "LORRY"
           ]
@@ -727,7 +730,7 @@
       "shots": [
         {
           "id": "s20",
-          "p": "One empty old cane armchair with a round woven back stands on pale sand facing a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank, long soft shadow, clear daylight",
+          "p": "One empty old cane armchair with a round woven back, two arms and four straight legs stands on smooth pale sand facing a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky, long soft shadow, clear daylight",
           "move": "push",
           "focus": [
             0.5,
@@ -743,7 +746,7 @@
             0.5,
             0.45
           ],
-          "p": "Morning, seen from behind: the girl Tuku stands on pale sand looking at one empty old cane armchair with a round woven back that faces a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank",
+          "p": "Morning, seen from behind: on the left the girl Tuku stands on pale sand, on the right stands one single empty old cane armchair with a round woven back; both face a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "TUKU"
           ],
@@ -767,7 +770,7 @@
       "shots": [
         {
           "id": "s21",
-          "p": "On a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair, smiling softly, holding up one white feather badminton shuttlecock in her right hand, her left hand resting in her lap, bare natural skin on both hands",
+          "p": "On a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair with a pleased closed-lip smile, looking down at a small white badminton shuttlecock lying in her lap, both hands resting open beside it, bare wrists; behind her a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "THAKUMA"
           ],
@@ -805,7 +808,7 @@
       "shots": [
         {
           "id": "s22",
-          "p": "Close still life on a river bank, 1974: one very big round-bellied blackened cooking pot of simmering red-brown mutton curry with pieces of meat on the bone and halves of potato, steam rising, a long iron ladle resting in it, orange fire between red bricks underneath",
+          "p": "Close still life on pale river sand, 1974: one very big round-bellied blackened cooking pot with two small ring handles, full of simmering red-brown mutton curry with pieces of meat and halves of potato, steam rising, a long iron ladle resting in it, standing on red bricks over an orange wood fire",
           "move": "push",
           "focus": [
             0.5,
@@ -821,7 +824,7 @@
             0.5,
             0.45
           ],
-          "p": "River bank, 1974: on the left a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest, a red-checked cotton cloth over one shoulder, sits on a low stool behind one big round blackened cooking pot steaming on red bricks, frowning in play; on the right the young man Nontu bends over the pot to smell the steam with his eyes closed, hands on his knees",
+          "p": "River bank, 1974: on the left a bald stout Bengali cook of fifty with a grey moustache, in a white sleeveless vest and a white dhoti, a red-checked cotton cloth over one shoulder, sits on a low stool, wagging one finger with a playful frown; in the middle one big round blackened cooking pot of red-brown mutton curry steams on red bricks; on the right the young man Nontu bends forward to smell the steam, eyes closed, both hands on his knees",
           "cy": 0.25,
           "crop_fy": 0.25,
           "chars": [
@@ -840,9 +843,8 @@
       "shots": [
         {
           "id": "s23",
-          "p": "Seen from behind on wide pale sand, soft daylight, 1974: the grandmother Thakuma walks slowly barefoot towards a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank, one hand resting on the shoulder of the girl Tuku who walks barefoot beside her",
+          "p": "Seen from behind on wide pale sand, soft daylight, 1974: an old grandmother, grey hair in a low bun, wrapped in a plain white cotton sari down to her bare heels with an ash-grey shawl over her shoulders, walks slowly towards a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky, her right hand resting on the shoulder of the girl Tuku who walks barefoot beside her",
           "chars": [
-            "THAKUMA",
             "TUKU"
           ],
           "move": "push",
@@ -875,7 +877,7 @@
       "shots": [
         {
           "id": "s24",
-          "p": "Close view of an old woman's two bare brown feet standing side by side in clear shallow river water over pale rippled sand, five toes on each foot, the plain white hem of her cotton sari just above the water, small ripples round her ankles",
+          "p": "Close view of an old Bengali woman's two bare brown feet standing side by side in clear ankle-deep river water over pale rippled sand, five toes on each foot, the draped folds of a plain white cotton sari falling around her ankles, small ripples",
           "move": "push",
           "focus": [
             0.5,
@@ -891,9 +893,8 @@
             0.5,
             0.45
           ],
-          "p": "Morning, 1974, side view from a little distance: the grandmother Thakuma and the girl Tuku stand side by side ankle-deep in the clear shallow water of a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank; Thakuma's face is lifted with closed eyes, her shawl wrapped round both arms; Tuku looks up at her",
+          "p": "Morning, 1974, side view from a little distance: an old grandmother in a long plain white cotton sari and an ash-grey shawl, grey hair in a low bun, stands ankle-deep in clear shallow water with her face lifted and her eyes closed; beside her the girl Tuku stands ankle-deep, holding her hand and looking up at her; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
-            "THAKUMA",
             "TUKU"
           ],
           "cy": 0.1,
@@ -942,7 +943,7 @@
       "shots": [
         {
           "id": "s26",
-          "p": "Close view from above on a cotton cloth spread over river sand: one round plate of stitched brown-green sal leaves with a mound of steaming white rice, mutton curry with potato, a spoon of red tomato chutney and one crisp round papad, a small clay cup of water beside it",
+          "p": "View from above on a plain cotton cloth spread over sand: one round plate stitched from dry brown-green sal leaves with a mound of steaming white rice, red-brown mutton curry with two pieces of meat on the bone and one half potato, a spoonful of red tomato chutney, and one large thin round crisp golden papad leaning on the rice; a small clay cup of water beside it",
           "move": "push",
           "focus": [
             0.5,
@@ -958,7 +959,7 @@
             0.5,
             0.45
           ],
-          "p": "River bank at noon, 1974: three grown Bengali neighbours sit cross-legged in a row on a long mat eating rice and mutton curry with the right hand from round leaf plates: a man of forty in a brown shawl, a woman of thirty-five in a maroon cotton sari, a man of fifty in a grey sweater, all looking down at their food"
+          "p": "River bank at noon, 1974: two Bengali men and one Bengali woman sit cross-legged side by side on a long woven mat on pale sand, each with a round leaf plate of rice and curry on the mat in front of them, eating with the fingers of the right hand, looking down at their food: a man of forty in a white shirt and brown shawl, a woman of thirty-five in a maroon cotton sari, a man of fifty in a grey sweater; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky"
         }
       ],
       "chapter": "প্রথম পাত"
@@ -994,7 +995,7 @@
         },
         {
           "id": "s27",
-          "p": "Noon on a sunny river bank, 1974: the tall man Sudhir, a red-checked cotton cloth tied round his waist, bends forward and serves soft yellow khichuri with a ladle onto a leaf plate held in the lap of the grandmother Thakuma, who sits in a cane armchair looking up at him with shining eyes",
+          "p": "Noon on a river bank, 1974: the tall man Sudhir, a red-checked cotton cloth tied round his waist, bends forward and with a ladle in his right hand serves soft creamy yellow khichuri, a thick smooth rice and lentil stew, onto a round leaf plate on the lap of the grandmother Thakuma, who sits in a cane armchair and looks up at him with shining eyes; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "SUDHIR",
             "THAKUMA"
@@ -1017,7 +1018,7 @@
       "shots": [
         {
           "id": "s28",
-          "p": "Close portrait on a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair holding a round leaf plate of soft yellow khichuri in her lap with both hands, smiling warmly with closed lips, looking up, the shining river behind her",
+          "p": "Close portrait on a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair holding in her lap with both hands a round plate of stitched green sal leaves with soft creamy yellow khichuri, a thick smooth rice and lentil stew, smiling warmly with closed lips, looking up, bare wrists; behind her a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "move": "push",
           "focus": [
             0.5,
@@ -1036,7 +1037,7 @@
             0.5,
             0.45
           ],
-          "p": "Close portrait on a river bank in daylight, 1974: the tall man Sudhir, his stern face gone soft, looks down with moist eyes and a small closed-lip smile, the shining river behind him",
+          "p": "Close portrait on a river bank in soft daylight, 1974: the tall man Sudhir, his stern face gone soft, looks down with moist eyes and a small closed-lip smile; behind him a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "SUDHIR"
           ]
@@ -1051,7 +1052,7 @@
       "shots": [
         {
           "id": "s29",
-          "p": "Late afternoon on a river bank, 1974, side view from the waist up: the grandmother Thakuma, one hand cupped beside her mouth, whispers into the ear of the lorry driver Anwar, who bends down to listen with raised eyebrows and a shy smile",
+          "p": "Late afternoon on a river bank, 1974, side view from the waist up: on the left the grandmother Thakuma, one bare hand cupped beside her mouth, bare wrists, whispers into the ear of the lorry driver Anwar on the right, who bends down to listen, looking ahead with raised eyebrows and a shy smile, his arms at his sides; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "THAKUMA",
             "ANWAR"
@@ -1071,7 +1072,7 @@
             0.5,
             0.45
           ],
-          "p": "Late afternoon on an earth road under leafy green trees, Bengal, 1974, seen from behind: a cycle-rickshaw goes away along the road; a thin driver in a checked lungi and shirt pedals on the saddle in front; the black folding hood hides the seat behind him, a corner of a white sari showing at its side"
+          "p": "Late afternoon, wide side view of a pale earth road beside a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky: a cycle-rickshaw goes from left to right, a thin driver in a shirt and checked lungi pedalling on the bicycle seat in front, behind him under the black folding hood an old grey-haired woman in a white sari sits on the red passenger seat"
         }
       ]
     },
@@ -1104,7 +1105,7 @@
             0.5,
             0.45
           ],
-          "p": "Nightfall on a river road, 1974, deep blue mist, soft light on the whole scene: the green lorry with both headlamps shining, seen from the front left. The heads and shoulders of three bareheaded Bengali men of the town with medium brown skin and short black hair, in white dhotis and shirts with plain grey or brown shawls round their shoulders show above the top plank of the open back, happy calm faces",
+          "p": "Early nightfall on a river road, 1974, blue mist with a last pale light in the sky: the green lorry comes slowly towards us, its two headlamps shining warm, the cab dark. Three bareheaded Bengali men of the town with medium brown skin and short black hair, in white shirts with plain grey shawls round their shoulders stand in the open back behind the cab, seen from the chest up above the top plank, calm happy faces, one with an arm raised",
           "props": [
             "LORRY"
           ]
@@ -1121,7 +1122,7 @@
       "shots": [
         {
           "id": "s31",
-          "p": "Night, a hurricane lantern glowing in a small Bengal bedroom, 1974: the grandmother Thakuma and the girl Tuku sit side by side in bed under one red patchwork quilt pulled up to their waists; the grandmother, eyes bright, tells a story with her hands resting on the quilt; the girl looks up at her face, listening",
+          "p": "Night in a small Bengal bedroom, 1974, one hurricane lantern glowing on a small table: the old grandmother Thakuma, a woman with a grey bun and a smooth soft face, and the girl Tuku sit side by side in a wooden bed against white pillows, one red patchwork quilt over their knees; the grandmother, eyes bright, tells a story, one hand lifted a little; the girl looks up at her, listening with a small smile",
           "chars": [
             "THAKUMA",
             "TUKU"
@@ -1176,7 +1177,7 @@
         },
         {
           "id": "s32",
-          "p": "Bright morning on a wide pale river sandbank, 1975: the young man Nontu walks across the sand towards us with a mischievous smile, one eye closed in a wink, carrying one big round blackened cooking pot in front of him with both arms; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank",
+          "p": "Bright morning on a wide pale sandbank, 1975: the young man Nontu, smooth young face, walks across the sand towards us with a mischievous closed-lip smile, carrying one big round blackened cooking pot in front of him with both arms; behind him a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "NONTU"
           ],
@@ -1199,7 +1200,7 @@
       "shots": [
         {
           "id": "s33",
-          "p": "Sunny morning, 1999, on a road above a wide pale river: the woman Tuku bends towards her little daughter of seven, a Bengali girl with short bobbed black hair in a yellow sweater and a red skirt, holding her hand and talking to her; behind them a small roadside tea stall with bamboo posts and a thatched roof",
+          "p": "Sunny morning, 1999, beside a pale earth road above a river: the woman Tuku, smiling happily, bends a little towards her daughter, a slim Bengali girl of nine with short bobbed black hair in a yellow sweater and a red skirt, holding her hand and pointing with the other hand to the road; behind them one small roadside tea stall with bamboo posts and a thatched roof",
           "chars": [
             "TUKUMA"
           ],
@@ -1219,7 +1220,7 @@
             0.5,
             0.45
           ],
-          "p": "Close view of a small roadside tea stall, Bengal, 1999: a dented aluminium kettle steaming on a clay coal stove, five small glasses of milky tea on a worn wooden counter, two glass jars of biscuits, a thatched roof edge above, a blue country bus blurred in the background",
+          "p": "Close view of a small roadside tea stall, Bengal, 1999: one dented aluminium kettle with a lid and one spout steaming on a clay coal stove, five small glasses of milky tea on a worn wooden counter, two glass jars of biscuits, a thatched roof edge above, a blue country bus blurred in the background",
           "place": "Everything belongs to small-town West Bengal in 1999, simple and worn"
         }
       ]
@@ -1252,7 +1253,7 @@
             0.5,
             0.45
           ],
-          "p": "Close still life in morning light at a roadside tea stall: the soot-black round underside of one big old cooking pot leaning on its side against a mud oven, soft black soot on the clay beside it, a red and white checked cotton cloth hanging next to it",
+          "p": "Close still life in morning light: one big old round-bellied cooking pot turned upside down on a mud platform, its round bottom covered in thick matt black soot, soft black soot on the clay beside it, a red and white checked cotton cloth lying next to it",
           "place": "Everything belongs to small-town West Bengal in 1999, simple and worn"
         }
       ]
@@ -1267,7 +1268,7 @@
       "shots": [
         {
           "id": "s35",
-          "p": "Night in a small-town lane, 1974, lit by one hurricane lantern, waist-up view: on the left the tall man Sudhir, a hurricane lantern hanging from his hand, his face earnest and pleading; on the right the lorry driver Anwar listens, surprised, the plank side of the green lorry dark behind him",
+          "p": "Night in a small-town lane, 1974, lit by one hurricane lantern, waist-up view: on the left the tall man Sudhir holds up a hurricane lantern by its handle in his right hand, his left arm at his side, his face earnest and pleading; on the right the lorry driver Anwar listens, surprised, mouth closed; the green lorry dark behind them",
           "chars": [
             "SUDHIR",
             "ANWAR"
@@ -1332,7 +1333,7 @@
             0.5,
             0.45
           ],
-          "p": "Night inside an old Bengal house, 1974, seen from a dark room through one half-open wooden door: in the warm lantern light of the next room one grey-haired grandmother in a plain white sari sits on the edge of a bed, and one small girl lies in the bed under a red quilt listening to her"
+          "p": "Night in a small Bengal bedroom, 1974, seen from a dark room through one half-open wooden door: in warm lantern light one old grandmother with a grey bun in a plain white sari sits on the edge of a wooden bed, and a girl of nine with two black plaits lies in the bed under a red quilt, her head on a pillow, listening to her; dark blue night in the window"
         }
       ]
     },
@@ -1360,11 +1361,11 @@
             0.5,
             0.45
           ],
-          "p": "Dawn, 1974: the long empty verandah of an old brick house in a small Bengal town, red cement floor, white pillars, a brass water pot by the wall, soft first light"
+          "p": "Dawn, 1974: the long empty verandah of an old lime-washed brick house, red cement floor, white pillars on one side, one brass water pot by the wall, soft first light, silence"
         },
         {
           "id": "s37",
-          "p": "Dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the edge of the long empty verandah of an old brick house, a round tin box held in her lap with both hands, a secret closed-lip smile, soft first light on her face",
+          "p": "Dawn, 1974: the grandmother Thakuma, dressed for an outing, sits waiting on the low edge of the long empty verandah of an old lime-washed house, a closed round tin box with a lid held in her lap with both hands, bare wrists, a secret closed-lip smile, soft first light on her face",
           "chars": [
             "THAKUMA"
           ],
@@ -1497,11 +1498,11 @@
   "extra_shorts": [],
   "prompt_mode": "lean",
   "char_version": {
-    "TUKU": "3",
+    "TUKU": "5",
     "THAKUMA": "4",
     "SUDHIR": "2",
-    "ANWAR": "2",
-    "NONTU": "3",
+    "ANWAR": "5",
+    "NONTU": "5",
     "TUKUMA": "3",
     "OLDANWAR": "2"
   },
@@ -1510,5 +1511,8 @@
       "img": "tools/longform/props/lorry_1974.jpg",
       "desc": "the old dark green goods lorry with a long bonnet, a tall vertical-bar grille with a small blank metal plate, two round headlamps on the mudguards and an open back with grey-brown wooden plank sides"
     }
+  },
+  "char_img": {
+    "THAKUMA": "tools/longform/portraits/choruibhati/THAKUMA.png"
   }
 }

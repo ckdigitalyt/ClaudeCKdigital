@@ -391,6 +391,8 @@ def lean_prompt(sh: dict, spec: dict) -> str:
     who += "".join(f"Image {len(names) + i + 1} is {props[k]['desc']}. Keep exactly this same one: same shape, colour and parts. "
                    for i, k in enumerate(pnames))
     style = sh.get("style") or spec["style"]
+    if not shows_people(sh):  # "true-to-life Bengali faces" put stray men into 12 empty scenes (picnic, 28 Dec 2026)
+        style = ", ".join(c for c in style.split(", ") if "face" not in c.lower())
     place = sh.get("place") or spec.get("paint_setting", spec.get("setting", ""))  # "place": a town shot in a village film
     # a thumbnail with its own "style" (a film photograph, 25 Dec 2026) must not be pushed to harsh contrast
     kind = "Bright, bold, high contrast. " if sh.get("thumb") and not sh.get("style") else ""
@@ -498,6 +500,9 @@ def main():
         if name not in wanted:
             continue
         f = out / "chars" / f"{name}.png"
+        if own := spec.get("char_img", {}).get(name):  # a portrait checked and corrected by hand, kept in the repository
+            Image.open(ROOT / own).convert("RGB").save(f)
+            continue
         # "char_version": {"HARU": 2} repaints a portrait whose description was fixed (paan, 20 Dec 2026)
         ver = str(spec.get("char_version", {}).get(name, ""))
         vf = f.with_suffix(".v")
