@@ -40,6 +40,12 @@ These lines replace every older plan that alternates ghost stories and history (
       black-and-white; people and the main object stay clear, lettering stays bright (`thumb_tools/oldphoto.py`, `oldphoto_dark.py`).
    d. The first 5 seconds show exactly what the title promises (tightens rule 3).
    e. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
+   f. The thumbnail's words add something new and never repeat the title (owner, 28 Dec). Winter: the title says no quilt, the picture says
+      "৩ জনের একটাই কাঁথা!". Both stay on the same subject.
+   g. Five competing openings (first 2-3 sentences) are written for every script before voicing; the reviewer picks the strongest and the
+      review notes list all five and why (owner, 28 Dec).
+   h. A small new question about every 1-2 minutes, always really answered; the ONE promised answer still waits for the last quarter
+      (owner, 28 Dec). No empty teasers, no "this will change your life", no shock predictions.
    Titles need not be short (under 50 characters did no better in our data), but the strongest words come first.
 `topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
 
