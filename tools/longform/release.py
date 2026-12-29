@@ -55,7 +55,8 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
     yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
     got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
     for _ in range(3):  # a schedule sometimes does not take on the first call (boba_dhora's Shorts, 23 Dec 2026)
-        if not when or public_now or got.get("publishAt"):
+        # and a moved schedule can still read back as the old time (saban_shampoo, 29 Dec 2026)
+        if not when or public_now or got.get("publishAt") == z(when):
             break
         time.sleep(5)
         yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
@@ -67,6 +68,8 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
             yt.videos().update(part="status", body={"id": vid, "status": {**st, "privacyStatus": priv}}).execute()
         got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
     line = f"{vid}: {got['privacyStatus']}, publishAt={got.get('publishAt')}"
+    if when and not public_now and got.get("publishAt") != z(when):
+        line += f" WARNING: asked for {z(when)}, check with status"
     print(line, flush=True)
     return line
 
