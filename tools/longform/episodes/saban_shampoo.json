@@ -64,7 +64,7 @@
     },
     {
      "id": "s02b",
-     "p": "Close view on a grey stone slab beside a village pond in Bengal, 1870s: a crumpled heap of unbleached white cotton cloth splashed with brown field mud, a round brass water pot standing beside it, green water behind",
+     "p": "Close still life on a stone at the edge of a quiet green pond in Bengal, 1870s: one folded white cotton cloth with brown mud smears lies on a flat grey stone, beside it one round brass water pot",
      "move": "pan_left",
      "focus": [
       0.5,
@@ -191,7 +191,7 @@
    "shots": [
     {
      "id": "s06",
-     "p": "Close still life in warm morning sun on a mossy brick bathing step, Bengal, 1870s: a small shallow round red clay bowl brimming with clear golden mustard oil, a few drops of oil shining on the brick, a folded red-checked cotton cloth beside it, sparkling green pond water behind out of focus",
+     "p": "Close still life in warm morning sun on a mossy brick bathing step, Bengal, 1870s: exactly one shallow round red clay bowl full of clear golden mustard oil, a folded red-checked cotton cloth beside it, green pond water behind out of focus",
      "move": "push",
      "focus": [
       0.5,
@@ -435,7 +435,7 @@
     },
     {
      "id": "s12b",
-     "p": "Close view in an old Bengali kitchen, 1870s: thin white milk pours from a small brass jug into a brass bowl of golden gram flour, a few long purple aubergines lying beside it on the dark stone floor",
+     "p": "Close still life in an old Bengali kitchen, 1870s: one brass bowl of smooth thick golden gram flour paste with a swirl of white milk on top, one small brass jug of white milk beside it, two long purple aubergines, all on the dark stone floor, soft window light",
      "chars": [],
      "focus": [
       0.5,
@@ -617,7 +617,7 @@
     },
     {
      "id": "s17b",
-     "p": "Wide winter midday view of a calm river in the flat green plain of Bengal, 1870s: worn earthen bank with a big wooden log at the water's edge, one brass water pot standing on it, mustard fields in yellow bloom behind",
+     "p": "Wide midday view of a calm river in the flat green plain of Bengal, 1870s: worn earthen bank with one big wooden log lying at the water's edge, one brass water pot beside it, mustard fields in yellow bloom behind, green leafy trees and coconut palms along the level horizon",
      "chars": [],
      "focus": [
       0.5,
@@ -834,7 +834,7 @@
    "shots": [
     {
      "id": "s24",
-     "p": "Late afternoon in a rice field in Bengal, 1870s: a white cotton dhoti and a checked cloth, splashed with brown mud, hang over a bamboo fence beside the wet field, a wooden plough leaning next to them",
+     "p": "Late afternoon beside a flat wet green rice field in Bengal, 1870s: one white cotton dhoti splashed with brown mud hangs over a simple low bamboo rail, flat fields and coconut palms to a level horizon",
      "chars": [],
      "focus": [
       0.5,
@@ -932,7 +932,7 @@
     },
     {
      "id": "s26b",
-     "p": "A strong Bengali washerman of thirty-five in a white dhoti stands knee-deep at the edge of a wide river, 1870s, both hands gripping one twisted wet white cloth raised high above his head, a slanting grooved wooden washing board before him, water drops flying in the sunlight, flat green far bank",
+     "p": "A lean Bengali washerman of thirty-five with short black hair and a moustache, in a white dhoti tied at the knees, stands ankle-deep at the edge of a wide river, 1870s, waist-up view: both hands grip one twisted wet white cloth raised over his right shoulder, about to beat it on a flat stone in front of him, water drops in the sunlight, flat green far bank",
      "move": "punch",
      "focus": [
       0.5,
@@ -1374,7 +1374,7 @@
    "shots": [
     {
      "id": "s38",
-     "p": "Winter afternoon sun on broad worn brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s: three Bengali women, bare arms, each wrapped in one white cotton sari with a coloured border drawn round her body and both shoulders, sit apart on the steps, their long damp black hair spread over their backs to dry, talking and smiling together",
+     "p": "Afternoon sun on broad brick steps going down to a wide calm river in the flat green plain of Bengal, 1870s, seen from behind: two Bengali women sit side by side on the steps, each wrapped from the shoulders to the feet in one plain white cotton sari with a red border, their very long loose black hair spread down over their backs to dry, their heads turned a little towards each other",
      "move": "push",
      "focus": [
       0.5,

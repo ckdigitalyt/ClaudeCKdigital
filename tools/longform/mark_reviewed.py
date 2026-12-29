@@ -1,10 +1,13 @@
 """Record that an episode's pictures were reviewed at full size (the upload check needs this).
 
-    python tools/longform/mark_reviewed.py EPISODE [ID ...]
+    python tools/longform/mark_reviewed.py EPISODE ID [ID ...]
+    python tools/longform/mark_reviewed.py EPISODE --set faces clothes vehicles place food hands strangers text feeling
 
 Run it only after looking at each picture at full size against its prompt and tools/longform/RULES.md. It downloads
 the pictures from voice-test-results:sheets/<episode>/ (the exact files a build uses) and writes their sha1 to
-tools/longform/reviewed/<episode>.json. With IDs, only those pictures are (re)marked; without, all of them.
+tools/longform/reviewed/<episode>.json. The pictures must be named: marking a whole episode in one go is refused, because
+that is how poor pictures reached the picnic video (28 Dec 2026). --set comes last, after all the pictures were laid
+side by side; name each check of preflight.SET_CHECKS that the whole set passes. Without it nothing is built or released.
 """
 from __future__ import annotations
 
@@ -34,6 +37,18 @@ def main() -> None:
     rf = LF / "reviewed" / f"{name}.json"
     rf.parent.mkdir(exist_ok=True)
     seen = json.loads(rf.read_text()) if rf.exists() else {}
+    if sys.argv[2:3] == ["--set"]:
+        from preflight import SET_CHECKS, set_sha
+        passed = sys.argv[3:]
+        if unknown := [k for k in passed if k not in SET_CHECKS]:
+            sys.exit(f"unknown checks: {unknown}; the checks are:\n" + "\n".join(f"  {k}: {v}" for k, v in SET_CHECKS.items()))
+        left = [k for k in SET_CHECKS if k not in passed]
+        seen["_set"] = {"sha": set_sha(ep, seen), "passed": sorted(passed)}
+        rf.write_text(json.dumps(dict(sorted(seen.items())), indent=1) + "\n")
+        print("set review saved" + (f"; still not passed: {left}" if left else ", all checks passed"))
+        return
+    if not only and not ep.get("film"):
+        sys.exit("name the pictures you looked at at full size; a whole episode is never marked in one go")
     if ep.get("film"):  # code-drawn: one fingerprint for all the drawings
         from film import film_sha
         seen["film"] = film_sha(ep)

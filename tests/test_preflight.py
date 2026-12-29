@@ -72,3 +72,21 @@ def test_object_pictures_get_no_people_rules(tmp_path):
     assert I.EMPTY in q and "sindoor" not in q and "faces" not in q and "Anatomy" not in q
     q = I.shot_prompt({"id": "b", "p": "one workman guiding a block, nobody else"}, spec, tmp_path)
     assert I.ANATOMY in q and "sindoor" in q and I.EMPTY not in q
+
+
+def test_the_set_is_reviewed_side_by_side_and_again_after_any_change(tmp_path, monkeypatch):
+    """Owner, 28 Dec 2026: each picnic picture had passed alone; together the lorry changed shape in every scene."""
+    monkeypatch.setattr(preflight, "LF", tmp_path)
+    (tmp_path / "reviewed").mkdir()
+    rf = tmp_path / "reviewed" / "ep.json"
+    assert preflight.check_set("ep", EP)
+    seen = {"s01": "aaa"}
+    seen["_set"] = {"sha": preflight.set_sha(EP, seen), "passed": list(preflight.SET_CHECKS)[1:]}
+    rf.write_text(json.dumps(seen))
+    assert "not passed: faces" in preflight.check_set("ep", EP)[0]
+    seen["_set"]["passed"] = list(preflight.SET_CHECKS)
+    rf.write_text(json.dumps(seen))
+    assert preflight.check_set("ep", EP) == []
+    seen["s01"] = "bbb"  # one picture repainted: the whole set is looked at again
+    rf.write_text(json.dumps(seen))
+    assert preflight.check_set("ep", EP)

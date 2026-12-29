@@ -565,3 +565,12 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - **ElevenLabs** (estimate, ~1 credit per character): built this week dak_harkara_raat 5.1k, choruibhati 5.6k, sheeter_raat 5.8k (rebuilt three times, changed scenes only), prothom_rail 5.7k = about 22k plus retakes. About 4 episodes a week = 90-100k a month, inside 121k. Half price via the connector until 31 Dec.
 - **Queue**: owner_ok.txt is empty, every owner-approved episode is published (18 on published.json). Waiting for the owner's OK: harano_khabar and alu_lonka_age (greenlit and reviewed). 24 names in queue.txt are old, not the evidence-based plan of 26 Dec. The writer has produced no new script in 7 days; the next video needs a topic and title approved first (RULES 9a).
 - Note: `python -m pytest -q` needs opencv (`pip install opencv-python-headless`) in a fresh session.
+
+## 28 Dec 2026: the picnic video was taken down for poor pictures (owner)
+- What was wrong: the lorry changed in every scene, European-looking faces, wide laughing, bindis on men, bare trees, hills, a yellow
+  tone, mangoes in winter, paw-like footprints, food like popcorn. Each picture had been passed alone and in a hurry.
+- What fixed it: one lorry reference (`props`), portraits checked first and kept in the repo (`char_img`), prompts rewritten.
+- Prompt lessons (klein 4B): "winter" paints bare European trees; "in shawls" paints hooded peasants (say "bareheaded Bengali men
+  ... medium brown skin"); naming what you do not want paints it; a "faces" clause in the style puts strangers into empty scenes
+  (now dropped there in code); an eleven-year-old needs "tall slim, long arms and legs" or comes out as six; an old woman seen
+  small or in side view needs "sari down to her ankles, grey bun" or turns into a man.
