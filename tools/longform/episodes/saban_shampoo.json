@@ -238,21 +238,6 @@
      "crop_fy": 0.25
     },
     {
-     "id": "s07c",
-     "reuse": "s06",
-     "move": "push",
-     "focus": [
-      0.35,
-      0.5
-     ],
-     "zoom": [
-      1.3,
-      1.4
-     ],
-     "cy": 0.5,
-     "crop_fy": 0.5
-    },
-    {
      "id": "s07b",
      "p": "Close view at a village pond in Bengal, 1870s: clear drops of water and golden oil shimmer on the still green pond surface among round lily leaves, soft rings spreading, low morning sun",
      "chars": [],
@@ -1275,8 +1260,7 @@
       0.45
      ],
      "cy": 0,
-     "crop_fy": 0,
-     "w": 0.75
+     "crop_fy": 0
     },
     {
      "id": "s35b",
