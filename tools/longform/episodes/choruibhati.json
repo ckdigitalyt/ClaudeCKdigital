@@ -156,8 +156,8 @@
             0.5,
             0.45
           ],
-          "cy": 0.95,
-          "crop_fy": 0.95
+          "cy": 0.62,
+          "crop_fy": 0.62
         },
         {
           "id": "s04b",
@@ -273,6 +273,12 @@
           "p": "Morning in a small-town Bengal lane, 1974, lime-washed houses on both sides: the green lorry comes slowly down the lane towards us. The heads and shoulders of three bareheaded Bengali men of the town with medium brown skin and short black hair, in white dhotis and shirts with plain grey or brown shawls round their shoulders show above the top plank of the open back, one with an arm raised to wave",
           "props": [
             "LORRY"
+          ],
+          "cy": 0,
+          "crop_fy": 0,
+          "zoom": [
+            1.0,
+            1.07
           ]
         }
       ],
@@ -443,10 +449,14 @@
             0.5,
             0.45
           ],
-          "cy": 0,
-          "crop_fy": 0,
+          "cy": 0.2,
+          "crop_fy": 0.2,
           "props": [
             "LORRY"
+          ],
+          "zoom": [
+            1.0,
+            1.07
           ]
         },
         {
@@ -624,8 +634,12 @@
             0.5,
             0.45
           ],
-          "cy": 0,
-          "crop_fy": 0
+          "cy": 0.1,
+          "crop_fy": 0.1,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         },
         {
           "id": "s17b",
@@ -667,8 +681,12 @@
             0.5,
             0.45
           ],
-          "cy": 0.1,
-          "crop_fy": 0.1
+          "cy": 0.25,
+          "crop_fy": 0.25,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         },
         {
           "id": "s18b",
@@ -681,8 +699,12 @@
           "chars": [
             "NONTU"
           ],
-          "cy": 0.3,
-          "crop_fy": 0.3
+          "cy": 0,
+          "crop_fy": 0,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         }
       ]
     },
@@ -751,8 +773,12 @@
           "chars": [
             "TUKU"
           ],
-          "cy": 0.7,
-          "crop_fy": 0.7
+          "cy": 0.05,
+          "crop_fy": 0.05,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         }
       ]
     },
@@ -790,7 +816,9 @@
             0.5,
             0.45
           ],
-          "p": "Sandy river bank, Bengal, 1974, wide view: two boys of twelve in sweaters and shorts play badminton, one on the left with his racket raised, one on the right with his racket low, a white shuttlecock in the air between them; behind them a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank"
+          "p": "Sandy river bank, Bengal, 1974, wide view: two boys of twelve in sweaters and shorts play badminton, one on the left with his racket raised, one on the right with his racket low, a white shuttlecock in the air between them; behind them a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank",
+          "cy": 0,
+          "crop_fy": 0
         }
       ]
     },
@@ -826,10 +854,14 @@
             0.45
           ],
           "p": "River bank, 1974, waist-up view: the young man Nontu, in his thick long-sleeved mustard yellow sweater, stands behind one big round blackened pot of red-brown mutton curry with potatoes, looks to the left with a guilty closed-lip smile, his hands behind his back, steam rising; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
-          "cy": 0,
-          "crop_fy": 0,
+          "cy": 0.15,
+          "crop_fy": 0.15,
           "chars": [
             "NONTU"
+          ],
+          "zoom": [
+            1.0,
+            1.07
           ]
         }
       ]
@@ -853,8 +885,12 @@
             0.5,
             0.45
           ],
-          "cy": 0.5,
-          "crop_fy": 0.5
+          "cy": 0.05,
+          "crop_fy": 0.05,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         },
         {
           "id": "s23b",
@@ -1006,8 +1042,12 @@
             0.5,
             0.45
           ],
-          "cy": 0.42,
-          "crop_fy": 0.42
+          "cy": 0.25,
+          "crop_fy": 0.25,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         }
       ]
     },
@@ -1025,10 +1065,14 @@
             0.5,
             0.45
           ],
-          "cy": 0,
-          "crop_fy": 0,
+          "cy": 0.35,
+          "crop_fy": 0.35,
           "chars": [
             "THAKUMA"
+          ],
+          "zoom": [
+            1.0,
+            1.07
           ]
         },
         {
@@ -1053,6 +1097,50 @@
       "gap": 0.9,
       "shots": [
         {
+          "id": "s29b",
+          "move": "push",
+          "focus": [
+            0.5,
+            0.45
+          ],
+          "p": "Late afternoon, 1974, side view on a pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away: a cycle-rickshaw rolls to the left; in front a lean Bengali man in a white vest and a checked lungi sits on the bicycle saddle and pedals; behind him on the red cushioned seat under the black folding hood sits an old woman in a white sari and a grey shawl; long soft shadows",
+          "cy": 0.6,
+          "crop_fy": 0.6,
+          "w": 0.95
+        },
+        {
+          "id": "s29d",
+          "reuse": "s18",
+          "move": "push",
+          "focus": [
+            0.5,
+            0.4
+          ],
+          "zoom": [
+            1.0,
+            1.07
+          ],
+          "cy": 0.35,
+          "crop_fy": 0.35,
+          "w": 0.7
+        },
+        {
+          "id": "s29c",
+          "reuse": "s29",
+          "move": "push",
+          "focus": [
+            0.42,
+            0.78
+          ],
+          "zoom": [
+            1.55,
+            1.65
+          ],
+          "cy": 0.9,
+          "crop_fy": 0.9,
+          "w": 0.5
+        },
+        {
           "id": "s29",
           "p": "Late afternoon on a river bank, 1974, chest-up view: the lorry driver Anwar with lowered eyes and a shy closed-lip smile holds out one open palm, on it exactly two small round brown coconut sweets; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "chars": [
@@ -1063,19 +1151,13 @@
             0.5,
             0.45
           ],
-          "cy": 0,
-          "crop_fy": 0
-        },
-        {
-          "id": "s29b",
-          "move": "push",
-          "focus": [
-            0.5,
-            0.45
+          "cy": 0.12,
+          "crop_fy": 0.12,
+          "zoom": [
+            1.0,
+            1.07
           ],
-          "p": "Late afternoon, 1974, side view on a pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away: a cycle-rickshaw rolls to the left; in front a lean Bengali man in a white vest and a checked lungi sits on the bicycle saddle and pedals; behind him on the red cushioned seat under the black folding hood sits an old woman in a white sari and a grey shawl; long soft shadows",
-          "cy": 0.6,
-          "crop_fy": 0.6
+          "w": 0.85
         }
       ]
     },
@@ -1137,6 +1219,17 @@
           ],
           "cy": 0,
           "crop_fy": 0
+        },
+        {
+          "id": "s31b",
+          "reuse": "s25b",
+          "move": "push",
+          "focus": [
+            0.5,
+            0.5
+          ],
+          "cy": 0.5,
+          "crop_fy": 0.5
         }
       ]
     },
@@ -1259,7 +1352,12 @@
           ],
           "p": "Close still life in soft morning light, 1974: one big round-bellied old cooking pot stands on a low oven of loose red bricks with cold grey ash below, the whole round lower half of the pot covered in thick matt black soot, black soot on the bricks, pale river sand around",
           "place": "Everything belongs to small-town West Bengal in 1999, simple and worn",
-          "cy": 0.5
+          "cy": 0,
+          "crop_fy": 0,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         }
       ]
     },
@@ -1288,6 +1386,21 @@
           "props": [
             "LORRY"
           ]
+        },
+        {
+          "id": "s35c",
+          "reuse": "s13",
+          "move": "push",
+          "focus": [
+            0.4,
+            0.4
+          ],
+          "zoom": [
+            1.1,
+            1.18
+          ],
+          "cy": 0.1,
+          "crop_fy": 0.1
         },
         {
           "id": "s35b",
@@ -1380,8 +1493,12 @@
             0.5,
             0.45
           ],
-          "cy": 0,
-          "crop_fy": 0
+          "cy": 0.3,
+          "crop_fy": 0.3,
+          "zoom": [
+            1.0,
+            1.07
+          ]
         }
       ]
     },
