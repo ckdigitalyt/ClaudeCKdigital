@@ -825,14 +825,11 @@
             0.5,
             0.45
           ],
-          "p": "River bank, 1974, waist-up view: on the left the cook of the reference picture holds one long iron ladle upright in his fist and frowns playfully; on the right the young man Nontu, in his thick long-sleeved mustard yellow sweater, looks back at him with a guilty closed-lip smile, his hands behind his back; between them the rim of one big round blackened pot of red-brown mutton curry with potatoes; behind them a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
-          "cy": 0.1,
-          "crop_fy": 0.1,
+          "p": "River bank, 1974, waist-up view: the young man Nontu, in his thick long-sleeved mustard yellow sweater, stands behind one big round blackened pot of red-brown mutton curry with potatoes, looks to the left with a guilty closed-lip smile, his hands behind his back, steam rising; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
+          "cy": 0,
+          "crop_fy": 0,
           "chars": [
             "NONTU"
-          ],
-          "props": [
-            "COOK"
           ]
         }
       ]
@@ -1076,7 +1073,9 @@
             0.5,
             0.45
           ],
-          "p": "Late afternoon beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away, seen from behind: one cycle-rickshaw with a black folding hood and two big rear wheels rolls away along a pale earth road, long soft shadows"
+          "p": "Late afternoon, 1974, side view on a pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away: a cycle-rickshaw rolls to the left; in front a lean Bengali man in a white vest and a checked lungi sits on the bicycle saddle and pedals; behind him on the red cushioned seat under the black folding hood sits an old woman in a white sari and a grey shawl; long soft shadows",
+          "cy": 0.6,
+          "crop_fy": 0.6
         }
       ]
     },
