@@ -746,6 +746,18 @@
      "cy": 0.4,
      "crop_fy": 0.4,
      "p": "Close side view in golden morning light, 1854: one small dark red wooden railway carriage like a horse coach, with three little doors standing open, waits on the rails; in front of it four Bengali passengers in white dhotis and shawls, seen from behind, wait with cloth bundles in their hands"
+    },
+    {
+     "id": "s21c",
+     "reuse": "s25",
+     "move": "pan_right",
+     "focus": [
+      0.7,
+      0.5
+     ],
+     "zoom": 1.2,
+     "cy": 0.5,
+     "crop_fy": 0.5
     }
    ],
    "chapter": "পনেরোই আগস্ট, সকাল সাড়ে আটটা"
@@ -1188,15 +1200,29 @@
    "shots": [
     {
      "id": "s34",
-     "p": "A railway platform near Calcutta, 1873, waist-up view: the bearded father Debendranath stands on the left, Rabi in his small soft maroon velvet skullcap with gold embroidery stands close beside him on the right looking up at him, a plain dark red wooden railway carriage behind them, soft steam",
+     "p": "Waist-up portrait on a railway platform, 1873: the tall dignified bearded father Debendranath in his long cream robe and brown woollen shawl stands alone, calm and kind, one plain dark red wooden railway carriage close behind him, soft white steam, warm morning light",
      "chars": [
-      "FATHER",
-      "RABI"
+      "FATHER"
      ],
      "move": "push",
      "focus": [
       0.5,
       0.45
+     ],
+     "cy": 0,
+     "crop_fy": 0
+    },
+    {
+     "id": "s34c",
+     "reuse": "s04",
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": [
+      1.0,
+      1.08
      ],
      "cy": 0,
      "crop_fy": 0
@@ -1226,7 +1252,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "Inside a wooden railway carriage, 1873: a small child of eleven with round smooth cheeks, thin neck and narrow little shoulders, Rabi in his small soft maroon velvet skullcap with gold embroidery, sits very stiff and upright on a plain wooden bench, eyes big and round, lips closed, seen from the waist up, flat green rice fields and a few near mango trees under a plain pale sky outside the open window beside him",
+     "p": "Close portrait beside the open window of a wooden railway carriage, 1873: a small child of eleven with round smooth cheeks, thin neck and narrow little shoulders, Rabi in his small soft maroon velvet skullcap with gold embroidery, sitting stiff and upright, eyes big, round and watchful, lips closed, flat green rice fields and a few near mango trees under a plain pale sky outside",
      "chars": [
       "RABI"
      ],
@@ -1235,8 +1261,8 @@
       0.5,
       0.45
      ],
-     "cy": 0.1,
-     "crop_fy": 0.1
+     "cy": 0,
+     "crop_fy": 0
     },
     {
      "id": "s35b",
@@ -1297,17 +1323,15 @@
    "shots": [
     {
      "id": "s37",
-     "p": "Seen from behind over the shoulder of the boy Rabi in his velvet cap, 1873, as he sits at the wide open window of a wooden railway carriage; outside, flat bright green rice fields, a row of blue-green palm trees and a shady village of thatched huts in golden light; the picture shows only his back, cap and the window",
-     "chars": [
-      "RABI"
-     ],
+     "p": "Seen from directly behind, 1873: a small child with a thin neck, narrow little shoulders and short black hair, in a small round flat-topped maroon velvet skullcap like a kufi and a plain dark blue cotton coat, sits looking out of the wide open window of a wooden railway carriage; outside, flat bright green rice fields, a row of palm trees and three thatched huts in golden light; only the back of the head, the cap and the shoulders are seen",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
-     "cy": 0.35,
-     "crop_fy": 0.35
+     "cy": 0.3,
+     "crop_fy": 0.3
     },
     {
      "id": "s37b",
