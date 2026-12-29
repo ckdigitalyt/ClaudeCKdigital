@@ -38,7 +38,7 @@
             0.45
           ],
           "cy": 0.4,
-          "crop_fy": 0.2,
+          "crop_fy": 0.4,
           "props": [
             "LORRY"
           ]
@@ -157,7 +157,7 @@
             0.45
           ],
           "cy": 0.95,
-          "crop_fy": 0.6
+          "crop_fy": 0.95
         },
         {
           "id": "s04b",
@@ -298,7 +298,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.25
+          "crop_fy": 0
         },
         {
           "id": "s08b",
@@ -444,7 +444,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.05,
+          "crop_fy": 0,
           "props": [
             "LORRY"
           ]
@@ -522,7 +522,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.3
+          "crop_fy": 0
         },
         {
           "id": "s14b",
@@ -533,7 +533,7 @@
           ],
           "move": "pan_right",
           "cy": 0.1,
-          "crop_fy": 0.95,
+          "crop_fy": 0.1,
           "chars": [
             "NONTU"
           ]
@@ -591,7 +591,7 @@
             0.45
           ],
           "cy": 0.95,
-          "crop_fy": 0.6
+          "crop_fy": 0.95
         },
         {
           "id": "s16b",
@@ -602,7 +602,7 @@
             0.45
           ],
           "cy": 0.1,
-          "crop_fy": 0
+          "crop_fy": 0.1
         }
       ],
       "chapter": "নদীর ধারে"
@@ -625,7 +625,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.02
+          "crop_fy": 0
         },
         {
           "id": "s17b",
@@ -636,7 +636,7 @@
           ],
           "p": "River bank in soft daylight, 1974, chest-up view: Sudhir in his brown sleeveless sweater over a white shirt with long white sleeves speaks to someone beside us with a very grave important face, lips parted, both arms down; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "cy": 0,
-          "crop_fy": 0.12,
+          "crop_fy": 0,
           "chars": [
             "SUDHIR"
           ]
@@ -682,7 +682,7 @@
             "NONTU"
           ],
           "cy": 0.3,
-          "crop_fy": 0.15
+          "crop_fy": 0.3
         }
       ]
     },
@@ -752,7 +752,7 @@
             "TUKU"
           ],
           "cy": 0.7,
-          "crop_fy": 0.3
+          "crop_fy": 0.7
         }
       ]
     },
@@ -827,7 +827,7 @@
           ],
           "p": "River bank, 1974, waist-up view: on the left the cook of the reference picture holds one long iron ladle upright in his fist and frowns playfully; on the right the young man Nontu, in his thick long-sleeved mustard yellow sweater, looks back at him with a guilty closed-lip smile, his hands behind his back; between them the rim of one big round blackened pot of red-brown mutton curry with potatoes; behind them a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "cy": 0.1,
-          "crop_fy": 0.25,
+          "crop_fy": 0.1,
           "chars": [
             "NONTU"
           ],
@@ -857,7 +857,7 @@
             0.45
           ],
           "cy": 0.5,
-          "crop_fy": 0.05
+          "crop_fy": 0.5
         },
         {
           "id": "s23b",
@@ -888,7 +888,7 @@
             0.45
           ],
           "cy": 0.6,
-          "crop_fy": 0.55
+          "crop_fy": 0.6
         },
         {
           "id": "s24b",
@@ -902,7 +902,7 @@
             "TUKU"
           ],
           "cy": 0,
-          "crop_fy": 0.1
+          "crop_fy": 0
         }
       ]
     },
@@ -954,7 +954,7 @@
             0.45
           ],
           "cy": 0.4,
-          "crop_fy": 0.6
+          "crop_fy": 0.4
         },
         {
           "id": "s26b",
@@ -1029,7 +1029,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.15,
+          "crop_fy": 0,
           "chars": [
             "THAKUMA"
           ]
@@ -1137,7 +1137,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.25
+          "crop_fy": 0
         }
       ]
     },
@@ -1191,7 +1191,7 @@
             0.45
           ],
           "cy": 0,
-          "crop_fy": 0.2
+          "crop_fy": 0
         }
       ],
       "chapter": "পঁচিশ বছর পরে"
