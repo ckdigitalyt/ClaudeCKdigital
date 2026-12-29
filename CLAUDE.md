@@ -23,6 +23,8 @@
   output of every change. Do not reopen an approved plan without new evidence; read only the files a task needs.
 
 ## Channel rules
+- **Autonomy (owner, 29 Dec 2026): do everything without asking; wait for the owner only to review a finished private video and confirm its release.**
+  Follow `tools/longform/AUTOPILOT.md` (runs, limits, self-improvement loop).
 **Read `tools/longform/RULES.md` first**: the owner's standing rules on one page (every session and every reviewer subagent).
 The channel's playbook, standing decisions and history are in `tools/longform/PLAYBOOK.md` and
 `tools/longform/LEARNINGS.md`; read the parts a task touches before changing the pipeline.

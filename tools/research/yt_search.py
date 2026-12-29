@@ -37,9 +37,15 @@ def main(out: str, days: str, *queries: str) -> None:
                 pub = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
                 age = max((now - pub).total_seconds() / 86400, 0.5)
                 views = int(v["statistics"].get("viewCount", 0))
-                rows.append({"query": q, "id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+                rows.append({"query": q, "id": v["id"], "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"], "channel_id": v["snippet"]["channelId"],
                              "published": pub.date().isoformat(), "views": views, "per_day": int(views / age),
                              "comments": int(v["statistics"].get("commentCount", 0)), "minutes": round(secs(v["contentDetails"]["duration"]) / 60, 1)})
+    subs, cids = {}, sorted({r["channel_id"] for r in rows})
+    for k in range(0, len(cids), 50):  # 1 unit per 50: a hit on a small channel says more about its title and thumbnail
+        for c in yt.channels().list(part="statistics", id=",".join(cids[k:k + 50])).execute().get("items", []):
+            subs[c["id"]] = int(c["statistics"].get("subscriberCount", 0))
+    for r in rows:
+        r["subs"] = subs.get(r["channel_id"])
     rows.sort(key=lambda r: -r["per_day"])
     Path(out).write_text(json.dumps(rows, ensure_ascii=False, indent=1))
     print(len(rows), "videos")
