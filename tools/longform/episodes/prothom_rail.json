@@ -988,9 +988,13 @@
       0.5,
       0.45
      ],
-     "cy": 0.7,
-     "crop_fy": 0.7,
-     "p": "A village road in Bengal, 1853: four Bengali men with brown skin stand well apart from each other, each looking a different way: a priest in a white dhoti and white shawl, a fisherman in a checked lungi with a net on his shoulder, a merchant in a white shirt and grey shawl, a bearded teacher in a long white shirt and a white cap; thatched huts and flat fields behind"
+     "cy": 0,
+     "crop_fy": 0,
+     "p": "A village road in Bengal, 1853: four Bengali men with brown skin stand well apart from each other, each looking a different way: a priest in a white dhoti and white shawl, a fisherman in a checked lungi with a net on his shoulder, a merchant in a white shirt and grey shawl, a bearded teacher in a long white shirt and a white cap; thatched huts and flat fields behind",
+     "zoom": [
+      1.0,
+      1.06
+     ]
     }
    ],
    "chapter": "যা কেউ ভাবেনি"
@@ -1214,9 +1218,13 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
-     "p": "Evening at the door of a poor old brick house in a Bengal village, 1910s: a thin girl of eleven in a faded sari tells a tall story with wide innocent eyes, her small brother of six beside her in a white dhoti looks at the ground, their arms at their sides"
+     "cy": 0.05,
+     "crop_fy": 0.05,
+     "p": "Evening at the door of a poor old brick house in a Bengal village, 1910s: a thin girl of eleven in a faded sari tells a tall story with wide innocent eyes, her small brother of six beside her in a white dhoti looks at the ground, their arms at their sides",
+     "zoom": [
+      1.0,
+      1.06
+     ]
     }
    ]
   },
