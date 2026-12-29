@@ -285,6 +285,11 @@ def main():
     log.info("episode %s: %s", name, ep["title"])
     # 1. images (skips any that exist; retried shots that failed stay missing -> fail loudly below)
     if not ep.get("film"):  # a code-drawn film (film.py) has no paintings
+        from images_cf import missing as unpainted
+        from preflight import check_set as set_open
+        lost = [i for i in unpainted(ep, ROOT / ep["img_dir"], name) if i in {s["id"] for sc in ep["scenes"] for s in sc["shots"]}]
+        if lost and not set_open(name, ep):  # reviewed as a set: a build may not paint anything new into it
+            sys.exit(f"reviewed pictures did not arrive, nothing painted: {lost}")
         subprocess.run([sys.executable, str(LF / "images_cf.py"), str(ep_file), str(ROOT / ep["img_dir"])], check=True)
     shots = [sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse")]
     missing = [i for i in shots if not (ROOT / ep["img_dir"] / f"{i}.jpg").exists()]

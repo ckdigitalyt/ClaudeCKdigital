@@ -574,3 +574,5 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   ... medium brown skin"); naming what you do not want paints it; a "faces" clause in the style puts strangers into empty scenes
   (now dropped there in code); an eleven-year-old needs "tall slim, long arms and legs" or comes out as six; an old woman seen
   small or in side view needs "sari down to her ankles, grey bun" or turns into a man.
+
+- 29 Dec 2026: a build repainted 77 approved picnic pictures (about 14,600 neurons wasted) because the prompt notes beside them were older. `images_cf.approved()` now keeps any picture whose exact file is in reviewed/<episode>.json, and daily.py stops before painting when the set was reviewed.

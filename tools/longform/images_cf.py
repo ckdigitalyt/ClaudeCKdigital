@@ -455,14 +455,22 @@ def contact_sheet(spec: dict, out: Path) -> None:
     sheet.save(out / "_sheet.jpg", quality=85)
 
 
-def missing(spec: dict, out: Path) -> list[str]:
+def approved(name: str, f: Path) -> bool:
+    """This exact file was reviewed at full size (reviewed/<episode>.json holds its sha1). A build never paints over it,
+    even when the note beside it holds an older prompt (29 Dec 2026: a build repainted 77 approved picnic pictures)."""
+    import hashlib
+    r = Path(__file__).resolve().parent / "reviewed" / f"{name}.json"
+    return f.exists() and r.exists() and json.loads(r.read_text()).get(f.stem) == hashlib.sha1(f.read_bytes()).hexdigest()
+
+
+def missing(spec: dict, out: Path, name: str = "") -> list[str]:
     """Pictures still to paint: absent, or painted from an older text of the shot (the same test main() makes)."""
     shots = [sh for sc in spec["scenes"] for sh in sc.get("shots", []) if not sh.get("reuse")] + spec.get("thumb_art", [])
     out_ids = []
     for sh in shots:
         f = out / f"{sh['id']}.jpg"
         side = f.with_suffix(".txt")
-        if not f.exists() or (side.exists() and sh["p"] not in side.read_text()):
+        if not f.exists() or (side.exists() and sh["p"] not in side.read_text() and not approved(name, f)):
             out_ids.append(sh["id"])
     return out_ids
 
@@ -470,7 +478,7 @@ def missing(spec: dict, out: Path) -> list[str]:
 def main():
     spec_path, out = Path(sys.argv[1]), Path(sys.argv[2])
     if "--missing" in sys.argv:
-        print(json.dumps(missing(json.loads(spec_path.read_text()), out)))
+        print(json.dumps(missing(json.loads(spec_path.read_text()), out, spec_path.stem)))
         return
     if "--sheet" in sys.argv:
         spec = json.loads(spec_path.read_text())
@@ -487,8 +495,12 @@ def main():
     # thumbnail paintings (t1..t3): made for the feed, 16:9, more dramatic than the story frames
     # (an entry may say "thumb": false, "size": [1536, 1024]: an extra version of a scene picture to choose from)
     spec["shots"] += [{"size": [1600, 896], "thumb": True, **t} for t in spec.get("thumb_art", [])]
+    every = spec["shots"]
     (out / "chars").mkdir(parents=True, exist_ok=True)
     made = 0
+    if only is None and not force:  # approved pictures stay; portraits only for the shots that are really painted
+        todo = set(missing(spec, out, spec_path.stem)) if "scenes" in spec else {sh["id"] for sh in spec["shots"]}
+        spec["shots"] = [sh for sh in spec["shots"] if sh["id"] in todo]
     wanted = {c for sh in spec["shots"] if only is None or sh["id"] in only for c in sh.get("chars", [])}
     if only:
         wanted |= {c for c in chars if c in only}
@@ -551,7 +563,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             print("  FAILED", sh["id"], e, flush=True)
     print(f"done: {made} images generated", flush=True)
-    contact_sheet(spec, out)
+    contact_sheet({"shots": every}, out)
 
 
 if __name__ == "__main__":
