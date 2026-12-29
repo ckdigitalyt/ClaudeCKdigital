@@ -1252,17 +1252,15 @@
    "shots": [
     {
      "id": "s35",
-     "p": "Close portrait beside the open window of a wooden railway carriage, 1873: a small child of eleven with round smooth cheeks, thin neck and narrow little shoulders, Rabi in his small soft maroon velvet skullcap with gold embroidery, sitting stiff and upright, eyes big, round and watchful, lips closed, flat green rice fields and a few near mango trees under a plain pale sky outside",
-     "chars": [
-      "RABI"
-     ],
+     "p": "Seen from behind across an empty old wooden railway carriage, 1873: one small child with a thin neck, narrow little shoulders and short black hair, in a small round flat-topped maroon velvet skullcap like a kufi and a plain dark blue cotton coat, sits alone, very stiff and upright, in the middle of a long plain wooden bench, tiny in the big carriage; plain wooden walls, one open window ahead with flat green rice fields and a pale sky; only the back of the child is seen",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
       0.45
      ],
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.5,
+     "crop_fy": 0.5
     },
     {
      "id": "s35b",
