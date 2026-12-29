@@ -27,6 +27,14 @@ LF = Path(__file__).resolve().parent
 sys.path.insert(0, str(LF.parents[1]))
 sys.path.insert(0, str(LF))
 IST = ZoneInfo("Asia/Kolkata")
+
+
+def parse_at(text: str) -> dt.datetime:
+    """A release time: Indian time unless it names its own zone (29 Dec 2026: a trailing Z was read as IST, 5.5 h early)."""
+    t = dt.datetime.fromisoformat(text)
+    return t.astimezone(IST) if t.tzinfo else t.replace(tzinfo=IST)
+
+
 KEEP = ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia")
 
 
@@ -142,14 +150,14 @@ def main(argv: list[str]) -> None:
                 sys.exit("not released:\n  " + "\n  ".join(fails))
         now = dt.datetime.now(IST)
         if "--at" in argv:
-            t = dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST)
+            t = parse_at(argv[argv.index("--at") + 1])
         else:
             t = now.replace(hour=19, minute=0, second=0, microsecond=0)
             if t <= now + dt.timedelta(minutes=20):
                 t += dt.timedelta(days=1)
         soon = now + dt.timedelta(minutes=20)
         from daily import EXTRA_SLOTS
-        sa = (dt.datetime.fromisoformat(argv[argv.index("--shorts-at") + 1]).replace(tzinfo=IST)
+        sa = (parse_at(argv[argv.index("--shorts-at") + 1])
               if "--shorts-at" in argv else None)
         sids = [x for x in [v.get("short"), *v.get("extra_shorts", [])[:len(EXTRA_SLOTS)]] if x]
         plan = [(v["video"], t), *zip(sids, short_times(t, len(sids), sa))]
@@ -163,7 +171,7 @@ def main(argv: list[str]) -> None:
             v.pop("shorts_at", None)
         facebook_reels(name, v, t, sa)
     elif action == "facebook":
-        t = (dt.datetime.fromisoformat(argv[argv.index("--at") + 1]).replace(tzinfo=IST) if "--at" in argv
+        t = (parse_at(argv[argv.index("--at") + 1]) if "--at" in argv
              else dt.datetime.fromisoformat(v["release_at"]))
         facebook_reels(name, v, t, dt.datetime.fromisoformat(v["shorts_at"]) if v.get("shorts_at") else None)
     elif action == "title":
