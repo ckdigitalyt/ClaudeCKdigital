@@ -1,2 +1,2 @@
-# Episodes the owner has said to make. The automatic jobs (picture gate, daily build, painting ahead) touch only these.
-# One name per line, with the date and the owner's words after a "|". Add a name only when the owner says so.
+# Episodes cleared to make (since 29 Dec 2026 we clear them ourselves: AUTOPILOT.md). The automatic jobs (picture gate, daily build, painting ahead) touch only these.
+# One name per line, with the date and why after a "|". Add a name once its title, thumbnail and script reviews have passed.

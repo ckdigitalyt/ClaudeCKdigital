@@ -1,0 +1,2 @@
+# Uploads the owner has watched and confirmed for release: VIDEO_ID | date | owner's words. release.py schedules or publishes nothing else.
+# A rebuild has a new id, so it needs a new line. Never add a line without the owner's own message.

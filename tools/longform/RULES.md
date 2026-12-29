@@ -1,19 +1,24 @@
 # Channel rules (read first, every session and every reviewer)
 
 The owner's standing rules for গল্পজানলা · Golpo Janla, in one place. Each one was set by the owner; the date
-says when. If a task seems to need breaking one, ask the owner first. Detail lives in PLAYBOOK.md and LEARNINGS.md;
+says when. If a task seems to need breaking one, do it another way. Detail lives in PLAYBOOK.md and LEARNINGS.md;
 this page wins if they disagree.
 
+## Who decides (owner, 29 Dec 2026)
+**Everything runs without asking the owner, except one step: they review the finished PRIVATE video and confirm it before a release time is set.**
+How each run works, the spending limits and the self-improvement loop: AUTOPILOT.md. Older lines anywhere that wait for the owner's yes on a
+topic, title, sketch, script or Facebook post no longer apply; the money limits below do.
+
 ## Publishing
-- Nothing goes public without the owner's confirmation; builds upload PRIVATE (22 Dec).
+- Nothing goes public without the owner's confirmation of that exact build; builds upload PRIVATE (22 Dec).
 - When a video is made public, post it to Facebook too. **Works since 27 Dec 2026 through the vidIQ connector** (the Golpo Janla Page is connected, 0
   credits): `vidiq_social_account_list` for the Page id, `vidiq_social_post_draft_create` (short Bengali text + YouTube link + the comment
-  question), show the owner the draft, `vidiq_social_post_publish` only after their yes, then `vidiq_social_post_status`. First post: kitchen,
+  question), `vidiq_social_post_publish` once the video is public, then `vidiq_social_post_status`. First post: kitchen,
   27 Dec. **Always attach the thumbnail** (`vidiq_upload_image` with the i.ytimg.com maxresdefault link, then `media`): a link alone shows no
   picture. With a picture Facebook shows only about two lines before "See more": one short hook line, then the YouTube link on line 2. The `postUrl` it returns does not open in the Facebook app: tell the owner to open the
   Page itself. The Page is public (checked 27 Dec from the owner's own account); posts cannot be deleted from here. Our own route (`release.yml` action=facebook) is still blocked (24 Dec, code 200) and posts only Shorts, which are off.
 - Rebuilding an episode deletes its replaced private copy; public videos are never deleted or re-uploaded.
-- Don't change published videos unless the owner asks (24 Dec: not even to re-voice them).
+- Published videos: title and thumbnail may change on data (rule 6 below); the video itself is never re-made (24 Dec).
 - Shorts are off for now (22 Dec).
 - Optimise for views, by honest means only: no bought views, bots or rule evasion.
 
@@ -34,7 +39,8 @@ These lines replace every older plan that alternates ghost stories and history (
 8. **Plan 3-6 weeks ahead** (owner, 26 Dec: "we were late by few weeks"): season dates from search data, and once a week what is rising in Hindi and on
    small Bengali channels (`tools/research/lead_search.py`). Never reuse a hit's title: same theme, own angle. Draft plan: CALENDAR_2027.md.
 9. **Packaging and opening** (owner, 26 Dec, after checking MrBeast's advice against our data):
-   a. The owner approves the title and a thumbnail sketch before any script is written.
+   a. Title and thumbnail pass the evidence review on Opus 5.6 at extra effort before any script is written (owner, 29 Dec: "much more
+      review, research and analysis"): real hits and flops side by side, at least 10 titles and 4 thumbnail ideas, best pair chosen.
    b. One-second test: a thumbnail that cannot be understood in one second is dropped.
    c. Old-photo tone on every history thumbnail (owner, 26-27 Dec): muted, realistic colours, neutral grey-blue sky, never yellow, sunny-modern or
       black-and-white; people and the main object stay clear, lettering stays bright (`thumb_tools/oldphoto.py`, `oldphoto_dark.py`).
@@ -107,5 +113,5 @@ These lines replace every older plan that alternates ghost stories and history (
 ## Before every upload (automatic: `tools/longform/preflight.py`)
 ElevenLabs voice, every picture reviewed, end card and title card, 1920x1080 with sound, long enough. A failed
 check uploads nothing; fix the cause, never the check.
-- **The owner approves each next video.** Automatic jobs paint, voice and build only names in `tools/longform/owner_ok.txt`;
-  add one only when the owner says so. `greenlit.txt` is our own script review, not the owner's yes.
+- Automatic jobs paint, voice and build only names in `tools/longform/owner_ok.txt`: add a name once its title, thumbnail and script reviews
+  have passed (owner, 29 Dec; before that it needed their yes for each video). `greenlit.txt` is the script review.

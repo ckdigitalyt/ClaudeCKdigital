@@ -1,0 +1,64 @@
+{
+ "biyer_bhoj": {
+  "video": "uttdDUKxZro",
+  "public": "2026-12-22",
+  "topic": "wedding feast 800 years ago",
+  "title": "রসগোল্লা তখনও জন্মায়নি! আটশো বছর আগের বিয়ের ভোজে পাতে পড়তো হরিণের মাংস 😮 | Bengali Food History",
+  "thumb": "feast",
+  "day2": {
+   "impressions": 12831,
+   "ctr": 4.9,
+   "note": "22-24 Dec"
+  },
+  "note": "made before forecasts were kept; first day of data 740 impressions at 5.5%, grew to 7,189 a day by 24 Dec, then faded; opening did not match the title"
+ },
+ "borofer_jahaj": {
+  "video": "4Z5XWibZHPU",
+  "public": "2026-12-25",
+  "topic": "ice ship 1833",
+  "title": "ফ্রিজ ছিল না, তবু ১৮৩৩ সালে কলকাতায় বরফ এলো কীভাবে? পথে সব গললো না কেন? | Bengali History",
+  "thumb": "several, changed often",
+  "day2": {
+   "impressions": 146,
+   "ctr": 2.7,
+   "note": "25-27 Dec"
+  },
+  "note": "made before forecasts were kept; hardly shown: weak theme (3 ice videos, best 22k)"
+ },
+ "purono_rannaghar": {
+  "video": "Iv-gLvt0tes",
+  "public": "2026-12-26",
+  "topic": "kitchen 100 years ago",
+  "title": "১০০ বছর আগে গ্যাস-ফ্রিজ ছাড়া বাঙালির রান্নাঘর চলতো কীভাবে? | হারিয়ে যাওয়া রান্নার গল্প",
+  "thumb": "kitchen scene",
+  "day2": {
+   "impressions": 335,
+   "ctr": 3.6,
+   "note": "26-27 Dec"
+  },
+  "note": "made before forecasts were kept"
+ },
+ "sheeter_raat": {
+  "video": "KUY5yGoRr98",
+  "public": "2026-12-27",
+  "topic": "winter night without quilts 150 years ago",
+  "title": "গায়ে লেপ নেই, কম্বলও নেই! ১৫০ বছর আগে শীতের রাতে বাঙালি ঘুমোতো কীভাবে?",
+  "thumb": "new thumbnail c since 27 Dec 21:00 UTC",
+  "note": "made before forecasts were kept; first day 522 impressions at 4.6%"
+ },
+ "dak_harkara_raat": {
+  "video": "k46A3BcS7gQ",
+  "public": "2026-12-29",
+  "topic": "mail runner's night 100 years ago",
+  "title": "১০০ বছর আগে বাঘের জঙ্গল পেরিয়ে চিঠি পৌঁছত কীভাবে? | ডাক হরকরার একটা রাত",
+  "thumb": "drawn runner, tiger, lantern (b)",
+  "new_thing": "drawn animation film instead of painted pictures",
+  "forecast": {
+   "impressions": 500,
+   "ctr": 4.5,
+   "views7": 40,
+   "hold30": 60,
+   "why": "runner is a weak theme (median 600 views on similar channels) and our last four history videos got 150-520 impressions in the first two days; written 29 Dec before release"
+  }
+ }
+}

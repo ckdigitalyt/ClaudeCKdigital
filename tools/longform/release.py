@@ -151,6 +151,11 @@ def main(argv: list[str]) -> None:
             from preflight import check_set
             if fails := check_set(name, json.loads(epf.read_text())):
                 sys.exit("not released:\n  " + "\n  ".join(fails))
+        import scorecard  # owner, 29 Dec 2026: the one step that waits for them, and a forecast to learn from
+        if v["video"] not in scorecard.confirmed():
+            sys.exit(f"not released: the owner has not confirmed {v['video']} (confirmed.txt)")
+        if lacks := scorecard.missing_forecast(name, scorecard.load()):
+            sys.exit(f"not released: scorecard.json needs {', '.join(lacks)} for {name}")
         now = dt.datetime.now(IST)
         if "--at" in argv:
             t = parse_at(argv[argv.index("--at") + 1])
