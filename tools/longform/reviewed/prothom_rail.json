@@ -1,4 +1,18 @@
 {
+ "_set": {
+  "sha": "2c4fde95d5c3d61032b55a21c743571d150dda84",
+  "passed": [
+   "clothes",
+   "faces",
+   "feeling",
+   "food",
+   "hands",
+   "place",
+   "strangers",
+   "text",
+   "vehicles"
+  ]
+ },
  "s01": "0c39a2c361d36b69c3cdd17d483f977a17598e72",
  "s01b": "3478145008a0342269a6ff652b9a1aa18e25f314",
  "s02": "6ec50e4129e7bd27f75bc9e020c67574fb25e927",
@@ -67,13 +81,13 @@
  "s32b": "7fdf27e0d4a453e0e471861c13e6f5228990c1e5",
  "s33": "b9dcf76554892209d224991512f18204042aba5d",
  "s33b": "d72df3f437cbd26e2722a90799b886d3ff7dcac6",
- "s34": "ea5cd4f2df9de4179a46e76d28bfe3be6efa0a3f",
+ "s34": "1016d65914fa046a1695d818bdbd189f47efc5f6",
  "s34b": "c21f5546f740f345b8bf6459c2146684482fd2c6",
- "s35": "ae3088f1b80ce74bb26e121bcc1e1e1c4b3824e1",
+ "s35": "739437807eb774cde9dc456f2c73ccd7bf0b4a02",
  "s35b": "dd2e0e0a32bc4b95fb5bff5b9db90a35cf4a649f",
  "s36": "ef5f40683ba000c03ab1ea25be795bfad668a4ed",
  "s36b": "fb8f9ff8109f8f9aa1fa882a386a8100b01c5606",
- "s37": "4754becccf70abd8e3b043cb65bf5293ad462c67",
+ "s37": "1eff18158cf9dce529e5a2fdcc8090409e639cca",
  "s37b": "8b5e3f4226fcdc7c718f9ff12b49f00b8a5bbf50",
  "s38": "c46a1fc089527a6341252c6650442f380cdfa22a",
  "s38b": "e3b1382726c76bc1d038a8153772981a27b28993",

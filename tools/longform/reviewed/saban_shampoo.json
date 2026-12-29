@@ -1,4 +1,18 @@
 {
+ "_set": {
+  "sha": "63e24c5acad84d8676400dae233fee495c9138d4",
+  "passed": [
+   "clothes",
+   "faces",
+   "feeling",
+   "food",
+   "hands",
+   "place",
+   "strangers",
+   "text",
+   "vehicles"
+  ]
+ },
  "s01": "959c2c42a024cf85e3feec8492bbf1267d3ac0eb",
  "s01b": "9e224222b1bd24d5e5d1738bfe99bb0f83dd3db9",
  "s02": "bcfca7edfe8f4522f3f2f1abd6d900fcc4cd3219",

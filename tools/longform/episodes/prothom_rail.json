@@ -105,11 +105,15 @@
      "p": "On the wide pillared verandah of an old Calcutta mansion, 1873, waist-up view: a Bengali boy of thirteen with medium brown skin in a white dhoti and a white shawl raises one finger as he warns the younger boy, a serious face; beside him a slim Bengali boy of eleven with short black hair, in a white dhoti and white shawl, listens with wide eyes and closed lips",
      "move": "push",
      "focus": [
-      0.5,
-      0.45
+      0.6,
+      0.5
      ],
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.12,
+     "crop_fy": 0.12,
+     "zoom": [
+      1.0,
+      1.04
+     ]
     },
     {
      "id": "s03b",
@@ -141,8 +145,12 @@
       0.5,
       0.45
      ],
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.05,
+     "crop_fy": 0.05,
+     "zoom": [
+      1.0,
+      1.06
+     ]
     },
     {
      "id": "s04b",
@@ -151,11 +159,15 @@
       0.5,
       0.45
      ],
-     "cy": 0,
-     "crop_fy": 0,
+     "cy": 0.05,
+     "crop_fy": 0.05,
      "p": "Close portrait in soft daylight, 1873: Rabi in his small soft maroon velvet skullcap with gold embroidery looks up with large serious eyes and closed lips, a little worried, a blurred old Calcutta verandah behind",
      "chars": [
       "RABI"
+     ],
+     "zoom": [
+      1.0,
+      1.06
      ]
     }
    ]
@@ -365,8 +377,12 @@
       0.5,
       0.45
      ],
-     "cy": 0.25,
-     "crop_fy": 0.25
+     "cy": 0,
+     "crop_fy": 0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
     },
     {
      "id": "s11b",
@@ -601,9 +617,13 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
-     "p": "Evening in an old Calcutta room, 1860s: a Bengali writer of twenty-five with a thin moustache, in a white tunic and shawl, sits writing by the light of a tall white candle in a brass candlestick, an amused smile on his face"
+     "cy": 0,
+     "crop_fy": 0,
+     "p": "Evening in an old Calcutta room, 1860s: a Bengali writer of twenty-five with a thin moustache, in a white tunic and shawl, sits writing by the light of a tall white candle in a brass candlestick, an amused smile on his face",
+     "zoom": [
+      1.0,
+      1.06
+     ]
     }
    ]
   },
@@ -673,9 +693,13 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
-     "p": "Seen from behind, Calcutta, 1860s, bright morning: eight Bengali men in white dhotis and plain white and cream shawls press towards one small square ticket window in a plank wall beside a wide calm river"
+     "cy": 0,
+     "crop_fy": 0,
+     "p": "Seen from behind, Calcutta, 1860s, bright morning: eight Bengali men in white dhotis and plain white and cream shawls press towards one small square ticket window in a plank wall beside a wide calm river",
+     "zoom": [
+      1.0,
+      1.04
+     ]
     }
    ]
   },
@@ -1154,9 +1178,13 @@
       0.5,
       0.45
      ],
-     "cy": 0.4,
-     "crop_fy": 0.4,
-     "p": "Afternoon on a mud veranda in Bengal, 1880s: an old woman in a white cotton sari sits bent over a large white kantha quilt spread on her lap, sewing with a red thread, soft sunlight"
+     "cy": 0,
+     "crop_fy": 0,
+     "p": "Afternoon on a mud veranda in Bengal, 1880s: an old woman in a white cotton sari sits bent over a large white kantha quilt spread on her lap, sewing with a red thread, soft sunlight",
+     "zoom": [
+      1.0,
+      1.06
+     ]
     }
    ]
   },
@@ -1222,10 +1250,10 @@
      ],
      "zoom": [
       1.0,
-      1.08
+      1.06
      ],
-     "cy": 0,
-     "crop_fy": 0
+     "cy": 0.05,
+     "crop_fy": 0.05
     },
     {
      "id": "s34b",
@@ -1259,8 +1287,12 @@
       0.5,
       0.45
      ],
-     "cy": 0.5,
-     "crop_fy": 0.5
+     "cy": 0.85,
+     "crop_fy": 0.85,
+     "zoom": [
+      1.0,
+      1.06
+     ]
     },
     {
      "id": "s35b",
