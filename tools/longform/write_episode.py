@@ -162,7 +162,7 @@ RULES = """Rules for the JSON:
   C = the emotional payoff or a surprising custom. Each variant:
   {"title": ..., "lines": [[1-2 words, "yellow"], [1-3 words, "white"]], "art": {"p": English prompt, "chars": [...]},
    "mark": "?" or omitted}.
-  Title rules: 40-60 characters, never over 65 (owner, 31 Dec 2026: longer ones get cut off on phones). ONE idea in
+  Title rules: 32-45 characters, never over 50 (owner, 31 Dec 2026: longer ones get cut off on phones). ONE idea in
   one spoken sentence, the strongest words inside the first 35-40; no second clause that explains the first, no
   English or series tail, no emoji. "| <the ghost's Bengali name>" only when it still fits. Concrete numbers, names
   and objects beat adjectives. Bengali only: no English translation of the title. Vary the opening
@@ -279,7 +279,7 @@ def validate(ep):
     assert len(pk) == 3, "3 packaging variants"
     for v in pk:
         head = v["title"].split("|")[0].strip()
-        assert 30 <= len(head) and len(v["title"]) <= 65, v["title"]
+        assert 30 <= len(head) and len(v["title"]) <= 50, v["title"]
         assert 1 <= len(v["lines"]) <= 2 and sum(len(t.split()) for t, _ in v["lines"]) <= 5, v["lines"]
         assert v["art"]["p"] and all(c in ep["characters"] for c in v["art"].get("chars", [])), v
     ep["youtube"]["title"] = pk[0]["title"]
