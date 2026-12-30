@@ -341,7 +341,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "In a quiet room of a north Calcutta house, 1929: on the left a Bengali scholar of sixty with short white hair, wrapped in a plain cream cotton shawl over a white dhoti, sits cross-legged on a floor mat, talking, one hand resting on his knee; on the right, seen from behind, a young man of twenty-five in a white dhoti and cotton shawl bends over a low wooden desk, writing down his words; tall open green wooden shutters and soft daylight behind them",
+     "p": "In a quiet room of a north Calcutta house, 1929: on the left a Bengali scholar of sixty with short white hair sits cross-legged on a floor mat, talking, a big plain cream cotton shawl wrapped round him like a blanket from the shoulders down over his arms and his lap; on the right, seen from behind, a young man of twenty-five in a white dhoti and cotton shawl bends over a low wooden desk, writing down his words; tall open green wooden shutters and soft daylight behind them",
      "move": "push",
      "focus": [
       0.5,
@@ -893,7 +893,7 @@
    "shots": [
     {
      "id": "s25",
-     "p": "In a village yard in Bengal, about 1810: a washerman of forty in a white dhoti squats beside a shallow earthen pit in which dry brown banana stems burn slowly down to soft white ash, thin smoke rising, tall green banana plants behind him",
+     "p": "In a village yard in Bengal, about 1810: in front a shallow earthen pit in which dry brown banana stems burn slowly down to soft white ash, thin smoke rising; behind the pit, seen from the waist up through the thin smoke, stands a washerman of forty in a white dhoti and a plain cotton cloth over his shoulders, looking down at the ash, his hands behind his back; tall green banana plants and a mud hut behind him",
      "move": "push",
      "focus": [
       0.5,

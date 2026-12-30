@@ -65,11 +65,17 @@ def set_status(yt, vid: str, when: dt.datetime | None, public_now: bool = False)
         # YouTube keeps a schedule when publishAt is left out or null (20 Dec 2026); a schedule only exists on a private
         # video, so a moment as unlisted (link-only, never listed or public) drops it, then back to private
         for priv in ("unlisted", "private"):
-            yt.videos().update(part="status", body={"id": vid, "status": {**st, "privacyStatus": priv}}).execute()
-        got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+            for _ in range(4):  # the second change was once lost and left saban_shampoo link-only (30 Dec 2026)
+                yt.videos().update(part="status", body={"id": vid, "status": {**st, "privacyStatus": priv}}).execute()
+                time.sleep(4)
+                got = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+                if got["privacyStatus"] == priv:
+                    break
     line = f"{vid}: {got['privacyStatus']}, publishAt={got.get('publishAt')}"
     if when and not public_now and got.get("publishAt") != z(when):
         line += f" WARNING: asked for {z(when)}, check with status"
+    if not when and not public_now and got["privacyStatus"] != "private":
+        line += " WARNING: asked for private, run hold again"
     print(line, flush=True)
     return line
 

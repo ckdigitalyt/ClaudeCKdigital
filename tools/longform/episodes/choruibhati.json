@@ -605,7 +605,7 @@
         },
         {
           "id": "s16b",
-          "p": "On a pale sandy river bank, 1974, open sky: a bald stout Bengali cook of fifty with brown skin and a grey moustache, in a white sleeveless vest and a white dhoti, a red-checked cotton cloth over one shoulder, stands behind an iron wok on a low red brick oven with a wood fire, seen from the waist up, holding one long iron ladle in his right hand in the wok, his left arm hanging straight down at his side, a contented look; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
+          "p": "On a pale sandy river bank, 1974, open sky: a bald stout Bengali cook of fifty with brown skin and a grey moustache, in a white sleeveless vest and a white dhoti, a red-checked cotton cloth over one shoulder, stands behind a big iron wok on a low red brick oven with a wood fire, seen from the waist up, his hands behind his back, a contented look, steam rising from the wok; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "move": "pull",
           "focus": [
             0.5,
@@ -716,7 +716,7 @@
       "shots": [
         {
           "id": "s19",
-          "p": "On a river bank, 1974, waist-up view: on the left the grandmother Thakuma, a head shorter than the man, her hands folded in front of her, looks up at him with a knowing sideways smile, lips closed; on the right the tall man Sudhir looks away from her, embarrassed, his hands behind his back; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
+          "p": "On a river bank, 1974, waist-up view: on the left the grandmother Thakuma, a head shorter than the man, her ash-grey shawl wrapped round her whole upper body and over both arms, looks up at him with a knowing sideways smile, lips closed; on the right the tall man Sudhir looks away from her, embarrassed, his hands behind his back; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky",
           "chars": [
             "THAKUMA",
             "SUDHIR"
@@ -853,7 +853,7 @@
             0.5,
             0.45
           ],
-          "p": "River bank, 1974, waist-up view: the young man Nontu, in his thick long-sleeved mustard yellow sweater, stands behind one big round blackened pot of red-brown mutton curry with potatoes, looks to the left with a guilty closed-lip smile, his hands behind his back, steam rising; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
+          "p": "River bank, 1974, chest-up view: the young man Nontu, in his thick long-sleeved mustard yellow sweater, stands behind one big round blackened pot full to the brim with red-brown mutton curry with potatoes, looks to the left with a guilty closed-lip smile, his hands behind his back, steam rising; behind him a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "cy": 0.15,
           "crop_fy": 0.15,
           "chars": [
@@ -914,7 +914,7 @@
       "shots": [
         {
           "id": "s24",
-          "p": "Close side view of the small slim smooth brown feet of an old woman, walking into clear ankle-deep river water over pale rippled sand, the wet hem of her plain white cotton sari falling straight and closed to her ankles, small ripples",
+          "p": "Close low view from behind, 1974: the two bare heels and ankles of an old woman standing side by side in clear shallow river water, the wet hem of her plain white cotton sari hanging straight just above the water, small round ripples spreading over pale sand",
           "move": "push",
           "focus": [
             0.5,
@@ -996,7 +996,7 @@
             0.5,
             0.45
           ],
-          "p": "River bank at noon, 1974: two Bengali men and one Bengali woman sit cross-legged side by side on a long woven mat on pale sand, each with a round leaf plate of rice and curry on the mat in front of them, eating with the fingers of the right hand, looking down at their food: a man of forty in a white shirt and brown shawl, a woman of thirty-five in a maroon cotton sari, a man of fifty in a grey sweater; behind them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky"
+          "p": "River bank at noon, 1974, seen from behind: two Bengali men and one Bengali woman sit side by side on a long woven mat on pale sand, bent over their food, their backs towards us: a man of forty in a white shirt and brown shawl, a woman of thirty-five in a maroon cotton sari with a black hair bun, a man of fifty in a grey sweater; beside them on the mat one round leaf plate heaped with rice and red-brown curry; in front of them a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky"
         }
       ],
       "chapter": "প্রথম পাত"
@@ -1009,7 +1009,7 @@
       "shots": [
         {
           "id": "s27c",
-          "p": "Noon on the river bank, 1974, seen from behind and to the side: the grandmother Thakuma sits in a cane armchair facing a wide shallow calm pale river with broad flat sandbanks and a low flat line of leafy green trees on the far bank, hands folded in her lap; in front of her a low wooden stool with one round empty leaf plate",
+          "p": "Noon on the river bank, 1974, seen from behind: the back of a cane armchair in which the grandmother Thakuma sits facing a wide shallow calm pale river with broad flat sandbanks, a low flat line of leafy green trees on the far bank under a wide open sky, her grey bun and her ash-grey shawl round her shoulders showing above the chair; beside the chair a low wooden stool with one round empty leaf plate",
           "chars": [
             "THAKUMA"
           ],
@@ -1208,7 +1208,7 @@
       "shots": [
         {
           "id": "s31",
-          "p": "Night in a small Bengal bedroom, 1974, warm light of one hurricane lantern on a table in front, chest-up view: the grandmother Thakuma tells a story, eyes shining, a happy gentle smile, both hands resting on a red patchwork quilt in her lap",
+          "p": "Night in a small Bengal bedroom, 1974, warm light of one hurricane lantern on a table in front, head-and-shoulders view: the grandmother Thakuma tells a story, eyes shining, a happy gentle smile, a red patchwork quilt pulled up round her to her chest, covering her arms",
           "chars": [
             "THAKUMA"
           ],
@@ -1371,7 +1371,7 @@
       "shots": [
         {
           "id": "s35",
-          "p": "Night in a small-town lane, 1974, lit by one hurricane lantern, waist-up view: on the left the tall man Sudhir holds up a hurricane lantern by its handle in his right hand, his left arm at his side, his face earnest and pleading; on the right the lorry driver Anwar listens, surprised, mouth closed; the green lorry dark behind them",
+          "p": "Night in a small-town lane, 1974, chest-up view, warm light of one hurricane lantern hanging from the lorry behind them: on the left the tall man Sudhir, his face earnest and pleading, his brown shawl wrapped round his arms; on the right the lorry driver Anwar listens, surprised, mouth closed; the green lorry dark behind them",
           "chars": [
             "SUDHIR",
             "ANWAR"

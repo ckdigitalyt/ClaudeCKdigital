@@ -599,3 +599,11 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   - nishir_daak: মাঝরাতে জানলার বাইরে বাবার গলায় ডাক… অথচ বাবা সে রাতে গ্রামেই নেই 😨 | নিশির ডাক | ভূতের গল্প -> মাঝরাতে বাবার গলায় ডাক, অথচ বাবা গ্রামেই নেই! | নিশির ডাক
 - Lessons of 29-30 Dec: an idle session misses its checks, so read the daily report first on waking. A widow painted with a chain passed the first review: look at neck, ears and wrists of every widow. Paintings of vehicles: reuse the film's own checked picture for the thumbnail.
 - ElevenLabs connector: ~5,000 Claude tokens a line, so only for a few lines; whole films go through the workflow.
+
+## 31 Dec 2026: six toes at 4:57 of the picnic (owner found it)
+- How it passed: the review looked at four pictures per sheet, so a toe was about five pixels wide, and `mark_reviewed.py` took names without proof.
+- Second look, one by one and zoomed, over all three waiting videos (232 pictures): picnic 8 more to repaint and 9 corners to mend; soap 2
+  (an old man with three hands, a foot with six toes); train no wrong count, two small painter's signatures (s20b, s34) and a thin chain on the old woman in s32b.
+- Changed: counts per person are required in code, `zoom_sheets.py` makes the views, `faults.json` keeps the ledger.
+- FLUX klein gets hands and feet wrong most often in: squatting or cross-legged people, clasped hands, close-ups of feet, eating with the
+  hand. Cover them, show them from behind, or frame from the waist up.

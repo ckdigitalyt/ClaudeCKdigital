@@ -66,6 +66,12 @@ def picture_ids(ep: dict) -> list[str]:
     return ids + [t["id"] for t in ep.get("thumb_art", [])]
 
 
+def people_ids(ep: dict) -> set[str]:
+    """Pictures whose prompt shows people: each needs a count of hands, feet and digits (mark_reviewed.py)."""
+    from images_cf import shows_people
+    return {sh["id"] for sc in ep["scenes"] for sh in sc["shots"] if not sh.get("reuse") and sh.get("p") and shows_people(sh)}
+
+
 def check_voice(out: Path) -> list[str]:
     vj = out / "voiced.json"
     if not vj.exists():
@@ -89,7 +95,10 @@ def check_pictures(name: str, ep: dict, img_dir: Path) -> list[str]:
             bad.append(f"{i} missing")
         elif seen.get(i) != sha1(f):
             bad.append(f"{i} {'changed since review' if i in seen else 'never reviewed'}")
-    return [f"pictures not reviewed at full size: {', '.join(bad)}"] if bad else []
+    counts = seen.get("_counts", {})
+    uncounted = [i for i in sorted(people_ids(ep)) if counts.get(i, "").split(" ")[0] != str(seen.get(i))[:8]]
+    return ([f"pictures not reviewed at full size: {', '.join(bad)}"] if bad else []) + (
+        [f"hands, feet and digits not counted: {', '.join(uncounted)} (mark_reviewed.py ID=COUNTS)"] if uncounted else [])
 
 
 def check_cards(ep: dict, out: Path) -> list[str]:

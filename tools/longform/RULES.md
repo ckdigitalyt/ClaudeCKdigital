@@ -77,6 +77,12 @@ These lines replace every older plan that alternates ghost stories and history (
 ## Pictures (look at every one at full size before approving: PLAYBOOK "Picture review gate")
 - Image quality is key; never compromise on it.
 - Count arms and hands of every person. Two each, joined to their own shoulders.
+- **Counting is written down and enforced** (owner, 31 Dec 2026: a six-toed foot reached them). Make the views with `zoom_sheets.py`
+  (one picture with people per view, then a `--crops` sheet of every hand and foot) and mark with the counts:
+  `mark_reviewed.py EP s10=h5,h4,f3/h5`. No count, no build. Four pictures per sheet is only for the side-by-side set review.
+- In the same zoom look for: jewellery on a widow (neck, ears, wrists, rings), people eating rice with forks or spoons (right hand only),
+  tools floating with no hand on them, painter's signatures, and smooth blurred patches where a signature was wiped (corners).
+- Prompts avoid the risk: hands behind the back, under a shawl or outside the frame unless the story needs them; feet out of frame.
 - The right number of people; the right age; the same face and clothes for a character across shots.
 - One style per episode: no photo-realistic picture in a painted episode.
 - Nothing out of period: no taps, sinks, pipes, door knobs, glass windows, shirts on 1890s villagers, plastic.
@@ -92,7 +98,7 @@ These lines replace every older plan that alternates ghost stories and history (
   "Good enough" is a fail: repaint it. If in doubt, imagine the owner pausing on it.
 - A vehicle or object seen in several pictures gets one fixed reference (`"props"`), a main character one checked portrait
   (`"char_img"`); look at the portraits before painting any scene.
-- After the review run `python tools/longform/mark_reviewed.py EPISODE ID ID ...`: the upload check blocks any picture
+- After the review run `python tools/longform/mark_reviewed.py EPISODE ID=COUNTS ID ...`: the upload check blocks any picture
   that was repainted or never reviewed.
 
 ## Money
