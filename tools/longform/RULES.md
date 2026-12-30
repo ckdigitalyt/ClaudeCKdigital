@@ -39,7 +39,7 @@ These lines replace every older plan that alternates ghost stories and history (
 8. **Plan 3-6 weeks ahead** (owner, 26 Dec: "we were late by few weeks"): season dates from search data, and once a week what is rising in Hindi and on
    small Bengali channels (`tools/research/lead_search.py`). Never reuse a hit's title: same theme, own angle. Draft plan: CALENDAR_2027.md.
 9. **Packaging and opening** (owner, 26 Dec, after checking MrBeast's advice against our data):
-   a. Title and thumbnail pass the evidence review on Opus 5.6 at extra effort before any script is written (owner, 29 Dec: "much more
+   a. Title and thumbnail pass the evidence review (checklist: `PACKAGING.md`; enforced by `topic_gate.py`) on Opus 5.6 at extra effort before any script is written (owner, 29 Dec: "much more
       review, research and analysis"): real hits and flops side by side, at least 10 titles and 4 thumbnail ideas, best pair chosen.
    b. One-second test: a thumbnail that cannot be understood in one second is dropped.
    c. Old-photo tone on every history thumbnail (owner, 26-27 Dec): muted, realistic colours, neutral grey-blue sky, never yellow, sunny-modern or

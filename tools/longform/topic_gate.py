@@ -8,6 +8,16 @@ Every new episode's reviews/NAME.md needs these lines; build_episode.py refuses 
     promise: what the title and thumbnail promise, in one sentence
     opens on: what the first picture shows and the first sentence says         (the same thing, not a later or earlier time)
 
+and, since the title and thumbnail review of 29 Dec 2026 (PACKAGING.md has the full checklist):
+
+    rival: VIDEO_ID | the strongest similar title
+    titles tried: 12                    (10 or more)
+    thumbnails tried: 5                 (4 or more different ideas, not letterings of one idea)
+    title: the chosen title             (100 characters or fewer, no four words in a row from the rival)
+    thumbnail words: the lettering      (2 to 5 words, none of them in the title)
+    runner-up: second title | its lettering
+    pair score: 23 of 25                (20 or more)
+
 A proof counts when the channel has under 50,000 subscribers, the video passed 10,000 views and is at most 45 days older than the review
 line "reviewed: YYYY-MM-DD". Find them with research.yml (study=starts, and study=videos).
     python tools/longform/topic_gate.py NAME
@@ -54,9 +64,38 @@ def problems(text: str) -> list[str]:
     return bad
 
 
+def words(s: str) -> list[str]:
+    return re.findall(r"[\w\u0980-\u09ff]+", s.lower())
+
+
+def packaging_problems(text: str) -> list[str]:
+    """Title and thumbnail are decided on evidence before a script is voiced (owner, 29 Dec 2026)."""
+    def field(k: str) -> str:
+        m = re.search(rf"(?mi)^\s*(?:[-*]\s*)?{re.escape(k)}:[ \t]*(\S.*)$", text)
+        return m[1].strip() if m else ""
+
+    bad = [f"{k}: is missing" for k in ("rival", "title", "thumbnail words", "runner-up") if not field(k)]
+    for k, least in (("titles tried", 10), ("thumbnails tried", 4), ("pair score", 20)):
+        m = re.match(r"\d+", field(k))
+        if not m or int(m[0]) < least:
+            bad.append(f"{k}: at least {least} needed")
+    title, art, rival = field("title"), words(field("thumbnail words")), words(field("rival").partition("|")[2])
+    if len(title) > 100:
+        bad.append(f"title: {len(title)} characters, 100 is the limit")
+    if art and not 2 <= len(art) <= 5:
+        bad.append("thumbnail words: 2 to 5 words")
+    if same := sorted(set(art) & set(words(title))):
+        bad.append(f"thumbnail words repeat the title: {', '.join(same)}")
+    runs = {tuple(rival[i:i + 4]) for i in range(len(rival) - 3)}
+    mine = words(title)
+    if any(tuple(mine[i:i + 4]) in runs for i in range(len(mine) - 3)):
+        bad.append("title: four words in a row are the rival's")
+    return bad
+
+
 def check(name: str) -> list[str]:
     f = LF / "reviews" / f"{name}.md"
-    return problems(f.read_text()) if f.exists() else [f"no review file reviews/{name}.md"]
+    return problems(f.read_text()) + packaging_problems(f.read_text()) if f.exists() else [f"no review file reviews/{name}.md"]
 
 
 if __name__ == "__main__":
