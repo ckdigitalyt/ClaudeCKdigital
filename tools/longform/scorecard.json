@@ -34,7 +34,7 @@
   "day2": {
    "impressions": 335,
    "ctr": 3.6,
-   "note": "26-27 Dec"
+   "note": "26-27 Dec; the full first day was later corrected to 520 at 3.8%; 28 Dec 419 at 5.3%"
   },
   "note": "made before forecasts were kept"
  },
@@ -44,7 +44,12 @@
   "topic": "winter night without quilts 150 years ago",
   "title": "গায়ে লেপ নেই, কম্বলও নেই! ১৫০ বছর আগে শীতের রাতে বাঙালি ঘুমোতো কীভাবে?",
   "thumb": "new thumbnail c since 27 Dec 21:00 UTC",
-  "note": "made before forecasts were kept; first day 522 impressions at 4.6%"
+  "note": "made before forecasts were kept; first day 522 impressions at 4.6%",
+  "day2": {
+   "impressions": 1507,
+   "ctr": 4.8,
+   "note": "27-28 Dec (522 at 4.6%, then 985 at 4.9%)"
+  }
  },
  "dak_harkara_raat": {
   "video": "k46A3BcS7gQ",
@@ -59,6 +64,32 @@
    "views7": 40,
    "hold30": 60,
    "why": "runner is a weak theme (median 600 views on similar channels) and our last four history videos got 150-520 impressions in the first two days; written 29 Dec before release"
+  }
+ },
+ "saban_shampoo": {
+  "topic": "bathing without soap 150 years ago",
+  "title": "কলকাতায় ছিল শ্যাম্পুর গলি, অথচ শ্যাম্পুই ছিল না! ১৫০ বছর আগে বাঙালি স্নান করতো কী দিয়ে?",
+  "thumb": "man with clay in his hair, \"চুলে মাটি! কাপড়ে ছাই!\"",
+  "new_thing": "title built on one strange true place name instead of \"no X, no Y\"",
+  "forecast": {
+   "impressions": 900,
+   "ctr": 4.8,
+   "views7": 120,
+   "hold30": 60,
+   "why": "last two history videos got 600-1,500 impressions in two days at 3.8-4.8%; proven theme, but a 255k Bengali rival since 22 Dec; written 30 Dec before release"
+  }
+ },
+ "prothom_rail": {
+  "topic": "first train in Bengal 1854",
+  "title": "রেললাইন তৈরি, রেলগাড়িটাই নেই! ১৭২ বছর আগে বাংলার প্রথম ট্রেন তবু ছাড়লো কীভাবে?",
+  "thumb": "red railway carriage standing in the sea, \"কামরা সমুদ্রে!\"",
+  "new_thing": "a true thing that looks wrong, no person in the picture",
+  "forecast": {
+   "impressions": 800,
+   "ctr": 5.0,
+   "views7": 100,
+   "hold30": 60,
+   "why": "the theme is late (0 of 9 Bengali tries since 1 Dec passed 5,000), the picture is unlike every rival; written 30 Dec before release"
   }
  }
 }

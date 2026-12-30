@@ -33,3 +33,25 @@ def test_the_ice_review_would_not_pass_today():
 def test_the_build_asks_the_gate_before_buying_a_new_voice():
     src = (LF / "build_episode.py").read_text()
     assert src.index("topic_check(ep_path.stem)") < src.index("voiced = voice(ep, out)")
+
+
+PACK = """rival: Wgt6Z6ti1ko | বাংলার প্রথম রেলগাড়ি কীভাবে চলেছিল
+titles tried: 12
+thumbnails tried: 5
+title: রেললাইন তৈরি, রেলগাড়িটাই নেই! বাংলার প্রথম ট্রেন তবু ছাড়লো কীভাবে?
+thumbnail words: কামরা সমুদ্রে!
+runner-up: another title | words
+pair score: 23 of 25
+"""
+
+
+def test_title_and_thumbnail_are_decided_before_the_voice():
+    assert topic_gate.packaging_problems(PACK) == []
+    for old, new in (("tried: 12", "tried: 3"), ("tried: 5", "tried: 1"), ("23 of", "17 of"), ("কামরা সমুদ্রে", "প্রথম ট্রেন"), ("rival:", "x:"),
+                     ("runner-up:", "x:"), ("| বাংলার", "| তৈরি রেলগাড়িটাই নেই বাংলার"), ("কামরা সমুদ্রে!", "এক দুই তিন চার পাঁচ ছয়"),
+                     ("তবু ছাড়লো", "তবু ছাড়লো " + "ক" * 60)):
+        assert old in PACK and topic_gate.packaging_problems(PACK.replace(old, new)), old
+
+
+def test_the_gate_checks_both():
+    assert any("titles tried" in p for p in topic_gate.check("saban_shampoo"))
