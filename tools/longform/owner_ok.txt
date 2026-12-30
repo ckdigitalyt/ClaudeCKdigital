@@ -1,2 +1,3 @@
 # Episodes cleared to make (since 29 Dec 2026 we clear them ourselves: AUTOPILOT.md). The automatic jobs (picture gate, daily build, painting ahead) touch only these.
 # One name per line, with the date and why after a "|". Add a name once its title, thumbnail and script reviews have passed.
+gramer_raat | 30 Dec 2026: title, thumbnail and script reviews passed (reviews/gramer_raat.md)

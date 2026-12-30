@@ -4,14 +4,2841 @@
  "series": "sekal",
  "format": "documentary",
  "lane": "history",
- "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, muted faded film tones, deep blue night with one warm lamp, every face in crisp sharp focus",
+ "keyword": "একশো বছর আগে গ্রামের রাত",
+ "endcard": "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+ "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, natural skin with fine lifelike detail, muted faded film tones, every face in crisp sharp focus",
  "setting": "Rural Bengal, India, 1926",
- "paint_setting": "Rural Bengal, India, 1926",
+ "paint_setting": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees",
+ "characters": {
+  "BABA": "a Bengali father of thirty-five, medium brown skin, short black hair, a thin moustache, wrapped in a coarse off-white cotton shawl over a white cotton dhoti",
+  "MA": "a Bengali mother of about thirty, medium brown skin, black hair parted in the middle, a plain off-white cotton sari with a narrow red border drawn over her hair, white shell bangles on both wrists",
+  "KHOKA": "a small Bengali boy of six, medium brown skin, round face, short black hair, a thin cream cotton wrap",
+  "NITAI": "a Bengali farmer of forty, medium brown skin, square clean-shaven face, short curly black hair, a faded brown cotton wrap over a white cotton dhoti",
+  "BURI": "an old Bengali woman of sixty-five, medium brown skin, fine wrinkles, grey hair in a small bun, a plain white cotton sari down to her ankles, bare wrists, bare neck, bare forehead",
+  "CHOUKIDAR": "a Bengali village watchman of fifty, medium brown skin, deep lines, grey moustache, a plain white cloth turban, a coarse dark brown woollen shawl over a white cotton dhoti",
+  "KOBIRAJ": "an old Bengali healer of sixty, medium brown skin, thin white hair, a long white moustache, a white cotton shawl over his shoulders and a white cotton dhoti",
+  "GURU": "a Bengali village schoolmaster of fifty, medium brown skin, neat grey hair, round wire spectacles, a loose white cotton shirt and a white cotton dhoti"
+ },
+ "voice_cast": {},
  "img_dir": "tools/longform/gramer_raat",
  "seed": 211,
- "prompt_mode": "lean",
- "characters": {},
- "scenes": [],
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "রাত দুটো। ছেলের গায়ে ধুম জ্বর, বাইরে ঘুটঘুটে অন্ধকার! বাবা ছেলেকে বুকে তুলে নিয়েছেন। কিন্তু যাবেন কোথায়? এ গ্রামে একজনও ডাক্তার নেই।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.16,
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Night. The father, large, seen from the waist up, sits on the earth floor and holds his small feverish son against his chest with both arms; the boy is wrapped to the chin in a patchwork kantha, eyes closed, cheeks flushed, one small folded wet white cloth on his forehead; the father looks up, eyes wide with worry; one lit hurricane lantern stands on the floor at the left; an open doorway full of dark blue night behind him",
+     "chars": [
+      "BABA",
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s01b",
+     "p": "Night, seen from far across a dark courtyard: one small thatched mud hut stands alone, its open doorway glowing warm orange, black bamboo behind it, the rest of the picture dark blue and empty",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ],
+   "chapter": "রাত দুটো, ধুম জ্বর"
+  },
+  {
+   "id": 1,
+   "narration_bn": "ফোন নেই, গাড়ি নেই, ঘরে জ্বরের একটা বড়িও নেই। আছে শুধু একটা লণ্ঠন। একশো বছর আগে এমন রাতে গ্রামের মানুষ তাহলে কী করতো?",
+   "mood": "mystery",
+   "gap": 3.4,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "Night. The father stands alone in the open doorway of his hut, seen from the chest up, his right hand holding one lit hurricane lantern up beside his face, his left hand flat on the wooden door frame, staring out into the dark, lips parted",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s02b",
+     "p": "Night, low still life: one lit hurricane lantern stands on a bare earth floor beside an empty reed mat and one round clay water pot, its warm light on a smooth mud wall, deep shadow all round",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "অথচ এ জ্বরের ওষুধ এই গ্রামেই ছিল! কবিরাজের বাড়িতে নয়, ওষুধের দোকানেও নয়। ছিল এমন একটা ঘরে, যেখানে ওষুধ খোঁজার কথা বাবার মাথাতেই আসেনি। কোন ঘর, সেটা বাবার সঙ্গেই জানবেন।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "Night, seen from a little above: a sleeping flat village of low thatched mud huts among mango trees and bamboo, every hut dark, one single tiny doorway glowing orange far away",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s03b",
+     "p": "Night still life in a healer's hut: a black stone mortar and pestle, three small clay jars tied with cloth and a bundle of dried roots on a low wooden shelf, dim warm light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    },
+    {
+     "id": "s03c",
+     "p": "Night: the front of one small closed village shop, its wooden shutters shut, one empty wooden bench in front, faint warm light on the wood",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s03d",
+     "p": "Night: one closed plain wooden double door in a mud wall under a low thatched eave, faint warm light falling across the wood from the left, deep blue darkness all round",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "ধরা যাক, বাড়িটা নদিয়ার এক গ্রামে। উনিশশো ছাব্বিশ সাল, কার্তিক মাসের শেষ। এই পরিবার আর এই রাতটা কল্পনার। চারপাশের কথাগুলো সেকালের বই, পত্রিকা আর সরকারি রিপোর্ট থেকে নেওয়া।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Blue dusk over a wide level field of ripe rice, a low dark line of village trees and thatched roofs far away, thin white mist lying on the field, one narrow earth path leading in",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s01bu",
+     "reuse": "s01b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s04b",
+     "p": "Still life: one thick old book bound in plain dark red cloth lies closed on top of a bundle of old brown papers tied with string, a brass oil lamp burning beside it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    }
+   ],
+   "texts": [
+    {
+     "text": "১৯২৬",
+     "say": "উনিশশো ছাব্বিশ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "আগে একটা খটকা মেটাই। এ বাড়িতে ঘড়ি নেই। তাহলে রাত যে দুটো, সেটা বোঝা গেল কী করে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s05",
+     "p": "Night. The father sits on the earth floor beside the lantern, his head turned to one side, listening hard, eyes looking away into the dark, both hands resting on his knees",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s07",
+     "p": "Night: a huge dark blue sky crowded with small stars over the black outline of two thatched roofs and one tall palm tree",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "শেয়ালের ডাকে! রবীন্দ্রনাথের গল্পেই আছে, সারা গ্রাম যখন ঘুমে, শেয়ালের দল তখন চৌকিদারের মতো প্রহরে প্রহরে হাঁক দিয়ে যায়।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Night: one golden jackal stands on a low earth ridge between dark fields, its muzzle lifted to the sky, howling, its breath a thin mist, small stars behind it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s03u",
+     "reuse": "s03",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 0.6,
+     "gain": 0.2
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "এক প্রহর মোটামুটি তিন ঘণ্টা। মাঝরাতের ডাক অনেকক্ষণ হয়ে গেছে, তার পরেরটা এখনও বাকি। মানে দুটোর আশেপাশে। ভোর হতে ঢের দেরি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s07u",
+     "reuse": "s07",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s02bu",
+     "reuse": "s02b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "মা কপালে জলপটি দিচ্ছেন। দিতে না দিতেই ন্যাকড়া গরম! অথচ মাঝরাতে এই ছেলেই বলছিল, মা, বড্ড শীত করছে। কাঁথার ওপর কাঁথা চাপিয়েও কাঁপুনি থামেনি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Night. The mother sits on a reed mat, bending over her small son who lies on his back under a patchwork kantha, eyes closed; her right hand presses a folded wet white cloth on his forehead, her left hand rests on his chest",
+     "chars": [
+      "MA",
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s08b",
+     "p": "Close view at night: two brown hands with white shell bangles wring a wet white cloth over a round brass bowl of water, drops falling, warm lantern light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s08c",
+     "p": "Night. The small boy lies curled on his side under a high heap of two thick patchwork kanthas pulled up to his chin, only his face showing, eyes tightly shut, teeth clenched, shivering",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "আগে কাঁপুনি, তারপর আগুন। কথাটা মনে রাখবেন। জ্বরটার নাম লুকিয়ে আছে ওইখানেই।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Night, close view: the small boy's face on a plain white pillow, eyes closed, cheeks and ears flushed red, lips dry and a little open, a folded wet white cloth on his forehead, warm lantern light",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s09b",
+     "p": "Night, close view: the mother's tired face lit from below by a lantern, her eyes lowered and full of worry, her right hand holding the edge of her sari at her chin",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "বাবা লণ্ঠনের পলতেটা একটু নামিয়ে দিলেন। কেরোসিন নগদ পয়সায় কেনা, রাতও অনেক বাকি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "Night. The father kneels on the earth floor in front of one hurricane lantern, his right hand on the small wheel at its side turning the flame low, his left hand resting on his knee, his face lit softly from below",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s02bv",
+     "reuse": "s02b",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "কাউকে তো ডাকতেই হবে। সবচেয়ে কাছে পাশের বাড়ির নিতাই। লণ্ঠনটা ছেলের কাছে রেখে বাবা অন্ধকার উঠোন পেরোলেন। ডাকলেন, ও নিতাই!",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Night, seen from behind: the father walks alone across a dark mud courtyard towards one dark thatched hut, both arms hanging at his sides, his bare feet on the swept earth, faint warm light falling on his back from an open doorway behind us",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s11b",
+     "p": "Night. The father stands close before a closed plain wooden door, seen from the side, his right hand cupped beside his open mouth, calling, his left hand flat on the door, cool starlight on his face and a faint warm glow from far behind him",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ],
+   "chapter": "দরজা খোলে না কেন?",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "সাড়া নেই। অথচ ভেতরে কে যেন নড়লো! তার মানে নিতাই জেগে আছেন। জেগেও চুপ করে আছেন।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s11c",
+     "p": "Night, close view from outside: one closed narrow door of rough vertical planks in the mud wall of a small thatched hut, a thin dark crack down its middle, one round clay water pot beside the low mud step, cool blue starlight on the wood",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s12",
+     "p": "Night, dark hut: the farmer sits bolt upright on a reed mat, his back against a mud wall, eyes wide open, lips pressed shut, both hands gripping the edge of a cotton cover on his knees, one thin line of pale blue light on his face from a door crack",
+     "chars": [
+      "NITAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a dark mud-walled thatched hut in rural Bengal, India, 1926, deep night, faint blue starlight"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "আবার ডাক। এবারও কেউ কথা বললো না। ছেলেটা জ্বরে পুড়ছে, আর পাশের বাড়ির লোক দরজা খুলছে না! এ কেমন পড়শি?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Night, close view from the side: the father leans his forehead against a closed wooden door, eyes shut, his right palm flat on the wood, his left arm hanging at his side, cool blue starlight on his cheek",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s09u",
+     "reuse": "s09",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "নিতাই খারাপ মানুষ নন। নিতাই ভয়ে কাঠ! লোকে বলতো, মাঝরাতে নাম ধরে ডাকে নিশি। সাড়া দিলেই সর্বনাশ।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s12u",
+     "reuse": "s12",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s14b",
+     "p": "Night: an empty narrow earth path between two walls of black bamboo, white mist lying low on it, dark blue stillness",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "ভয়টা আসলে আরও অদ্ভুত। উনিশশো এক সালের প্রবাসী পত্রিকায় আছে, সেকালে কারও কঠিন অসুখ হলে একজন লোক নাকি ঘোর রাতে বেরোতো। হাতে একটা মুখকাটা ডাব।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Night, seen from behind: one Bengali man of forty, medium brown skin, short black hair, in a dark brown shawl and white dhoti, walks away down a narrow earth path between banana plants, carrying one green coconut in both hands in front of him, faint warm light ahead",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s15b",
+     "p": "Close view at night: two brown hands hold one smooth green coconut whose top is cut open to a small round white hole, clear water inside, warm light from the left",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s04bu",
+     "reuse": "s04b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.8
+    }
+   ],
+   "texts": [
+    {
+     "text": "১৯০১",
+     "say": "উনিশশো এক",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "বাড়ি বাড়ি ঘুরে সে নাম ধরে ডাকতো। যেই কেউ সাড়া দিলো, অমনি ডাবের মুখ বন্ধ! সেই ডাবের জল খেয়ে রোগী উঠবে সেরে। আর রোগ গিয়ে চাপবে, যে সাড়া দিয়েছে, তার ঘাড়ে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Night: one Bengali man of forty, medium brown skin, short black hair, in a dark brown shawl and white dhoti, stands still before the closed wooden door of a mud hut, seen from the side, one green coconut held in both hands at his chest, his lips open in a low call",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s15bu",
+     "reuse": "s15b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s16c",
+     "p": "Night: a thin Bengali man of thirty, medium brown skin, sits up on a reed mat under a cotton cover and drinks from a green coconut held in both his hands, eyes closed, warm lamp light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "এবার নিতাইয়ের জায়গায় নিজেকে ভাবুন। পাশের বাড়িতে সত্যিই একটা ছেলে জ্বরে বেহুঁশ। আর তার বাবাই কিনা অন্ধকারে দাঁড়িয়ে নাম ধরে ডাকছেন! খুলতেন দরজা?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s12v",
+     "reuse": "s12",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s17",
+     "p": "Night, from inside a dark hut: a closed plank door with narrow cracks, pale blue starlight shining through the cracks in thin lines across the earth floor, the shadow of one standing man on the lines",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a dark mud-walled thatched hut in rural Bengal, India, 1926, deep night, faint blue starlight"
+    },
+    {
+     "id": "s13u",
+     "reuse": "s13",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 1.0,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "বাঁচার একটা নিয়মও ছিল। তিনবার না ডাকলে সাড়া দিতে নেই। তিনবার ডাকলে তবে বোঝা যেতো, নিশি নয়, মানুষ।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "Night, inside a dark hut: the farmer stands with his left ear close to a closed plank door, listening, his right palm flat on the wood, his left arm hanging at his side, a thin line of pale blue light on his cheek",
+     "chars": [
+      "NITAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a dark mud-walled thatched hut in rural Bengal, India, 1926, deep night, faint blue starlight"
+    },
+    {
+     "id": "s11bu",
+     "reuse": "s11b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "নিতাই! খোকার বড্ড জ্বর রে ভাই! এই নিয়ে তিনবার। ভেতরে খিল নামার শব্দ। দরজা খুলে গেল।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Close view at night: one brown hand lifts a thick wooden bar from the inside of a plank door, pale blue light in the crack",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a dark mud-walled thatched hut in rural Bengal, India, 1926, deep night, faint blue starlight"
+    },
+    {
+     "id": "s19b",
+     "p": "Night: the farmer stands in his just opened doorway, seen from the waist up, both hands on the edges of the open plank door, his face relieved, cool starlight on one cheek and a faint warm glow from across the courtyard on the other, the hut behind him dark",
+     "chars": [
+      "NITAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "নিতাই বেরিয়ে এলেন লাঠি হাতে। পেছন পেছন তাঁর বুড়ি মা, কাঁখে এক কলসি ঠান্ডা জল। কেউ একটা প্রশ্নও করলেন না।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Night: the farmer strides across a mud courtyard towards us, a tall bamboo staff in his right hand, his left hand holding his wrap closed at the chest, warm light on his face",
+     "chars": [
+      "NITAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s20b",
+     "p": "Night: the old woman walks across a mud courtyard carrying one round clay water pot on her left hip, her left arm round it, her right hand lifting the hem of her sari a little, warm light on her calm face",
+     "chars": [
+      "BURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "ঠিক তখন রাস্তায় একটা আলো দুলে উঠলো। আলোটা সোজা এই বাড়ির দিকেই আসছে। এত রাতে আবার কে?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "Night: far down a dark earth path between black bamboo one tiny orange lantern light comes nearer, its glow on the mist, everything else dark blue",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s21b",
+     "p": "Night, low close view: the bare feet and white dhoti hem of one walking man on an earth path, one lit hurricane lantern swinging beside his knee, a bamboo staff touching the ground",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ],
+   "chapter": "রাত জাগাই যাঁর চাকরি",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 1.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "চৌকিদার! রাত জাগাই তাঁর চাকরি। উনিশশো দশ সালের সরকারি বইয়ে দেখছি, নদিয়া জেলায় চৌকিদার ছিলেন প্রায় সাড়ে তিন হাজার। চারশো ছত্রিশ জন গ্রামবাসী পিছু একজন পাহারাদার।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "Night, seen from the chest up: the watchman lifts one lit hurricane lantern beside his face with his left hand, his right hand holding a tall bamboo staff, looking straight at us with sharp kind eyes",
+     "chars": [
+      "CHOUKIDAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s04bv",
+     "reuse": "s04b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.8
+    },
+    {
+     "id": "s21u",
+     "reuse": "s21",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "texts": [
+    {
+     "text": "৪৩৬ জনে ১ জন",
+     "say": "চারশো ছত্রিশ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "কিন্তু তাঁকে দেখে মায়ের বুকটা ছ্যাঁৎ করে উঠলো। কেন জানেন? শুধু চোর ধরা নয়। কোন ঘরে কে জন্মালো, কোন ঘরে কে মারা গেল, সে খবরও পৌঁছে দিতে হতো চৌকিদারকেই।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Night: the mother looks up suddenly in fear, seen from the chest up, her right hand pressed to her chest, eyes wide, lantern light on her face",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s23b",
+     "p": "Soft light: one newborn Bengali baby sleeps wrapped in a plain white cotton cloth on a folded cotton kantha, only its small face showing",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s23c",
+     "p": "The watchman stands before a wooden table with his right hand raised as he speaks, his left hand holding his staff; behind the table one Bengali clerk of forty in a white shirt bends over a large open ledger of blank pages, a pen in his right hand",
+     "chars": [
+      "CHOUKIDAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A plain room with lime-washed walls and dark wooden furniture in Bengal, India, 1920s, warm lamplight"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "চৌকিদার বোধহয় বুঝলেন। নরম গলায় বললেন, ও খবর নিতে আসিনি, মা। আলো দেখে এলাম। কাকে ডেকে আনতে হবে, বলো।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s24",
+     "p": "Night, close view: the watchman bends his head a little and smiles gently, his right hand flat on his chest, his left hand holding a lit lantern low",
+     "chars": [
+      "CHOUKIDAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    },
+    {
+     "id": "s24b",
+     "p": "Night: the father stands in his courtyard, seen from the waist up, both palms pressed together before his chest in thanks, eyes wet, warm light on his face",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "কাকে, সে কথায় আসছি। আগে পথটা দেখুন। সরু মেঠো রাস্তা, দু'পাশে ঝোপ, ঘাসে শিশির। আর সেই ঘাসে যার ভয়, তার নাম এ উঠোনে কেউ মুখে আনবে না।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Night, very low view along a narrow earth path: tall wet grass full of shining dew drops on both sides, a faint warm lantern light far down the path",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s25b",
+     "p": "Night, close view: the old woman, seen from the chest up, holds one finger of her right hand upright before her closed lips, eyes serious, lantern light from the left",
+     "chars": [
+      "BURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "কারণ রাতে তার নাম করতে নেই! সে আমলেরই এক প্রবন্ধে আছে, সন্ধের পর বাংলার লোক সাপের নাম নিতো না। বাঘেরও না, চোর-ডাকাতেরও না। নাম করলে যদি এসে পড়ে!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s14bu",
+     "reuse": "s14b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s26",
+     "p": "Night, close to the ground: one brown patterned snake lies in loose coils in wet green grass beside an earth path, its head resting on its body, dew on the grass, faint warm light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s25bu",
+     "reuse": "s25b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "হাসবেন না। ওই সরকারি বই বলছে, শুধু নদিয়াতেই বছরে প্রায় চারশো মানুষ মারা যেতেন সাপের কামড়ে। গড়ে রোজ একজন!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Night: one cobra stands raised with its hood spread on a bare earth path, seen from the side, faint warm light on its scales, dark grass behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s25u",
+     "reuse": "s25",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ],
+   "texts": [
+    {
+     "text": "বছরে প্রায় ৪০০ জন",
+     "say": "চারশো মানুষ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "তবু যেতে হবে। কিন্তু কার কাছে? উনিশশো একুশের জনগণনা বলছে, বাংলায় মোটামুটি হাজার জন পিছু একজন চিকিৎসক। শুনে মনে হচ্ছে, এ তো বেশ ভালো!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s20u",
+     "reuse": "s20",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s28",
+     "p": "Morning: one Bengali census clerk of thirty in a white shirt and dhoti sits on a low stool in a mud courtyard, a large flat book of blank pages on his knees and a pen in his right hand, facing one old farmer who sits on the ground",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    }
+   ],
+   "chapter": "কাকে ডাকবে?"
+  },
+  {
+   "id": 28,
+   "narration_bn": "পরের লাইনটা শুনুন তাহলে। এঁদের বেশির ভাগেরই সম্বল একটু গাছগাছড়ার জ্ঞান, দু-চারটে মামুলি ওষুধ, আর রোগীকে ভরসা দেওয়ার মতো কিছু কায়দা আর বুলি!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "A lean Bengali healer of fifty, medium brown skin, long black hair, a saffron cotton wrap, sits on a mat behind small heaps of dried roots and leaves and two clay jars, holding up one twisted root in his right hand with a proud smile",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s29b",
+     "p": "Close still life from above on a reed mat: small separate heaps of dried leaves, bark, twisted roots and seeds, one small brass scale beside them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s29c",
+     "p": "A lean Bengali healer of fifty with long black hair and a saffron cotton wrap leans forward and whispers, his right hand raised with spread fingers, one worried Bengali farmer listening close beside him",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "আর ছিল হোমিওপ্যাথি ওষুধের বাক্স! বিজ্ঞাপন বলতো, সামান্য বাংলা জানলেই হলো। সঙ্গের বই দেখে যে কেউ ওষুধ দিতে পারবেন। বাবা ও পথে গেলেন না। ছেলের কপাল আরও গরম। চাই পাশ করা ডাক্তার।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Close still life: one open small teak wood box, its inside divided into rows of little round holes, each hole holding one tiny corked glass bottle, a small plain cloth-bound book beside it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    },
+    {
+     "id": "s30b",
+     "p": "A Bengali man of thirty in a white shirt sits cross-legged at a low table by a lamp, reading a small book held in his left hand, his right hand hovering over an open wooden box of tiny corked bottles, puzzled face",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A plain room with lime-washed walls and dark wooden furniture in Bengal, India, 1920s, warm lamplight"
+    },
+    {
+     "id": "s30c",
+     "p": "Close view: tiny round white sugar pills roll from one small glass bottle in a brown hand into the open palm of the other hand, warm lamplight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    },
+    {
+     "id": "s09v",
+     "reuse": "s09",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "কিন্তু ডাক্তার কই? নদিয়ার সেই সরকারি বইটা এই রাতের ষোলো বছর আগের। গুনে দেখলাম, গোটা জেলায় হাসপাতাল আর ডাক্তারখানা মোটে তেইশটা!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Morning: one small single-storey whitewashed brick dispensary with a tiled veranda and two green wooden doors stands alone beside a dusty road, flat green fields all round",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s04bx",
+     "reuse": "s04b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.8
+    },
+    {
+     "id": "s04u",
+     "reuse": "s04",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "texts": [
+    {
+     "text": "২৩টা ডাক্তারখানা",
+     "say": "তেইশটা",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "মানে, এগারো মাইল লম্বা আর এগারো মাইল চওড়া একটা এলাকায় গড়ে একখানা! তার একটা আবার চালাতেন রবীন্দ্রনাথ ঠাকুর, শিলাইদহে।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s32u",
+     "reuse": "s32",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s33b",
+     "p": "Morning: one small white dispensary with a thatched veranda stands on the green bank of a very wide calm river, one brown-sailed country boat on the water",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "ডাক্তার রাজি হলেও, আসবেন কীসে? তারাশঙ্করের আরোগ্য নিকেতন উপন্যাসে একজন আসেন লাল ঘোড়ায় চেপে, আর একজন পালকিতে। সে খরচ দেবে কে?",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "A Bengali doctor of forty, medium brown skin, black moustache, a dark buttoned-up coat and riding breeches, rides one big reddish-brown horse along an earth road, both hands on the reins, seen from the side",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s34b",
+     "p": "Evening, side view: one closed wooden palanquin hangs from a long thick pole on an earth road, carried on the shoulders by two lean bearers in white loincloths in front and two behind, one lantern hanging from the pole",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "এ বাড়ির বাবা ট্যাঁকে হাত দিয়ে দেখলেন। আনা কয়েক আছে। ওতে ডাক্তার হয় না। কথাটা আর উঠলোই না।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "Close view at night: one open brown palm holding four old copper coins and one small silver coin, the other hand holding the untied corner of a white cotton dhoti, warm lantern light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s02u",
+     "reuse": "s02",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "ঠিক হলো, কবিরাজমশাই। মাঠের ওপারে বাড়ি। লণ্ঠন নিয়ে আগে আগে চৌকিদার, পেছনে নিতাই। দেখতে দেখতে আলোটা ছোট হয়ে মিলিয়ে গেল।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Night, seen from behind: the watchman walks ahead along a narrow field path with one lit lantern in his left hand and his staff in his right hand, the farmer follows close behind him with a tall bamboo staff in his right hand, his left arm hanging at his side, dark flat fields on both sides",
+     "chars": [
+      "CHOUKIDAR",
+      "NITAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    },
+    {
+     "id": "s21v",
+     "reuse": "s21",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.0,
+     "gain": 0.1
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "এই ফাঁকে আপনাকে একটা সূত্র দিই। ওষুধটা যে ঘরে ছিল, সে ঘরে বাবা ক'দিনই বা গেছেন! কিন্তু এই ছেলেটা যায় রোজ।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s03dv",
+     "reuse": "s03d",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s38",
+     "p": "Night still life in the corner of a hut: one small wooden-framed black slate leans against the mud wall beside a little cloth bundle and a short piece of white chalk, faint warm lantern light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "ঘরে শুধু অপেক্ষা। নিতাইয়ের মা পাখা নাড়ছেন, মা জলপটি বদলাচ্ছেন। বাবা ঠায় তাকিয়ে আছেন দরজার দিকে। দূরে শেয়াল ডাকলো। রাতের তৃতীয় প্রহর শেষ, মানে তিনটে।",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s39",
+     "p": "Night: the old woman sits on the earth floor, seen from the waist up, slowly waving one round palm-leaf fan with her right hand, her left hand in her lap, watching over someone, lantern light",
+     "chars": [
+      "BURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s08u",
+     "reuse": "s08",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s39b",
+     "p": "Night, seen from behind: the father sits on the threshold of the open doorway, his shawl round his shoulders, both arms round his knees, looking out into the dark blue courtyard",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s06u",
+     "reuse": "s06",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "w": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 8.5,
+     "gain": 0.16
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "তারপর, আলো! কবিরাজমশাই এসেই ছেলের কবজি ধরে চোখ বুজলেন। নাড়ি দেখছেন। ঘরে কারও মুখে কথা নেই। শেষে চাদরের খুঁট খুলে বের করলেন এক পুরিয়া চূর্ণ।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s21x",
+     "reuse": "s21",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "w": 0.7
+    },
+    {
+     "id": "s40",
+     "p": "Night: the old healer sits on the earth floor beside the bed, seen from the waist up, eyes closed in concentration, three fingers of his right hand on the small wrist of a child's arm that lies on a patchwork kantha, his left hand resting on his own knee",
+     "chars": [
+      "KOBIRAJ"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s40c",
+     "p": "Close view at night: two old brown hands untie a knot in the corner of a white cotton shawl, one small folded white paper packet lying in it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "দীনেন্দ্রকুমার রায় লিখে গেছেন, সেকালে গ্রামের কবিরাজের দর্শনী ছিল আট গণ্ডা পয়সা, মানে আট আনা। ওতেই রোগী যতদিন না সারে, দু'বেলা এসে নাড়ি দেখে যেতেন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s41",
+     "p": "Morning: the old healer walks along a village path towards us, a closed black umbrella in his right hand, his left hand holding his shawl, a calm smile",
+     "chars": [
+      "KOBIRAJ"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s36u",
+     "reuse": "s36",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s40u",
+     "reuse": "s40",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "ভোরের ঠিক আগে মা চমকে উঠলেন। ছেলের কপাল ভিজে! না, জলপটির জল নয়। ঘাম। ঘাম দিয়ে জ্বর ছাড়ছে!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "Before dawn: the mother bends close over the bed, seen from the waist up, her right palm on a child's forehead, her left hand on the patchwork kantha, her face just turning from fear to joy, lips open, pale blue light in the doorway behind her",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s42b",
+     "p": "Close view: the small boy's sleeping face, calm and relaxed, many tiny clear drops of sweat shining on his forehead and nose, soft warm light",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.8,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "দূরে কোন পাড়ায় মোরগ ডাকলো। ছেলে চোখ মেলে বললো, মা, খিদে পেয়েছে। সারা রাত যাঁর চোখে এক ফোঁটা জল দেখা যায়নি, সেই মা এবার হাউহাউ করে কেঁদে ফেললেন।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "Dawn: one red and brown rooster stands on the ridge of a thatched roof, neck stretched, beak open, a pale pink and gold sky behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s43b",
+     "p": "Dawn: the small boy lies on a white pillow under a patchwork kantha, his eyes open and clear, a weak sweet smile, soft gold light on his face",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s43c",
+     "p": "Dawn, close view: the mother cries with relief and smiles at the same time, tears on her cheeks, her right hand holding the edge of her sari to her mouth, soft gold light",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "সবাই হাসছে। শুধু নিতাইয়ের মা হাসছেন না। আস্তে আস্তে বললেন, আগে কাঁপুনি, তারপর আগুন, শেষে ঘাম। এ পালাজ্বর, বউমা। একটা রাত ছাড় দেবে, তারপর আবার আসবে।",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s44",
+     "p": "Dawn: the old woman sits against a mud wall, seen from the chest up, not smiling, her eyes lowered, both hands resting on the round palm-leaf fan in her lap, soft pale light on one side of her face",
+     "chars": [
+      "BURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s43bu",
+     "reuse": "s43b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ],
+   "chapter": "জ্বর আবার আসবে"
+  },
+  {
+   "id": 42,
+   "narration_bn": "ঠিক ধরেছেন বুড়ি মা। ম্যালেরিয়ার সবচেয়ে চেনা চেহারা এটাই। ক'ঘণ্টা ভুগিয়ে নিজেই চলে যায়। আর প্রথম কাঁপুনির মোটামুটি আটচল্লিশ ঘণ্টার মাথায়, ফের কাঁপুনি!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s44u",
+     "reuse": "s44",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s45",
+     "p": "Extreme close view of one thin mosquito with spotted wings standing on brown skin, its body tilted up, warm light, dark soft background",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s08cu",
+     "reuse": "s08c",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ],
+   "texts": [
+    {
+     "text": "৪৮ ঘণ্টা",
+     "say": "আটচল্লিশ ঘণ্টার",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "এবার একটা ধাঁধাও মিলে গেল। এত রকম টোটকায় লোকের এত ভরসা কেন? এ জ্বর তো খানিক পরে এমনিই নামে! তার আগে যে যা খাওয়াবে, নাম হবে তারই।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29u",
+     "reuse": "s29",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s29bu",
+     "reuse": "s29b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    },
+    {
+     "id": "s40cu",
+     "reuse": "s40c",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "কিন্তু আসল ওষুধ না পড়লে এ জ্বর ফিরে ফিরে আসে, প্রাণও নিতে পারে। হাতে মোটে দু'দিন। ছেলেটা এমনিতেই নেতিয়ে পড়েছে। বাবা এবার যাবেন কোথায়?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "Morning: the father stands in his courtyard, seen from the waist up, looking away down the empty village path, his right hand on a bamboo post, his left arm hanging at his side, tired red eyes, worried",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s42bu",
+     "reuse": "s42b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "যেতে হলো না। একটু বেলা হতেই উঠোনে চটির শব্দ। চোখে গোল চশমা, পাঠশালার গুরুমশাই! ছেলেটা পড়তে আসেনি কেন, খোঁজ নিতে এসেছেন।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s48b",
+     "p": "Morning: the schoolmaster stands at the bamboo gate of a mud courtyard, seen from the waist up, a closed black umbrella in his left hand, his right hand on the gate, a kind questioning look",
+     "chars": [
+      "GURU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s38u",
+     "reuse": "s38",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ],
+   "chapter": "যে ঘরে ওষুধ ছিল",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 1.2,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "সব শুনে তিনি অবাক। ওষুধ খুঁজছো? ওষুধ তো আমার পাঠশালাতেই আছে!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "Morning, close view: the schoolmaster's face, eyebrows raised above his round spectacles, mouth open in surprise, his right hand pointing back over his shoulder",
+     "chars": [
+      "GURU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s49b",
+     "p": "Morning, close view: the father stares in astonishment, eyes wide, mouth a little open, soft daylight on his face",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "ঠিক শুনলেন। পাঠশালায়! কারণ সেকালের অনেক গ্রামে পাঠশালা আর ডাকঘর ছিল একই ঘরে। যিনি গুরুমশাই, তিনিই পোস্টমাস্টার। এদিকে নামতা, ওদিকে চিঠি।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "Morning: one small thatched mud house with an open veranda, a plain wooden double door standing open, one round red iron letter box on a post beside the step, two small wooden slates on the veranda floor",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s38v",
+     "reuse": "s38",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.7
+    },
+    {
+     "id": "s50b",
+     "p": "Morning: the schoolmaster sits cross-legged behind a low wooden desk, a stack of plain envelopes under his left hand, his right hand holding one letter; at the right one small boy sits on a mat writing on a black slate",
+     "chars": [
+      "GURU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "আর ডাকটিকিটের পাশেই বিক্রি হতো ম্যালেরিয়ার ওষুধ, কুইনিন! আঠারোশো বিরানব্বই সাল থেকে বাংলার ডাকঘরে সরকার এটা বেচতো। গোড়ায় দাম ছিল এক পুরিয়া এক পয়সা। পরে এলো বড়ির টিউব।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s51",
+     "p": "Close view from above: an open wooden desk drawer, on the left a small sheet of plain red postage stamps, on the right a neat stack of small folded white paper packets",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    },
+    {
+     "id": "s50bu",
+     "reuse": "s50b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s51c",
+     "p": "Close view: one brown hand lays one old copper coin on a wooden desk beside one small folded white paper packet, soft morning light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    },
+    {
+     "id": "s51d",
+     "p": "Close view: one small narrow corked glass tube full of round white tablets lies on a wooden desk beside three small silver coins, soft morning light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    }
+   ],
+   "texts": [
+    {
+     "text": "কুইনিন!",
+     "say": "কুইনিন",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "নদিয়ার সেই তেইশটা ডাক্তারখানা মনে আছে? ওই একই বইয়ে ডাকঘর কত জানেন? একশো তেতাল্লিশটা! আর কুড়ির দশকে গোটা বাংলার তিন হাজারেরও বেশি ডাকঘরে মিলতো কুইনিন।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s50u",
+     "reuse": "s50",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s32v",
+     "reuse": "s32",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    },
+    {
+     "id": "s51u",
+     "reuse": "s51",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ],
+   "texts": [
+    {
+     "text": "১৪৩টা ডাকঘর",
+     "say": "একশো তেতাল্লিশটা",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "পাঠশালা থেকে এলো কুইনিনের টিউব। গুরুমশাই একটা বড়ি বের করে দিলেন। মুখে দিয়েই ছেলে থু থু করে একশা। কী তেতো! তারও উপায় লেখা আছে সে আমলের স্বাস্থ্যের বইয়ে। বড়িটা কলার ভেতর পুরে গিলে ফেলো!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "Morning: the schoolmaster sits on the edge of a mat, seen from the waist up, tipping one small white tablet from a small narrow glass tube in his left hand into his open right palm, smiling kindly over his spectacles",
+     "chars": [
+      "GURU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s58b",
+     "p": "Morning, close view: the small boy wrinkles his nose at a bitter taste, eyes squeezed shut, lips pressed together, both hands holding the edge of his kantha",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s58c",
+     "p": "Close view: one brown hand holds one half-peeled small ripe yellow banana, one tiny round white tablet pressed into the soft top of the fruit",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "কাজ হবে তো? সেটা জানা যাবে কাল রাতে। ততক্ষণে একটা প্রশ্ন। ওষুধ এত কাছে, তবু বাবা জানতেন না কেন?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s42bv",
+     "reuse": "s42b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s49bu",
+     "reuse": "s49b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "শুধু বাবা নন। উনিশশো এগারো সালে ঢাকা জেলার ম্যালেরিয়ায় ভোগা এক এলাকায় খোঁজ নেওয়া হলো ছ'শো গ্রামবাসীর কাছে। কুইনিন কিনেছেন? কাউকে কিনতে শুনেছেন? আন্দাজ করুন তো, হ্যাঁ বলেছিলেন ক'জন?",
+   "mood": "mystery",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s54",
+     "p": "Morning: one Bengali health inspector of thirty-five in a dark buttoned-up coat stands in a village lane with a small open notebook in his left hand and a pencil in his right hand, facing one old farmer in a white dhoti",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s54b",
+     "p": "Close view: one old Bengali farmer of sixty, medium brown skin, short white beard, shakes his head slowly, his right hand open and empty at chest height",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s51cu",
+     "reuse": "s51c",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "পাঁচজন। ছ'শো জনে মোটে পাঁচজন!",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "Still life on a dark wooden table: at the left a tiny pinch of white rice grains, at the right one huge high mound of brown unhusked rice, wide empty dark wood between them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    }
+   ],
+   "texts": [
+    {
+     "text": "৬০০ জনে ৫ জন!",
+     "say": "মোটে পাঁচজন",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "হিসেবটা ছেপেছিলেন বাংলার স্বাস্থ্যকর্তা ডাক্তার বেন্টলি, আমাদের এই রাতের ঠিক আগের বছর। আক্ষেপ করে লিখেছেন, সবাই ধরে নিয়েছিল, সস্তা হলেই লোকে কিনবে। ওষুধটা কী কাজে লাগে, সেটা কেউ ভালো করে বোঝায়নি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "A British health officer of fifty, pale skin, grey hair, in a light cotton suit, sits at a big wooden desk, a pen in his right hand resting on a blank sheet, his left hand on his forehead, thoughtful",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A plain room with lime-washed walls and dark wooden furniture in Bengal, India, 1920s, warm lamplight"
+    },
+    {
+     "id": "s56b",
+     "p": "Close still life: a wooden shelf in a village room with one neat row of small narrow corked glass tubes of white tablets, untouched and grey with dust, one thin cobweb in the corner",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    },
+    {
+     "id": "s51v",
+     "reuse": "s51",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "উল্টে ভয় ছিল, কুইনিন খেলে জ্বর নাকি আটকে যায়! আর মজাটা দেখুন। সেই আটকানো জ্বরের ওষুধ বলে গ্রামে-গঞ্জে যে বোতল বিকোতো, তার অনেকগুলোর ভেতরেই লুকোনো থাকতো কুইনিন!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s57",
+     "p": "Close view: one Bengali man of forty, medium brown skin, turns his face away with closed lips and raises his right palm to refuse one small white tablet held out to him on another open palm",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s57b",
+     "p": "Morning at a village market: one Bengali medicine seller of forty in a black coat and white dhoti holds up one brown glass bottle in his right hand, his left hand resting on the table, a friendly smile, a low wooden table of plain brown bottles in front of him",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s57c",
+     "p": "Close still life: one plain brown glass bottle with a cork and a blank cream label stands in warm light, fine white powder swirling slowly inside the brown liquid",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "On a clean wooden table in Bengal, India, 1920s, warm lamplight, deep brown shadow behind"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "সব গ্রামের ছবি অবশ্য এক নয়। দীনেন্দ্রকুমারের লেখায় আর এক গ্রামে কুইনিন এত চলতো যে নিন্দুকে বলতো, পোস্টমাস্টার ওই কমিশনেই বাড়িতে দালান তুলে ফেলেছেন! খবর যেখানে পৌঁছেছে, ওষুধও সেখানে ঘরে ঢুকেছে।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s57d",
+     "p": "Morning: one stout Bengali village postmaster of fifty, medium brown skin, neat black hair, grey moustache, a clean white cotton shirt and white dhoti, stands before one small new whitewashed brick house between thatched mud huts, both hands on his hips, a proud smile",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
+    },
+    {
+     "id": "s57e",
+     "p": "Close view: two brown hands stack old copper coins into three neat little piles on a wooden desk beside one small narrow corked glass tube of white tablets, soft morning light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Inside a small thatched village schoolroom with smooth mud walls in rural Bengal, India, 1926, soft morning light"
+    },
+    {
+     "id": "s50v",
+     "reuse": "s50",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "মাঝের রাতটা ভালোয় ভালোয় কাটলো। তারপর এলো সেই রাত। মাঝরাতের শেয়াল ডাকলো। মা কাঁথা হাতে তৈরি, বাবার হাত ছেলের কপালে। কারও চোখে ঘুম নেই। এই বুঝি কাঁপুনি এলো!",
+   "mood": "mystery",
+   "gap": 0.9,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s06v",
+     "reuse": "s06",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "w": 0.7
+    },
+    {
+     "id": "s59",
+     "p": "Night: the mother sits awake on the earth floor, seen from the waist up, holding one folded patchwork kantha against her chest with both arms, watching with wide tired eyes, lantern light",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s59b",
+     "p": "Night: the father sits beside the bed, bending forward, his right palm on the forehead of his small son who sleeps on his back under a patchwork kantha, his left hand resting on his own knee, one lit hurricane lantern on the floor at the left",
+     "chars": [
+      "BABA",
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ],
+   "chapter": "আবার সেই রাত",
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 5.4,
+     "gain": 0.16
+    },
+    {
+     "kind": "heartbeat",
+     "at": 11.0,
+     "gain": 0.14
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "narration_bn": "এলো না। আরও এক প্রহর গেল। ছেলের কপাল তেমনই ঠান্ডা, নিশ্বাস পড়ছে ধীরে ধীরে। বাবা অনেকক্ষণ বসে রইলেন। তারপর হাত বাড়িয়ে লণ্ঠনটা নিভিয়ে দিলেন।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s60",
+     "p": "Night, close view: the small boy sleeps deeply on his back, calm smooth face, lips a little open, one hand open beside his cheek, soft low warm light",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s60b",
+     "p": "Night, close view: the father leans towards one hurricane lantern, his right hand turning its small wheel down, his left hand on his knee, a quiet smile of relief, the flame very low",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    },
+    {
+     "id": "s60c",
+     "p": "Before dawn, dark still hut: one hurricane lantern stands unlit on the earth floor, a thin thread of smoke above its glass, soft blue starlight falling through the open doorway",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "narration_bn": "সকালে সাবুর বাটি দেখেই ছেলের মুখ হাঁড়ি। সাবু খাবো না, ভাত দাও! আর তাই শুনে মায়ের মুখে সে কী হাসি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s61",
+     "p": "Morning: the small boy sits up cross-legged on a mat, arms folded, lower lip pushed out, frowning at one brass bowl of thin white sago porridge in front of him",
+     "chars": [
+      "KHOKA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s61b",
+     "p": "Morning, close view: the mother smiles warmly with shining eyes, her lips closed, her right hand on her cheek, her left hand in her lap, soft gold light",
+     "chars": [
+      "MA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    },
+    {
+     "id": "s61c",
+     "p": "Close still life: one brass plate with a white heap of steaming rice, one small bowl of yellow lentils and one slice of green lime, morning light on an earth floor",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "narration_bn": "তাহলে এমন রাতে মানুষ কী করতো? পড়শিকে জাগাতো, চৌকিদারকে ধরতো, কবিরাজ ডাকতো। আর জলপটি হাতে বসে থাকতো ভোরের অপেক্ষায়।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s22u",
+     "reuse": "s22",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s39bu",
+     "reuse": "s39b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "narration_bn": "আজ জ্বর হলে আগে ডাক্তার। নিজে থেকে কুইনিনও নয়, টোটকাও নয়। সেদিন এ গ্রামে ডাক্তার ছিল না, ওষুধ কিন্তু ছিল। ছিল না শুধু খবরটা। থাকলে মাঝরাতেই টোকা পড়তো গুরুমশাইয়ের দরজায়।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s62",
+     "p": "Today: one Indian woman doctor of forty in a white coat over a blue kurta listens with a stethoscope to the chest of one small boy who sits on a clinic bed, both smiling",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A clean bright clinic in a small Bengal town today"
+    },
+    {
+     "id": "s51dw",
+     "reuse": "s51d",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6
+    },
+    {
+     "id": "s03dw",
+     "reuse": "s03d",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "narration_bn": "আর একটা জিনিস অবশ্য ছিল। এমন পড়শি, যিনি ভয়ে কাঁপতে কাঁপতেও তিন নম্বর ডাকে দরজা খুলে দেন।",
+   "mood": "farewell",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s19bu",
+     "reuse": "s19b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1
+    },
+    {
+     "id": "s63",
+     "p": "Night, wide view: two thatched mud huts face each other across one courtyard, both doors wide open and glowing warm orange, the two lights meeting on the swept earth between them, stars above",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "narration_bn": "আপনার ছোটবেলায় মাঝরাতে জ্বর এলে সবার আগে কার দরজায় টোকা পড়তো? কমেন্টে লিখে জানান। আর গল্পজানলার সঙ্গে থাকুন।",
+   "mood": "outro",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s64",
+     "p": "Evening today: one Bengali woman of fifty in a printed cotton sari sits on the edge of a bed by a small table lamp, her right palm on the forehead of a small sleeping boy, a tender smile",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "A simple bright home in a small Bengal town today"
+    },
+    {
+     "id": "s01bv",
+     "reuse": "s01b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4
+    }
+   ]
+  }
+ ],
  "thumb_art": [
   {
    "id": "t1",
@@ -25,5 +2852,41 @@
    "id": "t3",
    "p": "Night at the open door of a mud-walled thatched hut in rural Bengal, India, 1926. On the right, very large, seen from the chest up, a Bengali father of thirty-five, medium brown skin, short black hair, a thin moustache, wrapped in a coarse off-white cotton shawl, holds one lit hurricane lantern up beside his face and stares out into the dark, eyes wide with worry, lips parted. Behind his shoulder, smaller, inside the hut, a young Bengali mother in a plain off-white cotton sari with a narrow red border sits on a mat and presses a wet cloth on the forehead of her small sick son lying under a patchwork kantha. The whole left third of the picture is empty dark blue night over a mud lane and black bamboo"
   }
- ]
+ ],
+ "youtube": {
+  "title": "ছেলের গায়ে ধুম জ্বর, বাইরে ঘুটঘুটে অন্ধকার! ১০০ বছর আগে গ্রামের মানুষ কী করতো?",
+  "comment": "আপনার ছোটবেলায় মাঝরাতে জ্বর এলে সবার আগে কার দরজায় টোকা পড়তো? লিখে জানান 🧡",
+  "tags": [
+   "গ্রামের রাত",
+   "১০০ বছর আগে গ্রাম",
+   "সেকালের গ্রামবাংলা",
+   "সেকালের চিকিৎসা",
+   "ম্যালেরিয়া",
+   "কুইনিন",
+   "নিশির ডাক",
+   "চৌকিদার",
+   "কবিরাজ",
+   "গ্রামের ডাকঘর",
+   "পাঠশালা",
+   "সেকালের গল্প",
+   "বাংলার ইতিহাস",
+   "অজানা ইতিহাস",
+   "village life 100 years ago",
+   "old bengal village",
+   "bengali documentary",
+   "bangla itihas",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "রাত দুটো। ছেলের গায়ে ধুম জ্বর, বাইরে ঘুটঘুটে অন্ধকার, গ্রামে ডাক্তার নেই। ১০০ বছর আগে গ্রামের মানুষ তাহলে কী করতো?\n\nপাশের বাড়ির দরজা খোলে না কেন? রাতে কার নাম মুখে আনতে নেই? আর জ্বরের ওষুধ ছিল এই গ্রামেই, এমন একটা ঘরে, যেখানে খোঁজার কথা কারও মাথায় আসেনি।\n\nCHAPTERS\n\n📚 তথ্যসূত্র: C. A. Bentley (Malaria and Agriculture in Bengal, 1925), Government Cinchona Plantations and Factory in Bengal (বার্ষিক রিপোর্ট, 1924-25), Geoffrey Clarke (The Post Office of India and Its Story, 1921), Bengal District Gazetteers: Nadia (1910) ও 24-Parganas (1914), Census of India 1921 (Bengal), Bengal Village Self-Government Act 1919, দীনেন্দ্রকুমার রায় (পল্লীবৈচিত্র্য), প্রবাসী (প্রথম ভাগ, ১৯০১), Biren Bonnerjea (Some Notes on Magic and Taboo in Bengal, 1928), দয়ালকৃষ্ণ ঘোষ (ম্যালেরিয়া, ১৮৭৮), শ্রীপতিচরণ সরকার (স্বাস্থ্য-সোপান, ১৯১৪), মাসিক মোহাম্মদীর বিজ্ঞাপন (প্রথম বর্ষ), Shinjini Das (Vernacular Medicine in Colonial India), রবীন্দ্রনাথ (পণরক্ষা), তারাশঙ্কর (আরোগ্য নিকেতন)।\n\nএই বাড়ির বাবা, মা, ছেলে, নিতাই, তাঁর মা, চৌকিদার, কবিরাজ আর গুরুমশাই কল্পনার মানুষ। তাঁদের কথাবার্তা আর সে রাতের ঘটনাও সাজানো। নিশির কথা আর রাতে সাপের নাম না নেওয়া সেকালের লোকের বিশ্বাস, সত্যি ঘটনা নয়। নদিয়ার সংখ্যাগুলো ১৯১০ সালের সরকারি বইয়ের, গল্পের রাতের ষোলো বছর আগের। কুইনিনের খবর সব গ্রামে সমান পৌঁছয়নি: ১৯১১ সালে ঢাকার এক এলাকায় প্রায় কেউ কিনতো না, আবার দীনেন্দ্রকুমারের দেখা নদিয়ার এক গ্রামে ভালোই বিকোতো। এ ভিডিও চিকিৎসার পরামর্শ নয়: জ্বর হলে আগে ডাক্তার দেখান, নিজে থেকে কুইনিন বা টোটকা খাবেন না।\n\nআপনার ছোটবেলায় মাঝরাতে জ্বর এলে সবার আগে কার দরজায় টোকা পড়তো? কমেন্টে লিখুন।\nSUBSCRIBE\n\nTwo in the morning in a Bengal village about 100 years ago: a small boy burns with fever and there is no doctor. Who could be woken, why the neighbour would not open his door, and where the medicine had been all along. Bengali history documentary with an imagined family and documented facts.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#গ্রামেররাত #সেকালেরগল্প #গ্রামবাংলা #বাংলারইতিহাস #১০০বছরআগে #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1
+  ],
+  "title": "রাত দুটো, ছেলের ধুম জ্বর, গ্রামে ডাক্তার নেই! ১০০ বছর আগে মানুষ কী করতো? 😨"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean"
 }

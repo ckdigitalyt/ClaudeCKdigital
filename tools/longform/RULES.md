@@ -105,7 +105,8 @@ These lines replace every older plan that alternates ghost stories and history (
   Always pass `generations_count: 1` (the default 2 charges twice). The API, which our workflows use, gets no discount.
   **Use it for all new voicing while it is half price** (owner, 27 Dec: "makes sense to use from now onwards"): `voice_takes.py list NAME`
   gives each line with its voice and settings, `save` keeps the recording, then run `voice-episode.yml` as usual (it buys only
-  what is missing). From 1 Jan check the price with `estimate_only`; if it is no longer cheaper, go back to the workflow alone.
+  what is missing). **Only for a few lines** (30 Dec: each line costs about 5,000 Claude
+  tokens to fetch, so a whole film burns ~300,000 to save ~4,000 credits): whole episodes go through the workflow. From 1 Jan check the price with `estimate_only`; if it is no longer cheaper, go back to the workflow alone.
 - **Pictures stay on Cloudflare** (owner, 27 Dec: "3 inr per picture is too much"): about 190 neurons = $0.002 each. ElevenLabs pictures
   (`gpt-image-2.5-sunburst`) cost 95 credits (~INR 1.5) at half price, 190 (~INR 3) after: do not use them without the owner's OK.
 - Never force-push or re-create the branch `voice-test-results` (it holds the Cloudflare spend counter).
