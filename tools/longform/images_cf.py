@@ -375,6 +375,27 @@ def shows_people(sh: dict) -> bool:
         "clerk", "maid", "guard", "ghost", "bride", "groom", "king", "emperor", "queen", "cook", "farmer", "fisherman", "sailor", "servant"))
 
 
+# gramer_raat, 31 Dec 2026, 64 pictures with people counted at full size: wrong limbs or fingers in 10 of 45 (22%) whose prompt
+# names a hand or something held, in 1 of 19 (5%) of the others.
+HAND_WORDS = r"\b(hands?|palms?|fingers?|holds?|holding|squats?|squatting|cross-legged)\b|\bbare ?f(ee|oo)t\b"
+HANDS_MAX = 0.35
+
+
+def hand_shots(shots: list) -> tuple[list, int]:
+    """(ids of people pictures whose prompt puts hands or feet in view, number of people pictures)."""
+    import re
+    people = [sh for sh in shots if sh.get("p") and not sh.get("reuse") and shows_people(sh)]
+    return [sh["id"] for sh in people if re.search(HAND_WORDS, sh["p"], re.I)], len(people)
+
+
+def too_many_hands(shots: list) -> str | None:
+    hands, people = hand_shots(shots)
+    if people < 10 or len(hands) <= HANDS_MAX * people:
+        return None
+    return (f"{len(hands)} of {people} people pictures name hands, feet or something held (limit {HANDS_MAX:.0%}): these come out wrong "
+            f"four times as often. Rewrite some with a shawl over the arms, from the chest up, or the thing alone: {', '.join(hands)}")
+
+
 def _old_year(setting: str) -> bool:
     import re
     return any(int(y) < 1950 for y in re.findall(r"\b(1[0-9]{3})\b", setting or ""))
@@ -500,6 +521,9 @@ def main():
     made = 0
     if only is None and not force:  # approved pictures stay; portraits only for the shots that are really painted
         todo = set(missing(spec, out, spec_path.stem)) if "scenes" in spec else {sh["id"] for sh in spec["shots"]}
+        # a first painting (not a repair or a rebuild) is stopped before it costs anything
+        if "scenes" in spec and len(todo) > 20 and (why := too_many_hands(spec["shots"])):
+            sys.exit(f"not painted: {why}")
         spec["shots"] = [sh for sh in spec["shots"] if sh["id"] in todo]
     wanted = {c for sh in spec["shots"] if only is None or sh["id"] in only for c in sh.get("chars", [])}
     if only:

@@ -223,7 +223,7 @@
    "shots": [
     {
      "id": "s05",
-     "p": "Night. The father sits on the earth floor beside the lantern, his head turned to one side, listening hard, eyes looking away into the dark, both hands resting on his knees",
+     "p": "Night, seen from the chest up: the father, his shawl wrapped closed round his whole body, turns his head to one side and listens hard, eyes looking away into the dark, lips closed, warm lantern light from below on his face, dark mud wall behind",
      "chars": [
       "BABA"
      ],
@@ -349,7 +349,7 @@
     },
     {
      "id": "s08b",
-     "p": "Close view from above at night: one woman wrings a wet white cloth with her two brown hands over a round brass bowl of water, one plain white shell bangle on each wrist, drops falling, warm lantern light",
+     "p": "Close view from above at night: a round brass bowl of clear water on an earth floor, one folded wet white cloth lying over its rim, drops falling into the water, small rings on the surface, warm lantern light from the left",
      "move": "push",
      "focus": [
       0.5,
@@ -422,10 +422,7 @@
    "shots": [
     {
      "id": "s10",
-     "p": "Night. The father sits alone on the earth floor, his plain cotton shawl drawn closed across his chest, bending towards one hurricane lantern that stands on the floor in front of him, the fingers of his right hand on the small wheel at its side, his face lit softly from below",
-     "chars": [
-      "BABA"
-     ],
+     "p": "Close view at night: one old iron hurricane lantern with a small yellow wick flame behind smoky glass stands on the earth floor, its wick turned down to a low flame, a soft small circle of warm light on the smooth mud floor and wall, everything around it dark",
      "move": "push",
      "focus": [
       0.5,
@@ -459,7 +456,7 @@
    "shots": [
     {
      "id": "s11",
-     "p": "Night, seen from behind: the father walks alone across a dark mud courtyard towards one dark thatched house, a plain cotton shawl wrapped round his shoulders like a blanket, a white dhoti to his shins, bare feet on the swept earth",
+     "p": "Night, seen from behind, full figure small in the frame: the father, a plain off-white cotton shawl covering his back and both arms, a white cotton dhoti wrapped to his ankles, walks across a dark swept mud courtyard towards one dark thatched house with a closed plank door, blue starlight only",
      "chars": [
       "BABA"
      ],
@@ -474,7 +471,7 @@
     },
     {
      "id": "s11b",
-     "p": "Night. The father stands alone close before a closed plank door, seen from the side, his plain cotton shawl drawn closed across his chest, his mouth open, calling, his right palm flat on the door, cool starlight on his face",
+     "p": "Night, seen from the side, from the chest up: the father, his shawl wrapped closed round his body, stands close before a closed plank door, his mouth open, calling, pale blue starlight on his face",
      "chars": [
       "BABA"
      ],
@@ -541,7 +538,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "Night, close view from the side: the father leans his forehead against a closed wooden door, eyes shut, his right palm flat on the wood, his left arm hanging at his side, cool blue starlight on his cheek",
+     "p": "Night, close view from the side: the father, his shawl wrapped closed round his shoulders, leans his forehead against a closed old wooden door, eyes shut, pale blue starlight on his cheek, only the plain planks and the mud wall beside him",
      "chars": [
       "BABA"
      ],
@@ -609,7 +606,7 @@
    "shots": [
     {
      "id": "s15",
-     "p": "Night, seen from behind: one Bengali man in a dark brown shawl and a white dhoti to his shins walks away barefoot down a narrow earth path between banana plants, one green coconut under his right arm, deep blue darkness ahead",
+     "p": "Night, seen from behind: one Bengali man, a dark brown cotton wrap covering his back and both arms, a white cotton dhoti wrapped to his ankles, walks away down a narrow earth path between banana plants, blue starlight, deep darkness ahead",
      "chars": [],
      "move": "push",
      "focus": [
@@ -622,7 +619,7 @@
     },
     {
      "id": "s15b",
-     "p": "Close view at night: two brown hands hold one smooth green coconut whose top is cut open to a small round white hole, clear water inside, warm light from the left",
+     "p": "Close view at night: one smooth green coconut with its top cut open to a small round white hole, clear water inside, stands alone on a flat stone in a dark mud courtyard, pale blue starlight, a faint warm glow from a doorway far behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -664,7 +661,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "Night: one Bengali man in a dark brown shawl and white dhoti stands facing the closed plank door of a mud house, his face turned to the door, seen from the side, one large green coconut held in both hands at his chest, his lips open in a low call",
+     "p": "Night, seen from behind and a little to the side: one Bengali man, a dark brown cotton wrap covering his back and arms, a white dhoti, stands before the closed plank door of a dark mud house, one green coconut standing on the doorstep beside him, blue starlight only",
      "chars": [],
      "move": "push",
      "focus": [
@@ -762,7 +759,7 @@
    "shots": [
     {
      "id": "s18",
-     "p": "Night, inside a dark hut: the farmer stands with his left ear close to a closed plank door, listening, his right palm flat on the wood, his left arm hanging at his side, a thin line of pale blue light on his cheek",
+     "p": "Night, inside a dark hut, close view from the side: the farmer, a brown cotton wrap closed round his shoulders, holds his ear near a closed plank door, listening, eyes wide, one thin line of pale blue light on his cheek",
      "chars": [
       "NITAI"
      ],
@@ -810,7 +807,7 @@
     },
     {
      "id": "s19b",
-     "p": "Night: the farmer stands in his just opened doorway, seen from the waist up, both hands on the edges of the open plank door, his face relieved, cool starlight on one cheek and a faint warm glow from across the courtyard on the other, the hut behind him dark",
+     "p": "Night: the farmer, a brown cotton wrap covering his chest and both arms, stands in the open doorway of his dark mud hut, seen from the chest up, his face relieved, pale blue starlight on his cheek, the plank door swung open beside him",
      "chars": [
       "NITAI"
      ],
@@ -848,10 +845,7 @@
     },
     {
      "id": "s20b",
-     "p": "Night: the old woman walks alone across a mud courtyard, one round clay water pot standing upright on her left hip, her left arm round it, grey hair, bare wrists, warm light on her calm face",
-     "chars": [
-      "BURI"
-     ],
+     "p": "Night: one round clay water pot full of water stands on a mud doorstep, drops on its dark side, a folded white cloth over its mouth, warm light from an open doorway on one side, blue night on the other",
      "move": "push",
      "focus": [
       0.5,
@@ -871,7 +865,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "Night: far down a dark earth path between black bamboo one tiny orange lantern light comes nearer, its glow on the mist, everything else dark blue",
+     "p": "Night: far away on a dark earth path between tall black bamboo one tiny warm lantern light, a small glow on the mist and on the ground, everything else dark blue, the path empty in front",
      "chars": [],
      "move": "push",
      "focus": [
@@ -969,7 +963,7 @@
    "shots": [
     {
      "id": "s23",
-     "p": "Night: the mother looks up suddenly in fear, seen from the chest up, her right hand pressed to her chest, eyes wide, lantern light on her face",
+     "p": "Night: the mother looks up suddenly in fear, seen from the neck up, very close, eyes wide, lips parted, the sari border over her hair, warm lantern light on her face",
      "chars": [
       "MA"
      ],
@@ -1141,7 +1135,7 @@
    "shots": [
     {
      "id": "s27",
-     "p": "Night: one cobra stands raised with its hood spread on a bare earth path, seen from the side, faint warm light on its scales, dark grass behind",
+     "p": "Night: one Indian cobra stands raised on a bare earth path, seen from the front, its wide flat round hood fully spread, faint warm light on its scales, dark grass behind, plain dark sky",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1216,7 +1210,7 @@
    "shots": [
     {
      "id": "s29",
-     "p": "A lean Bengali healer of fifty, medium brown skin, long black hair, a saffron cotton wrap, sits on a mat behind small heaps of dried roots and leaves and two clay jars, holding up one twisted root in his right hand with a proud smile",
+     "p": "Morning: a lean Bengali healer of fifty, medium brown skin, long black hair, a saffron cotton wrap covering his chest and arms, seen from the chest up, smiles proudly with closed lips; in front of him in the lower part of the picture heaps of dried roots and leaves and two clay jars on a mat",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1388,7 +1382,7 @@
     },
     {
      "id": "s33b",
-     "p": "Morning: one small white dispensary with a thatched veranda stands on the green bank of a very wide calm river, one brown-sailed country boat on the water",
+     "p": "Morning, wide view: one small white dispensary with a thatched veranda stands on a green river bank, a very wide calm pale river in front of it, one country boat with a brown sail far out on the water",
      "chars": [],
      "move": "pan_left",
      "focus": [
@@ -1422,7 +1416,7 @@
     },
     {
      "id": "s34b",
-     "p": "Evening, seen from the side: one small closed wooden palanquin, a low box with a flat roof, hangs under one long straight pole on an earth road; two lean Bengali bearers in white dhotis carry the front end of the pole on their shoulders, two carry the back end, all walking to the right",
+     "p": "Evening, seen from the side: one closed wooden palanquin, a low box with a flat roof, a small sliding door and one long straight pole through the top, stands on the ground on an empty earth road between fields, warm low light, nobody near",
      "chars": [],
      "move": "pan_left",
      "focus": [
@@ -1443,7 +1437,7 @@
    "shots": [
     {
      "id": "s36",
-     "p": "Close view at night: one open brown palm with five old worn copper coins lying in it, seen from above, warm lantern light, dark earth floor behind",
+     "p": "Close view at night, seen from above: five old worn copper coins lie on an untied corner of a coarse off-white cotton cloth on a dark earth floor, the coins smooth and rubbed blank, warm lantern light from the left",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1654,7 +1648,7 @@
     },
     {
      "id": "s40c",
-     "p": "Close view at night: the two old brown hands of one man untie the knotted corner of a white cotton shawl on his lap, one small folded white paper packet in the cloth, warm lantern light",
+     "p": "Close view at night: one small folded white paper packet lies on the untied corner of a plain white cotton shawl spread on an earth floor, warm lantern light from the left, the paper blank",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1722,7 +1716,7 @@
    "shots": [
     {
      "id": "s42",
-     "p": "Before dawn: the mother kneels beside the bed, seen from the side, her right palm on the forehead of her one small son who sleeps on his back under a faded patchwork quilt, his face calm; her face just turning from fear to joy, pale blue light in the doorway behind her",
+     "p": "Before dawn: the mother, seen from the side, from the chest up, her face just turning from fear to a joyful closed-lip smile, looks down at her one small son who sleeps on his back under a faded patchwork quilt pulled up to his chin, his face calm; pale blue light in the open doorway behind her",
      "chars": [
       "MA"
      ],
@@ -1818,7 +1812,7 @@
    "shots": [
     {
      "id": "s44",
-     "p": "Dawn: the old woman sits alone against a mud wall, seen from the chest up, grey hair, not smiling, her eyes lowered, one round flat palm-leaf fan with a bamboo handle lying in her lap, soft pale light on one side of her face",
+     "p": "Dawn: the old woman sits against a mud wall, seen from the chest up, a white shawl round her shoulders, grey hair, not smiling, her eyes lowered, soft pale light on one side of her face",
      "chars": [
       "BURI"
      ],
@@ -2235,10 +2229,7 @@
    "shots": [
     {
      "id": "s58",
-     "p": "Morning: the schoolmaster sits alone on a mat, seen from the waist up, holding out one small round white tablet on his open right palm, his left hand holding one small narrow corked glass tube, smiling kindly over his spectacles",
-     "chars": [
-      "GURU"
-     ],
+     "p": "Morning, close view: one very small round white tablet lies on a small piece of green banana leaf on a mat beside one narrow corked glass tube holding a few more tiny white tablets, soft gold light, a mud wall behind",
      "move": "push",
      "focus": [
       0.5,
@@ -2265,7 +2256,7 @@
     },
     {
      "id": "s58c",
-     "p": "Close view: one brown hand holds one half-peeled small ripe yellow banana, one tiny round white tablet pressed into the soft top of the fruit",
+     "p": "Morning, close view: one ripe yellow banana, peeled half way down, lies on a round brass plate, one tiny round white tablet pressed into the soft white tip of the fruit, soft gold light, a mud wall behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2318,7 +2309,7 @@
    "shots": [
     {
      "id": "s54",
-     "p": "Morning: one Bengali health inspector of thirty-five in a dark buttoned-up coat stands in a village lane with a small open notebook in his left hand and a pencil in his right hand, facing one old farmer in a white dhoti",
+     "p": "Morning in a village lane, seen from behind his shoulder: one Bengali health inspector of thirty-five in a dark buttoned-up long coat stands facing one old thin farmer of sixty, bare-chested with a plain white cotton cloth over both shoulders and a white dhoti; both seen from the chest up, thatched huts behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2548,7 +2539,7 @@
     },
     {
      "id": "s59",
-     "p": "Night: the mother sits awake on the earth floor, seen from the waist up, holding one folded patchwork kantha against her chest with both arms, watching with wide tired eyes, lantern light",
+     "p": "Night: the mother, seen from the chest up, wrapped in a folded patchwork kantha pulled close round her shoulders and arms, sits awake against a mud wall, watching with wide tired eyes, warm lantern light",
      "chars": [
       "MA"
      ],
@@ -2563,9 +2554,8 @@
     },
     {
      "id": "s59b",
-     "p": "Night: the father sits alone at the left of the bed, his plain cotton shawl drawn closed across his chest, his right palm on the forehead of his one small son who sleeps on his back under a faded patchwork quilt at the right; one man and one boy, nobody else; one lit hurricane lantern on the floor",
+     "p": "Night, wide view of the quiet hut: one small boy sleeps on his back under a faded patchwork quilt pulled up to his chin on a low bed, his face calm; one old iron hurricane lantern with a small yellow wick flame behind smoky glass stands on the earth floor beside the bed, long soft shadows on the mud wall",
      "chars": [
-      "BABA",
       "KHOKA"
      ],
      "move": "push",
@@ -2666,7 +2656,7 @@
     },
     {
      "id": "s61b",
-     "p": "Morning, close view: the mother smiles warmly with shining eyes, her lips closed, her right hand on her cheek, her left hand in her lap, soft gold light",
+     "p": "Morning, close view: the mother, seen from the neck up, the sari border over her hair, smiles warmly with shining eyes, her lips closed, soft gold light from the side",
      "chars": [
       "MA"
      ],
@@ -2791,7 +2781,7 @@
     },
     {
      "id": "s63",
-     "p": "Night, wide view: two thatched mud huts face each other across one courtyard, both doors wide open and glowing warm orange, the two lights meeting on the swept earth between them, stars above",
+     "p": "Night, wide view: two dark thatched mud huts face each other across one swept courtyard, both plank doors wide open, a low warm firelight glow filling each doorway, the two lights meeting on the earth between them, stars above",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -2812,7 +2802,7 @@
    "shots": [
     {
      "id": "s64",
-     "p": "Evening today: one Bengali woman of fifty in a printed cotton sari sits on the edge of a bed by a small table lamp, her right palm on the forehead of one single small boy who sleeps on his back under a blue blanket, a tender smile",
+     "p": "Evening today: one Bengali woman of fifty in a printed cotton sari with long sleeves sits beside a bed, seen from the chest up, looking down with a tender smile at one small boy who sleeps on his back under a blue blanket pulled up to his chin, soft lamplight from the side",
      "chars": [],
      "move": "push",
      "focus": [

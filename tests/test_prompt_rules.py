@@ -50,3 +50,12 @@ def test_empty_scenes_ask_for_no_faces():
     spec = {"prompt_mode": "lean", "style": "Oil painting, soft light, true-to-life Bengali faces", "characters": {}, "scenes": []}
     assert "face" not in images_cf.shot_prompt({"id": "a", "p": "an empty cane chair on pale sand"}, spec, None).lower()
     assert "Bengali faces" in images_cf.shot_prompt({"id": "b", "p": "one old man on pale sand"}, spec, None)
+
+
+def test_a_new_film_may_not_show_hands_in_most_pictures():
+    hand = {"p": "the old woman holds a lamp in her right hand"}
+    calm = {"p": "the old woman, a shawl covering both arms, seen from the chest up"}
+    shots = lambda a, b: [{"id": f"s{i}", **(hand if i < a else calm)} for i in range(a + b)]
+    assert images_cf.too_many_hands(shots(8, 8))
+    assert not images_cf.too_many_hands(shots(4, 12))
+    assert not images_cf.too_many_hands([{"id": "s1", "p": "a brass bowl on a mat"}] * 30)

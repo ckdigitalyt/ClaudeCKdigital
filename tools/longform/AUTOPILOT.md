@@ -46,6 +46,8 @@ If a video went public today: check it is public, the comment is up, post it on 
   "fine" gets a line: what, how it got through, and its guard (file + exact words). `tests/test_faults.py` fails when a guard is missing or
   was removed, and nothing ships. When the same kind of fault comes back, raise `again` and make the guard stronger (note -> review list ->
   code that blocks); a kind that came back twice must have a guard in code. When one video shows a fault, look for it in every queued video too.
+- **Measure our own faults too:** after each picture review compare which prompt wording failed and how often, write the counts in
+  LEARNINGS.md, and move the limit in code (`HANDS_MAX` in `images_cf.py`) when the next film's numbers say so.
 - **What works is repeated on purpose:** a title form, opening or topic that beat its forecast in `scorecard.json` is used in one of the next
   two videos with the rest unchanged; one that missed is not used again until a clean comparison says otherwise.
 - **Sundays:** compare forecasts with results, spend with limits, time and repaints per video; look at what is rising on small channels; choose
