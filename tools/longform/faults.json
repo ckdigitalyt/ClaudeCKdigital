@@ -79,5 +79,14 @@
   "guard_words": "asked for private, run hold again",
   "again": 0,
   "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "six fingers, two thumbs, a third foot found by our own full-size count",
+  "got_through_because": "prompts asked for hands and feet in view in almost half the pictures",
+  "guard_file": "tools/longform/images_cf.py",
+  "guard_words": "def too_many_hands",
+  "again": 0,
+  "blocks_in_code": true
  }
 ]
