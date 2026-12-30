@@ -54,7 +54,7 @@ def fix(ep: dict, desc: str, tags: list, chan: dict, public: set) -> tuple[str, 
     probs = []
     ln = lane(ep)
     phrase, lane_tag, lane_tags = LANE[ln]
-    kw = ep.get("keyword") or ep["youtube"]["title"].split("|")[1].strip()
+    kw = ep.get("keyword") or ep["youtube"]["title"].split("|")[-1].strip()  # short titles have no "|" part
     head = f"{kw} · {phrase} · গল্পজানলা"
     first = desc[:100]
     if kw not in first or phrase not in first:

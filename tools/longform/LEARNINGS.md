@@ -576,3 +576,26 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   small or in side view needs "sari down to her ankles, grey bun" or turns into a man.
 
 - 29 Dec 2026: a build repainted 77 approved picnic pictures (about 14,600 neurons wasted) because the prompt notes beside them were older. `images_cf.approved()` now keeps any picture whose exact file is in reviewed/<episode>.json, and daily.py stops before painting when the set was reviewed.
+
+## 31 Dec 2026: titles shortened (owner: "in many cases it's too long")
+- Limit now 65 characters, aim 40-60; in the gate, the writer's rules, release.py and tests/test_titles.py. All titles live in `titles.json`; `release.yml` action=titles sends the changed ones.
+- Cause: the writer's own rule asked for 45-85 characters plus a tail. Our 146-video count shows no length effect on views (78 vs 84), so do not credit or blame length alone.
+- Compare impressions and CTR before/after 31 Dec for these public videos (old title -> new):
+  - saban_shampoo: কলকাতায় ছিল শ্যাম্পুর গলি, অথচ শ্যাম্পুই ছিল না! ১৫০ বছর আগে বাঙালি স্নান করতো কী দিয়ে? -> শ্যাম্পুর গলি ছিল, শ্যাম্পু ছিল না! বাঙালি স্নান করতো কী দিয়ে?
+  - prothom_rail: রেললাইন তৈরি, রেলগাড়িটাই নেই! ১৭২ বছর আগে বাংলার প্রথম ট্রেন তবু ছাড়লো কীভাবে? -> লাইন তৈরি, রেলগাড়িটাই নেই! বাংলার প্রথম ট্রেন ছাড়লো কীভাবে?
+  - choruibhati: পরপর তিন বছর একই জায়গায় খারাপ হলো পিকনিকের লরি, সন্ধে হলেই স্টার্ট! কেন? | ১৯৭৪-এর গল্প -> পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ হলো কেন?
+  - dak_harkara_raat: ১০০ বছর আগে বাঘের জঙ্গল পেরিয়ে চিঠি পৌঁছত কীভাবে? | ডাক হরকরার একটা রাত -> ১০০ বছর আগে বাঘের জঙ্গল পেরিয়ে চিঠি পৌঁছত কীভাবে?
+  - sheeter_raat: গায়ে লেপ নেই, কম্বলও নেই! ১৫০ বছর আগে শীতের রাতে বাঙালি ঘুমোতো কীভাবে? -> গায়ে লেপ-কম্বল নেই! ১৫০ বছর আগে শীতের রাত কাটতো কীভাবে?
+  - purono_rannaghar: ১০০ বছর আগে গ্যাস-ফ্রিজ ছাড়া বাঙালির রান্নাঘর চলতো কীভাবে? | হারিয়ে যাওয়া রান্নার গল্প -> এক বেলায় ৩৫ জনের রান্না! ১০০ বছর আগে ঠাকুমারা পারতেন কীভাবে?
+  - borofer_jahaj: ফ্রিজ ছিল না, তবু ১৮৩৩ সালে কলকাতায় বরফ এলো কীভাবে? পথে সব গললো না কেন? | Bengali History -> ফ্রিজ ছিল না, তবু চার মাসের পথে সব বরফ গললো না কেন?
+  - biyer_bhoj: রসগোল্লা তখনও জন্মায়নি! আটশো বছর আগের বিয়ের ভোজে পাতে পড়তো হরিণের মাংস 😮 | Bengali Food History -> রসগোল্লা তখনও জন্মায়নি! আটশো বছর আগের বিয়ের ভোজে হরিণের মাংস
+  - paan_itihas: ভাত খাওয়ার পর বাঙালি কেন পান খায়?… ঠাকুমার পানে লুকোনো ছিল ৪৪ বছরের এক গোপন কথা 😢 | সেকালের গল্প -> ঠাকুমার পানে ৪৪ বছর ধরে কী লুকোনো ছিল?
+  - pithe_bhoot: রাতে চল্লিশটা পিঠে, সকালে তিরিশটা! কড়িকাঠে ছোট্ট পায়ের ছাপ কার? 👻 | Bhuter Cartoon -> রাতে চল্লিশটা পিঠে, সকালে তিরিশটা! কড়িকাঠে পায়ের ছাপ কার?
+  - boba_dhora: মাধ্যমিকের আগের গরমের ছুটি… রাত দুটোয় ঘুম ভাঙতেই বালিশের পাশে বসে কে? 😨 | বোবায় ধরা | Bhuter Golpo -> রাত দুটোয় ঘুম ভাঙলো, কিন্তু শরীর নড়ছে না! | বোবায় ধরা
+  - shankhachunni: বিয়ের চার দিন পর পুকুরঘাটে দু'জন… জলে ছায়া পড়ল একজনের 😨 | শাঁকচুন্নি | Bhuter Cartoon -> চার দিন ধরে যে নতুন বউ বাড়িতে ঘুরছে, সে কে? | শাঁকচুন্নি
+  - kanabhulo: কুড়ি মিনিটের চেনা পথ… সেই রাতে চারবার ফিরে এলো একই বটতলায় 😨 | কানাভুলো | Bhuter Golpo -> কুড়ি মিনিটের চেনা পথ, চারবার ফিরে এলো একই বটতলায়! | কানাভুলো
+  - skondhokata: তিন রাত ঠিক দুটোয় দরজায় টোকা… বাইরে যে দাঁড়িয়ে, তার মাথা নেই 😨 | স্কন্ধকাটা | Bhuter Golpo -> তিন রাত দরজায় টোকা দিলো যে, তার মাথা নেই! | স্কন্ধকাটা
+  - mechho_bhoot: ৭০-এর দশকে শীতের রাতে মাছ ধরা… ধরা হলো বারোটা, বাড়ি এলো একটা 😨 | মেছো ভূত | Bhuter Golpo -> ধরা হলো বারোটা মাছ, বাড়ি এলো একটা! | মেছো ভূত
+  - nishir_daak: মাঝরাতে জানলার বাইরে বাবার গলায় ডাক… অথচ বাবা সে রাতে গ্রামেই নেই 😨 | নিশির ডাক | ভূতের গল্প -> মাঝরাতে বাবার গলায় ডাক, অথচ বাবা গ্রামেই নেই! | নিশির ডাক
+- Lessons of 29-30 Dec: an idle session misses its checks, so read the daily report first on waking. A widow painted with a chain passed the first review: look at neck, ears and wrists of every widow. Paintings of vehicles: reuse the film's own checked picture for the thumbnail.
+- ElevenLabs connector: ~5,000 Claude tokens a line, so only for a few lines; whole films go through the workflow.
