@@ -38,7 +38,7 @@ def test_the_build_asks_the_gate_before_buying_a_new_voice():
 PACK = """rival: Wgt6Z6ti1ko | বাংলার প্রথম রেলগাড়ি কীভাবে চলেছিল
 titles tried: 12
 thumbnails tried: 5
-title: রেললাইন তৈরি, রেলগাড়িটাই নেই! বাংলার প্রথম ট্রেন তবু ছাড়লো কীভাবে?
+title: রেলগাড়িটাই নেই! বাংলার প্রথম ট্রেন ছাড়লো কীভাবে?
 thumbnail words: কামরা সমুদ্রে!
 runner-up: another title | words
 pair score: 23 of 25
@@ -48,8 +48,8 @@ pair score: 23 of 25
 def test_title_and_thumbnail_are_decided_before_the_voice():
     assert topic_gate.packaging_problems(PACK) == []
     for old, new in (("tried: 12", "tried: 3"), ("tried: 5", "tried: 1"), ("23 of", "17 of"), ("কামরা সমুদ্রে", "প্রথম ট্রেন"), ("rival:", "x:"),
-                     ("runner-up:", "x:"), ("| বাংলার", "| তৈরি রেলগাড়িটাই নেই বাংলার"), ("কামরা সমুদ্রে!", "এক দুই তিন চার পাঁচ ছয়"),
-                     ("তবু ছাড়লো", "তবু ছাড়লো " + "ক" * 60)):
+                     ("runner-up:", "x:"), ("| বাংলার", "| রেলগাড়িটাই নেই বাংলার প্রথম"), ("কামরা সমুদ্রে!", "এক দুই তিন চার পাঁচ ছয়"),
+                     ("ট্রেন ছাড়লো", "ট্রেন ছাড়লো " + "ক" * 15)):
         assert old in PACK and topic_gate.packaging_problems(PACK.replace(old, new)), old
 
 

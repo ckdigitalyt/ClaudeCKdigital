@@ -118,6 +118,18 @@ def facebook_reels(name: str, v: dict, t: dt.datetime, shorts_at: dt.datetime | 
             print(f"facebook {key}: failed: {e}", flush=True)
 
 
+def set_title(yt, v: dict, new: str) -> None:
+    new = new.strip()
+    if not 10 <= len(new) <= 65:
+        sys.exit(f"title must be 10-65 characters, got {len(new)}")
+    sn = yt.videos().list(part="snippet", id=v["video"]).execute()["items"][0]["snippet"]
+    old, sn["title"] = sn["title"], new
+    keep = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
+    yt.videos().update(part="snippet", body={"id": v["video"], "snippet": {k: sn[k] for k in keep if k in sn}}).execute()
+    print(f"{v['video']}: title changed\n  from: {old}\n  to:   {new}", flush=True)
+    v["title"] = new
+
+
 def main(argv: list[str]) -> None:
     action, name = argv[0], argv[1]
     if action == "facebook_check":
@@ -138,6 +150,12 @@ def main(argv: list[str]) -> None:
                     set_status(yt, vid, None)
                 else:
                     print(f"{vid}: left {items[0]['status']['privacyStatus']}", flush=True)
+        return
+    if action == "titles":  # every title in titles.json that differs from what YouTube was last given
+        for k, t in json.loads((LF / "titles.json").read_text()).items():
+            if pub[k]["title"] != t:
+                set_title(yt, pub[k], t)
+                f.write_text(json.dumps(pub, ensure_ascii=False, indent=1))
         return
     v = pub[name]
     shorts = [s for s in [v.get("short"), *v.get("extra_shorts", [])] if s]
@@ -183,16 +201,7 @@ def main(argv: list[str]) -> None:
              else dt.datetime.fromisoformat(v["release_at"]))
         facebook_reels(name, v, t, dt.datetime.fromisoformat(v["shorts_at"]) if v.get("shorts_at") else None)
     elif action == "title":
-        new = argv[2].strip()
-        if not 10 <= len(new) <= 100:
-            sys.exit(f"title must be 10-100 characters, got {len(new)}")
-        sn = yt.videos().list(part="snippet", id=v["video"]).execute()["items"][0]["snippet"]
-        old = sn["title"]
-        sn["title"] = new
-        keep = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
-        yt.videos().update(part="snippet", body={"id": v["video"], "snippet": {k: sn[k] for k in keep if k in sn}}).execute()
-        print(f"{v['video']}: title changed\n  from: {old}\n  to:   {new}", flush=True)
-        v["title"] = new
+        set_title(yt, v, argv[2])
     elif action == "thumbnail":
         from googleapiclient.http import MediaFileUpload
         pick = argv[2] if len(argv) > 2 and argv[2] in "abc" else "a"

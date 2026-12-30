@@ -68,6 +68,9 @@ def words(s: str) -> list[str]:
     return re.findall(r"[\w\u0980-\u09ff]+", s.lower())
 
 
+TITLE_MAX = 65  # owner, 31 Dec 2026: "in many cases it's too long"; aim for 40-60
+
+
 def packaging_problems(text: str) -> list[str]:
     """Title and thumbnail are decided on evidence before a script is voiced (owner, 29 Dec 2026)."""
     def field(k: str) -> str:
@@ -80,8 +83,8 @@ def packaging_problems(text: str) -> list[str]:
         if not m or int(m[0]) < least:
             bad.append(f"{k}: at least {least} needed")
     title, art, rival = field("title"), words(field("thumbnail words")), words(field("rival").partition("|")[2])
-    if len(title) > 100:
-        bad.append(f"title: {len(title)} characters, 100 is the limit")
+    if len(title) > TITLE_MAX:
+        bad.append(f"title: {len(title)} characters, {TITLE_MAX} is the limit")
     if art and not 2 <= len(art) <= 5:
         bad.append("thumbnail words: 2 to 5 words")
     if same := sorted(set(art) & set(words(title))):

@@ -16,7 +16,7 @@ opens on: a father on the floor of a mud hut at night holds his small feverish s
 rival: qdWoQFjQukA | বিদ্যুৎ বিহীন গ্রামবাংলা | ১০০ বছর আগের রাতের অজানা গল্প ও সাধারণ মানুষের জীবন | Full Documentary
 titles tried: 11
 thumbnails tried: 5
-title: ছেলের গায়ে ধুম জ্বর, বাইরে ঘুটঘুটে অন্ধকার! ১০০ বছর আগে গ্রামের মানুষ কী করতো?
+title: ছেলের গায়ে ধুম জ্বর! ১০০ বছর আগে গ্রামের মানুষ কী করতো?
 thumbnail words: রাত ২টো! ডাক্তার কোথায়?
 runner-up: মাঝরাতে ছেলের জ্বর, গ্রামে ডাক্তার নেই! ১০০ বছর আগে মানুষ কী করতো? | কাকে ডাকবে?
 pair score: 24 of 25

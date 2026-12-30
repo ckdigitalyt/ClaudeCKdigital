@@ -2,7 +2,7 @@
  "variants": [
   {"art": "tools/longform/nishir_daak/t1.jpg", "focus": [0.5, 0.4], "text_side": "left", "text_w": 0.42,
    "lines": [["সাড়া", "yellow"], ["দিস না!", "white"]],
-   "title": "মাঝরাতে বাবার গলায় ডাকল কে? | নিশির ডাক · ৮০ বছর আগের গ্রামবাংলা"},
+   "title": "মাঝরাতে বাবার গলায় ডাক, অথচ বাবা গ্রামেই নেই! | নিশির ডাক"},
   {"art": "tools/longform/nishir_daak/t2.jpg", "focus": [0.5, 0.4], "text_side": "left", "text_w": 0.42,
    "lines": [["দ্বিতীয়", "yellow"], ["ডাক…", "white"]],
    "title": "নিশি দুবারের বেশি ডাকে না… তারপর? | গ্রামবাংলার ভূতের গল্প"},

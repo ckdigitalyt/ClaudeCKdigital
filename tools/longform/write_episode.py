@@ -162,12 +162,10 @@ RULES = """Rules for the JSON:
   C = the emotional payoff or a surprising custom. Each variant:
   {"title": ..., "lines": [[1-2 words, "yellow"], [1-3 words, "white"]], "art": {"p": English prompt, "chars": [...]},
    "mark": "?" or omitted}.
-  Title rules (what works in this niche): a full spoken sentence of 45-85 characters before "| " with the
-  setting first and the twist second, joined by "…" ("শীতের পিকনিকে গেলাম ছ'জন… ছবিতে উঠল সাতজন",
-  "ঘটক বলেছিল বর ছাব্বিশ, শুভদৃষ্টিতে কনে দেখল পঞ্চাশের বুড়ো!"); concrete numbers, names and objects beat
-  adjectives; end the sentence with one emoji (😨 for "bhoot", 😢 or 😲 for "sekal"); then "| " and the series
-  label: "<the ghost's Bengali name> | Bhuter Golpo" for "bhoot" (e.g. "কানাভুলো | Bhuter Golpo"), "সেকালের গল্প"
-  for "sekal". Bengali only: no English translation of the title. Vary the opening
+  Title rules: 40-60 characters, never over 65 (owner, 31 Dec 2026: longer ones get cut off on phones). ONE idea in
+  one spoken sentence, the strongest words inside the first 35-40; no second clause that explains the first, no
+  English or series tail, no emoji. "| <the ghost's Bengali name>" only when it still fits. Concrete numbers, names
+  and objects beat adjectives. Bengali only: no English translation of the title. Vary the opening
   shape from episode to episode (the validator rejects a title whose first two words repeat any of the last 6, or
   a third era opener in a row); pick the shape that suits the story:
     era + everyday moment: "৭০-এর দশকে শীতের রাতে মাছ ধরা… ধরা হলো বারোটা, বাড়ি এলো একটা" (at most 1 in 3
@@ -281,7 +279,7 @@ def validate(ep):
     assert len(pk) == 3, "3 packaging variants"
     for v in pk:
         head = v["title"].split("|")[0].strip()
-        assert 35 <= len(head) <= 88 and len(v["title"]) <= 100, v["title"]
+        assert 30 <= len(head) and len(v["title"]) <= 65, v["title"]
         assert 1 <= len(v["lines"]) <= 2 and sum(len(t.split()) for t, _ in v["lines"]) <= 5, v["lines"]
         assert v["art"]["p"] and all(c in ep["characters"] for c in v["art"].get("chars", [])), v
     ep["youtube"]["title"] = pk[0]["title"]
