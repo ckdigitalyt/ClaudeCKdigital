@@ -68,7 +68,7 @@ def words(s: str) -> list[str]:
     return re.findall(r"[\w\u0980-\u09ff]+", s.lower())
 
 
-TITLE_MAX = 65  # owner, 31 Dec 2026: "in many cases it's too long"; aim for 40-60
+TITLE_MAX = 50  # owner, 31 Dec 2026, twice: a 63-character title was still "too long"; aim for 32-45
 
 
 def packaging_problems(text: str) -> list[str]:

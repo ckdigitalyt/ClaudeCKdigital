@@ -126,8 +126,8 @@ def facebook_reels(name: str, v: dict, t: dt.datetime, shorts_at: dt.datetime | 
 
 def set_title(yt, v: dict, new: str) -> None:
     new = new.strip()
-    if not 10 <= len(new) <= 65:
-        sys.exit(f"title must be 10-65 characters, got {len(new)}")
+    if not 10 <= len(new) <= 50:
+        sys.exit(f"title must be 10-50 characters, got {len(new)}")
     sn = yt.videos().list(part="snippet", id=v["video"]).execute()["items"][0]["snippet"]
     old, sn["title"] = sn["title"], new
     keep = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")

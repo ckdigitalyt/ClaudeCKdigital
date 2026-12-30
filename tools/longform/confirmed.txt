@@ -1,4 +1,4 @@
 # Uploads the owner has watched and confirmed for release: VIDEO_ID | date | owner's words. release.py schedules or publishes nothing else.
 # A rebuild has a new id, so it needs a new line. Never add a line without the owner's own message.
-ID3e_J_BwIw | 2026-12-31 | "Soap video is fine." (saban_shampoo, release 31 Dec 6 PM; title to be shortened)
+Z20u8nSjDa4 | 2026-12-31 | "Soap Video is OK. But title too long, check. Go ahead once fixed the title." (saban_shampoo rebuild, release 31 Dec 6 PM)
 NaYNLbh77k8 | 2026-12-31 | "Train video is good to go as well" (prothom_rail, release 1 Jan 6 PM)

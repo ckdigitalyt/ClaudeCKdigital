@@ -52,7 +52,7 @@ These lines replace every older plan that alternates ghost stories and history (
       review notes list all five and why (owner, 28 Dec).
    h. A small new question about every 1-2 minutes, always really answered; the ONE promised answer still waits for the last quarter
       (owner, 28 Dec). No empty teasers, no "this will change your life", no shock predictions.
-   Titles need not be short (under 50 characters did no better in our data), but the strongest words come first.
+   Titles: 32-45 characters, never over 50 (owner, 31 Dec 2026), strongest words first. Our data shows no gain in views from length alone.
 `topic_gate.py` enforces 1-3 before any ElevenLabs credit is spent on a new episode.
 
 ## Stories (scripts, titles and narration are written and reviewed on Opus 5.6 at extra effort (xhigh) only: CLAUDE.md)

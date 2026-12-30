@@ -24,7 +24,7 @@ Write at least 10. Every finalist must pass all of these:
 | Check | Pass mark |
 |---|---|
 | Strongest words first | The surprise is complete within the first 48 visible letters |
-| Length | **40-60 characters, never over 65** (owner, 31 Dec 2026). One idea; the strongest words inside the first 35-40, because phones and the side list cut the rest. No explaining second clause, no "Bengali Food History" tail, no emoji |
+| Length | **32-45 characters, never over 50** (owner, 31 Dec 2026, twice: 63 was still too long). One idea; the strongest words inside the first 35-40, because phones and the side list cut the rest. No explaining second clause, no "Bengali Food History" tail, no emoji |
 | Own sentence | No run of 4 or more words shared with any title on the theme over 10,000 views ("N বছর আগে" itself does not count) |
 | Own formula | The same sentence build as our last 3 titles is not allowed ("X নেই, Y-ও নেই! N বছর আগে…কীভাবে?" is used up until February) |
 | One question | Exactly one open question; the ending is not given away |

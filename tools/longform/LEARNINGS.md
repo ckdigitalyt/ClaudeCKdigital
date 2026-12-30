@@ -600,6 +600,14 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Lessons of 29-30 Dec: an idle session misses its checks, so read the daily report first on waking. A widow painted with a chain passed the first review: look at neck, ears and wrists of every widow. Paintings of vehicles: reuse the film's own checked picture for the thumbnail.
 - ElevenLabs connector: ~5,000 Claude tokens a line, so only for a few lines; whole films go through the workflow.
 
+## 31 Dec 2026: title limit now 50 (owner on a 63-character title: "too long, check")
+- The first limit (65) was too loose: the title obeyed our rule and still failed the owner. Now 50, aim 32-45, in release.py, topic_gate.py, write_episode.py and the test.
+  - saban_shampoo: শ্যাম্পুর গলি ছিল, শ্যাম্পু ছিল না! বাঙালি স্নান করতো কী দিয়ে? -> কলকাতার শ্যাম্পুর গলিতে শ্যাম্পুই ছিল না!
+  - prothom_rail: লাইন তৈরি, রেলগাড়িটাই নেই! বাংলার প্রথম ট্রেন ছাড়লো কীভাবে? -> বাংলার প্রথম ট্রেন ছাড়বে, অথচ ট্রেনটাই নেই!
+  - choruibhati: পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ হলো কেন? -> পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ!
+  - gramer_raat: ছেলের গায়ে ধুম জ্বর! ১০০ বছর আগে গ্রামের মানুষ কী করতো? -> ছেলের ধুম জ্বর! ১০০ বছর আগে মানুষ কী করতো?
+- Train: "engine went to Australia" not used, its sources are medium-low. Public titles over 50 stay until their data is read.
+
 ## 31 Dec 2026: six toes at 4:57 of the picnic (owner found it)
 - How it passed: the review looked at four pictures per sheet, so a toe was about five pixels wide, and `mark_reviewed.py` took names without proof.
 - Second look, one by one and zoomed, over all three waiting videos (232 pictures): picnic 8 more to repaint and 9 corners to mend; soap 2

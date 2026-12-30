@@ -56,10 +56,10 @@
  {
   "date": "2026-12-31",
   "fault": "titles too long",
-  "got_through_because": "the writer's own rule asked for 45-85 characters",
+  "got_through_because": "the writer's own rule asked for 45-85 characters; the first limit (65) was still too loose",
   "guard_file": "tools/longform/topic_gate.py",
-  "guard_words": "65",
-  "again": 0,
+  "guard_words": "TITLE_MAX = 50",
+  "again": 1,
   "blocks_in_code": true
  },
  {
