@@ -607,3 +607,10 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Changed: counts per person are required in code, `zoom_sheets.py` makes the views, `faults.json` keeps the ledger.
 - FLUX klein gets hands and feet wrong most often in: squatting or cross-legged people, clasped hands, close-ups of feet, eating with the
   hand. Cover them, show them from behind, or frame from the waist up.
+
+### What the full-size count found after that (30-31 Dec)
+- Every picture with people in picnic, soap and train was counted enlarged. Picnic: a sixth finger on the driver's palm (s12), a second thumb on
+  the grandmother's hand (s28), a rickshaw puller with a third foot (s29b). Soap: three hands (s10), six toes (s25), a stray third foot (s17), a widow's earring (s21). Train: no wrong count.
+- Poses that failed: open palms to the camera, both hands round a plate, bare feet close up, squatting groups. Ask instead for a shawl over the arms,
+  a plate standing on a stool, a view from behind, or the scene without people (sandals at the water's edge, the ash pit alone).
+- Look at mended patches and picture corners enlarged as well: five earlier mends still showed a blurred rectangle.

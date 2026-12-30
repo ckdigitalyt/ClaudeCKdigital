@@ -1059,7 +1059,7 @@
       "shots": [
         {
           "id": "s28",
-          "p": "Close portrait on a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair, eyes shining with joy, a warm closed-lip smile, looking up to the side at someone standing there; in her lap she holds a green leaf plate with a spoon-smooth heap of soft yellow khichuri; behind her a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
+          "p": "Close portrait on a sandy river bank, 1974: the grandmother Thakuma sits in a cane armchair, eyes shining with joy, a warm closed-lip smile, looking up to the side; a wide grey shawl wraps her whole body from the shoulders down and covers both arms; a green leaf plate with a heap of soft yellow khichuri stands on a small wooden stool in front of her; behind her a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away",
           "move": "push",
           "focus": [
             0.5,
@@ -1103,7 +1103,7 @@
             0.5,
             0.45
           ],
-          "p": "Late afternoon, 1974, side view on a pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away: a cycle-rickshaw rolls to the left; in front a lean Bengali man in a white vest and a checked lungi sits on the bicycle saddle and pedals; behind him on the red cushioned seat under the black folding hood sits an old woman in a white sari and a grey shawl; long soft shadows",
+          "p": "Late afternoon, 1974, side view on a pale earth road beside a wide shallow calm pale river with broad flat sandbanks and a low flat line of green trees far away: one empty old cycle-rickshaw stands waiting on its three wheels, a bicycle front with handlebar and saddle, behind it a red cushioned seat under an open black folding hood; the road is quiet and empty, long soft shadows",
           "cy": 0.6,
           "crop_fy": 0.6,
           "w": 0.95
@@ -1296,7 +1296,7 @@
       "shots": [
         {
           "id": "s33",
-          "p": "Sunny morning, 1999, inside an old country bus, chest-up view: the woman Tuku sits by an open bus window and looks out with a warm closed-lip smile; outside the window flat green fields and a pale earth road",
+          "p": "Sunny morning, 1999, inside an old country bus, chest-up view: the woman Tuku sits by an open bus window and looks out with a warm closed-lip smile; outside the window flat green paddy fields reach to a level horizon with a few small palm trees under a plain pale sky",
           "chars": [
             "TUKUMA"
           ],
