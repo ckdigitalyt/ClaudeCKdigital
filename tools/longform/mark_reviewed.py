@@ -1,6 +1,6 @@
 """Record that an episode's pictures were reviewed at full size (the upload check needs this).
 
-    python tools/longform/mark_reviewed.py EPISODE ID [ID ...]
+    python tools/longform/mark_reviewed.py EPISODE ID[=COUNTS] [ID[=COUNTS] ...]
     python tools/longform/mark_reviewed.py EPISODE --set faces clothes vehicles place food hands strangers text feeling
 
 Run it only after looking at each picture at full size against its prompt and tools/longform/RULES.md. It downloads
@@ -8,11 +8,19 @@ the pictures from voice-test-results:sheets/<episode>/ (the exact files a build 
 tools/longform/reviewed/<episode>.json. The pictures must be named: marking a whole episode in one go is refused, because
 that is how poor pictures reached the picnic video (28 Dec 2026). --set comes last, after all the pictures were laid
 side by side; name each check of preflight.SET_CHECKS that the whole set passes. Without it nothing is built or released.
+
+COUNTS is required for every picture that shows people (owner, 31 Dec 2026: a foot with six toes and an old man with three
+hands had passed). Look at the enlarged tiles of zoom_sheets.py and write what you COUNT, person by person:
+    s10=h5,h4,f3/h5,h2     two people: hands with 5 and 4 visible digits and a foot with 3 / hands with 5 and 2
+    s16b=-                 one person, no hand or foot in the picture (covered, behind the back, outside the frame)
+    s15b=far               everybody too small or turned away for digits to show; arms and legs checked, two each
+More than two hands or two feet for one person, or more than five digits, is refused: repaint the picture.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -30,8 +38,29 @@ def fetch(name: str, pid: str) -> bytes | None:
     return r.stdout if r.returncode == 0 and r.stdout[:2] == b"\xff\xd8" else None
 
 
+def bad_count(text: str) -> str | None:
+    """Why this count cannot be right, or None."""
+    if text == "far":
+        return None
+    for n, person in enumerate(text.split("/"), 1):
+        if person == "-":
+            continue
+        parts = person.split(",")
+        if not all(re.fullmatch(r"[hf]\d+", x) for x in parts):
+            return f"cannot read {person!r} (h5 = a hand with 5 visible digits, f3 = a foot with 3, - = none visible)"
+        for k, what in (("h", "hands"), ("f", "feet")):
+            got = [int(x[1:]) for x in parts if x[0] == k]
+            if len(got) > 2:
+                return f"person {n} has {len(got)} {what}: repaint"
+            if any(d > 5 for d in got):
+                return f"person {n} has {max(got)} digits on one of the {what}: repaint"
+    return None
+
+
 def main() -> None:
-    name, only = sys.argv[1], set(sys.argv[2:])
+    name = sys.argv[1]
+    counts = dict(a.split("=", 1) for a in sys.argv[2:] if "=" in a)
+    only = {a.split("=", 1)[0] for a in sys.argv[2:]}
     ep = json.loads((LF / "episodes" / f"{name}.json").read_text())
     from preflight import picture_ids
     rf = LF / "reviewed" / f"{name}.json"
@@ -52,6 +81,13 @@ def main() -> None:
     if ep.get("film"):  # code-drawn: one fingerprint for all the drawings
         from film import film_sha
         seen["film"] = film_sha(ep)
+    from preflight import people_ids
+    if not ep.get("film"):
+        need = people_ids(ep)
+        wrong = [f"  {i}: {w}" for i, c in counts.items() if (w := bad_count(c))]
+        wrong += [f"  {i}: shows people, so write the count, e.g. {i}=h5,f5 (or {i}=-)" for i in sorted(only & need - set(counts))]
+        if wrong:
+            sys.exit("nothing marked:\n" + "\n".join(wrong))
     for pid in picture_ids(ep):
         if only and pid not in only:
             continue
@@ -60,8 +96,10 @@ def main() -> None:
             print(f"  {pid}: no picture on voice-test-results, not marked")
             continue
         seen[pid] = hashlib.sha1(data).hexdigest()
+        if pid in counts:
+            seen.setdefault("_counts", {})[pid] = f"{seen[pid][:8]} {counts[pid]}"  # tied to this exact file
     rf.write_text(json.dumps(dict(sorted(seen.items())), indent=1) + "\n")
-    print(f"{len(seen)} pictures marked reviewed in {rf.relative_to(LF.parents[1])}")
+    print(f"{sum(not k.startswith('_') for k in seen)} pictures marked reviewed in {rf.relative_to(LF.parents[1])}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,83 @@
+[
+ {
+  "date": "2026-12-28",
+  "fault": "poor pictures in the public picnic video",
+  "got_through_because": "whole episode marked reviewed in one go",
+  "guard_file": "tools/longform/mark_reviewed.py",
+  "guard_words": "a whole episode is never marked in one go",
+  "again": 0,
+  "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-24",
+  "fault": "girl with four hands uploaded",
+  "got_through_because": "no upload check on pictures",
+  "guard_file": "tools/longform/preflight.py",
+  "guard_words": "never reviewed",
+  "again": 0,
+  "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "six toes; an old man with three hands",
+  "got_through_because": "four pictures per review sheet, nothing counted",
+  "guard_file": "tools/longform/mark_reviewed.py",
+  "guard_words": "shows people, so write the count",
+  "again": 1,
+  "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "widow painted with chain, ring or bangles",
+  "got_through_because": "seen only at sheet size",
+  "guard_file": "tools/longform/RULES.md",
+  "guard_words": "jewellery on a widow",
+  "again": 1,
+  "blocks_in_code": false
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "people eat rice with forks",
+  "got_through_because": "not on the review list",
+  "guard_file": "tools/longform/RULES.md",
+  "guard_words": "eating rice with forks",
+  "again": 0,
+  "blocks_in_code": false
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "painter's signature or a blurred patch over one",
+  "got_through_because": "seen only at sheet size",
+  "guard_file": "tools/longform/RULES.md",
+  "guard_words": "painter's signatures",
+  "again": 1,
+  "blocks_in_code": false
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "titles too long",
+  "got_through_because": "the writer's own rule asked for 45-85 characters",
+  "guard_file": "tools/longform/topic_gate.py",
+  "guard_words": "65",
+  "again": 0,
+  "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-29",
+  "fault": "77 approved pictures repainted, budget wasted",
+  "got_through_because": "older notes beside the pictures",
+  "guard_file": "tools/longform/images_cf.py",
+  "guard_words": "def approved",
+  "again": 0,
+  "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-30",
+  "fault": "hold left a video link-only",
+  "got_through_because": "second status change was lost",
+  "guard_file": "tools/longform/release.py",
+  "guard_words": "asked for private, run hold again",
+  "again": 0,
+  "blocks_in_code": true
+ }
+]

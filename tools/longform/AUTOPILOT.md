@@ -42,5 +42,11 @@ If a video went public today: check it is public, the comment is up, post it on 
   least 3 videos (ours or clean comparisons on small channels), and a rule that fails 3 times is taken out. The owner's own rules are never
   removed this way: evidence against one goes to the owner as a note.
 - **Every fault the owner finds** becomes a check in code or a line in the review list the same day, so it cannot come back.
+- **Fault ledger (`faults.json`, owner 31 Dec 2026: "the learnings need to be reinforcement")**: every fault found after our own review said
+  "fine" gets a line: what, how it got through, and its guard (file + exact words). `tests/test_faults.py` fails when a guard is missing or
+  was removed, and nothing ships. When the same kind of fault comes back, raise `again` and make the guard stronger (note -> review list ->
+  code that blocks); a kind that came back twice must have a guard in code. When one video shows a fault, look for it in every queued video too.
+- **What works is repeated on purpose:** a title form, opening or topic that beat its forecast in `scorecard.json` is used in one of the next
+  two videos with the rest unchanged; one that missed is not used again until a clean comparison says otherwise.
 - **Sundays:** compare forecasts with results, spend with limits, time and repaints per video; look at what is rising on small channels; choose
   next week's one experiment and the next topics; remove a step that has caught nothing; send the owner one short report, bad news first.
