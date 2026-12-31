@@ -389,7 +389,7 @@ SFX.update({"crickets": amb_crickets, "wind": amb_wind, "rain": amb_rain, "water
             "owl": sfx_owl, "jackal": sfx_jackal, "footsteps": sfx_footsteps, "heartbeat": sfx_heartbeat,
             "knock": sfx_knock, "thunder": sfx_thunder, "dog_howl": sfx_dog_howl,
             "jhun": sfx_jhun, "jhun_shake": sfx_jhun_shake,
-            "hut_night": amb_crickets, "morning": amb_wind})  # recorded in assets/eleven; these stand in without it
+            "hut_night": amb_crickets, "morning": amb_wind, "rooster": sfx_owl})  # recorded in assets/eleven; these stand in without it
 AMBIENCE = {"crickets", "wind", "rain", "water", "frogs", "hut_night", "morning"}
 
 
