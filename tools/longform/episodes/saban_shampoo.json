@@ -1453,31 +1453,8 @@
    ]
   }
  ],
- "thumb_art": [
-  {
-   "id": "t11",
-   "style": "Muted hand-coloured photograph of the 1870s, soft faded colours, fine grain, cool neutral whites, bright even daylight, true-to-life Bengali face in crisp sharp focus",
-   "prompt_mode": "lean",
-   "place": "Bengal, 1870s",
-   "p": "North Calcutta in the 1870s. Large on the right half, a thin Bengali shopkeeper of sixty with short white hair and a white moustache, face turned three-quarters to the viewer, calm, evenly lit. He sits cross-legged on a worn wooden shop ledge, wrapped from neck to lap in a thick cream cotton shawl that covers his arms and hands, white dhoti below. In front of him two wide cane baskets heaped with dried brown soap-nuts and roots, and a small brass balance lying flat on the wood. On the left a narrow empty earth lane runs away between tall old brick houses with closed green wooden shutters. Pale grey-blue morning sky and plain brick fill the top quarter of the picture. Cool neutral whites, dusty brick red, grey-brown shadows, fine grain, eye level, wide 16:9."
-  },
-  {
-   "id": "t12",
-   "style": "Muted hand-coloured photograph of the 1870s, soft faded colours, fine grain, cool neutral whites, bright even daylight, true-to-life Bengali face in crisp sharp focus",
-   "prompt_mode": "lean",
-   "place": "Bengal, 1870s",
-   "p": "North Calcutta in the 1870s. Large on the right half, a thin Bengali shopkeeper of sixty with short white hair and a white moustache, face turned three-quarters to the viewer, calm, evenly lit. He sits cross-legged on a worn wooden shop ledge, wrapped from neck to lap in a thick cream cotton shawl that covers his arms and hands, white dhoti below. In front of him two wide cane baskets heaped with dried brown soap-nuts and roots, and a small brass balance lying flat on the wood. On the left a narrow empty earth lane runs away between tall old brick houses with closed green wooden shutters. Pale grey-blue morning sky and plain brick fill the top quarter of the picture. Cool neutral whites, dusty brick red, grey-brown shadows, fine grain, eye level, wide 16:9. Farther down the lane two Bengali men in white dhotis and shawls walk away from us, seen from behind, small"
-  },
-  {
-   "id": "t13",
-   "style": "Muted hand-coloured photograph of the 1870s, soft faded colours, fine grain, cool neutral whites, bright even daylight, true-to-life Bengali face in crisp sharp focus",
-   "prompt_mode": "lean",
-   "place": "Bengal, 1870s",
-   "p": "Rural Bengal in the 1870s, winter noon. Large on the right half, a Bengali woman of sixty-five sits on a thick weathered log at a river's edge, face turned three-quarters to the viewer, clear and gently smiling. Her loose silver hair is coated with smooth wet grey clay from the forehead to the shoulders. One plain white cotton sari is wrapped round both shoulders and her lap and covers her arms and hands. In front of her a wide clay bowl of wet grey river mud and one round brass water pot. Behind her a wide calm river with one old wooden country boat with a patched brown square sail, and low thatched mud huts on the flat far bank. Pale grey-blue winter sky fills the top third of the picture. Cool neutral whites, faded greens, grey-brown earth, fine grain, eye level, wide 16:9."
-  }
- ],
  "youtube": {
-  "title": "কলকাতার শ্যাম্পুর গলিতে শ্যাম্পুই ছিল না!",
+  "title": "১৫০ বছর আগে কলকাতায় ছিল শ্যাম্পুর গলি!",
   "comment": "আপনার ঠাকুমা বা দিদিমা চুলে কী মাখতেন? রিঠে, বেসন, নাকি অন্য কিছু? জিনিসটার নাম লিখে জানান 🌿",
   "tags": [
    "সাবান শ্যাম্পুর আগে",
@@ -1528,5 +1505,19 @@
    "title": "শ্যাম্পু শব্দটা এসেছে কোন দেশ থেকে? 😲"
   }
  ],
- "prompt_mode": "lean"
+ "prompt_mode": "lean",
+ "thumb_art": [
+  {
+   "id": "t1",
+   "p": "On the right, large, a Bengali woman of thirty in one long unstitched white cotton sari with a wide red border wrapped round her body and drawn over both shoulders like a shawl, white shell bangles on her wrists, sits on river steps, turned towards us with a calm curious closed-lip look, both hands pressing smooth wet grey clay into her very long loose black hair that falls over one shoulder. In front along the bottom, very close and large: a brass bowl of pale yellow paste, a dark brown round cake of pressed mustard seed and strips of orange peel on a wooden plank. The left background is a plain calm deep green river in shade, Bengal, 1870s"
+  },
+  {
+   "id": "t2",
+   "p": "On the right, large, a strong Bengali washerman of thirty-five in a white dhoti stands in a river with one snow-white wet cloth raised in both hands, bright water drops flying in the sun. In front along the bottom, very close and large: a heap of soft white ash and a thick cut pale green banana stem on a wooden plank. The left background is plain dark green water in shade, Bengal, 1870s"
+  },
+  {
+   "id": "t3",
+   "p": "Close portrait on the right half: a Bengali woman of thirty, seen from the chest up, bare arms, wrapped in one white cotton sari with a wide red border drawn round both shoulders, white shell bangles, looks straight at us with wide bright eyes and a small closed-lip smile; her long black hair is thickly coated with smooth wet shining grey clay from the crown down over her shoulder, and one hand spreads the clay through it. In front along the bottom, very close and large: a brass bowl of pale yellow paste, a dark brown round cake of pressed mustard seed and strips of orange peel on a wooden plank. The left background is a plain calm deep green river in shade, Bengal, 1870s"
+  }
+ ]
 }
