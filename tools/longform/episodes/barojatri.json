@@ -665,7 +665,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "On the left one grey langur with a black face and a very long thin plain grey tail sits calmly on a raised mud step in front of a wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the door post. On the right, very close and at the same height, the groom bends a little forward, his face large and clear in three-quarter view, eyebrows raised, lips closed, puzzled. The two look straight at each other. One young banana plant beside the door, a string of mango leaves above it",
+     "p": "On the left one grey langur with a black face and a very long thin plain grey tail sits calmly on a raised mud step in front of a wooden door, a small marigold garland round its neck, a loose cotton rope from its waist to the door post. On the right the groom, seen only from the chest up, close to us, looks at it with raised eyebrows, a plain white cotton chadar wrapped closely round his shoulders and arms",
      "chars": [
       "BOR"
      ],
@@ -1070,7 +1070,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "The witty old man leans back on a round white bolster, seen from the chest up, eyes half closed in comfort, pale tobacco smoke drifting up beside him, a plain lime-washed wall behind him, warm lamplight from the left",
+     "p": "Close view of the witty old man from the shoulders up, leaning back on a round white bolster, eyes half closed in comfort, one thin wisp of pale smoke rising in front of a plain bare lime-washed wall, soft warm light on his face from the left",
      "chars": [
       "BURO"
      ],
@@ -1360,7 +1360,7 @@
    "shots": [
     {
      "id": "s29",
-     "p": "The stout gentleman stands between two slyly smiling Bengali youths who lean in close at his two shoulders, all three seen from the chest up; the youth on the left has curly hair and a white cotton chadar wrapped round his bare shoulders, the youth on the right has a thin moustache and an indigo cotton chadar wrapped round his bare shoulders; the gentleman looks trapped and alarmed",
+     "p": "The stout gentleman in the middle, seen from the chest up, looks trapped, eyebrows raised, lips pressed together. Close behind his two shoulders stand two Bengali youths wrapped up to the chin in thick plain handwoven shawls, one grey-brown, one white, their faces slyly smiling with closed lips; one has curly hair, the other a thin moustache",
      "chars": [
       "KORTA"
      ],
@@ -1413,8 +1413,10 @@
    "shots": [
     {
      "id": "s30",
-     "p": "Change only the clothes of the curly-haired youth on the right: he now has a plain white handwoven cotton chadar wrapped round his bare shoulders and chest like a toga, as in old Bengal in 1875. Keep his face and hair, the older man, the courtyard, the light and everything else exactly as they are.",
-     "chars": [],
+     "p": "The stout gentleman on the left faces one Bengali youth on the right, both in profile, seen from the shoulders up, stubborn faces, eyebrows raised; the youth has short curly hair and is wrapped up to the chin in a thick grey-brown handwoven shawl; behind them a dim old brick courtyard with one round pillar",
+     "chars": [
+      "KORTA"
+     ],
      "move": "push",
      "focus": [
       0.5,
@@ -1423,8 +1425,7 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
-     "w": 1.3,
-     "edit_of": "tools/longform/thumbs/barojatri/base_s30.jpg"
+     "w": 1.3
     },
     {
      "id": "s30u",
@@ -1521,7 +1522,7 @@
     },
     {
      "id": "s33b",
-     "p": "Low close view: a fresh green banana leaf on a woven floor mat; on it four small thin deep-fried luchis, each a round hollow puffed ball of thin smooth pale-golden dough with a slight shine, light as a balloon, side by side; at the edge one small heap of white sugar",
+     "p": "Seen straight from above: one large fresh green banana leaf on a woven mat. On the leaf lie four thin round deep-fried breads as flat as saucers, pale cream-gold with tiny blisters, two rows of two, and beside them one small heap of white sugar",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1759,7 +1760,7 @@
     },
     {
      "id": "s39",
-     "p": "Add one big powdery smudge of mixed bright red, yellow and green colour powder on the back of the man's white dhoti, on the seat, and two smaller colour smudges beside it. Remove the powder on the ground. Keep the man, his clothes, the yard, the light and everything else exactly as they are.",
+     "p": "View from behind of one dignified Bengali man of fifty with grey hair standing in the yard, a white cotton chadar and white dhoti, big smudges of red, yellow and green powder all over the back of his clothes",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1769,8 +1770,7 @@
      "cy": 0.6,
      "crop_fy": 0.6,
      "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight",
-     "w": 1.0,
-     "edit_of": "tools/longform/thumbs/barojatri/base_s39.jpg"
+     "w": 1.0
     }
    ]
   },
@@ -1798,7 +1798,7 @@
     },
     {
      "id": "s39b",
-     "p": "A Bengali mother of thirty-two with a stern face stands in front of a plain sunny mud wall, seen from the chest up, a plain white cotton sari with a red border drawn over her black hair, shoulders and arms, looking down crossly to the left",
+     "p": "Close view of a Bengali mother of thirty-two from the shoulders up in front of a plain sunny mud wall, a stern crossly frowning face, a plain white cotton sari with a red border drawn over her black hair and wrapped closely round her neck and shoulders, looking down to the left",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1983,7 +1983,7 @@
     },
     {
      "id": "s43b",
-     "p": "The wedding guest and one older Bengali guest of sixty with white hair stand pressed back side by side against a mud wall, seen from the chest up, alarmed, eyebrows raised, looking down at the floor, warm lamplight from below",
+     "p": "The wedding guest and one older Bengali guest of sixty with white hair stand side by side with their backs against a plain mud wall, seen only from the shoulders up, their two faces large, eyes wide, eyebrows raised, both looking down, warm light from below",
      "chars": [
       "GUEST"
      ],
@@ -2034,7 +2034,7 @@
     },
     {
      "id": "s44b",
-     "p": "Low close view: one olive-yellow water snake with neat rows of small dark square spots along its body lies at the muddy edge of a quiet village pond, half in the shallow water",
+     "p": "A quiet village pond with green water plants and a muddy bank, seen from a little distance; one small thin olive-brown water snake, no thicker than a finger, swims across the still water with only its narrow head and a thin wavy line of its back above the surface, soft ripples behind it",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2048,7 +2048,7 @@
     },
     {
      "id": "s44c",
-     "p": "Low close view: one long slender yellow-brown snake with smooth plain scales, a narrow head and a big round dark eye lies stretched across a dry earth bank under a tree",
+     "p": "A dry earth bank between two rice fields under a tree, seen from a little distance; one very thin long plain brown snake, slim as a rope, glides in a loose wavy line across the path, its small narrow head in front",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2244,7 +2244,7 @@
     },
     {
      "id": "s48b",
-     "p": "Remove the burning fire inside the room. Through the open door one now sees only an empty mud-walled room softly lit by warm yellow lamplight. Keep the door, the wall, the wooden bar, the leaves, the hut and the night sky exactly as they are.",
+     "p": "One dark wooden plank door in a mud wall stands open, soft warm lamplight inside, one thick wooden bar leaning against the wall beside it, a string of mango leaves above",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2254,8 +2254,7 @@
      "cy": 0.5,
      "crop_fy": 0.5,
      "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
-     "w": 0.8,
-     "edit_of": "tools/longform/thumbs/barojatri/base_s48b.jpg"
+     "w": 0.8
     }
    ]
   },
@@ -2412,7 +2411,7 @@
     },
     {
      "id": "s52",
-     "p": "Two Bengali women with merry eyes stand in a doorway hung with orange marigold garlands, seen from the chest up: on the left a plump woman of forty-five with grey at her temples in a white handwoven cotton sari with a broad red border, on the right a slim woman of twenty-five in a green handwoven cotton sari with a red border, the saris drawn over their black hair, shoulders and arms, red vermilion in the parting, smiling teasingly with closed lips",
+     "p": "Close view of two Bengali women side by side in a doorway hung with orange marigolds, seen from the shoulders up: on the left a plump woman of forty-five with grey at her temples in a white handwoven cotton sari with a broad red border, on the right a slim woman of twenty-five in a plain green handwoven cotton sari with a red border; each sari is drawn over the hair like a hood and wrapped closely round neck and shoulders; red vermilion in the parting, teasing closed-lip smiles",
      "chars": [],
      "move": "push",
      "focus": [
