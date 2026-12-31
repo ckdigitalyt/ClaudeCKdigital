@@ -1572,7 +1572,7 @@
     }
   ],
   "youtube": {
-    "title": "পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ!",
+    "title": "পিকনিকের দিনই লরি খারাপ হতো কেন?",
     "comment": "আপনার ছোটবেলার পিকনিকে এমন কেউ ছিলেন, যিনি দরজায় দাঁড়িয়ে শুধু হাত নাড়তেন? কোথায় যেতেন, কে রাঁধতেন? লিখুন 🌿",
     "tags": [
       "চড়ুইভাতি",
@@ -1628,5 +1628,55 @@
   },
   "char_img": {
     "THAKUMA": "tools/longform/portraits/choruibhati/THAKUMA.png"
-  }
+  },
+  "thumb_art": [
+    {
+      "id": "t21",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter picnic outing, Bengal, 1974. On the right, large, seen three-quarter from the front with all of its body in the frame: the old lorry stands still on a pale earth road by the river, a little white steam rising from its bonnet. Its open wooden back is packed with twelve Bengali people of a small-town neighbourhood of 1974 in hand-knitted sweaters, plain shawls and woollen caps, the women in cotton saris, seen from the chest up above the planks, faces towards us, amused and expectant, gentle closed-lip smiles; two big round aluminium cooking pots and a basket are tied on top. The upper left third is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky"
+    },
+    {
+      "id": "t22",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter picnic outing, Bengal, 1974. On the right, large, seen three-quarter from the front with all of its body in the frame: the old lorry stands still on a pale earth road by the river, a little white steam rising from its bonnet. Its open wooden back is packed with twelve Bengali people of a small-town neighbourhood of 1974 in hand-knitted sweaters, plain shawls and woollen caps, the women in cotton saris, seen from the chest up above the planks, faces towards us, amused and expectant, gentle closed-lip smiles; two big round aluminium cooking pots and a basket are tied on top. The upper left third is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky , early morning"
+    },
+    {
+      "id": "t23",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter riverside picnic, Bengal, 1974. In front at the lower left, close and large: a low oven of loose red bricks with an orange wood fire and a big round blackened cooking pot, steam rising, beside it one round plate of stitched dry sal leaves with steaming white rice and red-brown mutton curry with a piece of potato, and two small clay cups of tea. On the right in the middle distance the old lorry stands on the sand with its engine cover raised, and beside it eight Bengali people of a small-town neighbourhood of 1974 in hand-knitted sweaters, plain shawls and woollen caps, the women in cotton saris sit close together on a long mat, talking, gentle smiles. The upper left is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky"
+    },
+    {
+      "id": "t24",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter riverside picnic, Bengal, 1974. In front at the lower left, close and large: a low oven of loose red bricks with an orange wood fire and a big round blackened cooking pot, steam rising, beside it one round plate of stitched dry sal leaves with steaming white rice and red-brown mutton curry with a piece of potato, and two small clay cups of tea. On the right in the middle distance the old lorry stands on the sand with its engine cover raised, and beside it eight Bengali people of a small-town neighbourhood of 1974 in hand-knitted sweaters, plain shawls and woollen caps, the women in cotton saris sit close together on a long mat, talking, gentle smiles. The upper left is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky , early morning"
+    },
+    {
+      "id": "t25",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter riverside picnic, Bengal, 1974. On the right, large, seen from the waist up behind a low brick oven with a wood fire and a big steaming pot: a Bengali father of thirty-eight with a thick black moustache in a brown sleeveless sweater over a white shirt, a Bengali mother of thirty in a maroon cotton sari and a grey shawl, and a boy of ten in a hand-knitted navy sweater and a maroon woollen cap, all three close together round the fire, warm quiet closed-lip smiles, looking at the pot. Behind them, a little smaller, the old lorry stands with people sitting in its open wooden back. The upper left third is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky"
+    },
+    {
+      "id": "t26",
+      "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue winter morning mist, natural skin with fine lifelike detail, every face in crisp sharp focus",
+      "props": [
+        "LORRY"
+      ],
+      "p": "Winter riverside picnic, Bengal, 1974. On the right, large, seen from the waist up behind a low brick oven with a wood fire and a big steaming pot: a Bengali father of thirty-eight with a thick black moustache in a brown sleeveless sweater over a white shirt, a Bengali mother of thirty in a maroon cotton sari and a grey shawl, and a boy of ten in a hand-knitted navy sweater and a maroon woollen cap, all three close together round the fire, warm quiet closed-lip smiles, looking at the pot. Behind them, a little smaller, the old lorry stands with people sitting in its open wooden back. The upper left third is empty misty sky; behind lies a wide shallow calm pale river with broad flat sandbanks and a low flat line of trees in winter mist under a neutral grey-blue sky , early morning"
+    }
+  ]
 }

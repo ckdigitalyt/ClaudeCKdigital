@@ -2,34 +2,88 @@
  "badge": "",
  "variants": [
   {
-   "art": "tools/longform/thumbs/choruibhati/art_a.jpg",
+   "art": "tools/longform/thumbs/choruibhati/art_best.jpg",
    "focus": [
     0.5,
     0.5
    ],
    "grade": "soft",
    "badge": null,
-   "title": "পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ হলো কেন?",
+   "title": "পিকনিকের দিনই লরি খারাপ হতো কেন?",
    "blocks": [
     {
-     "t": "চেয়ারটা",
+     "t": "তিনবারই",
      "at": [
-      800,
-      16
+      31,
+      12
      ],
-     "w": 440,
-     "h": 130,
+     "w": 458,
+     "h": 138,
      "c": "white"
     },
     {
-     "t": "কার?",
+     "t": "একই জায়গায়!",
      "at": [
-      930,
-      140
+      504,
+      12
      ],
-     "w": 310,
-     "h": 150,
+     "w": 744,
+     "h": 138,
      "c": "yellow"
+    },
+    {
+     "t": "১৯৭৪",
+     "at": [
+      24,
+      584
+     ],
+     "w": 400,
+     "h": 96,
+     "c": "white",
+     "bg": "red"
+    }
+   ]
+  },
+  {
+   "art": "tools/longform/thumbs/choruibhati/art_best.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "grade": "soft",
+   "badge": null,
+   "title": "পিকনিকের দিনই লরি খারাপ হতো কেন?",
+   "blocks": [
+    {
+     "t": "সন্ধে হলেই",
+     "at": [
+      131,
+      13
+     ],
+     "w": 653,
+     "h": 181,
+     "c": "white"
+    },
+    {
+     "t": "স্টার্ট!",
+     "at": [
+      803,
+      12
+     ],
+     "w": 346,
+     "h": 163,
+     "c": "yellow"
+    },
+    {
+     "t": "১৯৭৪",
+     "at": [
+      24,
+      584
+     ],
+     "w": 400,
+     "h": 96,
+     "c": "white",
+     "bg": "red"
     }
    ]
   }
