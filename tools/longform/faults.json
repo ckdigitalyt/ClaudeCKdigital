@@ -97,5 +97,14 @@
   "guard_words": "আবার ফিরব সেকালে\" not in src",
   "again": 1,
   "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "the crop cut the named thing (quinine tube) out of the shot",
+  "got_through_because": "pictures were reviewed whole, before the film's crop",
+  "guard_file": "tools/longform/RULES.md",
+  "guard_words": "as the film crops it",
+  "again": 0,
+  "blocks_in_code": false
  }
 ]
