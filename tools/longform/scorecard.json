@@ -106,8 +106,8 @@
  },
  "choruibhati": {
   "topic": "winter picnic 1974",
-  "title": "পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ!",
-  "thumb": "broken lorry, two worried men, one empty cane chair, \"চেয়ারটা কার?\"",
+  "title": "পিকনিকের দিনই লরি খারাপ হতো কেন?",
+  "thumb": "broken lorry, two worried men, cane chair, one line across the top \"তিনবারই একই জায়গায়!\", red tag ১৯৭৪",
   "new_thing": "a mystery story instead of a how-did-they-live question",
   "forecast": {
    "impressions": 500,
@@ -116,7 +116,8 @@
    "hold30": 60,
    "why": "weak theme (median 101 views on small channels) and the picnic season is ending; written 30 Dec before release"
   },
-  "title_forecast_was_for": "পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ হলো কেন?"
+  "title_forecast_was_for": "পিকনিকের লরি পরপর তিন বছর একই জায়গায় খারাপ হলো কেন?",
+  "packaging_note": "31 Dec: old title hid খারাপ at letter 40; counts on 284 small-channel videos: question titles 16 of 24 hits v 4 of 36 low, time shown on the thumbnail 19 of 24 v 16 of 36. Runner-up: সন্ধে হলেই স্টার্ট!"
  },
  "gramer_raat": {
   "topic": "village night without a doctor, 1926",
