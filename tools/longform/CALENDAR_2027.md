@@ -23,3 +23,10 @@ One slot a week stays open for whatever is rising that week.
 Sep 253k; Hindi 1.77M (7 Dec) and 409k (19 Dec), both one large frightened face with a lantern and the word "why were they afraid"-type danger; the same
 Hindi channel's calm watchman and dacoit versions 3k and 18k. Bengali tries with general "life without electricity" words: 57, 165, 577. So: one big
 worried face, one lantern, one danger; not a calm family scene.
+
+**31 Dec check (research.yml, last 30-35 days, small channels only).** Order changed on the data:
+- **7 Jan: the groom's party that stayed for days** (was 15 Jan). Wedding theme 62 tries, 17 over 10k, 24 under 1k. Hindi 1.76M (6,590 subscribers), 1.69M, 915k; Bengali
+  789k since 17 Dec (3,490 subscribers), all still 52-66k a day. Bengali copies on the wedding FOOD angle stay small (1-4k): keep to the guests who would not leave.
+- **11 Jan: the eldest wife / rules of a joint family** (8 tries, 7 over 10k: 256k, 163k, 122k, 109k, four of them one channel; hits are from 1-10 Dec, so check again first).
+- Gangasagar dropped: 17 history tries, 12 under 1,000; the hits are current-travel vlogs of bigger channels.
+- Night in the village (our 4 Jan film): the 24 Dec copy went from 219k to 484k, 73k a day on 985 subscribers. Winter still alive: 213k in 2.4 days on 695 subscribers.
