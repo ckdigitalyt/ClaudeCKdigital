@@ -13,6 +13,10 @@
   "TOPOR": {
    "img": "tools/longform/props/topor.jpg",
    "desc": "a Bengali groom's topor, a tall white conical crown of carved lace-like shola pith"
+  },
+  "LANGUR": {
+   "img": "tools/longform/props/langur.jpg",
+   "desc": "the grey langur monkey with a jet-black face, a fringe of pale fur round the face and one very long thin tail of plain solid grey"
   }
  },
  "characters": {
@@ -53,7 +57,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "A dim closed village room in the old days, bare brown mud walls. In the lower left, large in the foreground, stands one round reddish-brown earthen cooking pot with a crack down its side; one slim olive-brown snake with two pale yellow stripes along its back, a small narrow head and a smooth thin neck rises a little over the rim, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, seen from the chest up, his face large, close and brightly lit, eyebrows raised, eyes wide, looking down at the snake. In a small niche in the mud wall beside him burns one small old brass oil lamp with an open flame; behind him is a closed dark wooden plank door",
+     "p": "A dim closed village room in the old days, bare brown mud walls. In the lower left, large in the foreground, stands one round reddish-brown earthen cooking pot with a crack down its side; one slim olive-brown snake with two pale yellow stripes along its back, a small narrow head and a smooth thin neck rises a little over the rim, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, seen from the chest up, his face large, close and brightly lit, eyebrows raised high, eyes wide open with fright, lips parted, staring at the snake, warm lamplight full on his face. In a small niche in the mud wall beside him burns one small old brass oil lamp with an open flame; behind him is a closed dark wooden plank door",
      "chars": [
       "GUEST"
      ],
@@ -247,7 +251,7 @@
     },
     {
      "id": "s03b",
-     "p": "One grey langur with a black face, a fringe of pale fur and a long tail sits calmly on a raised mud step in front of a closed wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the wooden door post, a string of mango leaves above",
+     "p": "One grey langur with a black face, a fringe of pale fur and a very long thin plain grey tail sits calmly on a raised mud step in front of a closed wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the wooden door post, a string of mango leaves above",
      "chars": [],
      "move": "push",
      "focus": [
@@ -257,7 +261,10 @@
      "cy": 0.6,
      "crop_fy": 0.6,
      "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
-     "w": 0.9
+     "w": 0.9,
+     "props": [
+      "LANGUR"
+     ]
     },
     {
      "id": "s03c",
@@ -650,7 +657,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "On the left one grey langur with a black face and a long tail sits calmly on a raised mud step in front of a wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the door post. On the right, very close and at the same height, the groom bends a little forward, his face large and clear in three-quarter view, eyebrows raised, lips closed, puzzled. The two look straight at each other. One young banana plant beside the door, a string of mango leaves above it",
+     "p": "On the left one grey langur with a black face and a very long thin plain grey tail sits calmly on a raised mud step in front of a wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the door post. On the right, very close and at the same height, the groom bends a little forward, his face large and clear in three-quarter view, eyebrows raised, lips closed, puzzled. The two look straight at each other. One young banana plant beside the door, a string of mango leaves above it",
      "chars": [
       "BOR"
      ],
@@ -663,7 +670,8 @@
      "crop_fy": 0.4,
      "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
      "props": [
-      "TOPOR"
+      "TOPOR",
+      "LANGUR"
      ],
      "w": 1.3
     },
@@ -832,7 +840,10 @@
      "cy": 0.35,
      "crop_fy": 0.3,
      "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
-     "w": 1.3
+     "w": 1.3,
+     "props": [
+      "LANGUR"
+     ]
     },
     {
      "id": "s17u",
@@ -1129,7 +1140,10 @@
      "cy": 0.6,
      "crop_fy": 0.6,
      "place": "The seashore of Lanka in the ancient epic Ramayana, imagined, soft evening light, flat sand",
-     "w": 1.2
+     "w": 1.2,
+     "props": [
+      "LANGUR"
+     ]
     },
     {
      "id": "s23w",
@@ -2467,15 +2481,41 @@
   },
   {
    "id": "t2",
-   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted green, dull red and cream, soft grain",
+   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
    "chars": [
-    "BOR"
+    "GUEST"
    ],
-   "props": [
-    "TOPOR"
+   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
+   "p": "In the lower left, large in the foreground, one round reddish-brown earthen cooking pot with a crack down its side. One slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rises a little over the rim, smooth thin neck, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, wrapped from the shoulders down in plain cream cotton cloth, a thin white jasmine garland on his neck. His face is large and close, a third of the picture height, brightly lit from the front, eyebrows raised high, eyes wide, lips closed, looking down at the snake, startled. Behind him is a closed dark wooden plank door, and in a small niche in the mud wall beside it one small old brass oil lamp burns with an open flame. The upper left is a plain dark wall. The bottom right corner is only calm cloth. The lamp is a small open brass bowl with a bare flame"
+  },
+  {
+   "id": "t3",
+   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
+   "chars": [
+    "GUEST"
    ],
-   "place": "The front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
-   "p": "On the left, seated calmly on a raised mud step, one grey langur with a black face and a long tail, a small marigold garland on its neck, a loose soft cotton rope from its waist to the door post, relaxed. On the right, very close and at the same height, the groom bends a little forward. His face is large and clear in three-quarter view, eyebrows raised, lips closed, puzzled and a little amused. The two look straight at each other. A wooden door with a string of mango leaves and one young banana plant behind them"
+   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
+   "p": "Inside a plain mud-walled village room in Bengal, 1825. On the right, very large, seen from the chest up, the wedding guest leans back in fright, eyes wide open, eyebrows raised, lips parted, staring down to the left, his face brightly lit. At the lower left, large, one cracked round reddish earthen pot with one single slim olive-brown snake rising over the rim, its small head clear against pale cloth, a wide space between it and him. Plain dim mud wall fills the top of the picture"
+  },
+  {
+   "id": "p1",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
+   "p": "Side view, the whole object in the frame, large: one old Bengal palanquin: a closed dark carved wooden box like a small cabin, long and low, with a slightly curved roof, a square opening in the side hung with red cloth, standing flat on four very short wooden legs, and one single straight thick bamboo pole running level out from the middle of its front end and the middle of its back end. It rests on bare earth in front of a plain mud wall in even daylight"
+  },
+  {
+   "id": "p2",
+   "thumb": false,
+   "size": [
+    1536,
+    1024
+   ],
+   "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
+   "p": "Side view, the whole object in the frame, large: one old Bengal palanquin: a closed dark carved wooden box like a small cabin, long and low, with a slightly curved roof, a square opening in the side hung with red cloth, standing flat on four very short wooden legs, and one single straight thick bamboo pole running level out from the middle of its front end and the middle of its back end. It rests alone on short grass, pale plain sky behind it, even daylight"
   }
  ],
  "youtube": {
