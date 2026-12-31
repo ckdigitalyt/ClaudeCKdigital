@@ -1,1 +1,6 @@
-sfx footsteps_2 ok 65244
+sfx footsteps_3 ok 65244
+sfx jackal_2 ok 81127
+sfx jackal_3 ok 81127
+sfx rooster ok 48944
+sfx hut_night ok 193140
+sfx morning ok 193140
