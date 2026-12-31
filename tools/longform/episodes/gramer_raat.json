@@ -907,7 +907,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "Night, seen from the chest up: the watchman stands alone, his left hand holding up one lit hurricane lantern by its wire handle beside his face, looking straight at us with sharp kind open eyes, bamboo and dark sky behind",
+     "p": "Night, seen from the chest up: the old watchman stands alone facing us, white turban, white beard and moustache, a dark brown wool shawl drawn closed over both his arms and chest, warm orange lantern light on his face from below left, a stern questioning look, dark thatched huts and stars behind him",
      "chars": [
       "CHOUKIDAR"
      ],
@@ -2431,7 +2431,7 @@
    "shots": [
     {
      "id": "s57",
-     "p": "Morning: at the right one Bengali man of forty in a white dhoti and cotton shawl turns his face away with closed lips, his right palm raised flat in refusal; at the left one open brown hand holds out one small round white tablet",
+     "p": "Morning, a mud courtyard: at the right one Bengali man of forty, seen from the chest up, a cream cotton shawl drawn closed over both his arms and chest, turns his face away with a sour frown and tightly closed lips; at the left edge one open palm of another person comes into the picture and offers one small white tablet",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2802,7 +2802,7 @@
    "shots": [
     {
      "id": "s64",
-     "p": "Evening today, a simple room with bare cream walls: one Bengali woman of fifty in a printed cotton sari, seen from the side, head and shoulders, looks down with a tender closed-lip smile at one small boy who sleeps on his back, only his head showing above a blue blanket pulled up to his chin, soft warm light from a window",
+     "p": "Today, a bright plain room: one Indian mother of thirty-five with black hair in a low bun, in a simple plain blue cotton sari over a white blouse, seen from the side from the chest up, bends her head and smiles softly at her sleeping boy, whose head lies on a white pillow at the lower right, a light blanket up to his chin, soft window light",
      "chars": [],
      "move": "push",
      "focus": [
