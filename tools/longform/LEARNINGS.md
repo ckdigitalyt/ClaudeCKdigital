@@ -639,6 +639,7 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   no place sound at all (56 of 64 in the village night), every effect had one recording, and the prompts named no material or place.
   New: a film never plays the same recording twice the same way (`bvg/score.py` `sound`), beds `hut_night` and `morning`, `take` for one
   exact recording, and `night_spots` in an episode to keep stray jackals out where jackals tell the hour.
+- Real price of a sound effect: 11 credits a second (44 for 4 s, measured), not the 40 one ElevenLabs page says; seven new sounds cost 495.
 - Place sound belongs to scenes that happen somewhere. Scenes that explain figures or books stay with music only, so the bed never drones.
 - End card: soap and picnic still carried the old line. The default is now the owner's line; read the end card in every review.
 - Wedding feast after 7 days: 20,705 impressions, 4.8% clicked, 3,146 views, about 30% watched. Home feed gave 96% of the views.
