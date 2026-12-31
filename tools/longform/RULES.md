@@ -46,6 +46,8 @@ These lines replace every older plan that alternates ghost stories and history (
       black-and-white; people and the main object stay clear, lettering stays bright (`thumb_tools/oldphoto.py`, `oldphoto_dark.py`).
    d. The first 5 seconds show exactly what the title promises (tightens rule 3).
    e. About 2 days after release, when the data is in, read where viewers leave and note it in LEARNINGS.md. The feast lost 35% by 0:29.
+   f0. **The old time is felt at once** (owner, 31 Dec, soap video: "that sense of old historical time is not coming through"): "N বছর আগে" or the year
+      stands in the title or on the thumbnail, and the picture itself shows the period (house, dress, brass, lamp). Shortening a title never drops the time.
    f. The thumbnail's words add something new and never repeat the title (owner, 28 Dec). Winter: the title says no quilt, the picture says
       "৩ জনের একটাই কাঁথা!". Both stay on the same subject.
    g. Five competing openings (first 2-3 sentences) are written for every script before voicing; the reviewer picks the strongest and the

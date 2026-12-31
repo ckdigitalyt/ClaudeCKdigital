@@ -106,5 +106,14 @@
   "guard_words": "as the film crops it",
   "again": 0,
   "blocks_in_code": false
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "soap title and thumbnail gave no feeling of old times",
+  "got_through_because": "the time words were dropped when the title was shortened and the picture looks like today",
+  "guard_file": "tools/longform/RULES.md",
+  "guard_words": "The old time is felt at once",
+  "again": 0,
+  "blocks_in_code": false
  }
 ]
