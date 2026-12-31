@@ -337,7 +337,7 @@
     },
     {
      "id": "s06",
-     "p": "Very wide view: one long straight earth road runs across flat dry rice fields to the horizon; far away on it, small and seen from behind, the palanquin is carried by two men in white dhotis in front and two behind, the pole on their shoulders, a little dust, a big pale morning sky",
+     "p": "Very wide view from behind: one long straight earth road runs across flat dry rice fields to the horizon; in the middle distance five Bengali men of the groom's party walk away along it in a loose line, long white cotton chadars wrapped round their shoulders and arms, white dhotis, bamboo sticks and cloth bundles, long morning shadows, a big pale morning sky",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -347,10 +347,7 @@
      "cy": 0.5,
      "crop_fy": 0.6,
      "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
-     "w": 1.1,
-     "props": [
-      "PALKI"
-     ]
+     "w": 1.1
     }
    ]
   },
@@ -1416,10 +1413,8 @@
    "shots": [
     {
      "id": "s30",
-     "p": "The stout gentleman on the left and one thin Bengali youth of eighteen with curly hair on the right argue face to face in profile, both seen from the chest up, stubborn faces, eyebrows raised, the youth with a white cotton chadar wrapped round his bare shoulders",
-     "chars": [
-      "KORTA"
-     ],
+     "p": "Change only the clothes of the curly-haired youth on the right: he now has a plain white handwoven cotton chadar wrapped round his bare shoulders and chest like a toga, as in old Bengal in 1875. Keep his face and hair, the older man, the courtyard, the light and everything else exactly as they are.",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
@@ -1428,7 +1423,8 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
-     "w": 1.3
+     "w": 1.3,
+     "edit_of": "tools/longform/thumbs/barojatri/base_s30.jpg"
     },
     {
      "id": "s30u",
@@ -1525,7 +1521,7 @@
     },
     {
      "id": "s33b",
-     "p": "Low close view: a fresh green banana leaf on a woven floor mat; on it four thin flat round luchi breads, pale gold, smooth and lightly puffed like small balloons, lie side by side, and at the edge one small heap of white sugar",
+     "p": "Low close view: a fresh green banana leaf on a woven floor mat; on it four small thin deep-fried luchis, each a round hollow puffed ball of thin smooth pale-golden dough with a slight shine, light as a balloon, side by side; at the edge one small heap of white sugar",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1763,7 +1759,7 @@
     },
     {
      "id": "s39",
-     "p": "View from behind of one dignified Bengali man of fifty with grey hair standing in the yard, seen from head to knees, a clean white cotton chadar over his shoulders and arms, a white pleated dhoti with one single big smudge of red, yellow and green powder on the seat of it",
+     "p": "Add one big powdery smudge of mixed bright red, yellow and green colour powder on the back of the man's white dhoti, on the seat, and two smaller colour smudges beside it. Remove the powder on the ground. Keep the man, his clothes, the yard, the light and everything else exactly as they are.",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1773,7 +1769,8 @@
      "cy": 0.6,
      "crop_fy": 0.6,
      "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight",
-     "w": 1.0
+     "w": 1.0,
+     "edit_of": "tools/longform/thumbs/barojatri/base_s39.jpg"
     }
    ]
   },
@@ -2247,7 +2244,7 @@
     },
     {
      "id": "s48b",
-     "p": "One dark wooden plank double door in a mud wall stands wide open, warm firelight glowing from deep inside the room, one thick wooden bar leaning against the wall beside it, a string of mango leaves above",
+     "p": "Remove the burning fire inside the room. Through the open door one now sees only an empty mud-walled room softly lit by warm yellow lamplight. Keep the door, the wall, the wooden bar, the leaves, the hut and the night sky exactly as they are.",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2257,7 +2254,8 @@
      "cy": 0.5,
      "crop_fy": 0.5,
      "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
-     "w": 0.8
+     "w": 0.8,
+     "edit_of": "tools/longform/thumbs/barojatri/base_s48b.jpg"
     }
    ]
   },
