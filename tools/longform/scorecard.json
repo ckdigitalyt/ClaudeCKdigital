@@ -133,5 +133,18 @@
    "hold30": 60,
    "why": "night-in-the-village theme passed 280k on three small channels, but 7 of 23 tries failed and our channel still gets few impressions; written 31 Dec before release"
   }
+ },
+ "barojatri": {
+  "topic": "how a groom's party was received, 1825-1880",
+  "title": "বরযাত্রীর ঘরে সাপ ছেড়ে দিল কনেপক্ষ!",
+  "thumb": "startled guest and a cracked pot with a snake, \"১৮২৫ সালের ঠাট্টা?\"",
+  "new_thing": "a running score between the two families, and a newspaper report of 1825 as the puzzle",
+  "forecast": {
+   "impressions": 1000,
+   "ctr": 5.0,
+   "views7": 150,
+   "hold30": 60,
+   "why": "wedding theme passed 700k on small channels but 13 of 22 Bengali tries failed; written 31 Dec before voicing"
+  }
  }
 }
