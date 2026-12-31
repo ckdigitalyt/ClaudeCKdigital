@@ -2,7 +2,7 @@
  "badge": "",
  "variants": [
   {
-   "art": "tools/longform/thumbs/saban_shampoo/art_lane.jpg",
+   "art": "tools/longform/thumbs/saban_shampoo/art_a.jpg",
    "focus": [
     0.5,
     0.5
@@ -12,35 +12,24 @@
    "title": "১৫০ বছর আগে বাঙালি চুল ধুতো কী দিয়ে?",
    "blocks": [
     {
-     "t": "কী বিকোতো",
+     "t": "চুলে মাটি!",
      "at": [
-      57,
-      12
+      34,
+      40
      ],
-     "w": 706,
-     "h": 154,
+     "w": 560,
+     "h": 150,
      "c": "white"
     },
     {
-     "t": "এখানে?",
+     "t": "কাপড়ে ছাই!",
      "at": [
-      780,
-      55
+      34,
+      220
      ],
-     "w": 442,
-     "h": 111,
+     "w": 560,
+     "h": 150,
      "c": "yellow"
-    },
-    {
-     "t": "১৮৭৫",
-     "at": [
-      24,
-      584
-     ],
-     "w": 360,
-     "h": 96,
-     "c": "white",
-     "bg": "red"
     }
    ]
   },
