@@ -17,6 +17,10 @@
   "LANGUR": {
    "img": "tools/longform/props/langur.jpg",
    "desc": "the grey langur monkey with a jet-black face, a fringe of pale fur round the face and one very long thin tail of plain solid grey"
+  },
+  "PALKI": {
+   "img": "tools/longform/props/palki.jpg",
+   "desc": "the palanquin, a closed dark wooden box like a small cabin without wheels, a red cloth in its side opening, one straight bamboo pole running level out of its front end and its back end"
   }
  },
  "characters": {
@@ -57,7 +61,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "A dim closed village room in the old days, bare brown mud walls. In the lower left, large in the foreground, stands one round reddish-brown earthen cooking pot with a crack down its side; one slim olive-brown snake with two pale yellow stripes along its back, a small narrow head and a smooth thin neck rises a little over the rim, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, seen from the chest up, his face large, close and brightly lit, eyebrows raised high, eyes wide open with fright, lips parted, staring at the snake, warm lamplight full on his face. In a small niche in the mud wall beside him burns one small old brass oil lamp with an open flame; behind him is a closed dark wooden plank door",
+     "p": "A dim closed village room in the old days, bare brown mud walls. In the lower left, large in the foreground, one round reddish-brown earthen pot, broken open at the side; one thin harmless grass snake, no thicker than a finger, olive-brown with two pale yellow stripes, its narrow head as slim as its neck, creeps low over the rim. Right of centre, a clear space away, the wedding guest shrinks back against the wall, seen from the chest up, his face large, close and brightly lit, eyebrows raised high, eyes wide open with alarm, lips parted, staring at the pot. One small open clay saucer lamp with a bare flame stands in a niche in the wall; behind him a closed dark wooden plank door",
      "chars": [
       "GUEST"
      ],
@@ -68,7 +72,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.7,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
      "w": 1.6
     },
     {
@@ -82,7 +86,7 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
      "w": 0.8
     },
     {
@@ -101,7 +105,7 @@
     },
     {
      "id": "s01d",
-     "p": "Two young Bengali men of twenty-five with short black hair stand close together beside a mud wall under a thatched eave, seen from the chest up, handwoven white cotton cloths wrapped round their bare shoulders and arms, looking at each other with mischievous smiles, one burning wooden torch behind them",
+     "p": "A thin clean-shaven Bengali youth of twenty with curly black hair and, beside him, a broad-faced bearded Bengali man of thirty-five stand under a thatched eave, seen from the chest up, one in a white cotton cloth, the other in a faded indigo cloth, wrapped round their shoulders and arms, exchanging a sly closed-lip smile, one burning wooden torch behind them",
      "chars": [],
      "move": "push",
      "focus": [
@@ -136,7 +140,7 @@
    "shots": [
     {
      "id": "s02",
-     "p": "Close view of the wedding guest from the shoulders up against a dark mud wall, his eyes wide with alarm and his lips parted in a cry, his jasmine garland pushed to one side, warm light of an oil lamp on his face",
+     "p": "Close view of the wedding guest from the shoulders up against a plain dark mud wall, his eyes wide with alarm and his lips parted in a cry, his jasmine garland pushed to one side, warm orange firelight on his face from the left, nothing else in the picture",
      "chars": [
       "GUEST"
      ],
@@ -147,7 +151,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
     },
     {
      "id": "s02b",
@@ -182,7 +186,7 @@
    "shots": [
     {
      "id": "s04",
-     "p": "Still life seen from the side: a thick stack of old folded newsprint, yellowed and soft at the edges, tied with brown string, lies on a dark wooden desk beside a round brass inkpot and one white quill pen",
+     "p": "Still life seen from the side: one thick stack of old folded newsprint, yellowed and soft at the edges, tied with brown string, the top sheet blank with age, lies on a dark wooden desk; beside it stands one round brass inkpot with one white goose feather in it. The rest of the desk is bare",
      "chars": [],
      "move": "push",
      "focus": [
@@ -196,7 +200,7 @@
     },
     {
      "id": "s01e",
-     "p": "Wide quiet view of one long low mud house with a thick curved straw roof beside a small pond, coconut palms and bamboo behind it; one old carved wooden palanquin with a long carrying pole and a red cloth cover rests on the bare earth in front of the wall, one burning torch on a bamboo pole beside it, warm light in one small doorway, the rest of the picture deep blue",
+     "p": "Wide quiet view of one long low mud house with a thick curved straw roof beside a small pond, coconut palms and bamboo behind it; the palanquin rests on the bare earth in front of the wall, one burning torch on a bamboo pole beside it, warm light in one small doorway, the rest of the picture deep blue",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -206,7 +210,10 @@
      "cy": 0.55,
      "crop_fy": 0.6,
      "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
-     "w": 1.0
+     "w": 1.0,
+     "props": [
+      "PALKI"
+     ]
     },
     {
      "id": "s04u",
@@ -232,7 +239,7 @@
    "shots": [
     {
      "id": "s03",
-     "p": "Close side view of the small square opening of an old carved wooden palanquin hung with red cloth; the groom's face looks out of it, large and clear, a little worried",
+     "p": "Close side view of the small square opening of the palanquin hung with red cloth; the groom's face looks out of it, large and clear, a little worried",
      "chars": [
       "BOR"
      ],
@@ -245,6 +252,7 @@
      "crop_fy": 0.3,
      "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
      "props": [
+      "PALKI",
       "TOPOR"
      ],
      "w": 1.5
@@ -329,7 +337,7 @@
     },
     {
      "id": "s06",
-     "p": "Very wide view: one long straight earth road runs across flat dry rice fields to the horizon; far away on it, tiny and seen from behind, one small covered palanquin on a long pole with two carriers in front and two behind, a little dust, a big pale morning sky",
+     "p": "Very wide view: one long straight earth road runs across flat dry rice fields to the horizon; far away on it, small and seen from behind, the palanquin is carried by two men in white dhotis in front and two behind, the pole on their shoulders, a little dust, a big pale morning sky",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -339,7 +347,10 @@
      "cy": 0.5,
      "crop_fy": 0.6,
      "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
-     "w": 1.1
+     "w": 1.1,
+     "props": [
+      "PALKI"
+     ]
     }
    ]
   },
@@ -410,7 +421,7 @@
    "shots": [
     {
      "id": "s08",
-     "p": "Two sturdy Bengali village men of thirty-five with short black hair stand shoulder to shoulder in the middle of an earth path, seen from the waist up, rough brown cotton cloths wrapped round their shoulders and arms, stern faces looking straight at us, warm torchlight on one side",
+     "p": "Two Bengali village men block an earth path, seen from the waist up: on the left a tall lean clean-shaven man of thirty with a red-checked cloth round his head, on the right a short stout bearded man of forty-five, rough brown and grey cotton cloths wrapped round their shoulders and arms, stern faces looking straight at us; behind them on the path one torch on a bamboo pole stuck in the ground",
      "chars": [],
      "move": "push",
      "focus": [
@@ -582,7 +593,7 @@
     },
     {
      "id": "s11",
-     "p": "Two Bengali village boys of eleven with short black hair stand side by side in the middle of a village lane, seen from the chest up, faded cotton cloths wrapped round their shoulders and arms, chins raised, very serious faces, warm torchlight",
+     "p": "Two Bengali village boys stand in the middle of a village lane, seen from the chest up: a tall thin boy of twelve with a long face in a faded blue cotton cloth, and a small round-cheeked boy of nine with tousled hair in a rust-red cotton cloth, cloths wrapped round their shoulders and arms, chins raised, very serious faces, warm torchlight",
      "chars": [],
      "move": "push",
      "focus": [
@@ -747,7 +758,7 @@
     },
     {
      "id": "s15b",
-     "p": "Two Bengali men of forty sit side by side on the brick steps of a river bank, seen from the chest up, white cotton cloths round their shoulders and arms, sharing a joke, amused smiles, narrowed eyes, the broad river behind them",
+     "p": "Two Bengali men sit on the brick steps of a river bank, seen from the chest up: a plump clean-shaven man of thirty and a thin man of fifty-five with a grey beard, one white and one ochre cotton cloth round their shoulders and arms, sharing a joke, amused closed-lip smiles, the broad river behind them",
      "chars": [],
      "move": "push",
      "focus": [
@@ -925,11 +936,11 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls"
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls"
     },
     {
      "id": "s19b",
-     "p": "Two young Bengali wedding guests of twenty-two stand side by side in a doorway, seen from the chest up, white cotton cloths round their shoulders and arms, thin garlands, blank embarrassed faces, eyes turned away from each other",
+     "p": "Two young Bengali men stand in a doorway, seen from the chest up: on the left a broad-shouldered man of twenty-five with a short black beard and short hair, on the right a lanky man of twenty with a thick black moustache and cropped hair, plain white cotton cloths round their shoulders and arms, embarrassed faces, eyes turned away from each other, one small open clay saucer lamp with a bare flame in a wall niche",
      "chars": [],
      "move": "push",
      "focus": [
@@ -938,7 +949,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 0.9
     },
     {
@@ -1013,7 +1024,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 0.4
     }
    ]
@@ -1049,7 +1060,7 @@
      ],
      "cy": 0.75,
      "crop_fy": 0.8,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 0.9
     }
    ]
@@ -1062,7 +1073,7 @@
    "shots": [
     {
      "id": "s22",
-     "p": "The witty old man leans back on a round white bolster, seen from the chest up, eyes half closed in comfort, a cloud of pale tobacco smoke drifting past his white moustache",
+     "p": "The witty old man leans back on a round white bolster, seen from the chest up, eyes half closed in comfort, pale tobacco smoke drifting up beside him, a plain lime-washed wall behind him, warm lamplight from the left",
      "chars": [
       "BURO"
      ],
@@ -1073,7 +1084,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 1.2
     },
     {
@@ -1183,7 +1194,7 @@
     },
     {
      "id": "s24",
-     "p": "Close view of the cocky youth from the shoulders up, struck dumb, mouth a little open, cheeks flushed, eyes wide, his smile gone, lamplight on his face",
+     "p": "Close view of the cocky youth from the shoulders up, struck dumb, lips parted, eyes wide, his smile gone, warm firelight on his face, a plain dark brick wall behind him",
      "chars": [
       "CHHOKRA"
      ],
@@ -1194,7 +1205,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 1.0
     }
    ]
@@ -1222,7 +1233,7 @@
    "shots": [
     {
      "id": "s25",
-     "p": "Two old Bengali men of sixty-five with white hair sit side by side on a white floor sheet, seen from the chest up, white cotton cloths round their shoulders and arms, chuckling together with closed lips and merry narrowed eyes",
+     "p": "Two old Bengali men sit on a white floor sheet, seen from the chest up: a fat bald man of sixty with a white moustache and a thin man of seventy with long white hair and a white beard, one cream and one brown cotton cloth round their shoulders and arms, chuckling together with closed lips and merry narrowed eyes, a plain lime-washed wall behind them",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1231,7 +1242,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
      "w": 1.2
     },
     {
@@ -1282,7 +1293,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.2
     }
    ]
@@ -1311,7 +1322,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.3
     },
     {
@@ -1330,7 +1341,7 @@
     },
     {
      "id": "s28",
-     "p": "Wide view of a grey northern harbour town: tall red brick factory chimneys with dark smoke above long stone mill buildings beside a broad grey river, low clouds",
+     "p": "A grey northern harbour town in the age of sail: tall red brick factory chimneys with dark smoke above long stone mill buildings, wooden sailing ships with tall masts beside a cobbled quay with two horse carts, a broad grey river, low clouds",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -1352,7 +1363,7 @@
    "shots": [
     {
      "id": "s29",
-     "p": "The stout gentleman stands between two slyly smiling Bengali youths of eighteen who lean in close at his two shoulders, all three seen from the chest up; the gentleman looks trapped and alarmed",
+     "p": "The stout gentleman stands between two slyly smiling Bengali youths who lean in close at his two shoulders, all three seen from the chest up; the youth on the left has curly hair and a white cotton chadar wrapped round his bare shoulders, the youth on the right has a thin moustache and an indigo cotton chadar wrapped round his bare shoulders; the gentleman looks trapped and alarmed",
      "chars": [
       "KORTA"
      ],
@@ -1363,7 +1374,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.2
     },
     {
@@ -1377,7 +1388,7 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 0.8
     }
    ]
@@ -1405,7 +1416,7 @@
    "shots": [
     {
      "id": "s30",
-     "p": "The stout gentleman on the left and one Bengali youth of eighteen on the right argue nose to nose in profile, both seen from the chest up, stubborn faces, eyebrows raised, the youth in a plain white cotton cloth",
+     "p": "The stout gentleman on the left and one thin Bengali youth of eighteen with curly hair on the right argue face to face in profile, both seen from the chest up, stubborn faces, eyebrows raised, the youth with a white cotton chadar wrapped round his bare shoulders",
      "chars": [
       "KORTA"
      ],
@@ -1416,7 +1427,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.3
     },
     {
@@ -1465,7 +1476,7 @@
    "shots": [
     {
      "id": "s32",
-     "p": "Still life in the early morning: one tied cloth travelling bundle, one old black umbrella with a cane handle and one pair of wooden sandals wait beside an open wooden door, pale sunlight on the floor",
+     "p": "Still life in the early morning: one travelling bundle tied in a faded blue cloth and one long bamboo walking stick wait beside an open wooden plank door, pale sunlight on the bare earth floor",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1514,7 +1525,7 @@
     },
     {
      "id": "s33b",
-     "p": "Low close view: one fresh green banana leaf on a woven floor mat with four round puffed golden luchi breads and one small heap of white sugar at the side",
+     "p": "Low close view: a fresh green banana leaf on a woven floor mat; on it four thin flat round luchi breads, pale gold, smooth and lightly puffed like small balloons, lie side by side, and at the edge one small heap of white sugar",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1574,7 +1585,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.1
     }
    ]
@@ -1596,7 +1607,7 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of small open oil lamps, white floor sheets",
      "w": 1.2
     },
     {
@@ -1739,7 +1750,7 @@
     },
     {
      "id": "s38b",
-     "p": "Low close view: small clay bowls filled with bright dry powders, red, yellow, green, white and black, stand around a square seat pattern drawn in coloured powder on a smooth mud floor",
+     "p": "Low close view: exactly five small round clay bowls in a row on a smooth mud floor, filled with bright dry powder: one red, one yellow, one green, one white, one black; behind them a square pattern drawn on the floor in the same colours",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1752,7 +1763,7 @@
     },
     {
      "id": "s39",
-     "p": "View from behind of one dignified Bengali man of fifty walking away, seen from the shoulders to the knees, a white cotton cloth over his shoulders, the back of his clean white dhoti stained with big round patches of red, yellow and green powder",
+     "p": "View from behind of one dignified Bengali man of fifty with grey hair standing in the yard, seen from head to knees, a clean white cotton chadar over his shoulders and arms, a white pleated dhoti with one single big smudge of red, yellow and green powder on the seat of it",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1790,7 +1801,7 @@
     },
     {
      "id": "s39b",
-     "p": "A Bengali mother of thirty-two with a stern face stands in a sunny mud-walled yard, seen from the chest up, a plain white cotton sari with a red border drawn over her black hair and shoulders, looking down angrily to the left",
+     "p": "A Bengali mother of thirty-two with a stern face stands in front of a plain sunny mud wall, seen from the chest up, a plain white cotton sari with a red border drawn over her black hair, shoulders and arms, looking down crossly to the left",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1836,7 +1847,7 @@
     },
     {
      "id": "s40b",
-     "p": "The wedding guest and one older Bengali guest of sixty with white hair come in through a low doorway hung with mango leaves, both seen from the chest up, thin white garlands, tired and smiling",
+     "p": "The wedding guest and one older Bengali guest of sixty with white hair come in through a low doorway hung with mango leaves, both seen from the chest up, thin white garlands, tired and smiling, plain mud wall on both sides, one small open clay saucer lamp with a bare flame in a wall niche",
      "chars": [
       "GUEST"
      ],
@@ -1847,7 +1858,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
     }
    ]
   },
@@ -1882,7 +1893,7 @@
     },
     {
      "id": "s41",
-     "p": "The wedding guest sits on a reed mat leaning his back against a mud wall, seen from the waist up on the right, eyes closed, a peaceful smile; in the dark corner on the left stand two round earthen pots with cloth tied over their mouths",
+     "p": "The wedding guest sits leaning his back against a mud wall, seen from the chest up on the right, eyes closed, a peaceful smile; in the dark corner on the left stand two round earthen pots with cloth tied over their mouths, one small open clay saucer lamp with a bare flame between them on the floor",
      "chars": [
       "GUEST"
      ],
@@ -1893,7 +1904,7 @@
      ],
      "cy": 0.55,
      "crop_fy": 0.6,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
      "w": 1.1
     },
     {
@@ -1941,7 +1952,7 @@
     },
     {
      "id": "s42b",
-     "p": "Low view along a bare earth floor: two slim olive-brown snakes with pale yellow stripes along their backs, small narrow heads and smooth thin necks glide calmly out from behind a broken earthen pot, warm lamplight",
+     "p": "Low view along a bare earth floor: two thin olive-brown grass snakes with pale yellow stripes along their backs, no thicker than a finger, glide calmly out from behind a broken earthen pot lying on its side, warm firelight from the left",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1950,7 +1961,7 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
     }
    ]
   },
@@ -1971,7 +1982,7 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
     },
     {
      "id": "s43b",
@@ -1986,7 +1997,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
     }
    ]
   },
@@ -2012,7 +2023,7 @@
     },
     {
      "id": "s44",
-     "p": "Low close view: one slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rests in short green grass beside a rice field",
+     "p": "Low close view: one thin olive-brown grass snake with two pale yellow stripes along its back glides in a gentle curve through short green grass beside a rice field, its small narrow head clearly visible in front",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2236,7 +2247,7 @@
     },
     {
      "id": "s48b",
-     "p": "One dark wooden plank double door in a mud wall stands wide open, warm yellow lamplight spilling out on the earth step, one thick wooden bar leaning against the wall beside it, a string of mango leaves above",
+     "p": "One dark wooden plank double door in a mud wall stands wide open, warm firelight glowing from deep inside the room, one thick wooden bar leaning against the wall beside it, a string of mango leaves above",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2276,7 +2287,7 @@
    "shots": [
     {
      "id": "s49",
-     "p": "The wedding guest stands outside in the evening air, seen from the chest up, his garland crooked, his hair untidy, breathing out in great relief, a small embarrassed smile",
+     "p": "The wedding guest stands outside in the evening air, seen from the chest up, his garland crooked, his hair untidy, a small embarrassed closed-lip smile of great relief",
      "chars": [
       "GUEST"
      ],
@@ -2292,7 +2303,7 @@
     },
     {
      "id": "s49b",
-     "p": "Low view: one slim olive-brown snake with two pale yellow stripes glides away over the earth step of an open doorway into dark grass, warm light behind it",
+     "p": "Low view: one thin olive-brown grass snake with two pale yellow stripes glides away over the earth step of an open doorway into dark grass, warm firelight glowing from inside",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2403,7 +2414,7 @@
     },
     {
      "id": "s52",
-     "p": "Two Bengali women of thirty with merry eyes stand side by side in a doorway hung with orange marigold garlands, seen from the chest up, handwoven cotton saris with broad red borders drawn over their black hair, shoulders and arms, red vermilion in the parting, smiling teasingly with closed lips",
+     "p": "Two Bengali women with merry eyes stand in a doorway hung with orange marigold garlands, seen from the chest up: on the left a plump woman of forty-five with grey at her temples in a white handwoven cotton sari with a broad red border, on the right a slim woman of twenty-five in a green handwoven cotton sari with a red border, the saris drawn over their black hair, shoulders and arms, red vermilion in the parting, smiling teasingly with closed lips",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2480,42 +2491,22 @@
    "p": "In the lower left, large in the foreground, one round reddish-brown earthen cooking pot with a crack down its side. One slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rises a little over the rim, smooth thin neck, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, wrapped from the shoulders down in plain cream cotton cloth, a thin white jasmine garland on his neck. His face is large and close, a third of the picture height, brightly lit from the front, eyebrows raised high, eyes wide, lips closed, looking down at the snake, startled. Behind him is a closed dark wooden plank door, and in a small niche in the mud wall beside it one small old brass oil lamp burns with an open flame. The upper left is a plain dark wall. The bottom right corner is only calm cloth"
   },
   {
-   "id": "t2",
+   "id": "t4",
    "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
    "chars": [
     "GUEST"
    ],
    "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
-   "p": "In the lower left, large in the foreground, one round reddish-brown earthen cooking pot with a crack down its side. One slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rises a little over the rim, smooth thin neck, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, wrapped from the shoulders down in plain cream cotton cloth, a thin white jasmine garland on his neck. His face is large and close, a third of the picture height, brightly lit from the front, eyebrows raised high, eyes wide, lips closed, looking down at the snake, startled. Behind him is a closed dark wooden plank door, and in a small niche in the mud wall beside it one small old brass oil lamp burns with an open flame. The upper left is a plain dark wall. The bottom right corner is only calm cloth. The lamp is a small open brass bowl with a bare flame"
+   "p": "Inside a plain mud-walled village room in Bengal, 1825, by lamplight. On the right, very large, seen from the chest up, the wedding guest shrinks back, eyes wide open with alarm, eyebrows raised high, lips parted, his face brightly lit from the front, staring down at the lower left. At the lower left, large, one round reddish earthen pot broken open at the side, one thin olive-brown snake with pale yellow stripes creeping over its rim, its small narrow head clearly visible. The upper left is a plain dim mud wall"
   },
   {
-   "id": "t3",
+   "id": "t5",
    "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
    "chars": [
     "GUEST"
    ],
    "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
-   "p": "Inside a plain mud-walled village room in Bengal, 1825. On the right, very large, seen from the chest up, the wedding guest leans back in fright, eyes wide open, eyebrows raised, lips parted, staring down to the left, his face brightly lit. At the lower left, large, one cracked round reddish earthen pot with one single slim olive-brown snake rising over the rim, its small head clear against pale cloth, a wide space between it and him. Plain dim mud wall fills the top of the picture"
-  },
-  {
-   "id": "p1",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
-   "p": "Side view, the whole object in the frame, large: one old Bengal palanquin: a closed dark carved wooden box like a small cabin, long and low, with a slightly curved roof, a square opening in the side hung with red cloth, standing flat on four very short wooden legs, and one single straight thick bamboo pole running level out from the middle of its front end and the middle of its back end. It rests on bare earth in front of a plain mud wall in even daylight"
-  },
-  {
-   "id": "p2",
-   "thumb": false,
-   "size": [
-    1536,
-    1024
-   ],
-   "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
-   "p": "Side view, the whole object in the frame, large: one old Bengal palanquin: a closed dark carved wooden box like a small cabin, long and low, with a slightly curved roof, a square opening in the side hung with red cloth, standing flat on four very short wooden legs, and one single straight thick bamboo pole running level out from the middle of its front end and the middle of its back end. It rests alone on short grass, pale plain sky behind it, even daylight"
+   "p": "Inside a plain mud-walled village room in Bengal, 1825, by lamplight. On the right, very large, seen from the chest up, the wedding guest shrinks back, eyes wide open with alarm, eyebrows raised high, lips parted, his face brightly lit from the front, staring down at the lower left. At the lower left, large, one round reddish earthen pot broken open at the side, one thin olive-brown snake with pale yellow stripes creeping over its rim, its small narrow head clearly visible. The upper left is a plain dim mud wall, the closed plank door behind him"
   }
  ],
  "youtube": {
