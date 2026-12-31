@@ -111,6 +111,36 @@
    "Bare feet of one man walking quickly on a soft dry mud path at night, close, natural field recording",
    4,
    false
+  ],
+  "footsteps_3": [
+   "Slow leather slippers slapping softly across a packed earth courtyard in the morning, one old man walking, close",
+   4,
+   false
+  ],
+  "jackal_2": [
+   "One golden jackal starts a long rising howl far across open fields at night, others answer faintly, distant, no wind",
+   5,
+   false
+  ],
+  "jackal_3": [
+   "Two or three jackals yelping and wailing far away beyond a bamboo grove on a still night, natural distant echo",
+   5,
+   false
+  ],
+  "rooster": [
+   "A single rooster crows once at dawn from a neighbouring village yard, some distance away",
+   3,
+   false
+  ],
+  "hut_night": [
+   "Quiet inside of a mud and thatch hut late at night: faint oil lantern hiss, soft creak of bamboo, very muffled insects outside, intimate, no voices",
+   12,
+   true
+  ],
+  "morning": [
+   "Early morning in a Bengal village courtyard: sparrows and a distant dove, light air in leaves, calm, no voices, no traffic",
+   12,
+   true
   ]
  },
  "music_lengths": {
