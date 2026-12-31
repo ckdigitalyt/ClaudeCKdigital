@@ -627,3 +627,9 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   film in which more than 35% of the people pictures name hands, feet or something held. Measure again with the next film and move the limit.
 - "Hurricane lantern" came out as an electric bulb in 6 pictures: write "old iron hurricane lantern with a small yellow wick flame behind smoky
   glass stands on the floor", never held or hung.
+
+## 31 Dec 2026: second full look at the village night
+- A second look at the whole set found 9 more faults after the first review had accepted them: electric bulbs in doorways (4 pictures), a palanquin on wheels,
+  modern rubber sandals, a boy whose body was folded wrongly, a third hand at a gate, quilt pattern painted on a hand. Look at every picture again after all repaints.
+- Age drifts: "small son" gave a baby once and a boy of 14 once. Write the age and size ("little son of six, carried high against his chest").
+- Night bulbs: darkening the lamp leaves a visible bulb shape once the build lifts the shadows (`night_lift` in make_short.py). Always judge a mended night picture after that lift.
