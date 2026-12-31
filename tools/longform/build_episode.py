@@ -413,7 +413,7 @@ def plan(ep, phrases, scenes, total, out: Path):
         tail = max(tail, 0.5 + sig + 0.8)
     merged[-1]["t1"] = total + (1.5 if sig else tail)  # the story music gives way to the signature
     end = ep.get("endcard", ("পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন" if ep.get("series") == "bhoot"
-                             else "পরের ভিডিওতে আবার ফিরব সেকালে\nসাবস্ক্রাইব করে সঙ্গে থাকুন"))
+                             else "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন"))
     overlays.append({"text": end, "t0": round(phrases[-1]["t1"] + 0.4, 2), "t1": round(phrases[-1]["t1"] + tail, 2),
                      "style": "endcard"})
     spec = {"format": "landscape", "score": "cues", "animate": ep.get("animate", True), "cues": merged, "sfx": sfx, "seed": ep.get("seed", 3),
