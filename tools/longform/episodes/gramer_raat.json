@@ -97,7 +97,9 @@
      "crop_fy": 1.0,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 2,
@@ -213,7 +215,9 @@
      "pos": "top_left",
      "dur": 2.8
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 4,
@@ -249,7 +253,9 @@
      "crop_fy": 0.4,
      "place": "Flat rural Bengal, India, 1926, deep blue starry night; the horizon is one low dark line of trees"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 5,
@@ -374,7 +380,9 @@
      "crop_fy": 0.4,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 8,
@@ -412,7 +420,9 @@
      "crop_fy": 0.1,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 9,
@@ -444,7 +454,9 @@
      "cy": 0.95,
      "crop_fy": 1.0
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 10,
@@ -528,7 +540,8 @@
      "crop_fy": 0.1,
      "place": "Inside a dark mud-walled thatched hut in rural Bengal, India, 1926, deep night, faint blue starlight"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 12,
@@ -563,7 +576,8 @@
      "cy": 0.2,
      "crop_fy": 0.1
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 13,
@@ -820,7 +834,8 @@
      "crop_fy": 0.1,
      "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 19,
@@ -855,7 +870,8 @@
      "crop_fy": 0.4,
      "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 20,
@@ -895,9 +911,11 @@
     {
      "kind": "footsteps",
      "at": 1.0,
-     "gain": 0.14
+     "gain": 0.14,
+     "take": "footsteps_2"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 21,
@@ -1004,7 +1022,8 @@
      "crop_fy": 0.4,
      "place": "A plain room with lime-washed walls and dark wooden furniture in Bengal, India, 1920s, soft daylight from one tall window"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 23,
@@ -1042,7 +1061,8 @@
      "crop_fy": 0.1,
      "place": "A swept mud courtyard between thatched mud huts in rural Bengal, India, 1926, deep blue starry night, one warm light"
     }
-   ]
+   ],
+   "amb": "crickets"
   },
   {
    "id": 24,
@@ -1460,7 +1480,9 @@
      "cy": 0.2,
      "crop_fy": 0.1
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 34,
@@ -1503,7 +1525,8 @@
     {
      "kind": "footsteps",
      "at": 2.0,
-     "gain": 0.1
+     "gain": 0.1,
+     "take": "footsteps"
     }
    ]
   },
@@ -1659,7 +1682,9 @@
      "crop_fy": 0.6,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, deep blue night, one warm lantern light on smooth mud walls and an earth floor"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 38,
@@ -1706,7 +1731,9 @@
      "cy": 0.4,
      "crop_fy": 0.4
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 39,
@@ -1751,7 +1778,9 @@
      "at": 0.8,
      "gain": 0.14
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 40,
@@ -1802,6 +1831,15 @@
      "crop_fy": 0.1,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
     }
+   ],
+   "amb": "morning",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "rooster",
+     "at": 2.0,
+     "gain": 0.13
+    }
    ]
   },
   {
@@ -1838,7 +1876,9 @@
      "crop_fy": 0.1
     }
    ],
-   "chapter": "জ্বর আবার আসবে"
+   "chapter": "জ্বর আবার আসবে",
+   "amb": "morning",
+   "amb_gain": 0.12
   },
   {
    "id": 42,
@@ -2011,9 +2051,12 @@
     {
      "kind": "footsteps",
      "at": 1.2,
-     "gain": 0.14
+     "gain": 0.2,
+     "take": "footsteps_3"
     }
-   ]
+   ],
+   "amb": "morning",
+   "amb_gain": 0.12
   },
   {
    "id": 46,
@@ -2051,7 +2094,9 @@
      "crop_fy": 0.1,
      "place": "Flat rural Bengal, India, 1926, soft morning light, smooth mud walls, straw thatch, bamboo; the horizon is one low line of trees"
     }
-   ]
+   ],
+   "amb": "morning",
+   "amb_gain": 0.12
   },
   {
    "id": 47,
@@ -2267,7 +2312,9 @@
      "crop_fy": 0.6,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
     }
-   ]
+   ],
+   "amb": "morning",
+   "amb_gain": 0.12
   },
   {
    "id": 51,
@@ -2631,7 +2678,9 @@
      "crop_fy": 1.0,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, just before dawn, everything dark blue and still"
     }
-   ]
+   ],
+   "amb": "hut_night",
+   "amb_gain": 0.1
   },
   {
    "id": 59,
@@ -2682,7 +2731,9 @@
      "crop_fy": 1.0,
      "place": "Inside a mud-walled thatched hut in rural Bengal, India, 1926, soft pale gold first light of morning through the open doorway"
     }
-   ]
+   ],
+   "amb": "morning",
+   "amb_gain": 0.12
   },
   {
    "id": 60,
@@ -2877,5 +2928,9 @@
   "title": "রাত দুটো, ছেলের ধুম জ্বর, গ্রামে ডাক্তার নেই! ১০০ বছর আগে মানুষ কী করতো? 😨"
  },
  "extra_shorts": [],
- "prompt_mode": "lean"
+ "prompt_mode": "lean",
+ "night_spots": [
+  "owl",
+  "dog_howl"
+ ]
 }
