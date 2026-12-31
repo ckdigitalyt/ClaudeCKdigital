@@ -1,6 +1,1 @@
-music sigtest_3 ok 256253
-music sigtest_4 ok 257088
-music sigtest_5 ok 256253
-music sigtest_6 ok 256253
-music sigtest_7 ok 257088
-music sigtest_8 ok 256253
+sfx footsteps_2 ok 65244
