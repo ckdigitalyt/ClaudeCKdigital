@@ -1,0 +1,2522 @@
+{
+ "title": "বরযাত্রী",
+ "title_sub": "বাংলা · সেকালের বিয়ে",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "keyword": "সেকালের বরযাত্রী",
+ "endcard": "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+ "style": "Realistic classical oil painting, warm earthy colours, soft natural light, fine visible brushwork, true-to-life Bengali faces and proportions",
+ "setting": "Rural Bengal and old Calcutta, India: a village guest room in 1825; roads, wedding houses and schoolboys between 1817 and 1881",
+ "paint_setting": "Flat rural Bengal, India, about 1870, smooth mud walls, straw thatch, bamboo, handwoven cotton, brass and clay vessels, level green land",
+ "props": {
+  "TOPOR": {
+   "img": "tools/longform/props/topor.jpg",
+   "desc": "a Bengali groom's topor, a tall white conical crown of carved lace-like shola pith"
+  }
+ },
+ "characters": {
+  "GUEST": "a Bengali wedding guest of forty-five, medium brown skin, a round friendly face, neat short black hair, a thick black moustache, wearing a plain cream cotton cloth wrapped round his whole body from the shoulders down and a thin garland of white jasmine at his neck",
+  "CHOUKIDAR": "a Bengali village watchman of fifty, dark brown skin, a lined square face, a bushy grey moustache, wearing a plain white cloth turban and a coarse brown cotton cloth wrapped round both shoulders",
+  "PROURH": "a sharp-witted Bengali guest of fifty-five, medium brown skin, a long clean-shaven face, a high forehead, short iron-grey hair, wearing a plain white cotton chadar wrapped round both shoulders and arms",
+  "BURO": "a witty old Bengali man of sixty-eight, medium brown skin, fine wrinkles, bright eyes, thin white hair, a long drooping white moustache, wearing an ochre cotton chadar wrapped round both shoulders and arms",
+  "CHHOKRA": "a cocky Bengali youth of twenty, light brown skin, a smooth narrow face, oiled black hair parted in the middle, a faint moustache, wearing a pale blue cotton chadar wrapped round both shoulders and arms",
+  "BABA": "a Bengali farmer of fifty, the father at the wedding, medium brown skin, a broad tired face, grey-flecked short hair, a short black moustache, wearing a dull yellow cotton chadar wrapped round both shoulders and arms",
+  "BOR": "a Bengali groom of twenty-five, medium brown skin, a clean-shaven oval face, wearing a tall white shola-pith topor and a cream silk cloth wrapped round both shoulders and arms",
+  "KORTA": "a stout Bengali gentleman of fifty-five from Calcutta, medium brown skin, a full clean-shaven face, grey hair combed back, wearing a fine white cotton chadar with a thin black border wrapped round both shoulders and arms"
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/barojatri",
+ "seed": 795,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "দুশো বছর আগে, বরযাত্রীর ঘরে সাপ! একটা নয়, কয়েক হাঁড়ি। দরজা বাইরে থেকে বন্ধ। আর কাজটা কনের বাড়ির লোকেরই!",
+   "mood": "mystery",
+   "gap": 0.7,
+   "chapter": "বন্ধ ঘরে সাপ",
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 5.4,
+     "gain": 0.22
+    }
+   ],
+   "texts": [
+    {
+     "text": "১৮২৫ সাল",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "A dim closed village room in the old days, bare brown mud walls. In the lower left, large in the foreground, stands one round reddish-brown earthen cooking pot with a crack down its side; one slim olive-brown snake with two pale yellow stripes along its back, a small narrow head and a smooth thin neck rises a little over the rim, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, seen from the chest up, his face large, close and brightly lit, eyebrows raised, eyes wide, looking down at the snake. In a small niche in the mud wall beside him burns one small old brass oil lamp with an open flame; behind him is a closed dark wooden plank door",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.7,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "w": 1.6
+    },
+    {
+     "id": "s01b",
+     "p": "Low still life: a row of round reddish-brown earthen pots, each mouth covered with a tied piece of cloth, stands along the foot of a bare mud wall, one small brass oil lamp with an open flame burning on the earth floor at the left, deep brown shadow behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "w": 0.8
+    },
+    {
+     "id": "s01c",
+     "p": "Straight view of one closed dark wooden plank double door in a mud wall under a low thatched eave, seen from the yard side; one thick wooden bar lies across both leaves in two iron brackets, a string of green mango leaves above the frame",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 0.9
+    },
+    {
+     "id": "s01d",
+     "p": "Two young Bengali men of twenty-five with short black hair stand close together beside a mud wall under a thatched eave, seen from the chest up, handwoven white cotton cloths wrapped round their bare shoulders and arms, looking at each other with mischievous smiles, one burning wooden torch behind them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "বাপ রে, মরে গেলাম রে! ওরে, সাপে খেলে রে! চিৎকার শুনে গ্রামের চৌকিদার ভাবলেন, ডাকাত পড়েছে!",
+   "mood": "mystery",
+   "gap": 0.7,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 0.2,
+     "gain": 0.14
+    },
+    {
+     "kind": "footsteps",
+     "at": 5.3,
+     "gain": 0.16,
+     "take": "footsteps_2"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s02",
+     "p": "Close view of the wedding guest from the shoulders up against a dark mud wall, his eyes wide with alarm and his lips parted in a cry, his jasmine garland pushed to one side, warm light of an oil lamp on his face",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+    },
+    {
+     "id": "s02b",
+     "p": "The village watchman stands on an earth path between dark thatched mud huts, seen from the chest up, turning his head sharply to the left, eyes wide and alert; one burning wooden torch on a bamboo pole stands beside him",
+     "chars": [
+      "CHOUKIDAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "খবরটা কাগজে বেরিয়েছিল, আঠারোশো পঁচিশ সালের একুশে মে। এটা কি ঠাট্টা ছিল, না ফাঁদ? উত্তরটা লুকিয়ে আছে কাগজে ছাপা তিনটে সাপের নামে।",
+   "mood": "reveal",
+   "gap": 2.8,
+   "texts": [
+    {
+     "text": "ঠাট্টা, না ফাঁদ?",
+     "say": "ঠাট্টা ছিল",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Still life seen from the side: a thick stack of old folded newsprint, yellowed and soft at the edges, tied with brown string, lies on a dark wooden desk beside a round brass inkpot and one white quill pen",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "place": "A printing office in Bengal, India, 1825, warm daylight from the left",
+     "w": 1.1
+    },
+    {
+     "id": "s01e",
+     "p": "Wide quiet view of one long low mud house with a thick curved straw roof beside a small pond, coconut palms and bamboo behind it; one old carved wooden palanquin with a long carrying pole and a red cloth cover rests on the bare earth in front of the wall, one burning torch on a bamboo pole beside it, warm light in one small doorway, the rest of the picture deep blue",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.6,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 1.0
+    },
+    {
+     "id": "s04u",
+     "reuse": "s01b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.35,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 1.4
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "আর এ তো একটা বাড়ির কথা। সেকালের বিয়েতে দুই পক্ষে যেন যুদ্ধ, কে কাকে জব্দ করে! কারও দরজায় বাঁধা হনুমান। কারও পকেটে কাঁচি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "Close side view of the small square opening of an old carved wooden palanquin hung with red cloth; the groom's face looks out of it, large and clear, a little worried",
+     "chars": [
+      "BOR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
+     "props": [
+      "TOPOR"
+     ],
+     "w": 1.5
+    },
+    {
+     "id": "s03b",
+     "p": "One grey langur with a black face, a fringe of pale fur and a long tail sits calmly on a raised mud step in front of a closed wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the wooden door post, a string of mango leaves above",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
+     "w": 0.9
+    },
+    {
+     "id": "s03c",
+     "p": "Low still life: one pair of old black iron scissors lies half inside a fold of plain white handwoven cotton cloth on a dark wooden bench, the two round handles and part of the blades clearly visible, a brass oil lamp behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "place": "A quiet old study in Calcutta, India, 1875, soft daylight from the left",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "চলুন, আজ আপনিও বরযাত্রী। বেরোতে হবে কাক ডাকার আগে। বর চলেছে পড়শির কাছে ধার করা পালকিতে। আর আপনার কপালে? প্রায় কুড়ি মাইল হাঁটা!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.12,
+   "chapter": "ঢিল না ছোঁড়ার দাম",
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 9.1,
+     "gain": 0.14,
+     "take": "footsteps_2"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "Before sunrise, a flat empty village lane between low thatched mud huts under mango trees, pale blue light, one small orange oil flame in a far doorway, thin mist lying low on the earth path",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
+     "w": 1.0
+    },
+    {
+     "id": "s05u",
+     "reuse": "s03",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "zoom": 1.3,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 0.9
+    },
+    {
+     "id": "s06",
+     "p": "Very wide view: one long straight earth road runs across flat dry rice fields to the horizon; far away on it, tiny and seen from behind, one small covered palanquin on a long pole with two carriers in front and two behind, a little dust, a big pale morning sky",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.6,
+     "place": "Flat rural Bengal, India, 1870, early spring, dry level rice fields, a low line of mango trees and thatched roofs on the horizon",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "সন্ধে নামলো। মশাল জ্বললো, ঢোল বাজলো। ঝোপের শেয়াল চমকে ডেকে উঠলো। তারপর কনের গ্রামে ঢোকার মুখে সব বাজনা হঠাৎ চুপ!",
+   "mood": "mystery",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "sfx": [
+    {
+     "kind": "jackal",
+     "at": 4.8,
+     "gain": 0.2
+    }
+   ],
+   "shots": [
+    {
+     "id": "s07",
+     "p": "Two tall burning torches on long bamboo poles stand above a narrow earth path at blue dusk, orange flames and small sparks, black mango trees behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.3,
+     "crop_fy": 0.3,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    },
+    {
+     "id": "s07b",
+     "p": "One golden-brown jackal with pointed ears stands half hidden in tall dry grass at blue dusk, its head turned toward an orange glow on the left",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    },
+    {
+     "id": "s07u",
+     "reuse": "s07",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "zoom": 1.4,
+     "cy": 0.3,
+     "crop_fy": 0.3,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "রাস্তা আটকে দাঁড়িয়ে একদল লোক। সোজা কথা, আগে টাকা দাও। নইলে ঢিল! পালকিও ভাঙবে, মাথাও ফাটবে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "Two sturdy Bengali village men of thirty-five with short black hair stand shoulder to shoulder in the middle of an earth path, seen from the waist up, rough brown cotton cloths wrapped round their shoulders and arms, stern faces looking straight at us, warm torchlight on one side",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    },
+    {
+     "id": "s08b",
+     "p": "Low close view: a heap of hard dry lumps of brown earth lies at the edge of an earth path, warm torchlight on the rough clods, blue dusk behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "এর একটা নামও ছিল, ঢেলাভাঙানি। মানে, ঢিল না ছোঁড়ার দাম! খানিক চেঁচামেচির পর বরের বাবা ওখানেই গুনে দিলেন পাঁচ টাকা।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 4.9,
+     "gain": 0.09
+    }
+   ],
+   "texts": [
+    {
+     "text": "ঢেলাভাঙানি",
+     "say": "ঢেলাভাঙানি",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s09",
+     "p": "Close view of the father from the shoulders up, arguing hotly, his lips parted, eyebrows drawn together, warm torchlight on his face, dark blue dusk behind him",
+     "chars": [
+      "BABA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    },
+    {
+     "id": "s09b",
+     "p": "Low close still life: a small heap of round silver rupee coins lies on a square of red cotton cloth beside one single hard lump of brown earth, warm torchlight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "বিয়েটা দেড়শো বছর আগের এক উপন্যাসের, লেখক লালবিহারী দে। কিন্তু ভয়টা মনগড়া নয়! পাদ্রি উইলিয়াম ওয়ার্ড লিখেছেন, অন্ধকারে ছোকরাদের কাছে বরযাত্রী ছিল যেন শিকার। কখনো কখনো প্রাণও যেতো!",
+   "mood": "hush",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "dog_howl",
+     "at": 15.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s06b",
+     "p": "Still life: one thick old book bound in brown leather lies closed on a dark wooden desk beside a round brass inkpot and a white quill pen",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.75,
+     "crop_fy": 0.8,
+     "place": "A quiet old study in Calcutta, India, 1875, soft daylight from the left",
+     "w": 1.1
+    },
+    {
+     "id": "s10b",
+     "p": "Two Bengali youths of twenty stand half hidden behind one thick tree trunk beside an earth path, seen from the chest up, dark cotton cloths round their shoulders, watching an orange torch glow far away on the right",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The edge of a flat Bengal village, India, 1817, night, deep blue darkness, thatched huts far away",
+     "w": 1.2
+    },
+    {
+     "id": "s10u",
+     "reuse": "s08b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.35,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "দু'পা যেতেই আবার বাধা। এবার গ্রামের পাওনা। সেটা মিটলো তো সামনে তিন নম্বর দল। বেশির ভাগই ছোট ছেলে। ওরা আবার কিসের টাকা চায়?",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s11u",
+     "reuse": "s08",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.35,
+      0.32
+     ],
+     "zoom": 1.4,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.8
+    },
+    {
+     "id": "s11v",
+     "reuse": "s09b",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.35,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.7
+    },
+    {
+     "id": "s11",
+     "p": "Two Bengali village boys of eleven with short black hair stand side by side in the middle of a village lane, seen from the chest up, faded cotton cloths wrapped round their shoulders and arms, chins raised, very serious faces, warm torchlight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The edge of a flat Bengal village, India, 1870, early spring, blue dusk, low thatched mud huts, mango trees and bamboo, warm torchlight",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "নিজেদের জন্য নয়, পাঠশালার গুরুমশাইয়ের জন্য! কনের মুখ দেখার আগেই কনের গ্রাম তিন, বরপক্ষ শূন্য।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "texts": [
+    {
+     "text": "কনে ৩, বর ০",
+     "say": "বরপক্ষ শূন্য",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "p": "An old Bengali village schoolmaster of sixty with a bald head, a round pleased face and a short white beard sits on a reed mat, seen from the chest up, a plain white cotton cloth round his shoulders and arms, smiling to himself",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The earth verandah of a small thatched village school, Bengal, India, 1870, evening, warm oil lamp light"
+    },
+    {
+     "id": "s12u",
+     "reuse": "s09",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "এবার আরেক বিয়েবাড়ি। দরজায় বসে ওটা কে? বরযাত্রীদের খাতির করতে বেঁধে রাখা হয়েছে আস্ত একটা হনুমান!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "chapter": "দরজায় হনুমান",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.5,
+     "gain": 0.08
+    }
+   ],
+   "shots": [
+    {
+     "id": "s13",
+     "p": "On the left one grey langur with a black face and a long tail sits calmly on a raised mud step in front of a wooden door, a small marigold garland round its neck, a loose soft cotton rope from its waist to the door post. On the right, very close and at the same height, the groom bends a little forward, his face large and clear in three-quarter view, eyebrows raised, lips closed, puzzled. The two look straight at each other. One young banana plant beside the door, a string of mango leaves above it",
+     "chars": [
+      "BOR"
+     ],
+     "move": "push",
+     "focus": [
+      0.55,
+      0.42
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
+     "props": [
+      "TOPOR"
+     ],
+     "w": 1.3
+    },
+    {
+     "id": "s13u",
+     "reuse": "s03b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.5,
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "ছোটবেলায় গল্পটা শুনেছিলেন লেখক যোগেন্দ্রকুমার চট্টোপাধ্যায়। বর হুগলির গুপ্তিপাড়ার, কনে গঙ্গার ওপারে, উলা গ্রামের।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s14",
+     "p": "On the left a Bengali boy of ten with short black hair listens with shining eyes; on the right an old Bengali man of seventy with a white beard tells him a story, both seen from the chest up, plain cotton cloths round their shoulders and arms, one brass oil lamp between them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The verandah of an old brick house in Chandannagar, Bengal, India, 1877, evening"
+    },
+    {
+     "id": "s14b",
+     "p": "Wide calm view of a very broad flat river, one small wooden country boat with a curved bamboo roof in the middle of the water, a low green line of trees on the far bank",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.6,
+     "place": "The Ganges in lower Bengal, India, 1870, soft afternoon light, flat level banks"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "কিন্তু হনুমান কেন? গুপ্তিপাড়ায় হনুমানের ভীষণ উৎপাত। ওপারের লোক তাই গোটা গ্রামকেই হনুমান বলে খেপাতো। মানে, একদল হনুমান আসছে, তাই নিতে এসেছে আরেক হনুমান!",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s15",
+     "p": "Two grey langurs with black faces and long hanging tails sit side by side on the mossy edge of an old red brick temple roof, green leaves around them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "The old brick temples of Guptipara, a flat riverside village in Bengal, India, 1870, soft daylight",
+     "w": 1.2
+    },
+    {
+     "id": "s15b",
+     "p": "Two Bengali men of forty sit side by side on the brick steps of a river bank, seen from the chest up, white cotton cloths round their shoulders and arms, sharing a joke, amused smiles, narrowed eyes, the broad river behind them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The bank of the Ganges in lower Bengal, India, 1870, soft daylight, flat level banks"
+    },
+    {
+     "id": "s15u",
+     "reuse": "s03b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.3,
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "বরযাত্রীরা সবই বুঝলেন। এগিয়ে এলেন দলের এক বয়স্ক মানুষ। কনেপক্ষকে একটা কথাও না। সোজা গিয়ে দাঁড়ালেন হনুমানের সামনে।",
+   "mood": "hush",
+   "gap": 1.0,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.0,
+     "gain": 0.14,
+     "take": "footsteps_3"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s16u",
+     "reuse": "s13",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.7,
+      0.38
+     ],
+     "zoom": 1.4,
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "w": 0.8
+    },
+    {
+     "id": "s16b",
+     "p": "The sharp-witted guest comes forward alone, seen from the chest up, calm and dignified, one eyebrow raised, the thatched house and its garlanded door soft behind him",
+     "chars": [
+      "PROURH"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "বললেন, বেহায়া! দেশে বুঝি খেতে পেতিস না? তাই শ্বশুরবাড়িতে ঘরজামাই হয়ে দারোয়ানগিরি করছিস?",
+   "mood": "festive",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "On the left the grey langur with a black face and a marigold garland sits on a raised mud step in front of a wooden door, looking up. On the right the sharp-witted guest leans toward it, seen from the waist up, scolding it with a stern face like an uncle scolding a nephew",
+     "chars": [
+      "PROURH"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
+     "w": 1.3
+    },
+    {
+     "id": "s17u",
+     "reuse": "s16b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.45,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "ব্যস! হনুমান হয়ে গেল কনের বাড়িরই ঘরজামাই। বরপক্ষ এক!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 1.2,
+     "gain": 0.09
+    }
+   ],
+   "texts": [
+    {
+     "text": "কনে ৩, বর ১",
+     "say": "বরপক্ষ এক",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s18u",
+     "reuse": "s03b",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "আরেকবার গুপ্তিপাড়ার দল গেছে শান্তিপুরে। দরজায় এক ছোকরা সবাইকে ডাকছে, আসুন, আসুন। আর তার পরেই জিজ্ঞেস করছে, মশাই, লঙ্কার খবর কী?",
+   "mood": "festive",
+   "gap": 0.8,
+   "chapter": "লঙ্কার খবর কী?",
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.3,
+     "gain": 0.07
+    }
+   ],
+   "shots": [
+    {
+     "id": "s19",
+     "p": "The cocky youth stands in the open doorway of a brick house hung with marigold garlands, seen from the chest up, his head bowed a little in welcome, a sly smile",
+     "chars": [
+      "CHHOKRA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls"
+    },
+    {
+     "id": "s19b",
+     "p": "Two young Bengali wedding guests of twenty-two stand side by side in a doorway, seen from the chest up, white cotton cloths round their shoulders and arms, thin garlands, blank embarrassed faces, eyes turned away from each other",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 0.9
+    },
+    {
+     "id": "s19u",
+     "reuse": "s19",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "খোঁচাটা ধরতে পারলেন? রামায়ণে লঙ্কার খবর এনেছিল কে? হনুমান! কমবয়সিরা চুপ। তখন ঢুকলেন এক বুড়ো।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 6.5,
+     "gain": 0.14,
+     "take": "footsteps_3"
+    }
+   ],
+   "shots": [
+    {
+     "id": "s20",
+     "p": "Wide view across a calm dark sea: a legendary golden island city with tall domed towers, orange fire and thick black smoke rising from its roofs, glowing reflections on the water",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.45,
+     "crop_fy": 0.4,
+     "place": "The island city of Lanka in the ancient epic Ramayana, imagined, deep red evening sky",
+     "w": 1.1
+    },
+    {
+     "id": "s20u",
+     "reuse": "s19b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.5
+    },
+    {
+     "id": "s21",
+     "p": "The witty old man on the left and the cocky youth on the right stand face to face in lamplight, both seen from the chest up; the old man smiles kindly, the youth looks surprised",
+     "chars": [
+      "BURO",
+      "CHHOKRA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 0.4
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "বুড়ো বললেন, ও, তুমিই? বাঁচালে বাবা, আর খুঁজতে হলো না! দাঁড়াও, তামাকটা খেয়ে নিই। তারপর সব বলছি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s21u",
+     "reuse": "s21",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.36,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    },
+    {
+     "id": "s21b",
+     "p": "Low still life: one old coconut-shell hookah with a small clay bowl and a wooden stem stands on a white floor sheet beside a round white bolster, thin blue smoke curling up",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.75,
+     "crop_fy": 0.8,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "বুড়ো হুঁকো টানছেন তো টানছেনই। লোক জমে গেল। ছোকরা আর থাকতে পারে না। মশাই, খবরটা বলুন!",
+   "mood": "hush",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s22",
+     "p": "The witty old man leans back on a round white bolster, seen from the chest up, eyes half closed in comfort, a cloud of pale tobacco smoke drifting past his white moustache",
+     "chars": [
+      "BURO"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 1.2
+    },
+    {
+     "id": "s22u",
+     "reuse": "s19",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.45,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "শেষে বুড়ো বললেন, খবর ভালো নয় বাবা। লঙ্কা পুড়ে ছাই। রাবণ এক হনুমানকে বেঁধে রেখেছে সাগরপাড়ে। সে কাতর গলায় আমাকে বললো, শান্তিপুরে আমার ছেলে থাকে। ওকে একটু খবর দেবেন।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s23v",
+     "reuse": "s22",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.7
+    },
+    {
+     "id": "s23u",
+     "reuse": "s20",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.45,
+     "cy": 0.45,
+     "crop_fy": 0.4,
+     "w": 0.5
+    },
+    {
+     "id": "s23",
+     "p": "One large grey langur with a black face sits alone on a pale sandy sea shore beside a short wooden post, a loose rope round its waist, looking sadly out at a wide grey sea",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "The seashore of Lanka in the ancient epic Ramayana, imagined, soft evening light, flat sand",
+     "w": 1.2
+    },
+    {
+     "id": "s23w",
+     "reuse": "s21",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.2,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "আমি বললাম, চিনবো কী করে? সে বললো, খুব সোজা। যে ছোকরা সবাইকে ধরে ধরে লঙ্কার খবর জিজ্ঞেস করছে, সে-ই আমার ছেলে!",
+   "mood": "reveal",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s24u",
+     "reuse": "s22",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.5,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    },
+    {
+     "id": "s24",
+     "p": "Close view of the cocky youth from the shoulders up, struck dumb, mouth a little open, cheeks flushed, eyes wide, his smile gone, lamplight on his face",
+     "chars": [
+      "CHHOKRA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "বরপক্ষ দুই! সেকালের বিয়ের আসরে এমন কথার লড়াই নাকি লেগেই থাকতো। কিন্তু কনেপক্ষের হাঁড়ি তো এখনও খোলেনি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 0.3,
+     "gain": 0.1
+    }
+   ],
+   "texts": [
+    {
+     "text": "কনে ৩, বর ২",
+     "say": "বরপক্ষ দুই",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "Two old Bengali men of sixty-five with white hair sit side by side on a white floor sheet, seen from the chest up, white cotton cloths round their shoulders and arms, chuckling together with closed lips and merry narrowed eyes",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of brass oil lamps, plain lime-washed walls",
+     "w": 1.2
+    },
+    {
+     "id": "s25u",
+     "reuse": "s01b",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.4,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "বড়রা লড়ছেন কথায়। আর ছোটরা? কলকাতার বিয়েবাড়িতে ইস্কুলের ছেলেরা বসে পড়তো মুখোমুখি। শুরু হতো পরীক্ষা!",
+   "mood": "dawn",
+   "gap": 0.8,
+   "chapter": "ডান্ডি কোথায়?",
+   "shots": [
+    {
+     "id": "s26u",
+     "reuse": "s21",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.55,
+      0.35
+     ],
+     "zoom": 1.25,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.6
+    },
+    {
+     "id": "s26",
+     "p": "Two Bengali schoolboys of thirteen with neat short black hair sit facing each other in profile, seen from the chest up, white cotton cloths round their shoulders and arms, chins raised, eyes locked, very serious, a white pillar between lamps behind them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.38
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.2
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "একজনের প্রশ্ন, ডান্ডি শহরটা কোথায়? অন্যজন বললো, জার্মানিতে! আসরসুদ্ধ লোক হেসে উঠলো। আসলে ডান্ডি স্কটল্যান্ডে, আর তার চটকলে পাট যেতো এই বাংলা থেকেই!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 5.3,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s27",
+     "p": "Close view of one Bengali schoolboy of thirteen with a round face and neat short black hair, seen from the chest up, a white cotton cloth round his shoulders and arms, thinking hard, eyes rolled up to one side, lips pressed together, unsure",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.3
+    },
+    {
+     "id": "s27v",
+     "reuse": "s25",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.6
+    },
+    {
+     "id": "s28",
+     "p": "Wide view of a grey northern harbour town: tall red brick factory chimneys with dark smoke above long stone mill buildings beside a broad grey river, low clouds",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "place": "Dundee, Scotland, 1875, a cool overcast day",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "পরীক্ষা শেষ, অমনি পাওনা আদায়! পাড়ার ছেলেরা ঘিরে ধরলো বরের বাবাকে। দাবির নাম গ্রামভাটি। কত? একশো টাকা!",
+   "mood": "mystery",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "The stout gentleman stands between two slyly smiling Bengali youths of eighteen who lean in close at his two shoulders, all three seen from the chest up; the gentleman looks trapped and alarmed",
+     "chars": [
+      "KORTA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.2
+    },
+    {
+     "id": "s29b",
+     "p": "Low still life: one very small heap of round silver rupee coins and one much bigger heap of round silver rupee coins lie side by side on a white floor sheet, warm lamplight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "বাবা বললেন, কুড়ি। ওরা বললো, একশো। গলা চড়লো। শেষে রফা হলো বত্রিশ টাকায়। তাতে ছেলেদের ভোজ, আর একটা ভাগ পাড়ার বারোয়ারি পুজোর।",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 3.0,
+     "gain": 0.1
+    }
+   ],
+   "texts": [
+    {
+     "text": "১০০ থেকে ৩২ টাকা",
+     "say": "বত্রিশ টাকায়",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s30",
+     "p": "The stout gentleman on the left and one Bengali youth of eighteen on the right argue nose to nose in profile, both seen from the chest up, stubborn faces, eyebrows raised, the youth in a plain white cotton cloth",
+     "chars": [
+      "KORTA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.3
+    },
+    {
+     "id": "s30u",
+     "reuse": "s29b",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "zoom": 1.35,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.8
+    },
+    {
+     "id": "s30v",
+     "reuse": "s29",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "আর বরযাত্রী থাকতো ক'দিন? সাত দিন? আমাদের পড়া বইয়ে কিন্তু তার খোঁজ পাইনি। পেয়েছি এক রাত, কোথাও দু'দিন।",
+   "mood": "hush",
+   "gap": 0.8,
+   "texts": [
+    {
+     "text": "এক রাত",
+     "say": "এক রাত",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s32",
+     "p": "Still life in the early morning: one tied cloth travelling bundle, one old black umbrella with a cane handle and one pair of wooden sandals wait beside an open wooden door, pale sunlight on the floor",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.9,
+     "place": "The entrance of a village house in Bengal, India, 1870"
+    },
+    {
+     "id": "s32u",
+     "reuse": "s06b",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.2,
+     "cy": 0.75,
+     "crop_fy": 0.8,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "যোগেন্দ্রকুমারও ছোটবেলায় বরযাত্রী গিয়েছিলেন। পাতে চারখানা লুচি, পাশে একমুঠো নুন। মুখে দিয়ে দেখেন, নুন নয়, চিনি! ব্যস, ওই লুচি-চিনিই বিয়ের ভোজ।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s33u",
+     "reuse": "s14",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.32,
+      0.36
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.8
+    },
+    {
+     "id": "s33b",
+     "p": "Low close view: one fresh green banana leaf on a woven floor mat with four round puffed golden luchi breads and one small heap of white sugar at the side",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "The courtyard of a village house in Bengal, India, 1878, evening, warm lamplight",
+     "w": 1.1
+    },
+    {
+     "id": "s33v",
+     "reuse": "s14",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.32,
+      0.33
+     ],
+     "zoom": 1.6,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.6
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "এবার সেই কাঁচি। যোগেন্দ্রকুমার লিখছেন, বরযাত্রী ছোকরাদের অনেকেরই পকেটে থাকতো ছুরি নয়তো কাঁচি। কী কাটতো ওরা?",
+   "mood": "mystery",
+   "gap": 0.8,
+   "chapter": "পকেটে কাঁচি",
+   "shots": [
+    {
+     "id": "s34u",
+     "reuse": "s03c",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.4,
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "w": 1.0
+    },
+    {
+     "id": "s34",
+     "p": "Two young Bengali wedding guests of twenty sit side by side against a lime-washed wall, seen from the chest up, white cotton cloths round their shoulders and arms, thin garlands, exchanging a sly sideways glance",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "কনের বাড়ির আসন, জাজিম, চাদর! বসতে দিয়েছে যেখানে, সেটাই কেটে কুটিকুটি। কেউ আবার পাতের লুচি ছুঁড়ে ফেলতো জানলা দিয়ে।",
+   "mood": "reveal",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "Low close view: a white cotton floor sheet with long ragged cuts across it and loose strips of cloth, one pair of old black iron scissors lying open on top, warm lamplight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "The pillared courtyard of an old brick family house in Calcutta, India, 1875, evening, warm light of brass oil lamps, white floor sheets",
+     "w": 1.2
+    },
+    {
+     "id": "s35u",
+     "reuse": "s33b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.3,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "বাড়ি ফিরে সে কী বড়াই! কিন্তু ধরা পড়লে হাতাহাতি। এমনও হয়েছে, বরকে নিয়েই ফিরে গেছে বরপক্ষ। বিয়েই হলো না!",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s36u",
+     "reuse": "s34",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.36,
+      0.33
+     ],
+     "zoom": 1.4,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.7
+    },
+    {
+     "id": "s36v",
+     "reuse": "s09",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.4,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.8
+    },
+    {
+     "id": "s36b",
+     "p": "Low quiet view of an empty wedding place: two low flat wooden stools painted with white rice-paste flowers stand side by side on a swept earth yard, one fallen white garland between them, one brass lamp burning low, four young banana plants around",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "place": "The courtyard of a mud-walled house in Bengal, India, 1870, night",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "লোকে বলতো, বাড়ির যে শত্রু, সে-ই যাক বরযাত্রী! কাঁচির দলের হিসেবে অবশ্য বরপক্ষ তিন। খেলা সমান সমান!",
+   "mood": "festive",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 7.3,
+     "gain": 0.09
+    }
+   ],
+   "texts": [
+    {
+     "text": "কনে ৩, বর ৩",
+     "say": "বরপক্ষ তিন",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s37u",
+     "reuse": "s15b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    },
+    {
+     "id": "s37v",
+     "reuse": "s34",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.62,
+      0.33
+     ],
+     "zoom": 1.45,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "এবার কনের পাড়ার চাল। ছোটবেলায় শিবনাথ শাস্ত্রী আর পাড়ার ছেলেরা বরযাত্রীদের জন্য আসন বানাচ্ছেন, পাঁচ রঙের গুঁড়ো দিয়ে! সাদা ধুতি পরে ওতে বসলে কী হতো, ভাবুন!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s38",
+     "p": "Two Bengali village boys of twelve with short black hair smile side by side in a sunny mud-walled yard, seen from the chest up, cotton cloths round their shoulders and arms, their cheeks smeared with red and yellow powder",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight"
+    },
+    {
+     "id": "s38b",
+     "p": "Low close view: small clay bowls filled with bright dry powders, red, yellow, green, white and black, stand around a square seat pattern drawn in coloured powder on a smooth mud floor",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight"
+    },
+    {
+     "id": "s39",
+     "p": "View from behind of one dignified Bengali man of fifty walking away, seen from the shoulders to the knees, a white cotton cloth over his shoulders, the back of his clean white dhoti stained with big round patches of red, yellow and green powder",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight",
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "কিন্তু বানাতে বানাতেই নিজেদের মধ্যে মারামারি! মা ছুটে এসে দু'জনের কান ধরে ছাড়ালেন।",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s39u",
+     "reuse": "s38",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.6,
+      0.33
+     ],
+     "zoom": 1.4,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 0.9
+    },
+    {
+     "id": "s39b",
+     "p": "A Bengali mother of thirty-two with a stern face stands in a sunny mud-walled yard, seen from the chest up, a plain white cotton sari with a red border drawn over her black hair and shoulders, looking down angrily to the left",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "রং তবু ভালো। আঠারোশো পঁচিশের সেই ঘরে কিন্তু সাপ! বর্ধমান জেলার হরিপুর। সেখানকার রামমোহন বসুর ছেলের বিয়ে, মিত্রবাড়ির মেয়ের সঙ্গে।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "chapter": "তিনটে নাম",
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 0.6,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s40u",
+     "reuse": "s01e",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.55,
+      0.5
+     ],
+     "zoom": 1.25,
+     "cy": 0.55,
+     "crop_fy": 0.6,
+     "w": 1.0
+    },
+    {
+     "id": "s40b",
+     "p": "The wedding guest and one older Bengali guest of sixty with white hair come in through a low doorway hung with mango leaves, both seen from the chest up, thin white garlands, tired and smiling",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "সমাচার দর্পণ লিখছে, সাপভরা হাঁড়ি আগে থেকেই রাখা ছিল ঘরে। বরযাত্রীদের থাকতে দেওয়া হলো ঠিক সেখানেই। তারপর দরজা বন্ধ!",
+   "mood": "mystery",
+   "gap": 1.1,
+   "amb": "crickets",
+   "amb_gain": 0.12,
+   "sfx": [
+    {
+     "kind": "knock",
+     "at": 9.2,
+     "gain": 0.24
+    }
+   ],
+   "shots": [
+    {
+     "id": "s41u",
+     "reuse": "s01b",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "zoom": 1.2,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 0.9
+    },
+    {
+     "id": "s41",
+     "p": "The wedding guest sits on a reed mat leaning his back against a mud wall, seen from the waist up on the right, eyes closed, a peaceful smile; in the dark corner on the left stand two round earthen pots with cloth tied over their mouths",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.55,
+     "crop_fy": 0.6,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor",
+     "w": 1.1
+    },
+    {
+     "id": "s41v",
+     "reuse": "s01c",
+     "chars": [],
+     "move": "punch",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.5,
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "কী এক কৌশলে ভেঙে গেল সব হাঁড়ি। কেমন কৌশল, কাগজ লেখেনি। লিখেছে শুধু, কিলবিল করে বেরিয়ে এলো সাপ।",
+   "mood": "mystery",
+   "gap": 0.8,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 2.9,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s42u",
+     "reuse": "s01",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.32,
+      0.62
+     ],
+     "zoom": 1.4,
+     "cy": 0.6,
+     "crop_fy": 0.7,
+     "w": 0.9
+    },
+    {
+     "id": "s42b",
+     "p": "Low view along a bare earth floor: two slim olive-brown snakes with pale yellow stripes along their backs, small narrow heads and smooth thin necks glide calmly out from behind a broken earthen pot, warm lamplight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "মানুষের পালানোর পথ নেই, সাপেরও নেই। দিশেহারা সাপ ফোঁস ফোঁস করছে। আর কাগজ লিখছে, সাপ উঠতে লাগলো বরযাত্রীদের গায়ে!",
+   "mood": "mystery",
+   "gap": 1.2,
+   "shots": [
+    {
+     "id": "s43",
+     "p": "Low view: one slim olive-brown snake with two pale yellow stripes lies stretched along the foot of a closed dark wooden door, its small narrow head turned to the thin line of light under the door",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+    },
+    {
+     "id": "s43b",
+     "p": "The wedding guest and one older Bengali guest of sixty with white hair stand pressed back side by side against a mud wall, seen from the chest up, alarmed, eyebrows raised, looking down at the floor, warm lamplight from below",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small brass oil lamp, smooth brown mud walls, a bare earth floor"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "এবার সেই তিনটে নাম। হেলে। ঢোঁড়া। আর ঢেমনা, মানে দাঁড়াশ।",
+   "mood": "hush",
+   "gap": 1.4,
+   "shots": [
+    {
+     "id": "s44u",
+     "reuse": "s04",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.3,
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "w": 1.5
+    },
+    {
+     "id": "s44",
+     "p": "Low close view: one slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rests in short green grass beside a rice field",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
+     "w": 0.8
+    },
+    {
+     "id": "s44b",
+     "p": "Low close view: one olive-yellow water snake with neat rows of small dark square spots along its body lies at the muddy edge of a quiet village pond, half in the shallow water",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
+     "w": 0.8
+    },
+    {
+     "id": "s44c",
+     "p": "Low close view: one long slender yellow-brown snake with smooth plain scales, a narrow head and a big round dark eye lies stretched across a dry earth bank under a tree",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "গ্রামে যাঁরা বড় হয়েছেন, তাঁরা নিশ্চয়ই হাঁফ ছাড়লেন। এই তিনটের একটারও বিষ নেই!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "texts": [
+    {
+     "text": "একটারও বিষ নেই!",
+     "say": "একটারও বিষ",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s45",
+     "p": "An old Bengali farmer of sixty with a short white beard stands beside a village pond, seen from the chest up, a plain cotton cloth round his shoulders and arms, breathing out with a broad relieved smile",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
+     "w": 1.1
+    },
+    {
+     "id": "s45u",
+     "reuse": "s01",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.34,
+      0.6
+     ],
+     "zoom": 1.6,
+     "cy": 0.6,
+     "crop_fy": 0.7,
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "হেলে নিরীহ সাপ। ঢোঁড়া থাকে জলের ধারে। আর দাঁড়াশের তো ফণাই নেই, তবু লোকে আজও গোখরো ভেবে ভুল করে।",
+   "mood": "dawn",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s46u",
+     "reuse": "s44",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.35,
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "w": 0.6
+    },
+    {
+     "id": "s46v",
+     "reuse": "s44b",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.55,
+      0.55
+     ],
+     "zoom": 1.35,
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "w": 0.7
+    },
+    {
+     "id": "s46w",
+     "reuse": "s44c",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.3,
+     "cy": 0.8,
+     "crop_fy": 0.8,
+     "w": 0.7
+    },
+    {
+     "id": "s46",
+     "p": "A Bengali villager of forty steps back in fright beside tall green grass, seen from the waist up on the right, a cotton cloth round his shoulders and arms; on the bare earth path at the lower left, well apart from him, one long slender yellow-brown snake glides away",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "তার মানে ফাঁদ নয়, ঠাট্টা! কাগজেও লেখা, কনেপক্ষ এ কাণ্ড করেছিল মজা করতেই। নামগুলো দেখে মনে হয়, সাপও এনেছিল বেছে বেছে।",
+   "mood": "reveal",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s47u",
+     "reuse": "s01d",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.33
+     ],
+     "zoom": 1.35,
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.0
+    },
+    {
+     "id": "s47v",
+     "reuse": "s04",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "zoom": 1.4,
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "w": 0.9
+    },
+    {
+     "id": "s47w",
+     "reuse": "s42b",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "zoom": 1.3,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "আর চৌকিদার? এসেছিলেন ডাকাত ধরতে। শুনলেন, ডাকাত কোথায়, এ তো ঠাট্টা! হাসতে হাসতে খুলে দিলেন দরজা।",
+   "mood": "festive",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "The village watchman in front of a mud wall, seen from the chest up, amused, a broad closed smile lifting his grey moustache, eyes narrowed with fun, warm torchlight, a plain thatched eave above him",
+     "chars": [
+      "CHOUKIDAR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 1.1
+    },
+    {
+     "id": "s48b",
+     "p": "One dark wooden plank double door in a mud wall stands wide open, warm yellow lamplight spilling out on the earth step, one thick wooden bar leaning against the wall beside it, a string of mango leaves above",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "বরযাত্রীরা বেরিয়ে এলেন, রক্ষা পেলেন সবাই। একে একে চলে গেল সাপেরাও। কনেপক্ষ চার, বরপক্ষ তিন। খেলা শেষ!",
+   "mood": "festive",
+   "gap": 1.0,
+   "amb": "crickets",
+   "amb_gain": 0.14,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.3,
+     "gain": 0.16,
+     "take": "footsteps_2"
+    }
+   ],
+   "texts": [
+    {
+     "text": "কনে ৪, বর ৩",
+     "say": "কনেপক্ষ চার",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s49",
+     "p": "The wedding guest stands outside in the evening air, seen from the chest up, his garland crooked, his hair untidy, breathing out in great relief, a small embarrassed smile",
+     "chars": [
+      "GUEST"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 1.0
+    },
+    {
+     "id": "s49b",
+     "p": "Low view: one slim olive-brown snake with two pale yellow stripes glides away over the earth step of an open doorway into dark grass, warm light behind it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "place": "Outside a thatched mud-walled house in a Bengal village, India, 1825, a warm early summer evening, deep blue dusk and one warm light",
+     "w": 0.9
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "সত্যিই কি এমন হয়েছিল? প্রমাণ নেই। কাগজ নিজেই লিখেছে, শোনা কথা। এমন আজব কাণ্ড নাকি আগে কেউ কোথাও দেখেনি, শোনেওনি।",
+   "mood": "hush",
+   "gap": 0.8,
+   "shots": [
+    {
+     "id": "s50u",
+     "reuse": "s01e",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "zoom": 1.45,
+     "cy": 0.55,
+     "crop_fy": 0.6,
+     "w": 0.9
+    },
+    {
+     "id": "s50v",
+     "reuse": "s04",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "zoom": 1.2,
+     "cy": 0.7,
+     "crop_fy": 0.7,
+     "w": 1.1
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "আজ কেউ এমন ঠাট্টা করবেন না। বরযাত্রীরও প্রাণ আছে, সাপেরও!",
+   "mood": "dawn",
+   "gap": 0.9,
+   "shots": [
+    {
+     "id": "s51u",
+     "reuse": "s49b",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "zoom": 1.35,
+     "cy": 0.95,
+     "crop_fy": 1.0,
+     "w": 1.0
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "তবে একটা পাওনা এখনও বাকি। লালবিহারীর সেই বিয়ের পরদিন সকালে মেয়েরা বললেন, বিছানা তোলার টাকা দাও, নইলে বরকে উঠতে দেবো না! এর নাম শয্যাতোলানি। অনেক হাসাহাসির পর দু'টাকা, তাই দিয়ে মিষ্টি!",
+   "mood": "festive",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.4,
+     "gain": 0.07
+    }
+   ],
+   "texts": [
+    {
+     "text": "শয্যাতোলানি",
+     "say": "শয্যাতোলানি",
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52u",
+     "reuse": "s03",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "zoom": 1.4,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 1.0
+    },
+    {
+     "id": "s52",
+     "p": "Two Bengali women of thirty with merry eyes stand side by side in a doorway hung with orange marigold garlands, seen from the chest up, handwoven cotton saris with broad red borders drawn over their black hair, shoulders and arms, red vermilion in the parting, smiling teasingly with closed lips",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "w": 1.2,
+     "place": "The doorway of a mud-walled thatched house in a Bengal village, India, 1870, first soft morning light"
+    },
+    {
+     "id": "s52b",
+     "p": "Low still life in first morning light: one folded cotton quilt and two round white pillows stacked at the end of a low wooden cot strewn with white and orange flower petals; in front on a low stool one brass plate with round white sweets and two round silver rupee coins beside it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "cy": 0.9,
+     "crop_fy": 1.0,
+     "w": 1.1,
+     "place": "Inside a mud-walled village room in Bengal, India, 1870, soft sunlight from an open doorway"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "আপনার বাড়ির বিয়েতে কী হয়েছিল? দরজা আটকে টাকা, নাকি জুতো চুরি? কে কাকে জব্দ করেছিল, কমেন্টে লিখুন। গল্পজানলায় আবার দেখা হবে।",
+   "mood": "outro",
+   "gap": 0.8,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s53u",
+     "reuse": "s13",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "zoom": 1.15,
+     "cy": 0.4,
+     "crop_fy": 0.4,
+     "w": 1.0
+    },
+    {
+     "id": "s53",
+     "p": "The morning after a village wedding: a quiet swept earth courtyard with a fallen marigold garland on a white floor sheet, two young banana plants beside a garlanded doorway, first soft sunlight, everything still",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.6,
+     "place": "A mud-walled thatched house in Bengal, India, 1870"
+    }
+   ]
+  }
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
+   "chars": [
+    "GUEST"
+   ],
+   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
+   "p": "In the lower left, large in the foreground, one round reddish-brown earthen cooking pot with a crack down its side. One slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rises a little over the rim, smooth thin neck, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, wrapped from the shoulders down in plain cream cotton cloth, a thin white jasmine garland on his neck. His face is large and close, a third of the picture height, brightly lit from the front, eyebrows raised high, eyes wide, lips closed, looking down at the snake, startled. Behind him is a closed dark wooden plank door, and in a small niche in the mud wall beside it one small old brass oil lamp burns with an open flame. The upper left is a plain dark wall. The bottom right corner is only calm cloth"
+  },
+  {
+   "id": "t2",
+   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted green, dull red and cream, soft grain",
+   "chars": [
+    "BOR"
+   ],
+   "props": [
+    "TOPOR"
+   ],
+   "place": "The front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
+   "p": "On the left, seated calmly on a raised mud step, one grey langur with a black face and a long tail, a small marigold garland on its neck, a loose soft cotton rope from its waist to the door post, relaxed. On the right, very close and at the same height, the groom bends a little forward. His face is large and clear in three-quarter view, eyebrows raised, lips closed, puzzled and a little amused. The two look straight at each other. A wooden door with a string of mango leaves and one young banana plant behind them"
+  }
+ ],
+ "youtube": {
+  "title": "বরযাত্রীর ঘরে সাপ ছেড়ে দিল কনেপক্ষ!",
+  "comment": "আপনার বাড়ির বিয়েতে কে কাকে জব্দ করেছিল? দরজা আটকে টাকা, নাকি জুতো চুরি? গল্পটা লিখে জানান 😄",
+  "tags": [
+   "বরযাত্রী",
+   "সেকালের বরযাত্রী",
+   "সেকালের বিয়ে",
+   "বাঙালি বিয়ে",
+   "পুরোনো দিনের বিয়ে",
+   "কনেপক্ষ বরপক্ষ",
+   "বিয়ের মজার গল্প",
+   "১৮২৫ সালের খবর",
+   "সমাচার দর্পণ",
+   "গুপ্তিপাড়া",
+   "শান্তিপুর",
+   "সেকালের গল্প",
+   "বাংলার ইতিহাস",
+   "অজানা ইতিহাস",
+   "old bengali wedding",
+   "borjatri",
+   "bengali history",
+   "bangla itihas",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "২০০ বছর আগে, বরযাত্রীর ঘরে সাপ! একটা নয়, কয়েক হাঁড়ি। দরজা বাইরে থেকে বন্ধ, আর কাজটা কনের বাড়ির লোকেরই। খবরটা কাগজে বেরিয়েছিল ১৮২৫ সালের ২১ মে।\n\nঠাট্টা, না ফাঁদ? উত্তরটা লুকিয়ে আছে তিনটে সাপের নামে। তার আগে সেকালের বরযাত্রীর সঙ্গে একটু ঘুরে আসুন: ঢিল না ছোঁড়ার দাম, দরজায় বাঁধা হনুমান, লঙ্কার খবর আর পকেটের কাঁচি।\n\nCHAPTERS\n\nRELATED\n\n📚 তথ্যসূত্র: ব্রজেন্দ্রনাথ বন্দ্যোপাধ্যায় সংকলিত সংবাদপত্রে সেকালের কথা, প্রথম খণ্ড, পৃ. ১১৫-১১৬ (সমাচার দর্পণ, ২১ মে ১৮২৫; মূল খবর সম্বাদ কৌমুদীর), যোগেন্দ্রকুমার চট্টোপাধ্যায় (স্মৃতিতে সেকাল), Lal Behari Day (Govinda Samanta, 1874), Shib Chunder Bose (The Hindoos As They Are, 1881), William Ward (A View of the History, Literature, and Religion of the Hindoos, 1817), শিবনাথ শাস্ত্রী (আত্মচরিত), Banglapedia (Rat Snake, Snake), সংসদ বাংলা অভিধান।\n\nসাপের ঘটনাটা কাগজে ছাপা শোনা খবর, প্রমাণিত ঘটনা নয়। কাগজে সময় লেখা নেই, সন্ধের দৃশ্যটা কল্পনার। হনুমান আর লঙ্কার গল্পদুটো যোগেন্দ্রকুমারের ছোটবেলায় শোনা। ঢেলাভাঙানির পাঁচ টাকা আর শয্যাতোলানির দু'টাকা লালবিহারী দে'র উপন্যাস থেকে। স্কোরটা আমাদের মজা, ঘটনাগুলো আলাদা আলাদা বিয়ের। সাত দিন ধরে বরযাত্রী থাকার কোনো প্রমাণ আমরা এই বইগুলোয় পাইনি। বিষ না থাকলেও সাপ ধরতে যাবেন না: দেখলে সরে দাঁড়ান, বন দপ্তরে খবর দিন।\n\nআপনার বাড়ির বিয়েতে কে কাকে জব্দ করেছিল? দরজা আটকে টাকা, নাকি জুতো চুরি? কমেন্টে লিখুন।\nSUBSCRIBE\n\nIn May 1825 a Bengali newspaper reported that a bride's family had lodged the groom's party in a room full of snakes and barred the door. Joke or trap? The answer lies in the names of the three snakes. A Bengali history documentary about the groom's party (borjatri): stone money, a langur at the door, a schoolboys' quiz and scissors in the pocket.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#বরযাত্রী #সেকালেরবিয়ে #বাঙালিবিয়ে #বাংলারইতিহাস #সেকালেরগল্প #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1,
+   2
+  ],
+  "title": "বরযাত্রীর ঘরে কয়েক হাঁড়ি সাপ, দরজা বাইরে থেকে বন্ধ! ঠাট্টা, না ফাঁদ? 😨"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean",
+ "night_spots": [
+  "owl",
+  "dog_howl"
+ ]
+}
