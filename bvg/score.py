@@ -388,8 +388,9 @@ def sfx_dog_howl(rng, dur=3.5):
 SFX.update({"crickets": amb_crickets, "wind": amb_wind, "rain": amb_rain, "water": amb_water, "frogs": amb_frogs,
             "owl": sfx_owl, "jackal": sfx_jackal, "footsteps": sfx_footsteps, "heartbeat": sfx_heartbeat,
             "knock": sfx_knock, "thunder": sfx_thunder, "dog_howl": sfx_dog_howl,
-            "jhun": sfx_jhun, "jhun_shake": sfx_jhun_shake})
-AMBIENCE = {"crickets", "wind", "rain", "water", "frogs"}
+            "jhun": sfx_jhun, "jhun_shake": sfx_jhun_shake,
+            "hut_night": amb_crickets, "morning": amb_wind})  # recorded in assets/eleven; these stand in without it
+AMBIENCE = {"crickets", "wind", "rain", "water", "frogs", "hut_night", "morning"}
 
 
 # ------------------------------------------------------------------ cue renderers
@@ -579,11 +580,24 @@ def signature(voice_rms: float, below_db: float = 5.0) -> np.ndarray | None:
     return x / max(1.0, np.abs(x).max() / 0.95)
 
 
-def sound(kind: str, n: int | None, seed: int, rng) -> np.ndarray | None:
+def sound(kind: str, n: int | None, seed: int, rng, used: dict | None = None, take: str | None = None) -> np.ndarray | None:
+    """A recording of KIND. Within one film (`used`) every further use takes the next recording, and once all of them
+    have been heard it is played up to 6% slower or faster, so the same footsteps never come back identical.
+    `take` names one exact recording."""
     files = _variants("sfx", kind)
     if not files:
         return None
-    x = _asset(str(_pick(files, seed, kind)))
+    if take:
+        x = _asset(str(ASSETS / "sfx" / f"{take}.mp3"))
+    elif n or used is None:
+        x = _asset(str(_pick(files, seed, kind)))
+    else:
+        k = used[kind] = used.get(kind, -1) + 1
+        x = _asset(str(files[(seed + k) % len(files)]))
+        if k >= len(files):
+            m = int(len(x) / (1 + rng.choice([-1, 1]) * rng.uniform(0.03, 0.06)))
+            at = np.linspace(0, len(x) - 1, m)
+            x = np.stack([np.interp(at, np.arange(len(x)), x[:, c]) for c in (0, 1)], 1).astype(np.float32)
     return _fit(x, n, rng) if n else x.copy()
 
 
@@ -634,9 +648,10 @@ def render_score(cues, sfx, duration, out: Path, seed=3, sa=138.59, rotation=Non
         if b < n:
             e[-k:] = np.linspace(1, 0, k)
         mix[a:b] += seg * e[:, None]
+    heard: dict = {}
     for s in sfx:
         rec = sound(s["kind"], int(s["dur"] * SR) if (s.get("bed") or s["kind"] in AMBIENCE) and "dur" in s else None,
-                    rot, rng)
+                    rot, rng, heard, s.get("take"))
         if rec is not None:
             x = rec.mean(1)
             if "dur" in s and not (s.get("bed") or s["kind"] in AMBIENCE):

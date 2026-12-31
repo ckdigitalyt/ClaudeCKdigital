@@ -633,3 +633,13 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   modern rubber sandals, a boy whose body was folded wrongly, a third hand at a gate, quilt pattern painted on a hand. Look at every picture again after all repaints.
 - Age drifts: "small son" gave a baby once and a boy of 14 once. Write the age and size ("little son of six, carried high against his chest").
 - Night bulbs: darkening the lamp leaves a visible bulb shape once the build lifts the shadows (`night_lift` in make_short.py). Always judge a mended night picture after that lift.
+
+## 31 Dec 2026: sound, end card, first seven-day result
+- Checked our films against ElevenLabs' sound-design tips (their own marketing, no view numbers). Three gaps were real: most scenes had
+  no place sound at all (56 of 64 in the village night), every effect had one recording, and the prompts named no material or place.
+  New: a film never plays the same recording twice the same way (`bvg/score.py` `sound`), beds `hut_night` and `morning`, `take` for one
+  exact recording, and `night_spots` in an episode to keep stray jackals out where jackals tell the hour.
+- Place sound belongs to scenes that happen somewhere. Scenes that explain figures or books stay with music only, so the bed never drones.
+- End card: soap and picnic still carried the old line. The default is now the owner's line; read the end card in every review.
+- Wedding feast after 7 days: 20,705 impressions, 4.8% clicked, 3,146 views, about 30% watched. Home feed gave 96% of the views.
+- Winter night: clicks fine (4.6-4.9%) but only 15-19% watched, half of the kitchen film (34-37%). Look at its opening and pace.

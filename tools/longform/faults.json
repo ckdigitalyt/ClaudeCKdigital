@@ -88,5 +88,14 @@
   "guard_words": "def too_many_hands",
   "again": 0,
   "blocks_in_code": true
+ },
+ {
+  "date": "2026-12-31",
+  "fault": "end card said the old line instead of নতুন গল্প (soap and picnic)",
+  "got_through_because": "the rule was set film by film; films without their own line fell back to the old default, and the last seconds were not read in the review",
+  "guard_file": "tests/test_endcard.py",
+  "guard_words": "আবার ফিরব সেকালে\" not in src",
+  "again": 1,
+  "blocks_in_code": true
  }
 ]

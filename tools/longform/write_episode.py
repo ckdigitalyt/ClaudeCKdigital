@@ -21,7 +21,7 @@ LF = ROOT / "tools/longform"
 MOODS = {"mystery", "dawn", "festive", "hush", "reveal", "farewell", "outro"}
 SFX = {"conch", "ulu", "bell", "crowd", "fire", "drum_roll", "owl", "jackal", "footsteps", "heartbeat", "knock",
        "thunder", "dog_howl"}
-AMB = {"crickets", "wind", "rain", "water", "frogs"}
+AMB = {"crickets", "wind", "rain", "water", "frogs", "hut_night", "morning"}
 VOICES = {"NARRATOR", "MOTHER", "FATHER", "GRANDMOTHER", "ELDER_WOMAN", "GRANDFATHER", "TEEN_GIRL", "YOUNG_WOMAN", "YOUNG_MAN",
           "BOY", "GHOST"}
 POP_POS = {"top_left", "top_right", "left", "right", "center"}
@@ -91,7 +91,7 @@ RULES = """Rules for the JSON:
   festive, hush, reveal, farewell, outro; may add "mood2" and "mood2_at"), optional "sfx" (kinds: conch, ulu,
   bell, crowd, fire, drum_roll, owl, jackal, footsteps, heartbeat, knock, thunder, dog_howl, with "at" seconds and
   "gain" 0.08-0.3; use them where the story names the sound: knocks on the door, an owl, jackals, steps behind),
-  "amb" (the place's sound bed under the whole scene, one or two of crickets, wind, rain, water, frogs; give
+  "amb" (the place's sound bed under the whole scene, one or two of crickets, wind, rain, water, frogs, hut_night (inside), morning; give
   every outdoor or night scene one, e.g. a night by the pond = ["crickets", "frogs"], river = "water"; optional
   "amb_gain" 0.12-0.3, default 0.2, so the bed is clearly heard, about as loud as the music; leave it out in
   quiet indoor scenes and festive scenes). Sound design, thought through: a night outdoors is never silent: the

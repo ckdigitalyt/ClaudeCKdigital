@@ -5,7 +5,7 @@
 EPISODE.json (see tools/longform/episodes/biye_1930.json):
   title, title_sub, style, characters, char_base, img_dir, seed
   scenes: [{id, narration_bn, gap (silence after, s), mood, mood2, mood2_at (0..1 of the scene),
-            sfx: [{kind, at (s from scene start), gain}], amb (sound bed(s) under the scene: crickets|wind|rain|water|frogs), amb_gain, place (lower-third text), chapter (chapter name),
+            sfx: [{kind, at (s from scene start), gain}], amb (sound bed(s) under the scene: crickets|wind|rain|water|frogs|hut_night|morning), amb_gain, place (lower-third text), chapter (chapter name),
             card (true: the title card plays in this scene's trailing gap),
             shots: [{id, p, chars, move, focus, zoom, fade, w (relative length)}]}]
   youtube: {title, description (CHAPTERS placeholder), tags}
@@ -35,15 +35,16 @@ NIGHT = {"crickets", "frogs"}
 SPOTS = [("owl", 0.07, 0.12), ("jackal", 0.05, 0.09), ("dog_howl", 0.04, 0.07), ("owl", 0.05, 0.09)]
 
 
-def night_spots(sfx: list, pauses: list, rng: random.Random) -> list:
+def night_spots(sfx: list, pauses: list, rng: random.Random, kinds=None) -> list:
     """Distant owls, jackals and dogs in the pauses of long night stretches: one every 30-55 s, never within
     20 s of a sound the script already placed, never the same kind twice in a row, panned left or right."""
+    spots = [s for s in SPOTS if not kinds or s[0] in kinds]  # e.g. no stray jackals where jackals tell the hour
     taken = [f["t"] for f in sfx]
     out, last_t, last_kind, gap = [], -1e9, None, rng.uniform(30, 55)
     for a, b in pauses:
         if a - last_t < gap or any(abs(a - x) < 20 for x in taken):
             continue
-        kind, g0, g1 = rng.choice([s for s in SPOTS if s[0] != last_kind])
+        kind, g0, g1 = rng.choice([s for s in spots if s[0] != last_kind] or spots)
         out.append({"kind": kind, "t": round(a + rng.uniform(0, max(0.0, b - a - 0.5)) * 0.5, 2),
                     "gain": round(rng.uniform(g0, g1), 3), "pan": round(rng.choice([0.2, 0.3, 0.7, 0.8]), 2)})
         last_t, last_kind, gap = a, kind, rng.uniform(30, 55)
@@ -398,7 +399,7 @@ def plan(ep, phrases, scenes, total, out: Path):
             last.append(dict(f))
         else:
             rest.append(f)
-    rest += night_spots(rest, pauses, brng)
+    rest += night_spots(rest, pauses, brng, ep.get("night_spots"))
     sfx = sorted(rest + [f for v in beds.values() for f in v], key=lambda f: f["t"])
     merged = []  # join neighbouring cues with the same mood
     for c in cues:
