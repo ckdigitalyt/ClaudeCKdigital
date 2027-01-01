@@ -2208,12 +2208,12 @@
      "id": "s47w",
      "reuse": "s42b",
      "chars": [],
-     "move": "pan_right",
+     "move": "push",
      "focus": [
-      0.5,
-      0.6
+      0.6,
+      0.75
      ],
-     "zoom": 1.3,
+     "zoom": 1.1,
      "cy": 0.95,
      "crop_fy": 1.0,
      "w": 1.0
