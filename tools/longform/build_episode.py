@@ -338,9 +338,7 @@ def plan(ep, phrases, scenes, total, out: Path):
             d["live"] = {"people": bool(o.get("chars")) or any(f" {w}" in f" {pp}" for w in LIVE_WORDS),
                          "tremble": 1.4 if any(w in pp for w in ("paralys", "terror", "terrified")) else 0.0,
                          "lights": _has(pp, LIGHT_WORDS),
-                         "birds": _has(pp, SKY_WORDS) and not _has(pp, NIGHT_WORDS)
-                         and not o.get("bw_photo")
-                         and open_sky(ROOT / (d.get("img") or f'{ep["img_dir"]}/{x["id"]}.jpg')),
+                         "birds": False,  # off since 1 Jan 2027: thick black strokes on a painted sky look crude
                          **live_extras(pp, ep, o)}
             if x.get("archive"):  # a real old picture, framed (archive_frame.py): only the camera moves over it
                 d["img"] = x["archive"]
