@@ -405,14 +405,20 @@
   "thumbnail": "a"
  },
  "barojatri": {
-  "video": "Cyd63MkJ2-Y",
+  "video": "Aaf1IhKEhvY",
   "date": "2027-01-01",
+  "replaced": [
+   "Cyd63MkJ2-Y"
+  ],
   "title": "২০০ বছর আগে এক বিয়েতে বরযাত্রীর ঘরে সাপ কেন?",
   "pending_comments": [
    [
-    "Cyd63MkJ2-Y",
+    "Aaf1IhKEhvY",
     "আপনার বাড়ির বিয়েতে কে কাকে জব্দ করেছিল? দরজা আটকে টাকা, নাকি জুতো চুরি? গল্পটা লিখে জানান 😄"
    ]
+  ],
+  "deleted": [
+   "Cyd63MkJ2-Y"
   ],
   "held": true
  }
