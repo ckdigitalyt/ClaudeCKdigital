@@ -52,9 +52,8 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Dawn on the plank deck of an old steamer, wide grey-blue water beyond the rail: one large dark wooden palanquin stands on the deck, its side door slid open; the young wife, chest-up, looks out at the water from inside, the mother-in-law's face half in shadow behind her shoulder; a tall dark funnel behind the palanquin",
+     "p": "The dark wooden side of one large palanquin fills most of the picture. Inside its wide square side opening, framed by the dark wood, sits the young wife, seen from the chest up, her whole head inside the opening, looking out at the water with quiet wonder; a red cloth curtain is pushed to one side. Above the palanquin roof rises the ship's tall black funnel; on the right the wooden ship's rail and the wide grey-blue sea",
      "chars": [
-      "SHASHURI",
       "BOU"
      ],
      "props": [
@@ -67,11 +66,11 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water"
     },
     {
      "id": "s01b",
-     "p": "Wide view along the same deck at dawn: two whole dark wooden palanquins standing side by side on the planks, the tall dark funnel and its smoke above them, a flat river bank far off",
+     "p": "Two dark wooden palanquins stand side by side on the wooden planks of a steamer's deck in clear pale morning light, each a closed box on four short wooden feet with one long straight bamboo pole. Behind them one tall black funnel with a little smoke, the ship's rail and calm pale water",
      "chars": [],
      "props": [
       "PALKI"
@@ -83,7 +82,7 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water"
     }
    ]
   },
@@ -97,7 +96,7 @@
    "shots": [
     {
      "id": "s02",
-     "p": "The poet, chest-up, looking out of the open door of the second palanquin, morning light on his face, the steamer's rail and pale water behind him",
+     "p": "The dark wooden side of one large palanquin fills most of the picture. Inside its wide square side opening, framed by the dark wood, sits the poet, seen from the chest up, his whole head inside the opening, looking out to the side, thoughtful, morning light on his face. At the left edge the ship's rail and pale water",
      "chars": [
       "JAMAI"
      ],
@@ -111,11 +110,11 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water"
     },
     {
      "id": "s02b",
-     "p": "The second palanquin seen whole from the side on the deck, its sliding door open on a dark inside, a folded grey-blue shawl on the sill, morning light",
+     "p": "One dark wooden palanquin seen whole from the side on the ship's deck in pale morning light, its plain plank door slid open on a dark inside, a folded grey-blue shawl on the sill, one long straight bamboo pole",
      "chars": [],
      "props": [
       "PALKI"
@@ -127,7 +126,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water"
     },
     {
      "id": "s02c",
@@ -170,7 +169,7 @@
     },
     {
      "id": "s03b",
-     "p": "The mother-in-law, chest-up, sitting inside the palanquin, the low wooden ceiling just above her head, a brass water pot beside her, a calm curious face",
+     "p": "The dark wooden side of one large palanquin fills most of the picture. Inside its wide square side opening, framed by the dark wood, sits the mother-in-law, seen from the chest up, her whole head inside the opening, a calm curious face, dark wood behind her",
      "chars": [
       "SHASHURI"
      ],
@@ -181,7 +180,10 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water",
+     "props": [
+      "PALKI"
+     ]
     }
    ]
   },
@@ -214,7 +216,7 @@
     },
     {
      "id": "s04b",
-     "p": "Two women walkers of about fifty, chest-up, side by side, dusty tired faces, plain white saris drawn over their hair, bare necks and ears, the tree-lined road soft behind them",
+     "p": "Two very different Bengali widows on a long walk, seen from the chest up: on the left a thin old woman of seventy with white hair, on the right a round-faced woman of forty-five with black hair. Dusty tired faces, completely plain white saris drawn over their hair and round their arms",
      "chars": [],
      "move": "push",
      "focus": [
@@ -223,7 +225,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     }
    ]
   },
@@ -342,7 +344,7 @@
    "shots": [
     {
      "id": "s07",
-     "p": "One sleeper, a thin grey-haired man with a faded patched quilt pulled up to his chin, sitting bolt upright, chest-up, eyes and mouth wide open in surprise, yellow lantern light on his face, darkness behind",
+     "p": "A thin grey-haired Bengali man has just sat up in his bed on the deck, a faded red and brown patched quilt pulled up to his chin and covering his whole body, only his startled face shows, eyes and mouth wide open, yellow lantern light on his face, darkness behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -351,7 +353,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer at night, India, 1877, deep blue darkness"
     },
     {
      "id": "s07b",
@@ -380,7 +382,7 @@
    "shots": [
     {
      "id": "s08",
-     "p": "A closed leather notebook, a reed pen and a small brass ink pot lying on a folded grey-blue shawl inside the dim palanquin, seen close",
+     "p": "Close still life on folded grey-blue cloth: one closed brown leather notebook, one reed pen lying on it and one small brass ink pot beside it, warm lamp light, dark wood behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -389,11 +391,11 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "Inside a dark wooden palanquin at night, 1877"
     },
     {
      "id": "s08b",
-     "p": "Seen from above: a very narrow strip of bare deck planks between two heaps of faded patched quilts, lantern light along the strip",
+     "p": "Looking down along a very narrow strip of bare deck planks at night, sleepers covered head to foot by faded patched quilts lying close on both sides, one small oil lantern standing at the far end, its yellow light along the strip, deep blue darkness all round",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -402,7 +404,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+     "place": "On the plank deck of an old steamer at night, India, 1877, deep blue darkness"
     }
    ]
   },
@@ -537,7 +539,7 @@
    "shots": [
     {
      "id": "s12",
-     "p": "The pilgrim guide, chest-up, a cheerful self-sure man under his palm-leaf umbrella, one cheek full of betel leaf, the cloth bundle showing behind his shoulder, village huts soft behind",
+     "p": "The pilgrim guide seen from the chest up under his big round palm-leaf umbrella, a cheerful sly smile with closed lips, his right cheek bulging as he chews. The front half of his head is shaved quite bald, black hair only on the back half. Village huts soft behind him",
      "chars": [
       "SETHO"
      ],
@@ -573,7 +575,7 @@
    "shots": [
     {
      "id": "s13",
-     "p": "Two Bengali village women of about thirty, chest-up, at the doorway of a mud house, red-bordered saris over their hair, listening with wide bright eyes; the brown edge of the palm-leaf umbrella at the side of the picture",
+     "p": "Two Bengali village women of about thirty stand close together in the doorway of a mud house, seen from the chest up, white saris with red borders drawn over their hair, looking up to the right with delighted curious faces, eyebrows raised, small smiles, as if hearing a wonderful story",
      "chars": [],
      "move": "push",
      "focus": [
@@ -602,7 +604,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "The angry gentleman, chest-up at a low wooden desk, glaring at the lamp in front of him, deep frown, an oil lamp lighting his face",
+     "p": "A old Bengali gentleman of 50, stout, full face, grey moustache, round wire spectacles, brown wool shawl wrapped round both shoulders and arms, sits at a low wooden table, seen from the chest up, glaring straight ahead with a deep frown; one small clay saucer lamp with a bare yellow flame stands on the table and lights his face",
      "chars": [
       "BHADRALOK"
      ],
@@ -613,11 +615,11 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+     "place": "A plain dark room in old Calcutta, India, 1868, evening, lit by one small clay saucer lamp with a bare yellow flame"
     },
     {
      "id": "s14b",
-     "p": "A thick pile of blank folded paper sheets on dark wood, a brass ink pot and a reed pen beside it, warm lamp light",
+     "p": "Close still life on dark wood: a thick pile of blank folded paper sheets, one reed pen, one small brass ink pot, and one small clay saucer lamp with a bare yellow flame",
      "chars": [],
      "move": "push",
      "focus": [
@@ -626,7 +628,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+     "place": "A plain dark room in old Calcutta, India, 1868, evening, lit by one small clay saucer lamp with a bare yellow flame"
     }
    ]
   },
@@ -683,7 +685,7 @@
    "shots": [
     {
      "id": "s16",
-     "p": "Three small clay lamps in a dark wall niche, all gone out, one thin thread of smoke, evening",
+     "p": "Close view of a dark niche in a lime-washed wall: three small clay saucer lamps stand in a row in it, all burnt out, one thin thread of smoke rises from the middle one",
      "chars": [],
      "move": "push",
      "focus": [
@@ -692,11 +694,11 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+     "place": "Evening, soft blue-grey light"
     },
     {
      "id": "s16b",
-     "p": "The widow mother from behind, waist-up, alone on a long empty veranda with round pillars, evening light",
+     "p": "The widow mother seen from behind from the waist up, her plain white sari drawn over her head and covering her whole back and both arms, standing alone on a long empty veranda with round white pillars, evening light",
      "chars": [
       "SARADA"
      ],
@@ -743,7 +745,7 @@
    "shots": [
     {
      "id": "s18",
-     "p": "One folded plain white cotton cloth lying on a dark wooden bed, a shaft of light across it",
+     "p": "Close still life: one thin white cotton sari, folded into a small neat square, lies on a bare dark wooden bench, a shaft of soft window light across it",
      "chars": [],
      "move": "push",
      "focus": [
@@ -752,11 +754,11 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+     "place": "Indoors in an old Calcutta house, India, 1850, plain lime-washed wall, soft light"
     },
     {
      "id": "s18b",
-     "p": "The widow mother, chest-up, looking straight ahead, firm and calm, the folded plain white cloth pressed against her chest under the end of her sari, arms covered",
+     "p": "The widow mother seen from the chest up, looking straight ahead, firm and calm, holding one small folded white cloth flat against her chest, the end of her sari covering her arms",
      "chars": [
       "SARADA"
      ],
@@ -767,7 +769,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+     "place": "Indoors in an old Calcutta house, India, 1850, plain lime-washed wall, soft light"
     }
    ]
   },
@@ -779,7 +781,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "Very wide view from behind: a long file of dark palanquins, small and far away, going down a road between big trees, the bearers only tiny figures in white, morning dust",
+     "p": "From behind, on a broad earth road between big trees: four strong men in white dhotis walk away in step, carrying one dark wooden palanquin that hangs from a long bamboo pole on their shoulders, high above the ground; far ahead on the road more palanquins carried the same way, small in the morning dust",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -788,7 +790,7 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     }
    ]
   },
@@ -836,7 +838,7 @@
    "shots": [
     {
      "id": "s21",
-     "p": "The widow mother, chest-up, inside the palanquin, head a little bent, wet cheeks, soft light through the half-open door",
+     "p": "The dark wooden side of one large palanquin fills most of the picture. Inside its wide square side opening, framed by the dark wood, sits the widow mother, seen from the chest up, her whole head inside the opening, head a little bent, eyes lowered, wet cheeks, soft daylight on her face",
      "chars": [
       "SARADA"
      ],
@@ -847,7 +849,10 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees",
+     "props": [
+      "PALKI"
+     ]
     },
     {
      "id": "s21b",
@@ -919,11 +924,8 @@
    "shots": [
     {
      "id": "s23",
-     "p": "Before dawn, blue darkness: one old iron hurricane lantern with a small yellow wick flame stands on the ground beside the dark side of a palanquin",
+     "p": "Close view before dawn: one old iron oil lantern with a small yellow flame stands on the ground; its light falls on the plain dark wooden side and short wooden foot of a palanquin beside it, deep blue darkness all round",
      "chars": [],
-     "props": [
-      "PALKI"
-     ],
      "move": "push",
      "focus": [
       0.5,
@@ -931,11 +933,11 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     },
     {
      "id": "s23b",
-     "p": "Wide view in bright late morning: one giant banyan tree by the road, three palanquins set down in its shade, tiny resting figures among the roots",
+     "p": "Bright late morning: one giant banyan tree beside the road; in its shade two dark wooden palanquins rest on the grass on four short wooden feet, each with one long straight bamboo pole; a few small resting travellers in white sit among the roots",
      "chars": [],
      "props": [
       "PALKI"
@@ -947,7 +949,7 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     }
    ]
   },
@@ -1009,7 +1011,7 @@
     },
     {
      "id": "s25b",
-     "p": "Night, a walled yard: one dark palanquin set down, its door half shut, a brass water pot and one clay saucer lamp with a bare flame on the ground beside it",
+     "p": "A dark walled yard: one dark wooden palanquin stands on the ground on four short wooden feet, its door half shut; on the ground before it one brass water pot and one small clay saucer lamp with a bare yellow flame, the lamp light on the wood, plain black sky",
      "chars": [],
      "props": [
       "PALKI"
@@ -1021,7 +1023,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "A walled resting yard on the pilgrim road, India, 1850, deep darkness"
     }
    ]
   },
@@ -1060,12 +1062,9 @@
     },
     {
      "id": "s26b",
-     "p": "The widow mother from behind, waist-up, standing beside the palanquin and looking back down the long empty road they have come, pale morning",
+     "p": "The widow mother seen from behind from the waist up, her plain white sari drawn over her head and back, standing on a long empty earth road and looking back along it, pale early morning, big trees on both sides",
      "chars": [
       "SARADA"
-     ],
-     "props": [
-      "PALKI"
      ],
      "move": "push",
      "focus": [
@@ -1074,7 +1073,7 @@
      ],
      "cy": 0.25,
      "crop_fy": 0.15,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     }
    ]
   },
@@ -1121,7 +1120,7 @@
    "shots": [
     {
      "id": "s28",
-     "p": "Very close view of woven bamboo mat with one round hole in the middle; one bright dark woman's eye looks out through it",
+     "p": "Extreme close view of a brown woven bamboo mat that fills the whole picture. In the middle one small round hole, black darkness behind it, and in the darkness one bright brown woman's eye looking out",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1130,7 +1129,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "Soft daylight on the mat"
     },
     {
      "id": "s28b",
@@ -1160,10 +1159,10 @@
      "move": "push",
      "focus": [
       0.5,
-      0.55
+      0.4
      ],
-     "cy": 0.6,
-     "crop_fy": 0.5,
+     "cy": 0.15,
+     "crop_fy": 0.0,
      "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
     },
     {
@@ -1277,7 +1276,7 @@
     },
     {
      "id": "s32c",
-     "p": "The angry gentleman, chest-up at his desk, still frowning, but with a small hidden smile under his grey moustache",
+     "p": "A old Bengali gentleman of 50, stout, full face, grey moustache, round wire spectacles, brown wool shawl wrapped round both shoulders and arms, seen from the chest up at his low table, still frowning but with a small amused smile under his moustache; one small clay saucer lamp with a bare yellow flame on the table",
      "chars": [
       "BHADRALOK"
      ],
@@ -1288,7 +1287,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+     "place": "A plain dark room in old Calcutta, India, 1868, evening, lit by one small clay saucer lamp with a bare yellow flame"
     }
    ]
   },
@@ -1347,7 +1346,7 @@
    "shots": [
     {
      "id": "s34",
-     "p": "Seen a little from above: under big mango trees two palanquins and two hanging cream cloth screens form a small square yard, bright dappled shade",
+     "p": "Under big mango trees: two dark wooden palanquins stand facing each other on the grass on four short wooden feet, and two long cream cloth screens hang from the branches between them, so that they close in a small square yard, bright dappled shade",
      "chars": [],
      "props": [
       "PALKI"
@@ -1359,7 +1358,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "The flat coast of Orissa, India, 1877, mango trees, muted natural colours"
     },
     {
      "id": "s34b",
@@ -1443,7 +1442,7 @@
     },
     {
      "id": "s36b",
-     "p": "The covered bullock cart from the side, going away small along a flat road in afternoon light, the hood only a small brown arch against the sky",
+     "p": "Side view: two white bullocks pull one covered cart with a round woven bamboo-mat hood and two big wooden wheels along a flat earth road, small in a wide landscape, afternoon light",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1452,7 +1451,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "The flat coast of Orissa, India, 1877, mango trees, muted natural colours"
     }
    ]
   },
@@ -1479,7 +1478,7 @@
     },
     {
      "id": "s37b",
-     "p": "One Oriya officer, a kind broad-faced man of fifty with a grey moustache, a white turban and a plain white tunic, chest-up, warm coaxing smile, lamp light",
+     "p": "One Oriya officer, a kind broad-faced man of fifty, grey moustache, white turban, a white cotton shawl wrapped round both shoulders and arms up to the neck, seen from the chest up, a warm coaxing smile with closed lips",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1488,7 +1487,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "A plain whitewashed veranda in Orissa, India, 1877, evening, warm lamp light"
     }
    ]
   },
@@ -1509,11 +1508,8 @@
    "shots": [
     {
      "id": "s38",
-     "p": "One big brass bowl full to the brim with white milk, lamp light on it, the dark open door of a palanquin behind",
+     "p": "Close still life at night: one brass bowl filled to the brim with white milk on a low wooden stool, one small clay saucer lamp with a bare flame beside it, the dark wooden side of a palanquin behind",
      "chars": [],
-     "props": [
-      "PALKI"
-     ],
      "move": "push",
      "focus": [
       0.5,
@@ -1521,11 +1517,11 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "Orissa, India, 1877, night, deep darkness"
     },
     {
      "id": "s38b",
-     "p": "The poet, chest-up, lying back inside the palanquin at night, wide awake, cheeks puffed, staring at the low ceiling",
+     "p": "The poet lies on his back on a pillow inside the dark wooden palanquin at night, seen from the chest up, wide awake, cheeks puffed, eyes wide open staring upwards, plain dark wood all round him, warm lamp light on his face",
      "chars": [
       "JAMAI"
      ],
@@ -1536,7 +1532,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "Inside a closed wooden box, night"
     }
    ]
   },
@@ -1605,16 +1601,16 @@
     },
     {
      "id": "s40b",
-     "p": "Very wide view from behind: a thin line of women in white, tiny, on an open road across flat fields, clouds breaking, light ahead of them",
      "chars": [],
-     "move": "pan_right",
+     "move": "pull",
      "focus": [
       0.5,
       0.5
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "reuse": "s04",
+     "zoom": 1.25
     }
    ]
   },
@@ -1781,7 +1777,7 @@
     },
     {
      "id": "s44b",
-     "p": "The widow mother, chest-up, hurrying towards us in bright light, the sari blown back a little from her face, wet shining eyes, lips parted",
+     "p": "The widow mother seen from the chest up, hurrying forward in bright light, her sari blown back a little by the wind, eyes shining with tears of joy, a soft open smile",
      "chars": [
       "SARADA"
      ],
@@ -1813,7 +1809,7 @@
    "shots": [
     {
      "id": "s45",
-     "p": "One thin old widow of sixty, chest-up, plain white sari, bare neck, ears and wrists, looking up into soft light with a quiet, hopeful face, mud wall behind",
+     "p": "One thin old Bengali widow of sixty, white hair, seen from the chest up, a completely plain white sari without any border drawn over her hair and ears and round both arms, looking up into soft light with a quiet hopeful face, a plain mud wall behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1847,7 +1843,7 @@
    "shots": [
     {
      "id": "s46",
-     "p": "The angry gentleman, chest-up at his desk, eyebrows high, mouth open, scolding an empty room, a dark bookshelf behind",
+     "p": "A old Bengali gentleman of 50, stout, full face, grey moustache, round wire spectacles, brown wool shawl wrapped round both shoulders and arms, seen from the chest up at his low table, eyebrows high, mouth open, scolding; one small clay saucer lamp with a bare yellow flame on the table, a dark bookshelf behind",
      "chars": [
       "BHADRALOK"
      ],
@@ -1858,7 +1854,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+     "place": "A plain dark room in old Calcutta, India, 1868, evening, lit by one small clay saucer lamp with a bare yellow flame"
     },
     {
      "id": "s46b",
@@ -1883,7 +1879,7 @@
    "shots": [
     {
      "id": "s47",
-     "p": "A reed pen lying across a blank sheet of old paper with one big black ink blot, the oil lamp burning low",
+     "p": "Close still life on dark wood: one sheet of old blank paper with one big black ink blot, one reed pen lying across it, one small clay saucer lamp with a low bare flame",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1892,7 +1888,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+     "place": "A plain dark room in old Calcutta, India, 1868, evening, lit by one small clay saucer lamp with a bare yellow flame"
     },
     {
      "id": "s47b",
@@ -1932,7 +1928,7 @@
     },
     {
      "id": "s48b",
-     "p": "One pair of plain heavy old silver anklets lying on a dark red cloth, lamp light",
+     "p": "Close still life: two plain heavy old silver anklets, thick open rings, lie on a dark red cloth on a wooden chest, warm lamp light, darkness behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1941,7 +1937,7 @@
      ],
      "cy": 0.6,
      "crop_fy": 0.5,
-     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+     "place": "Indoors in an old Calcutta house, India, 1850, plain lime-washed wall, soft light"
     }
    ]
   },
@@ -2028,11 +2024,11 @@
      "move": "push",
      "focus": [
       0.5,
-      0.45
+      0.4
      ],
      "zoom": 1.2,
-     "cy": 0.35,
-     "crop_fy": 0.3,
+     "cy": 0.15,
+     "crop_fy": 0.0,
      "w": 1.0
     },
     {
@@ -2230,10 +2226,8 @@
    "shots": [
     {
      "id": "s56",
-     "p": "Old Kalighat, a small river landing with brick steps, morning: a boy of thirteen and beside him the little boy, seen from behind, waist-up, looking at an arriving country boat",
-     "chars": [
-      "KRISHNA"
-     ],
+     "p": "Two brothers seen from behind from the waist up, standing close together on brick river steps: a boy of thirteen in a white cotton shawl and a small boy of three in a cream cloth, both looking out over the river at one country boat with a round mat cover coming nearer",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
@@ -2245,10 +2239,10 @@
     },
     {
      "id": "s56b",
-     "p": "The widow mother with the little boy carried high against her shoulder, both chest-up, his face pressed into her neck, her eyes closed, her arms under the white sari",
+     "p": "The widow mother and her little boy, cheek to cheek, seen from the shoulders up, very close; both have their eyes closed, he smiles, the end of her plain white sari is wrapped round both of them like one blanket",
      "chars": [
-      "KRISHNA",
-      "SARADA"
+      "SARADA",
+      "KRISHNA"
      ],
      "move": "push",
      "focus": [
@@ -2290,7 +2284,7 @@
     },
     {
      "id": "s57b",
-     "p": "The little boy's face, very close, his cheek pressed into thick folds of plain white cotton, eyes shut tight",
+     "p": "Very close: the little boy presses his cheek into thick soft folds of plain white cotton that fill the left half of the picture, eyes closed, a small content smile",
      "chars": [
       "KRISHNA"
      ],
@@ -2301,7 +2295,7 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+     "place": "Soft morning light, plain blurred background"
     }
    ]
   },
@@ -2373,7 +2367,7 @@
     },
     {
      "id": "s59b",
-     "p": "The sea at Puri at sunrise: long white waves on a wide empty beach, pink-grey sky",
+     "p": "The open sea at sunrise: long white waves roll onto a wide empty sandy beach, the far horizon one straight line of water under a pink-grey sky",
      "chars": [],
      "move": "pan_right",
      "focus": [
@@ -2382,7 +2376,7 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "Flat green coastal Orissa, India, 1900"
+     "place": "The beach at Puri, India"
     }
    ]
   },
@@ -2432,7 +2426,7 @@
    "shots": [
     {
      "id": "s61",
-     "p": "Two neighbours, an old man and a woman of fifty in a red-bordered sari, chest-up, smiling down into an open square wicker basket on a low stool, village courtyard, evening light",
+     "p": "Two Bengali neighbours seen from the chest up in a village courtyard: an old man with white hair in a cream cotton shawl wrapped round his shoulders and arms, and a woman of fifty in a white sari with a red border drawn over her hair, both smiling down at one open square wicker basket on a stool before them",
      "chars": [],
      "move": "push",
      "focus": [
