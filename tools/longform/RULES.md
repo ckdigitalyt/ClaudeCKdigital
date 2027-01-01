@@ -79,7 +79,7 @@ These lines replace every older plan that alternates ghost stories and history (
 
 ## Pictures (look at every one at full size before approving: PLAYBOOK "Picture review gate")
 - Image quality is key; never compromise on it.
-- **Look at every shot as the film crops it, not only at the painting** (31 Dec: the quinine tube was cut off and a bare wall stayed): the named thing
+- **Look at every shot as the film crops it, not only at the painting; the build now refuses without it (`mark_reviewed.py NAME --framing`, 1 Jan)** (31 Dec: the quinine tube was cut off and a bare wall stayed): the named thing
   must be inside the frame of the built video.
 - Count arms and hands of every person. Two each, joined to their own shoulders.
 - **Counting is written down and enforced** (owner, 31 Dec 2026: a six-toed foot reached them). Make the views with `zoom_sheets.py`

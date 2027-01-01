@@ -2,6 +2,7 @@
 
     python tools/longform/mark_reviewed.py EPISODE ID[=COUNTS] [ID[=COUNTS] ...]
     python tools/longform/mark_reviewed.py EPISODE --set faces clothes vehicles place food hands strangers text feeling
+    python tools/longform/mark_reviewed.py EPISODE --framing heads subject parts holds     (after framing.py, last of all)
 
 Run it only after looking at each picture at full size against its prompt and tools/longform/RULES.md. It downloads
 the pictures from voice-test-results:sheets/<episode>/ (the exact files a build uses) and writes their sha1 to
@@ -66,15 +67,17 @@ def main() -> None:
     rf = LF / "reviewed" / f"{name}.json"
     rf.parent.mkdir(exist_ok=True)
     seen = json.loads(rf.read_text()) if rf.exists() else {}
-    if sys.argv[2:3] == ["--set"]:
-        from preflight import SET_CHECKS, set_sha
+    if sys.argv[2:3] in (["--set"], ["--framing"]):
+        from preflight import FRAMING_CHECKS, SET_CHECKS, framing_sha, set_sha
+        what = sys.argv[2][2:]
+        checks, sha = (SET_CHECKS, set_sha) if what == "set" else (FRAMING_CHECKS, framing_sha)
         passed = sys.argv[3:]
-        if unknown := [k for k in passed if k not in SET_CHECKS]:
-            sys.exit(f"unknown checks: {unknown}; the checks are:\n" + "\n".join(f"  {k}: {v}" for k, v in SET_CHECKS.items()))
-        left = [k for k in SET_CHECKS if k not in passed]
-        seen["_set"] = {"sha": set_sha(ep, seen), "passed": sorted(passed)}
+        if unknown := [k for k in passed if k not in checks]:
+            sys.exit(f"unknown checks: {unknown}; the checks are:\n" + "\n".join(f"  {k}: {v}" for k, v in checks.items()))
+        left = [k for k in checks if k not in passed]
+        seen[f"_{what}"] = {"sha": sha(ep, seen), "passed": sorted(passed)}
         rf.write_text(json.dumps(dict(sorted(seen.items())), indent=1) + "\n")
-        print("set review saved" + (f"; still not passed: {left}" if left else ", all checks passed"))
+        print(f"{what} review saved" + (f"; still not passed: {left}" if left else ", all checks passed"))
         return
     if not only and not ep.get("film"):
         sys.exit("name the pictures you looked at at full size; a whole episode is never marked in one go")

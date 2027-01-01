@@ -100,12 +100,12 @@
  },
  {
   "date": "2026-12-31",
-  "fault": "the crop cut the named thing (quinine tube) out of the shot",
-  "got_through_because": "pictures were reviewed whole, before the film's crop",
-  "guard_file": "tools/longform/RULES.md",
-  "guard_words": "as the film crops it",
-  "again": 0,
-  "blocks_in_code": false
+  "fault": "the crop cut the named thing (quinine tube) out of the shot; then heads in nine groom's party shots (found by our own review)",
+  "got_through_because": "pictures were reviewed whole, before the film's crop; the rule to preview the crop was only a note and was skipped",
+  "guard_file": "tools/longform/preflight.py",
+  "guard_words": "def check_framing",
+  "again": 1,
+  "blocks_in_code": true
  },
  {
   "date": "2026-12-31",
@@ -115,5 +115,14 @@
   "guard_words": "The old time is felt at once",
   "again": 0,
   "blocks_in_code": false
+ },
+ {
+  "date": "2027-01-01",
+  "fault": "scissors with three rings, then three blades; a doubled hookah; two snakes that looked like one with two heads (found by our own review)",
+  "got_through_because": "only people's hands and feet were counted, not the parts of objects and animals",
+  "guard_file": "tools/longform/preflight.py",
+  "guard_words": "two scissor rings and two blades",
+  "again": 0,
+  "blocks_in_code": true
  }
 ]
