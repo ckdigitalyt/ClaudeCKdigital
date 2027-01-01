@@ -1522,7 +1522,7 @@
     },
     {
      "id": "s33b",
-     "p": "Seen straight from above: one large fresh green banana leaf on a woven mat. On the leaf lie four thin round deep-fried breads as flat as saucers, pale cream-gold with tiny blisters, two rows of two, and beside them one small heap of white sugar",
+     "p": "Low very close view: on a fresh green banana leaf stands one neat heap of fine white crystals, large in the middle of the picture, sparkling softly in warm lamplight; behind it, out of focus, a stack of thin pale-gold luchis",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2034,7 +2034,7 @@
     },
     {
      "id": "s44b",
-     "p": "A quiet village pond with green water plants and a muddy bank, seen from a little distance; one small thin olive-brown water snake, no thicker than a finger, swims across the still water with only its narrow head and a thin wavy line of its back above the surface, soft ripples behind it",
+     "p": "Close low view across the still water of a quiet village pond with green water plants: one slim olive-brown water snake with small dark spots swims from left to right, its narrow smooth head and the wavy line of its long thin back clearly visible above the surface, soft ripples behind it, the flat green far bank out of focus",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2479,19 +2479,16 @@
  ],
  "thumb_art": [
   {
-   "chars": [
-    "GUEST"
-   ],
-   "id": "t6",
-   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. In front of him at the lower centre, very large and close, a round red earthen pot lies tipped on its side on the earth floor of an open straw-roofed veranda, and two slim olive-brown grass snakes with pale yellow stripes and small narrow heads creep out of its mouth towards us. On the left, behind, the open courtyard of a wedding house: thatched mud huts, a canopy of white cloth with marigold garlands on bamboo poles, two small burning torches and a few small guests in white far away, coconut palms, a plain slate-blue evening sky across the upper left. Eye level, wide 16:9.",
-   "style": "Muted realistic faded colours like an old hand-tinted photograph, soft low contrast, natural faces, no lettering"
+   "id": "t8",
+   "edit_of": "tools/longform/thumbs/barojatri/art_t6.jpg",
+   "p": "In the foreground the red earthen pot now lies tipped over on its side with its dark mouth towards us, and two slim olive-brown snakes with clear pale yellow stripes creep out of it across the mat, large, brightly lit and easy to see. Keep the frightened man, the veranda, the wedding courtyard, the guests, the torches, the evening sky and the colours exactly as they are."
   },
   {
    "chars": [
     "GUEST"
    ],
-   "id": "t7",
-   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. Beside him, a little behind, a second guest, an old man with a white beard and white chadar, equally alarmed. In front at the lower left, very large and close, a round red earthen pot lies tipped on its side on the earth ground, and two slim olive-brown grass snakes with pale yellow stripes creep out of its mouth. Behind them a whole old village: thatched mud huts, a white cloth wedding canopy with marigold garlands on bamboo poles, two small burning torches, coconut palms, a plain slate-blue evening sky across the top quarter. Eye level, wide 16:9.",
+   "id": "t9",
+   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. In front of him at the lower centre, very large and close, a round red earthen pot lies tipped on its side on the earth floor of an open straw-roofed veranda, and one long slim olive-brown grass snake with bright pale yellow stripes creeps out of its mouth towards us in one clear S-curve, large, brightly lit, its small narrow head raised a little. On the left, behind, the open courtyard of a wedding house: thatched mud huts, a canopy of white cloth with marigold garlands on bamboo poles, two small burning torches and a few small guests in white far away, coconut palms, a plain slate-blue evening sky across the upper left. Eye level, wide 16:9.",
    "style": "Muted realistic faded colours like an old hand-tinted photograph, soft low contrast, natural faces, no lettering"
   }
  ],
