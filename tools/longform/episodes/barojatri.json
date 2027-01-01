@@ -284,7 +284,7 @@
       0.5,
       0.55
      ],
-     "cy": 0.7,
+     "cy": 0.6,
      "crop_fy": 0.7,
      "place": "A quiet old study in Calcutta, India, 1875, soft daylight from the left",
      "w": 0.8
@@ -1054,12 +1054,13 @@
      "move": "push",
      "focus": [
       0.5,
-      0.55
+      0.4
      ],
-     "cy": 0.75,
+     "cy": 0.35,
      "crop_fy": 0.8,
      "place": "Inside an old brick house in Bengal, India, 1875, evening, warm lamplight",
-     "w": 0.9
+     "w": 0.9,
+     "zoom": 1.0
     }
    ]
   },
@@ -1567,8 +1568,8 @@
       0.5,
       0.55
      ],
-     "zoom": 1.4,
-     "cy": 0.7,
+     "zoom": 1.3,
+     "cy": 0.6,
      "crop_fy": 0.7,
      "w": 1.0
     },
@@ -1959,7 +1960,8 @@
      ],
      "cy": 0.95,
      "crop_fy": 1.0,
-     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor"
+     "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
+     "zoom": 1.05
     }
    ]
   },
