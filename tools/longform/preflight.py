@@ -40,6 +40,7 @@ SET_CHECKS = {  # each one a fault that reached a public video (picnic, 28 Dec 2
 FRAMING_CHECKS = {  # looked at on framing.py's sheets, first and last frame of every shot (groom's party, 1 Jan 2027)
     "heads": "no head or face cut by the edge, at the start or at the end of the move",
     "subject": "what the line names is inside the frame all the time",
+    "foreheads": "every man's and boy's face enlarged until the brow fills the tile: no red or dark dot, and a man cannot be taken for a girl",
     "parts": "parts of objects and animals counted: two scissor rings and two blades, one snake one head, one pipe per hookah",
     "holds": "framing.py lists no picture held too long",
 }

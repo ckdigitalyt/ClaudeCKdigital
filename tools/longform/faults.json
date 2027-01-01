@@ -124,5 +124,14 @@
   "guard_words": "two scissor rings and two blades",
   "again": 0,
   "blocks_in_code": true
+ },
+ {
+  "date": "2027-01-01",
+  "fault": "small red dots on the foreheads of men in eight groom's party pictures; a youth who looked like a girl; nonsense print on the newspaper (found by our own review)",
+  "got_through_because": "'no bindi on a man' was ticked for the whole set from small tiles, where a ten-pixel dot cannot be seen",
+  "guard_file": "tools/longform/preflight.py",
+  "guard_words": "until the brow fills the tile",
+  "again": 0,
+  "blocks_in_code": true
  }
 ]

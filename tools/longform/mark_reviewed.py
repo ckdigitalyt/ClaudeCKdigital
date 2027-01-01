@@ -2,7 +2,7 @@
 
     python tools/longform/mark_reviewed.py EPISODE ID[=COUNTS] [ID[=COUNTS] ...]
     python tools/longform/mark_reviewed.py EPISODE --set faces clothes vehicles place food hands strangers text feeling
-    python tools/longform/mark_reviewed.py EPISODE --framing heads subject parts holds     (after framing.py, last of all)
+    python tools/longform/mark_reviewed.py EPISODE --framing heads subject foreheads parts holds     (after framing.py, last of all)
 
 Run it only after looking at each picture at full size against its prompt and tools/longform/RULES.md. It downloads
 the pictures from voice-test-results:sheets/<episode>/ (the exact files a build uses) and writes their sha1 to
