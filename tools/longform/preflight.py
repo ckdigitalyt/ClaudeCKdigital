@@ -12,6 +12,7 @@ What it checks, and why each is here:
   the set   all pictures were also looked at together, side by side, against SET_CHECKS below, and that set has not
             changed since. On 28 Dec the picnic video went public with a lorry that changed shape in every scene,
             European-looking faces and men with bindis: single pictures had passed, the set had not.
+  framing   every shot was looked at as the film crops it, on framing.py's sheets, against FRAMING_CHECKS.
   cards     the end card is in the video, and the title card unless the episode sets "no_title_card".
   video     1920x1080, an audio track, not silent, and long enough for its format.
 """
@@ -36,6 +37,12 @@ SET_CHECKS = {  # each one a fault that reached a public video (picnic, 28 Dec 2
     "text": "no letters, signs or painter's signature; nothing modern, no wire on a lantern",
     "feeling": "calm natural expressions, nobody grimacing or laughing wide",
 }
+FRAMING_CHECKS = {  # looked at on framing.py's sheets, first and last frame of every shot (groom's party, 1 Jan 2027)
+    "heads": "no head or face cut by the edge, at the start or at the end of the move",
+    "subject": "what the line names is inside the frame all the time",
+    "parts": "parts of objects and animals counted: two scissor rings and two blades, one snake one head, one pipe per hookah",
+    "holds": "framing.py lists no picture held too long",
+}
 MIN_SECONDS = {"cartoon": 150, "default": 360}
 
 
@@ -59,6 +66,26 @@ def check_set(name: str, ep: dict) -> list[str]:
         return ["set: the pictures were not reviewed side by side since the last change (mark_reviewed.py NAME --set ...)"]
     left = [k for k in SET_CHECKS if k not in s.get("passed", [])]
     return [f"set: not passed: {', '.join(left)}"] if left else []
+
+
+def framing_sha(ep: dict, seen: dict) -> str:
+    """Fingerprint of how every shot is cropped and moved, tied to the pictures: a change of either asks for a new look."""
+    shots = [{k: v for k, v in sh.items() if k not in ("p", "chars", "props", "place", "period")} for sc in ep["scenes"] for sh in sc["shots"]]
+    return hashlib.sha1((json.dumps(shots, sort_keys=True) + set_sha(ep, seen)).encode()).hexdigest()
+
+
+def check_framing(name: str, ep: dict) -> list[str]:
+    """The film's own crop was looked at before the long build. Notes alone did not do it: the rule to run framing.py stood
+    in LEARNINGS.md three times, and the groom's party was still built with heads cut off in nine shots (1 Jan 2027)."""
+    if ep.get("film"):
+        return []
+    rf = LF / "reviewed" / f"{name}.json"
+    seen = json.loads(rf.read_text()) if rf.exists() else {}
+    s = seen.get("_framing", {})
+    if s.get("sha") != framing_sha(ep, seen):
+        return [f"framing: run framing.py {name}, look at every sheet, then mark_reviewed.py {name} --framing {' '.join(FRAMING_CHECKS)}"]
+    left = [k for k in FRAMING_CHECKS if k not in s.get("passed", [])]
+    return [f"framing: not passed: {', '.join(left)}"] if left else []
 
 
 def picture_ids(ep: dict) -> list[str]:
@@ -151,7 +178,7 @@ def check_video(ep: dict, out: Path) -> list[str]:
 
 
 def check(name: str, ep: dict, out: Path, img_dir: Path) -> list[str]:
-    return check_voice(out) + check_pictures(name, ep, img_dir) + check_set(name, ep) + check_cards(ep, out) + check_video(ep, out)
+    return check_voice(out) + check_pictures(name, ep, img_dir) + check_set(name, ep) + check_framing(name, ep) + check_cards(ep, out) + check_video(ep, out)
 
 
 if __name__ == "__main__":

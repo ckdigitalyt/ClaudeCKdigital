@@ -90,3 +90,24 @@ def test_the_set_is_reviewed_side_by_side_and_again_after_any_change(tmp_path, m
     seen["s01"] = "bbb"  # one picture repainted: the whole set is looked at again
     rf.write_text(json.dumps(seen))
     assert preflight.check_set("ep", EP)
+
+
+def test_the_crop_is_looked_at_before_the_build_and_again_after_any_change(tmp_path, monkeypatch):
+    """Groom's party, 1 Jan 2027: every painting had passed, and the film cut heads off in nine shots."""
+    monkeypatch.setattr(preflight, "LF", tmp_path)
+    (tmp_path / "reviewed").mkdir()
+    rf = tmp_path / "reviewed" / "ep.json"
+    ep = {"scenes": [{"shots": [{"id": "s01", "p": "a man", "cy": 0.1}]}]}
+    assert "framing.py" in preflight.check_framing("ep", ep)[0]
+    seen = {"s01": "aaa"}
+    seen["_framing"] = {"sha": preflight.framing_sha(ep, seen), "passed": ["heads"]}
+    rf.write_text(json.dumps(seen))
+    assert "not passed: subject" in preflight.check_framing("ep", ep)[0]
+    seen["_framing"]["passed"] = list(preflight.FRAMING_CHECKS)
+    rf.write_text(json.dumps(seen))
+    assert preflight.check_framing("ep", ep) == []
+    ep["scenes"][0]["shots"][0]["cy"] = 0.5
+    assert preflight.check_framing("ep", ep)
+    ep["scenes"][0]["shots"][0]["cy"] = 0.1
+    rf.write_text(json.dumps({**seen, "s01": "repainted"}))
+    assert preflight.check_framing("ep", ep)
