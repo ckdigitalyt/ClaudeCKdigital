@@ -2479,31 +2479,20 @@
  ],
  "thumb_art": [
   {
-   "id": "t1",
-   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
    "chars": [
     "GUEST"
    ],
-   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
-   "p": "In the lower left, large in the foreground, one round reddish-brown earthen cooking pot with a crack down its side. One slim olive-brown snake with two pale yellow stripes along its back and a small narrow head rises a little over the rim, smooth thin neck, its head outlined clearly against pale cream cloth. Behind the pot, right of centre, a clear space away, the wedding guest is seated, wrapped from the shoulders down in plain cream cotton cloth, a thin white jasmine garland on his neck. His face is large and close, a third of the picture height, brightly lit from the front, eyebrows raised high, eyes wide, lips closed, looking down at the snake, startled. Behind him is a closed dark wooden plank door, and in a small niche in the mud wall beside it one small old brass oil lamp burns with an open flame. The upper left is a plain dark wall. The bottom right corner is only calm cloth"
+   "id": "t6",
+   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. In front of him at the lower centre, very large and close, a round red earthen pot lies tipped on its side on the earth floor of an open straw-roofed veranda, and two slim olive-brown grass snakes with pale yellow stripes and small narrow heads creep out of its mouth towards us. On the left, behind, the open courtyard of a wedding house: thatched mud huts, a canopy of white cloth with marigold garlands on bamboo poles, two small burning torches and a few small guests in white far away, coconut palms, a plain slate-blue evening sky across the upper left. Eye level, wide 16:9.",
+   "style": "Muted realistic faded colours like an old hand-tinted photograph, soft low contrast, natural faces, no lettering"
   },
   {
-   "id": "t4",
-   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
    "chars": [
     "GUEST"
    ],
-   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
-   "p": "Inside a plain mud-walled village room in Bengal, 1825, by lamplight. On the right, very large, seen from the chest up, the wedding guest shrinks back, eyes wide open with alarm, eyebrows raised high, lips parted, his face brightly lit from the front, staring down at the lower left. At the lower left, large, one round reddish earthen pot broken open at the side, one thin olive-brown snake with pale yellow stripes creeping over its rim, its small narrow head clearly visible. The upper left is a plain dim mud wall"
-  },
-  {
-   "id": "t5",
-   "style": "A painting that looks like an old hand-tinted photograph, faded sepia, muted ochre, dull indigo and cream, soft grain",
-   "chars": [
-    "GUEST"
-   ],
-   "place": "Inside a simple mud-walled guest room in a Bengal village, India, 1825, warm lamplight",
-   "p": "Inside a plain mud-walled village room in Bengal, 1825, by lamplight. On the right, very large, seen from the chest up, the wedding guest shrinks back, eyes wide open with alarm, eyebrows raised high, lips parted, his face brightly lit from the front, staring down at the lower left. At the lower left, large, one round reddish earthen pot broken open at the side, one thin olive-brown snake with pale yellow stripes creeping over its rim, its small narrow head clearly visible. The upper left is a plain dim mud wall, the closed plank door behind him"
+   "id": "t7",
+   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. Beside him, a little behind, a second guest, an old man with a white beard and white chadar, equally alarmed. In front at the lower left, very large and close, a round red earthen pot lies tipped on its side on the earth ground, and two slim olive-brown grass snakes with pale yellow stripes creep out of its mouth. Behind them a whole old village: thatched mud huts, a white cloth wedding canopy with marigold garlands on bamboo poles, two small burning torches, coconut palms, a plain slate-blue evening sky across the top quarter. Eye level, wide 16:9.",
+   "style": "Muted realistic faded colours like an old hand-tinted photograph, soft low contrast, natural faces, no lettering"
   }
  ],
  "youtube": {
