@@ -1,6 +1,6 @@
 {
  "_counts": {
-  "s01": "2769725e -",
+  "s01": "14f1edf4 -",
   "s01d": "bf1297af -/-",
   "s02": "f6ce926e -",
   "s02b": "a6bdeb72 -",
@@ -18,9 +18,9 @@
   "s15b": "90f373e2 h4/h4,h4",
   "s16b": "47cb60a3 -",
   "s17": "b3e617bf h3",
-  "s19": "1dd5db28 -",
+  "s19": "c6f83fe8 -",
   "s19b": "1720eb2d -/-",
-  "s21": "8770baf2 -/-",
+  "s21": "f494dbbc -/-",
   "s22": "dd300355 -",
   "s23": "75bd68ba -",
   "s24": "597b8d4d -",
@@ -43,8 +43,18 @@
   "s49": "b56ed06c -",
   "s52": "b768e976 -/-"
  },
+ "_framing": {
+  "sha": "712d6f0685c8a9b409832d4c3ebcf2844e8f51e9",
+  "passed": [
+   "foreheads",
+   "heads",
+   "holds",
+   "parts",
+   "subject"
+  ]
+ },
  "_set": {
-  "sha": "62f8970f9211d5d07e7241cc6dc224d6c22cd888",
+  "sha": "7ed8d0d88e4af24e540e6d82b4cad0cf79b5c5cd",
   "passed": [
    "clothes",
    "faces",
@@ -57,7 +67,7 @@
    "vehicles"
   ]
  },
- "s01": "2769725e0af5148c8848257b1fe8dcd3dce89d81",
+ "s01": "14f1edf4d700f461e3c0c5afef88591d1bb91c1a",
  "s01b": "156933cf0c85c4b46f42512209e4660420c6dc94",
  "s01c": "6bf368cc3a4560afe014151ededbb4e6a9f367fe",
  "s01d": "bf1297af186ee084a84727979063681f6da5a428",
@@ -87,10 +97,10 @@
  "s15b": "90f373e2c7d8e2e352416fbb3003323fd4ba8d18",
  "s16b": "47cb60a32f7c95155e173f3f8193b428be460a98",
  "s17": "b3e617bf0d6c2be5bde0c2ee34fbeb277858831e",
- "s19": "1dd5db288ace7278d4db7909aa4f153dcef4d39c",
+ "s19": "c6f83fe8f20a0e08b0c1f9fbe590fb423ab8218f",
  "s19b": "1720eb2d3eca1e4c61a2a3958a1d3f5f5ed4a689",
  "s20": "8d9bf8e4689a6fb7abcf40726772ab8d5c75f755",
- "s21": "8770baf2b53900fea3b6d0e650566fd854474edf",
+ "s21": "f494dbbc9b96c7e801ae4f8abacd9e53f097e7c6",
  "s21b": "20d7368c0000e9d0a7ab96d6fa97535f9a84eb12",
  "s22": "dd300355c23c38635adb726f04776f8684db0697",
  "s23": "75bd68ba9f7a7e3d20ee10e6f99ad1d6a5210003",
