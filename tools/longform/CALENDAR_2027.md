@@ -35,5 +35,7 @@ worried face, one lantern, one danger; not a calm family scene.
 - Eldest wife: Bengali 258k and 164k are one channel, then 33k and 406; Hindi family videos 262k and 61k, then 800, 536, 392, 359, 43. No longer three small Bengali winners.
 - Pilgrim journeys, Hindi: Vaishno Devi 1.95M since 16 Dec (12,000 subscribers) and 1.08M since 18 Dec (1,920 subscribers), Badrinath 818k, Amarnath 72k, Kedarnath 54k
   (261 subscribers), 12k (373 subscribers); about 8 of 22 under 1,000. Bengali old journeys: Mecca by ship 312k, hill trips 147k, Kolkata-Dhaka by boat 49k and 37k (405 subscribers).
-- Nobody found in Bengali for Puri; one Hindi try has 1,083 after 6 days. So: demand likely, not proven for Puri itself. Confidence moderate.
+- Bengali Puri films DO exist (the first search missed them): 324k (29 Nov, 6,220 subscribers), then 3,198, 560 and 272. So no "widows walked three weeks"
+  repeat: only the new angle (a real family of 1877 on the steamer in their palkis; why most pilgrims were women). Theme moderate, Puri itself low to moderate.
+- Lead to watch: the village market, 148k in 9 days on 608 subscribers; one other try 835.
 - Also strong: winter (1.5M since 12 Dec; 315k in 4 days on 796 subscribers), already our 27 Dec film; "what was Calcutta like" works for some (108k on 463 subscribers) and fails for most.

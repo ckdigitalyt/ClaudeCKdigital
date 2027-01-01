@@ -923,10 +923,8 @@
    "shots": [
     {
      "id": "s19",
-     "p": "The cocky youth stands in the open doorway of a brick house hung with marigold garlands, seen from the chest up, his head bowed a little in welcome, a sly smile",
-     "chars": [
-      "CHHOKRA"
-     ],
+     "p": "The same young man of twenty-two with the same black moustache now stands in the open doorway of an old brick house, seen from the chest up, his whole head in view with space above it. Marigold garlands hang along the top of the door frame. His short black hair is cropped above the ears and the back of his neck. He looks straight ahead with a sly, teasing closed-mouth half-smile, eyes relaxed, no mark on his forehead. Same blue-grey cotton cloth round his shoulders and arms. Soft warm evening lamplight, plain wall on both sides. Same oil painting style",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
@@ -934,7 +932,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls"
+     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
+     "edit_of": "tools/longform/retouched/barojatri/s24.jpg"
     },
     {
      "id": "s19b",
@@ -1010,11 +1009,8 @@
     },
     {
      "id": "s21",
-     "p": "The witty old man on the left and the cocky youth on the right stand face to face in lamplight, both seen from the chest up; the old man smiles kindly, the youth looks surprised",
-     "chars": [
-      "BURO",
-      "CHHOKRA"
-     ],
+     "p": "Change only the young person on the right: make him clearly a young man of twenty-two with a black moustache, a strong jaw and short black hair cropped above the ears and the back of the neck, still seen from the side, still surprised with parted lips, in the same blue-grey cloth. Keep the old man on the left, the light, the brick walls and the oil painting style exactly as they are",
+     "chars": [],
      "move": "push",
      "focus": [
       0.5,
@@ -1023,7 +1019,8 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
-     "w": 0.4
+     "w": 0.4,
+     "edit_of": "tools/longform/retouched/barojatri/s21.jpg"
     }
    ]
   },
@@ -2119,12 +2116,12 @@
      "id": "s46u",
      "reuse": "s44",
      "chars": [],
-     "move": "pan_right",
+     "move": "push",
      "focus": [
-      0.45,
-      0.55
+      0.52,
+      0.6
      ],
-     "zoom": 1.35,
+     "zoom": 1.1,
      "cy": 0.8,
      "crop_fy": 0.8,
      "w": 0.6
@@ -2133,12 +2130,12 @@
      "id": "s46v",
      "reuse": "s44b",
      "chars": [],
-     "move": "pan_left",
+     "move": "push",
      "focus": [
-      0.55,
-      0.55
+      0.52,
+      0.62
      ],
-     "zoom": 1.35,
+     "zoom": 1.3,
      "cy": 0.8,
      "crop_fy": 0.8,
      "w": 0.7
