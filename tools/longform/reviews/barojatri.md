@@ -20,6 +20,7 @@ title: বরযাত্রীর ঘরে সাপ ছেড়ে দিল
 thumbnail words: ১৮২৫ সালের ঠাট্টা?
 runner-up: বরযাত্রী এসে দেখে, দরজায় হনুমান বাঁধা! | এ কেমন অভ্যর্থনা?
 pair score: 23 of 25
+used in the end: ২০০ বছর আগে এক বিয়েতে বরযাত্রীর ঘরে সাপ কেন? | এ কেমন খাতির! + কনের বাড়ি, ১৮২৫ (the time-first question form, 1 Jan)
 
 **How honest is the evidence?** Bengali titles alone are 13 of 22 failed, which would not pass the half rule; it passes only with Hindi counted. The counts are the
 packaging review's and were not counted again here. No video in the sample shows the snake story, so the angle has neither a proof nor a flop.

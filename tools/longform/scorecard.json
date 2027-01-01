@@ -139,7 +139,7 @@
  "barojatri": {
   "topic": "how a groom's party was received, 1825-1880",
   "title": "২০০ বছর আগে এক বিয়েতে বরযাত্রীর ঘরে সাপ কেন?",
-  "thumb": "startled guest and a cracked pot with a snake, \"১৮২৫ সালের ঠাট্টা?\"",
+  "thumb": "startled guest, bride's lit courtyard, a tipped pot with snakes, \"এ কেমন খাতির!\" + red strip \"কনের বাড়ি, ১৮২৫\"",
   "new_thing": "a running score between the two families, and a newspaper report of 1825 as the puzzle",
   "forecast": {
    "impressions": 1000,
@@ -147,6 +147,19 @@
    "views7": 150,
    "hold30": 60,
    "why": "wedding theme passed 700k on small channels but 13 of 22 Bengali tries failed; written 31 Dec before voicing"
+  }
+ },
+ "puri_jatra": {
+  "topic": "how Bengalis reached Puri before the train, 1850-1877",
+  "title": "১৫০ বছর আগে বাঙালি পুরী যেতো কীভাবে?",
+  "thumb": "palki on a steamer deck at dawn, young wife looking out, \"পালকি চড়েই জাহাজে!\" + red strip \"কলকাতা, ১৮৭৭\"",
+  "new_thing": "two real families from their own memoirs; one question (why so many women) held to the last quarter",
+  "forecast": {
+   "impressions": 1000,
+   "ctr": 5.0,
+   "views7": 150,
+   "hold30": 60,
+   "why": "old-journeys theme: 8 of 18 Bengali films passed 10,000 and the newest hit has the same title form, but Puri itself has one hit (324k) and three under 3,200; written 1 Jan before voicing"
   }
  }
 }
