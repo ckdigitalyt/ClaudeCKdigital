@@ -707,7 +707,7 @@
    "shots": [
     {
      "id": "s14",
-     "p": "On the left a Bengali boy of ten with short black hair listens with shining eyes; on the right an old Bengali man of seventy with a white beard tells him a story, both seen from the chest up, plain cotton cloths round their shoulders and arms, one brass oil lamp between them",
+     "p": "On the left a small Bengali boy of seven with short black hair, a white cotton cloth round his shoulders, looks up with curious eyes; on the right a white-bearded Bengali grandfather of seventy, wrapped up to the neck in a thick brown handwoven shawl that covers his arms and hands, tells him something with a gentle closed-lip smile. Both seen from the shoulders up, close together, one small open clay saucer lamp with a bare flame on a ledge between them",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1281,7 +1281,7 @@
     },
     {
      "id": "s26",
-     "p": "Two Bengali schoolboys of thirteen with neat short black hair sit facing each other in profile, seen from the chest up, white cotton cloths round their shoulders and arms, chins raised, eyes locked, very serious, a white pillar between lamps behind them",
+     "p": "Two Bengali schoolboys in an old brick courtyard look at each other like rivals, seen from the shoulders up in profile: on the left a tall thin boy of twelve with a long face and side-parted hair, wrapped in a white cotton chadar; on the right a short chubby boy of ten with curly hair, wrapped in a faded blue cotton chadar; one plain white round pillar behind them in the middle",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1734,7 +1734,7 @@
    "shots": [
     {
      "id": "s38",
-     "p": "Two Bengali village boys of twelve with short black hair smile side by side in a sunny mud-walled yard, seen from the chest up, cotton cloths round their shoulders and arms, their cheeks smeared with red and yellow powder",
+     "p": "Two Bengali village boys in a sunny mud-walled yard, seen from the shoulders up: on the left a thin boy of eleven with a long face and tousled hair, on the right his chubby little brother of seven with very short hair, one in a faded blue cotton cloth, one in a white cotton cloth, wrapped round their shoulders, red and yellow colour powder smudged on their cheeks, happy smiles",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1949,7 +1949,7 @@
     },
     {
      "id": "s42b",
-     "p": "Low view along a bare earth floor: two thin olive-brown grass snakes with pale yellow stripes along their backs, no thicker than a finger, glide calmly out from behind a broken earthen pot lying on its side, warm firelight from the left",
+     "p": "Low view along a bare earth floor, seen from a little distance: one broken red earthen pot lies on its side; two very thin long plain brown snakes, slim as ropes, glide away from it in loose wavy lines across the floor, far apart from each other, small narrow heads in front, warm lamplight from the left",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2477,23 +2477,8 @@
    ]
   }
  ],
- "thumb_art": [
-  {
-   "id": "t8",
-   "edit_of": "tools/longform/thumbs/barojatri/art_t6.jpg",
-   "p": "In the foreground the red earthen pot now lies tipped over on its side with its dark mouth towards us, and two slim olive-brown snakes with clear pale yellow stripes creep out of it across the mat, large, brightly lit and easy to see. Keep the frightened man, the veranda, the wedding courtyard, the guests, the torches, the evening sky and the colours exactly as they are."
-  },
-  {
-   "chars": [
-    "GUEST"
-   ],
-   "id": "t9",
-   "p": "Muted colour photograph like a faded hand-tinted old print. Bengal village, 1825, blue dusk. On the right, large, seen from the chest up, a Bengali wedding guest of thirty-five with a black moustache, a white cotton chadar over his bare shoulders and a thin jasmine garland, shrinks back with wide frightened eyes, raised eyebrows and parted lips, his face brightly lit, looking down to the left. In front of him at the lower centre, very large and close, a round red earthen pot lies tipped on its side on the earth floor of an open straw-roofed veranda, and one long slim olive-brown grass snake with bright pale yellow stripes creeps out of its mouth towards us in one clear S-curve, large, brightly lit, its small narrow head raised a little. On the left, behind, the open courtyard of a wedding house: thatched mud huts, a canopy of white cloth with marigold garlands on bamboo poles, two small burning torches and a few small guests in white far away, coconut palms, a plain slate-blue evening sky across the upper left. Eye level, wide 16:9.",
-   "style": "Muted realistic faded colours like an old hand-tinted photograph, soft low contrast, natural faces, no lettering"
-  }
- ],
  "youtube": {
-  "title": "বরযাত্রীর ঘরে সাপ ছেড়ে দিল কনেপক্ষ!",
+  "title": "২০০ বছর আগে এক বিয়েতে বরযাত্রীর ঘরে সাপ কেন?",
   "comment": "আপনার বাড়ির বিয়েতে কে কাকে জব্দ করেছিল? দরজা আটকে টাকা, নাকি জুতো চুরি? গল্পটা লিখে জানান 😄",
   "tags": [
    "বরযাত্রী",
