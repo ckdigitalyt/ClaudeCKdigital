@@ -1,0 +1,2503 @@
+{
+ "title": "পুরী যাত্রা",
+ "title_sub": "বাংলা · সেকালের পথ",
+ "series": "sekal",
+ "format": "documentary",
+ "lane": "history",
+ "keyword": "সেকালের পুরী যাত্রা",
+ "endcard": "পরের ভিডিওতে আবার নতুন গল্প\nসাবস্ক্রাইব করে সঙ্গে থাকুন",
+ "style": "Realistic classical oil painting, soft natural daylight, clean neutral whites, muted realistic colours, fine brushwork, true-to-life Bengali faces with calm natural expressions",
+ "setting": "Bengal and Orissa, India: a steamer in 1877, the pilgrim road about 1850, old Calcutta",
+ "paint_setting": "Flat rural Bengal and Orissa, India, about 1870, level green land, big old trees, handwoven cotton, brass and clay vessels",
+ "characters": {
+  "JAMAI": "the Bengali poet, a man of 30, medium brown skin, oval face, neat black side-parted hair, short black moustache, smooth plain forehead, wearing a long plain cream cotton tunic and a grey-blue cotton shawl round both shoulders and arms",
+  "BOU": "the poet's wife, a Bengali woman of 25, light brown skin, soft round face, wearing a white cotton sari with a broad red border drawn over her black hair, red sindoor in the hair parting, plain white shell bangles",
+  "SHASHURI": "the mother-in-law, a Bengali woman of 48, medium brown skin, kind square face, wearing an off-white cotton sari with a narrow dull-blue border pulled low over her forehead and wrapped round both arms",
+  "SARADA": "Saradasundari, a Bengali widow of 32, light brown skin, thin calm face, large tired eyes, bare neck and bare ears, wearing a completely plain white cotton sari without any border, drawn over her hair and round both arms",
+  "SARADA_OLD": "an old Bengali woman of 70, light brown skin, thin calm face, large eyes, white hair, fine wrinkles, bare neck and bare ears, wearing a completely plain white cotton sari drawn over her hair and round both arms",
+  "KRISHNA": "a Bengali boy of 3, light brown skin, round cheeks, big dark eyes, short black hair, smooth plain forehead, wearing a small plain cream cotton cloth wrapped round his shoulders",
+  "BOROCHHELE": "a Bengali youth of 18, light brown skin, thin face, short black hair, a first thin black moustache, smooth plain forehead, wearing a plain white cotton shawl round both shoulders and arms",
+  "SETHO": "the pilgrim guide, a man of 45, dark brown skin, the front half of his head shaved and short black hair behind, a cheerful clever clean-shaven face, one cheek full of betel leaf, wearing a coarse brown-white cotton tunic, a cloth bundle behind one shoulder",
+  "BHADRALOK": "a stout Bengali gentleman of 50, medium brown skin, full face, thick grey moustache, deep frown, short grey hair, smooth plain forehead, wearing round wire spectacles and a brown wool shawl round both shoulders and arms",
+  "VASHUR": "a stern Bengali gentleman of 55, medium brown skin, long face, thick grey eyebrows, grey moustache, smooth plain forehead, wearing a fine white cotton shawl round both shoulders and arms",
+  "SUKHI": "a Bengali servant woman of 20, dark brown skin, wide laughing face, wearing a coarse unbleached cotton sari drawn over her hair and round both arms",
+  "KHURI": "a Bengali woman of 50, medium brown skin, round merry face, wearing an off-white cotton sari with a narrow brown border drawn low over her hair and round both arms"
+ },
+ "props": {
+  "PALKI": {
+   "img": "tools/longform/props/palki.jpg",
+   "desc": "the palanquin, a closed dark wooden box like a small cabin without wheels, a red cloth in its side opening, one straight bamboo pole running level out of its front end and its back end"
+  }
+ },
+ "voice_cast": {},
+ "img_dir": "tools/longform/puri_jatra",
+ "seed": 877,
+ "scenes": [
+  {
+   "id": 0,
+   "narration_bn": "দেড়শো বছর আগের এক ভোর। মা আর মেয়ে পুরী যাচ্ছেন পালকিতে বসে। আর সেই পালকি যাচ্ছে জাহাজে চেপে!",
+   "mood": "mystery",
+   "gap": 0.75,
+   "chapter": "জাহাজে পালকি",
+   "amb": "water",
+   "amb_gain": 0.1,
+   "texts": [
+    {
+     "text": "কলকাতা, ১৮৭৭",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s01",
+     "p": "Dawn on the plank deck of an old steamer, wide grey-blue water beyond the rail: one large dark wooden palanquin stands on the deck, its side door slid open; the young wife, chest-up, looks out at the water from inside, the mother-in-law's face half in shadow behind her shoulder; a tall dark funnel behind the palanquin",
+     "chars": [
+      "SHASHURI",
+      "BOU"
+     ],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s01b",
+     "p": "Wide view along the same deck at dawn: two whole dark wooden palanquins standing side by side on the planks, the tall dark funnel and its smoke above them, a flat river bank far off",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "narration_bn": "পাশের পালকিতে জামাই, কবি নবীনচন্দ্র সেন। পুরীতে হাকিমের চাকরি, যেতেই হবে। অথচ ট্রেন আসতে তখনও প্রায় কুড়ি বছর বাকি!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s02",
+     "p": "The poet, chest-up, looking out of the open door of the second palanquin, morning light on his face, the steamer's rail and pale water behind him",
+     "chars": [
+      "JAMAI"
+     ],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s02b",
+     "p": "The second palanquin seen whole from the side on the deck, its sliding door open on a dark inside, a folded grey-blue shawl on the sill, morning light",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s02c",
+     "p": "Flat green rice land at dawn with one bare grassy earth bank running across it to the horizon, a wide empty sky",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "narration_bn": "ডেকে তিল ফেলার জায়গা নেই, তার মধ্যে পালকিটাই যেন তাঁদের ঘর! কিন্তু এমন ঘর আর ক'জনের জুটতো?",
+   "mood": "reveal",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s03",
+     "p": "One palanquin on the deck, seen close from the side: dark wood, door half shut, a red cloth hanging in the opening, two big cloth bundles and one rolled mat pressed against it",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s03b",
+     "p": "The mother-in-law, chest-up, sitting inside the palanquin, the low wooden ceiling just above her head, a brass water pot beside her, a calm curious face",
+     "chars": [
+      "SHASHURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "narration_bn": "এক সাহেব তখন পুরীর পথ ঘুরে লিখেছেন, একশো জনে পঁচানব্বই জনই চলেছেন হেঁটে। আর ছ'জনে অন্তত পাঁচজন মেয়ে!",
+   "mood": "reveal",
+   "gap": 0.75,
+   "texts": [
+    {
+     "text": "১০০ জনে ৯৫ জন হেঁটে",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s04",
+     "p": "Very wide view from behind: one long loose line of women, very small, in white and faded red-bordered saris, walking away along a straight earth road between big old trees, flat green land on both sides",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s04b",
+     "p": "Two women walkers of about fifty, chest-up, side by side, dusty tired faces, plain white saris drawn over their hair, bare necks and ears, the tree-lined road soft behind them",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "narration_bn": "এত কষ্টের পথে এত মেয়ে কেন? উত্তরটা পাবেন শেষে, এক মায়ের নিজের মুখে। তিন বছরের ছেলেকে ঘরে রেখে তিনিও বেরিয়ে পড়েছিলেন।",
+   "mood": "hush",
+   "gap": 1.0,
+   "texts": [
+    {
+     "text": "এত মেয়ে কেন?",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s05",
+     "p": "An empty tree-lined earth road after the walkers have gone by, pale dust hanging in low sunlight, one forgotten cloth bundle at the roadside",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s05b",
+     "p": "The widow mother, chest-up, in the dark doorway of an old Calcutta house, turning for a last look back inside, grey morning street behind her",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s05c",
+     "p": "The little boy alone, chest-up, in a lamp-lit room, looking up with big eyes, a plain wall behind him",
+     "chars": [
+      "KRISHNA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "narration_bn": "আগে জাহাজে রাত নামুক। অন্ধকার ডেক, চারদিকে ঘুমন্ত মানুষ। তার মধ্যে দিয়েই হাঁটছেন কবি।",
+   "mood": "hush",
+   "gap": 0.75,
+   "chapter": "ডেকের রাত",
+   "amb": "water",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 2.5,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s06",
+     "p": "Night on the deck: one old iron hurricane lantern with a small yellow wick flame behind smoky glass stands on a wooden box; beside it two sleepers curled up under faded red and brown patched quilts, only their dark hair showing, deep blue darkness all round",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s06b",
+     "p": "The poet from behind, waist-up, a dark outline against low yellow lantern light, the dark deck and the dark water before him",
+     "chars": [
+      "JAMAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "narration_bn": "এক পা ফেলেন, একজন চেঁচিয়ে ওঠে, আমার ঘাড় ভেঙে দিলো! আর এক পা, আর একজন চেঁচায়, আমার পা গেলো!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s07",
+     "p": "One sleeper, a thin grey-haired man with a faded patched quilt pulled up to his chin, sitting bolt upright, chest-up, eyes and mouth wide open in surprise, yellow lantern light on his face, darkness behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s07b",
+     "p": "The poet, chest-up, shoulders pulled up to his ears, eyes wide, biting his lip, lantern light from below",
+     "chars": [
+      "JAMAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "narration_bn": "কবিতায় যিনি পদের সঙ্গে পদ মেলান, সেই রাতে তিনি নিজের পা ফেলার জায়গাই পেলেন না!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s08",
+     "p": "A closed leather notebook, a reed pen and a small brass ink pot lying on a folded grey-blue shawl inside the dim palanquin, seen close",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    },
+    {
+     "id": "s08b",
+     "p": "Seen from above: a very narrow strip of bare deck planks between two heaps of faded patched quilts, lantern light along the strip",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "On the plank deck of an old black steamer off the coast of Bengal, India, 1877, muted grey-blue sky and water"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "narration_bn": "পরদিন সকাল ন'টায় জাহাজ ভিড়লো ওড়িশার চাঁদবালিতে। একটা দিন, একটা রাত, আর কয়েক ঘণ্টা, ব্যস!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s09",
+     "p": "A thick wet mooring rope round a wooden post on a low muddy river bank, the steamer's dark side behind it, clear morning",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s09b",
+     "p": "Wide view: the steamer small at a low flat river bank, two thatched huts and two palm trees, morning mist",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "narration_bn": "ওই পালকি দুটো পরে আর একটা খেলা দেখাবে। কিন্তু জাহাজ যখন ছিল না, বাঙালি তখন পুরী যেতো কীভাবে?",
+   "mood": "mystery",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s10",
+     "p": "The two palanquins set down side by side on a grassy river bank, both doors open, empty, bright morning, flat water behind",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s10b",
+     "p": "An empty earth road running dead straight between huge old trees to the flat horizon, early light",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "narration_bn": "বেশির ভাগই হেঁটে, কলকাতা থেকে প্রায় তিনশো মাইল! গ্রামের বউকে এমন পথে টেনে আনতো কে? লোকে তাকে বলতো সেথো। যাত্রী জোগাড় করাই তার কাজ।",
+   "mood": "mystery",
+   "gap": 0.75,
+   "chapter": "যাত্রী ধরার লোক",
+   "texts": [
+    {
+     "text": "৩০০ মাইল",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s11",
+     "p": "Wide side view: one thin line of very small walkers with bundles on their backs, far off under the giant trees of a long straight road, flat rice land in front",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    },
+    {
+     "id": "s11b",
+     "p": "A narrow village lane between two brown mud walls; only the top of one big round palm-leaf umbrella shows above the wall, coming nearer",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "narration_bn": "মাথার অর্ধেক কামানো, হাতে গোলপাতার ছাতা, পিঠে বোঁচকা, মুখে সারাক্ষণ পান। আর আসতো ঠিক তখন, যখন বাড়ির কর্তা বাইরে!",
+   "mood": "festive",
+   "gap": 0.75,
+   "sfx": [
+    {
+     "kind": "crowd",
+     "at": 1,
+     "gain": 0.05
+    }
+   ],
+   "shots": [
+    {
+     "id": "s12",
+     "p": "The pilgrim guide, chest-up, a cheerful self-sure man under his palm-leaf umbrella, one cheek full of betel leaf, the cloth bundle showing behind his shoulder, village huts soft behind",
+     "chars": [
+      "SETHO"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    },
+    {
+     "id": "s12b",
+     "p": "The master's empty low wooden seat on a mud-house veranda, a cold clay-bowled hookah standing beside it, midday light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "narration_bn": "এসে শোনাতো জগন্নাথের মহিমা। আর শোনাতো, পথে কত কী নতুন দেখা যায়!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s13",
+     "p": "Two Bengali village women of about thirty, chest-up, at the doorway of a mud house, red-bordered saris over their hair, listening with wide bright eyes; the brown edge of the palm-leaf umbrella at the side of the picture",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "narration_bn": "এই সেথোদের ওপর এক ভদ্রলোক রেগে আগুন। সেকালের সোমপ্রকাশ কাগজে লিখলেন লম্বা চিঠি। রাগী ভদ্রলোককে মনে রাখবেন, আবার আসবেন।",
+   "mood": "festive",
+   "gap": 0.75,
+   "texts": [
+    {
+     "text": "সোমপ্রকাশ, ১৮৬৮",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s14",
+     "p": "The angry gentleman, chest-up at a low wooden desk, glaring at the lamp in front of him, deep frown, an oil lamp lighting his face",
+     "chars": [
+      "BHADRALOK"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+    },
+    {
+     "id": "s14b",
+     "p": "A thick pile of blank folded paper sheets on dark wood, a brass ink pot and a reed pen beside it, warm lamp light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "narration_bn": "কেউ কেউ অবশ্য বেরোতেন নিজের জেদেই। যেমন সেই মা, সারদাসুন্দরী। তাঁর এক ছেলেকে আপনারা চেনেন, ব্রাহ্মসমাজের কেশবচন্দ্র সেন।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "chapter": "একখানা কাপড়",
+   "shots": [
+    {
+     "id": "s15",
+     "p": "The widow mother, chest-up, sitting by a tall window with open green wooden shutters in an old Calcutta house, looking out, soft day light on her face",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s15b",
+     "p": "Wide view: an old two-storeyed Calcutta mansion with round pillars and long green wooden shutters, an empty street before it, morning",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "narration_bn": "কবির জাহাজেরও বছর পঁচিশ আগের কথা। বিধবা মানুষ, একের পর এক আপনজনকে হারিয়েছেন, ঘরে আর মন টেকে না।",
+   "mood": "hush",
+   "gap": 0.75,
+   "texts": [
+    {
+     "text": "আরও ২৫ বছর আগে",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s16",
+     "p": "Three small clay lamps in a dark wall niche, all gone out, one thin thread of smoke, evening",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s16b",
+     "p": "The widow mother from behind, waist-up, alone on a long empty veranda with round pillars, evening light",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "narration_bn": "ঠিক করলেন, পুরী যাবেন। বড় ছেলে বললেন, তুমি কোথাও যেও না।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s17",
+     "p": "The widow mother and the eldest son facing each other in a lamp-lit room, both chest-up; the son worried, the mother quite calm",
+     "chars": [
+      "BOROCHHELE",
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "narration_bn": "মা তখন একখানা কাপড় তুলে নিলেন হাতে। বললেন, \"আমি কিছু চাইনে, এই কাপড় হাতে করে হেঁটেই চলে যাবো!\"",
+   "mood": "reveal",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s18",
+     "p": "One folded plain white cotton cloth lying on a dark wooden bed, a shaft of light across it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s18b",
+     "p": "The widow mother, chest-up, looking straight ahead, firm and calm, the folded plain white cloth pressed against her chest under the end of her sari, arms covered",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "narration_bn": "হাঁটতে অবশ্য হয়নি। সঙ্গে চললো দশ-এগারোটা পালকি, শুধু বেহারাই অন্তত আশি জন!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s19",
+     "p": "Very wide view from behind: a long file of dark palanquins, small and far away, going down a road between big trees, the bearers only tiny figures in white, morning dust",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "narration_bn": "ঘরে রইলো কোলের ছেলে কৃষ্ণবিহারী, বয়স তিন। মাকে সে বলতো, \"তুমি আমায় অত ফেলে যাও কেন?\"",
+   "mood": "hush",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s20",
+     "p": "The little boy, chest-up, behind the wooden bars of an upstairs veranda, looking down, his chin against a bar",
+     "chars": [
+      "KRISHNA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s20b",
+     "p": "The empty street below the old house seen from above, one palanquin very small at the far corner, just leaving",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "narration_bn": "সারা পথ তার জন্য কাঁদলেন মা। ফিরতে ফিরতে মাস দুয়েক। ছেলে তখন মাকে চিনবে তো?",
+   "mood": "hush",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s21",
+     "p": "The widow mother, chest-up, inside the palanquin, head a little bent, wet cheeks, soft light through the half-open door",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s21b",
+     "p": "One small painted wooden toy horse standing alone in a patch of window light on a stone floor",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "narration_bn": "কোন পথে? নৌকোয় উলুবেড়িয়া, তারপর মেদিনীপুর, বালেশ্বর, কটক হয়ে পুরী। হেঁটে কারও লাগতো আড়াই সপ্তাহ, কারও এক মাস।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "chapter": "রাত চারটেয় রওনা",
+   "amb": "water",
+   "amb_gain": 0.1,
+   "texts": [
+    {
+     "text": "কলকাতা থেকে পুরী",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s22",
+     "p": "A country boat with a round mat cover leaving a flat green river bank, one boatman small at the stern, early morning",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s22b",
+     "p": "Wide view from above: a pale earth road crossing flat green land to the horizon, two small thatched villages and one pond beside it",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "narration_bn": "সারদাসুন্দরীরা রওনা দিতেন রাত চারটেয়, চলতেন বেলা দশটা পর্যন্ত। তারপর সারা দিন, সারা রাত এক জায়গায় বিশ্রাম।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s23",
+     "p": "Before dawn, blue darkness: one old iron hurricane lantern with a small yellow wick flame stands on the ground beside the dark side of a palanquin",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s23b",
+     "p": "Wide view in bright late morning: one giant banyan tree by the road, three palanquins set down in its shade, tiny resting figures among the roots",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "narration_bn": "অত লোকলস্কর, তবু চলতেন আর সব যাত্রীর সঙ্গে দল বেঁধে। একা হলেই ডাকাত!",
+   "mood": "mystery",
+   "gap": 0.75,
+   "sfx": [
+    {
+     "kind": "footsteps",
+     "at": 0.5,
+     "gain": 0.14
+    }
+   ],
+   "shots": [
+    {
+     "id": "s24",
+     "p": "From behind: one close band of walkers wrapped in white cloths, small shapes in grey dawn mist on a road with thick dark bushes on both sides",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "narration_bn": "একদিন তাঁদের দইয়ে কেউ মিশিয়ে দিলো ধুতরোর বীজ। যাত্রী লুটের এ ছিল এক কায়দা। সারদাসুন্দরী অজ্ঞান রইলেন প্রায় একটা দিন।",
+   "mood": "hush",
+   "gap": 0.75,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 1.5,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s25",
+     "p": "One earthen pot of white yoghurt on a green leaf, one thorny green datura pod and one white trumpet-shaped flower lying beside it, dim evening light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s25b",
+     "p": "Night, a walled yard: one dark palanquin set down, its door half shut, a brass water pot and one clay saucer lamp with a bare flame on the ground beside it",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "narration_bn": "ভোরে জ্ঞান ফিরতেই যাত্রীদের সঙ্গে বলে উঠলেন, জয় জগন্নাথ! ছেলের কথা ভেবে একবার ফিরতেও চাইলেন। তারপর আবার চললেন পুরীর পথে।",
+   "mood": "dawn",
+   "gap": 1.0,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 1.2,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s26",
+     "p": "The widow mother, chest-up, pale, just awake, leaning against the side of a palanquin in an open yard, grey first light, looking up with quiet relief",
+     "chars": [
+      "SARADA"
+     ],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s26b",
+     "p": "The widow mother from behind, waist-up, standing beside the palanquin and looking back down the long empty road they have come, pale morning",
+     "chars": [
+      "SARADA"
+     ],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "narration_bn": "যাঁদের টাকা ছিল, তাঁরা যেতেন পালকিতে, নয়তো গরুর গাড়িতে। ওই তো একটা গাড়ি আসছে, ক্যাঁচ, ক্যাঁচ, ক্যাঁচ। কিন্তু ছইয়ের গায়ে ওগুলো কী?",
+   "mood": "mystery",
+   "gap": 0.75,
+   "chapter": "ছইয়ের ফুটো",
+   "shots": [
+    {
+     "id": "s27",
+     "p": "One covered bullock cart with a large round hood of woven bamboo mat coming towards us along a tree-lined road, two white bullocks, big wooden wheels, morning dust",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s27b",
+     "p": "The side of the woven bamboo-mat hood, seen close: three small round dark holes in it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "narration_bn": "ফুটো, আর ফুটোয় ফুটোয় চোখ! সেই সাহেবই লিখেছেন, বাঙালি স্বামীরাই ছইয়ে ফুটো করে দিতেন, মেয়েরা যাতে বাইরেটা দেখতে পায়।",
+   "mood": "reveal",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s28",
+     "p": "Very close view of woven bamboo mat with one round hole in the middle; one bright dark woman's eye looks out through it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s28b",
+     "p": "One husband, a stout good-natured Bengali man of forty-five with a thick moustache and a white cotton shawl, chest-up beside the bamboo-mat hood, looking very pleased with himself",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "narration_bn": "ভাবুন, রোজ যিনি দেখেন শুধু নিজের উঠোনটুকু, তাঁর চোখের সামনে এখন নদী, বটগাছ, অচেনা গ্রাম। ফুটোটা এইটুকু, কিন্তু দুনিয়াটা মস্ত!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s29",
+     "p": "Seen from inside the dark cart: black woven mat all round, one round hole in the middle, and through it a small bright view of a river and a banyan tree",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s29b",
+     "p": "Wide bright view: a bend of a broad river, one huge banyan, thatched roofs on the far bank, a great open sky",
+     "chars": [],
+     "move": "pan_left",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "narration_bn": "সামনে নদী। আর একটা নয়, বড় নদীই ন'টা! তার একটার নাম আবার বৈতরণী। লোকে বৈতরণী পেরোয় মরার পরে, পুরীর যাত্রীকে পেরোতে হতো বেঁচে থাকতেই!",
+   "mood": "mystery",
+   "gap": 0.75,
+   "chapter": "ন'টা নদী",
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s30",
+     "p": "Two women in plain white saris from behind, waist-up, looking out over a very wide slow river at dusk",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s30b",
+     "p": "A very wide grey river in evening mist, one small dark boat in the middle, the far bank hardly to be seen",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "narration_bn": "সেখানকার নৌকো আবার বেজায় উঁচু, তার ওপর গাছের ডালপালা বোঝাই। উঠবেন কী করে?",
+   "mood": "mystery",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s31",
+     "p": "Low view of one high-sided wooden river boat drawn up at a sandy bank, heaped with leafy green branches, a rope hanging down its tall side",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "narration_bn": "ওপর থেকে টানছেন মাঝি, নিচ থেকে ঠেলছে সেথো! সেই রাগী ভদ্রলোক লিখেছেন, সেথোকে তখন দেখায় ঠিক বাসুকির মতো, যেন পৃথিবীটা ধরে রেখেছে। রাগী মানুষ, কিন্তু রসিক!",
+   "mood": "festive",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s32",
+     "p": "One laughing woman of about fifty, chest-up, sitting high among green branches on top of the boat, plain white sari, bare neck and ears, wide sky behind her",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s32b",
+     "p": "The pilgrim guide, chest-up, seen from the side against the boat's wooden wall, cheeks puffed, eyes squeezed shut, one shoulder pressed up under a huge round cloth bundle",
+     "chars": [
+      "SETHO"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s32c",
+     "p": "The angry gentleman, chest-up at his desk, still frowning, but with a small hidden smile under his grey moustache",
+     "chars": [
+      "BHADRALOK"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "narration_bn": "এবার ফিরি কবির কাছে, আঠারোশো সাতাত্তর সালে। জাহাজ থেকে নেমে দেখেন, যাত্রীদের ঘরখানা বিশ্রী, রান্নাও তেমনি। তাহলে উপায়?",
+   "mood": "dawn",
+   "gap": 0.75,
+   "chapter": "আমবাগানের রান্নাঘর",
+   "texts": [
+    {
+     "text": "আবার ১৮৭৭",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s33",
+     "p": "The poet, chest-up, in the low doorway of a dim hut, bright river light behind him, looking in with a very long face",
+     "chars": [
+      "JAMAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s33b",
+     "p": "Inside a bare smoky mud hut: one black sooty cooking pot on a clay oven, grey smoke, a thin line of daylight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "narration_bn": "কাছেই একটা আমবাগান। দু'দিকে বসলো দুই পালকি, আর দু'দিকে ঝুললো দুটো কাপড়ের পর্দা। ব্যস, তৈরি হয়ে গেল ছোট্ট একটা উঠোন!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s34",
+     "p": "Seen a little from above: under big mango trees two palanquins and two hanging cream cloth screens form a small square yard, bright dappled shade",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s34b",
+     "p": "One cream cloth screen hanging from a mango branch beside the dark end of a palanquin, leaf shadows on the cloth, green light",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "narration_bn": "সেখানেই রাঁধলেন কবির বউ। জাহাজে যে পালকি ছিল ঘর, আমবাগানে সে-ই হলো রান্নাঘরের দেওয়াল!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s35",
+     "p": "The young wife, chest-up, in soft cooking smoke, a small content smile, the cream cloth screen and mango leaves behind her",
+     "chars": [
+      "BOU"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s35b",
+     "p": "One round clay pot steaming on a small wood fire on the ground, the dark wooden side of a palanquin right behind it",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "narration_bn": "শাশুড়ির পালকি চড়া অবশ্য ওখানেই শেষ। এরপর তিনি চললেন গরুর গাড়িতে! ছইয়ে ফুটো ছিল কি না, কবি লেখেননি।",
+   "mood": "festive",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s36",
+     "p": "The mother-in-law, chest-up, sitting at the open back of a covered bullock cart, a patient, slightly offended face, mango trees behind",
+     "chars": [
+      "SHASHURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s36b",
+     "p": "The covered bullock cart from the side, going away small along a flat road in afternoon light, the hood only a small brown arch against the sky",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "narration_bn": "হাকিম মানুষ, তাই পথে থানায় থানায় খাবার সাজানো! কবি পেট বাজিয়ে বোঝালেন, আর জায়গা নেই। ওড়িয়া কর্মচারী তবু ছাড়বেন না, অন্তত একটু দুধ!",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s37",
+     "p": "Evening, a small whitewashed veranda: one large brass plate heaped with white rice, three small brass bowls round it, on a low wooden stool, an oil lamp beside it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s37b",
+     "p": "One Oriya officer, a kind broad-faced man of fifty with a grey moustache, a white turban and a plain white tunic, chest-up, warm coaxing smile, lamp light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "narration_bn": "সারা রাত বেহারাদের গানের সঙ্গে কবির পেটে দুধও গান গাইলো, ঢক ঢক, ঢক ঢক!",
+   "mood": "festive",
+   "gap": 1.3,
+   "amb": "crickets",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "owl",
+     "at": 5.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s38",
+     "p": "One big brass bowl full to the brim with white milk, lamp light on it, the dark open door of a palanquin behind",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s38b",
+     "p": "The poet, chest-up, lying back inside the palanquin at night, wide awake, cheeks puffed, staring at the low ceiling",
+     "chars": [
+      "JAMAI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "narration_bn": "জাহাজে দিন কমেছিল, বিপদ কমেনি। দশ বছর পরে, এই চাঁদবালির পথেই ঝড়ে হারিয়ে গেল একটা জাহাজ, স্যার জন লরেন্স। সাতশোরও বেশি মানুষ, বেশির ভাগই মেয়ে।",
+   "mood": "hush",
+   "gap": 1.1,
+   "amb": "wind",
+   "amb_gain": 0.1,
+   "texts": [
+    {
+     "text": "১৮৮৭",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s39",
+     "p": "A steamer's tall dark funnel, seen close, its smoke torn sideways by wind against a heavy grey sky",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The open Bay of Bengal, 1887, a heavy storm sky"
+    },
+    {
+     "id": "s39b",
+     "p": "A wide dark sea under a storm sky, one steamer very small and far away",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The open Bay of Bengal, 1887, a heavy storm sky"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "narration_bn": "সেই জাহাজ নিয়েই রবীন্দ্রনাথের কবিতা, সিন্ধুতরঙ্গ। এত ভয়, তবু এত মেয়ে কেন? উত্তর আসছে, আগে তাঁদের সঙ্গে পৌঁছই।",
+   "mood": "hush",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s40",
+     "p": "One closed old cloth-bound book with a plain cover and a small brass oil lamp on a dark table, closed wooden shutters behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    },
+    {
+     "id": "s40b",
+     "p": "Very wide view from behind: a thin line of women in white, tiny, on an open road across flat fields, clouds breaking, light ahead of them",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "narration_bn": "এক ভোরে কবির বেহারারা আনন্দে হেঁকে উঠলেন, জয় জগন্নাথ! দূরে মন্দিরের চূড়ো। সঙ্গে সঙ্গে বকশিশ চাইলেন। চাইবেনই তো, পালকি তাঁদেরই কাঁধে!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "chapter": "শেষ পথটুকু",
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 2.0,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s41",
+     "p": "Dawn over flat rice land: far off the tall curved top of the Jagannath temple, small and clear against a pale gold sky, palm trees",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s41b",
+     "p": "One palanquin bearer from behind, head and shoulders only, a white cloth round his head, a worn bamboo pole lying on a folded cloth on his shoulder, gold morning light",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "narration_bn": "আর সারদাসুন্দরী? মন্দিরের ধ্বজা দেখে তাঁদের দলের কেউ আর পালকিতে উঠলেন না। ছেলেকে বলেছিলেন, হেঁটেই যাবো। শেষ পথটুকু সত্যিই গেলেন হেঁটে।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s42",
+     "p": "Two empty palanquins left at the side of a sandy road, doors open, low warm sun, palm trees",
+     "chars": [],
+     "props": [
+      "PALKI"
+     ],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    },
+    {
+     "id": "s42b",
+     "p": "The widow mother from behind, waist-up, walking on a wide sandy road towards a far temple top with one small flag on it",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "narration_bn": "সেখানেই এলো প্রসাদ। অমনি চাকরের বোন সুখী ছুটে এসে বসে পড়লো তাঁরই পাতে! কেউ কেউ বকলেন, কিন্তু সারদাসুন্দরীর মনে কোনো দ্বিধাই হলো না।",
+   "mood": "festive",
+   "gap": 0.75,
+   "sfx": [
+    {
+     "kind": "bell",
+     "at": 0.3,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s43",
+     "p": "The widow mother and the laughing servant girl side by side, chest-up, smiling at each other, one big round leaf plate heaped with rice on a low stool in front of them, arms covered by their saris",
+     "chars": [
+      "SARADA",
+      "SUKHI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Puri, Orissa, India, 1850, a wide sandy road, palm trees, soft bright daylight"
+    },
+    {
+     "id": "s43b",
+     "p": "Two older women in plain white saris, chest-up, heads together, frowning and whispering, palm trees behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Puri, Orissa, India, 1850, a wide sandy road, palm trees, soft bright daylight"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "narration_bn": "তারপর মন্দির। আর হাঁটা নয়, সবাই ছুটছেন, পড়ে যাবেন সে ভয়টুকুও নেই! সারা পথ যিনি কেঁদেছেন, ছুটছেন তিনিও।",
+   "mood": "reveal",
+   "gap": 1.1,
+   "sfx": [
+    {
+     "kind": "conch",
+     "at": 0.3,
+     "gain": 0.16
+    },
+    {
+     "kind": "crowd",
+     "at": 1.0,
+     "gain": 0.12
+    }
+   ],
+   "shots": [
+    {
+     "id": "s44",
+     "p": "From behind, waist-up: two women in white hurrying up a wide sunlit street towards a high white temple gate, their saris blown out by the wind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "Puri, Orissa, India, 1850, a wide sandy road, palm trees, soft bright daylight"
+    },
+    {
+     "id": "s44b",
+     "p": "The widow mother, chest-up, hurrying towards us in bright light, the sari blown back a little from her face, wet shining eyes, lips parted",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "Puri, Orissa, India, 1850, a wide sandy road, palm trees, soft bright daylight"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "narration_bn": "এবার সেই প্রশ্ন, এত মেয়ে কেন? ভক্তি তো ছিলই। গরিব বিধবাদের কেউ কেউ এ পথের জন্য পয়সা জমাতেন মাসের পর মাস, বছরের পর বছর।",
+   "mood": "mystery",
+   "gap": 0.75,
+   "chapter": "এত মেয়ে কেন?",
+   "texts": [
+    {
+     "text": "এত মেয়ে কেন?",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s45",
+     "p": "One thin old widow of sixty, chest-up, plain white sari, bare neck, ears and wrists, looking up into soft light with a quiet, hopeful face, mud wall behind",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    },
+    {
+     "id": "s45b",
+     "p": "One small clay pot with old copper coins in it, standing in a dark mud-wall niche, one thin ray of light on it",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "narration_bn": "কিন্তু শুধুই কি ভক্তি? রাগী ভদ্রলোক লিখেছেন, কেউ যায় অন্ধ বিশ্বাসে, আর কেউ যায় অন্দরমহলের শিকল ভেঙে স্বাধীনতার হাওয়ায় শ্বাস নিতে!",
+   "mood": "reveal",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s46",
+     "p": "The angry gentleman, chest-up at his desk, eyebrows high, mouth open, scolding an empty room, a dark bookshelf behind",
+     "chars": [
+      "BHADRALOK"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+    },
+    {
+     "id": "s46b",
+     "p": "One heavy old iron door chain hanging loose and open on a dark wooden door, bright daylight in the gap",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "narration_bn": "লিখেছিলেন নালিশ করে। কিন্তু রাগের মাথায় হয়তো আসল কথাটাই বলে ফেলেছেন! সেথোও তো শোনাতো, পথে কত কী নতুন দেখা যায়!",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s47",
+     "p": "A reed pen lying across a blank sheet of old paper with one big black ink blot, the oil lamp burning low",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A gentleman's small study in Calcutta, India, 1868, evening, one brass oil lamp, plain wall"
+    },
+    {
+     "id": "s47b",
+     "p": "One big round palm-leaf umbrella leaning against a mud wall at a village gate, a bright open road beyond",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "narration_bn": "সারদাসুন্দরীর কথাই ধরুন। পুরীর ছ'মাস আগে যেতে চাইলেন গঙ্গাসাগর। পাছে ভাশুর যেতে না দেন, চুপিচুপি বেচে দিলেন নিজের পায়ের মল!",
+   "mood": "mystery",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s48",
+     "p": "The widow mother, chest-up, in a dim passage at night, glancing back over her shoulder, a small secret smile, bare neck and ears",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s48b",
+     "p": "One pair of plain heavy old silver anklets lying on a dark red cloth, lamp light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "narration_bn": "শেষে জানালেন। ভাশুর প্রথমে বারণ করলেন, তারপর দেখলেন, ইনি যাবেনই! তখন বললেন, সঙ্গে দারোয়ান দিয়ে দাও।",
+   "mood": "festive",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s49",
+     "p": "The brother-in-law, chest-up, in a room with tall green shutters, stern raised eyebrows, chin up",
+     "chars": [
+      "VASHUR"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s49b",
+     "p": "One tall guard of forty with a huge upturned moustache, a red turban and a plain white tunic, chest-up in a doorway, standing very straight",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "narration_bn": "সেকালে ঘরের বউ যদি বলতেন, দুনিয়া দেখতে যাবো, গোটা বাড়ি হয়তো বলতো, না! কিন্তু যদি বলতেন, জগন্নাথ দেখতে যাবো, তখন আটকানো শক্ত।",
+   "mood": "mystery",
+   "gap": 0.75,
+   "shots": [
+    {
+     "id": "s50",
+     "p": "Seen from high above: a closed inner courtyard with tall walls on all four sides, one woman in a red-bordered sari very small in the middle",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    },
+    {
+     "id": "s50b",
+     "p": "One heavy old wooden house door standing half open from inside, a bright morning road outside",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "narration_bn": "এ পথে ছইয়ের ফুটো দিয়ে দুনিয়া দেখা যায়। সুখীর সঙ্গে এক পাতায় খাওয়া যায়। পড়ে যাওয়ার ভয় ভুলে ছোটা যায়। কষ্টের পথ, তবু এই পথেই ছিল খোলা আকাশ। হয়তো তাই এত মেয়ে!",
+   "mood": "reveal",
+   "gap": 1.1,
+   "shots": [
+    {
+     "id": "s51u",
+     "reuse": "s29",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 1.0
+    },
+    {
+     "id": "s51bu",
+     "reuse": "s43",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 1.0
+    },
+    {
+     "id": "s51cu",
+     "reuse": "s44",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 1.0
+    },
+    {
+     "id": "s51d",
+     "p": "One woman of about forty in a plain white sari, chest-up, face lifted to the wind, eyes closed, a huge open sky filling the picture behind her",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "narration_bn": "তবে শেষ কথাটা সেই মায়ের। বুড়ো বয়সে সারদাসুন্দরী বলেছিলেন, \"এখনও আমি তীর্থ করি, কিন্তু ঠিক পুণ্য হবে বলে করি না।\"",
+   "mood": "hush",
+   "gap": 0.75,
+   "texts": [
+    {
+     "text": "সারদাসুন্দরী দেবীর আত্মকথা",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s52",
+     "p": "The old mother, chest-up, by a tall window with open wooden shutters, soft evening light on her white hair, looking out",
+     "chars": [
+      "SARADA_OLD"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1892, soft evening light"
+    },
+    {
+     "id": "s52b",
+     "p": "A string of plain brown wooden prayer beads and a small brass water pot on a stone window sill, evening light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1892, soft evening light"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "narration_bn": "তাহলে কেন? বললেন, \"আমি এখন ভালোবাসার উপর তীর্থ দর্শন করি।\" ছেলেপুলেকে যেমন ভালোবাসেন, তীর্থকেও তেমনি।",
+   "mood": "reveal",
+   "gap": 1.0,
+   "shots": [
+    {
+     "id": "s53",
+     "p": "The old mother, face close, turned to us, a quiet half smile, plain dark wall behind",
+     "chars": [
+      "SARADA_OLD"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1892, soft evening light"
+    },
+    {
+     "id": "s53b",
+     "p": "The old mother and a little granddaughter of six in a yellow cotton sari, both chest-up, looking at each other and smiling, sunlit courtyard wall behind",
+     "chars": [
+      "SARADA_OLD"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "An old brick family house in Calcutta, India, 1892, soft evening light"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "narration_bn": "ছেলেপুলের মতো! তাহলে ঘরে রেখে আসা সেই ছেলেটা? সে মাকে চিনলো তো?",
+   "mood": "hush",
+   "gap": 0.75,
+   "chapter": "কালীঘাট",
+   "shots": [
+    {
+     "id": "s54",
+     "p": "One small painted wooden toy horse lying on its side alone on a stone veranda floor, long evening shadows of wooden bars",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "An old brick family house in Calcutta, India, 1850, plain lime-washed walls, green wooden shutters"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "narration_bn": "ফেরার পথে উলুবেড়িয়া থেকে মা খবর পাঠালেন, ছেলেদের যেন কালীঘাটে আনা হয়। মনে মনে ঠিক করলেন, ওদের না দেখলে বাড়িই ফিরবেন না।",
+   "mood": "hush",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s55",
+     "p": "One man in a white dhoti, small and far off, hurrying along a path on a flat green river embankment, morning",
+     "chars": [],
+     "move": "pull",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A flat green river embankment in Bengal, India, 1850, morning"
+    },
+    {
+     "id": "s55b",
+     "p": "The widow mother, chest-up, in the shade of a country boat's round mat cover, tired face, looking ahead, wide river light behind",
+     "chars": [
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "narration_bn": "কালীঘাটে এসে দেখেন, ছেলেরা দাঁড়িয়ে আছে। মাকে দেখেই ছোটটা উঠে পড়লো কোলে, আর ধরে রইলো তাঁর কাপড়।",
+   "mood": "dawn",
+   "gap": 0.75,
+   "amb": "water",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s56",
+     "p": "Old Kalighat, a small river landing with brick steps, morning: a boy of thirteen and beside him the little boy, seen from behind, waist-up, looking at an arriving country boat",
+     "chars": [
+      "KRISHNA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "cy": 0.25,
+     "crop_fy": 0.15,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    },
+    {
+     "id": "s56b",
+     "p": "The widow mother with the little boy carried high against her shoulder, both chest-up, his face pressed into her neck, her eyes closed, her arms under the white sari",
+     "chars": [
+      "KRISHNA",
+      "SARADA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "narration_bn": "একদিন কাপড় হাতে নিয়ে মা বলেছিলেন, চলে যাবো। আজ মায়ের কাপড় হাতে নিয়ে ছেলে বললো, \"মার কাছ থেকে আমি আর যাবো না।\"",
+   "mood": "reveal",
+   "gap": 1.0,
+   "sfx": [
+    {
+     "kind": "heartbeat",
+     "at": 4.5,
+     "gain": 0.1
+    }
+   ],
+   "shots": [
+    {
+     "id": "s57u",
+     "reuse": "s18",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "zoom": 1.2,
+     "cy": 0.35,
+     "crop_fy": 0.3,
+     "w": 1.0
+    },
+    {
+     "id": "s57b",
+     "p": "The little boy's face, very close, his cheek pressed into thick folds of plain white cotton, eyes shut tight",
+     "chars": [
+      "KRISHNA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "narration_bn": "সঙ্গে ছিলেন খুড়শাশুড়ি। বললেন, \"তোর মাকে আবার ধরে নিয়ে যাবো।\" ছেলে বললো, \"আর ছেড়ে দিলে তো!\"",
+   "mood": "festive",
+   "gap": 1.8,
+   "shots": [
+    {
+     "id": "s58",
+     "p": "The merry aunt, chest-up, a teasing smile, head tilted, the brick steps of the river landing soft behind her",
+     "chars": [
+      "KHURI"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    },
+    {
+     "id": "s58b",
+     "p": "The little boy, chest-up, chin up, stubborn proud little face, a fold of white sari round his shoulder",
+     "chars": [
+      "KRISHNA"
+     ],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "narration_bn": "আঠারোশো সাতানব্বইয়ে রেললাইন পৌঁছলো পুরীতে। পরে কলকাতা থেকে পুরী হলো ঘণ্টা দশেকের পথ। আজ রাতে ট্রেনে চোখ বুজলে, ভোরে পুরী!",
+   "mood": "dawn",
+   "gap": 0.75,
+   "chapter": "কী নিয়ে ফেরেন?",
+   "texts": [
+    {
+     "text": "১৮৯৭",
+     "at": 0.4,
+     "pos": "top_left",
+     "dur": 2.8
+    }
+   ],
+   "shots": [
+    {
+     "id": "s59",
+     "p": "An old black steam engine with two wooden carriages crossing flat green land from the side, white smoke, early morning",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "Flat green coastal Orissa, India, 1900"
+    },
+    {
+     "id": "s59b",
+     "p": "The sea at Puri at sunrise: long white waves on a wide empty beach, pink-grey sky",
+     "chars": [],
+     "move": "pan_right",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "cy": 0.5,
+     "crop_fy": 0.5,
+     "place": "Flat green coastal Orissa, India, 1900"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "narration_bn": "একটা জিনিস তবু বদলায়নি। সেকালে প্রায় সব যাত্রী ফিরতেন একটা চৌকো ঝুড়ি নিয়ে। ভিতরে মহাপ্রসাদ, আপনজনদের জন্য।",
+   "mood": "festive",
+   "gap": 0.75,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s60",
+     "p": "One square wicker basket tied up with white cloth, standing on the grass at the foot of a big roadside tree, warm light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    },
+    {
+     "id": "s60b",
+     "p": "Two women in white from behind, small, walking home along a tree-lined road, each with a square basket on her head, evening",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "narration_bn": "আপনি পুরী থেকে কী নিয়ে ফেরেন, মহাপ্রসাদ, খাজা, নাকি চটির ভিতরে একমুঠো বালি? কমেন্টে লিখুন, গল্পজানলায় আবার দেখা হবে।",
+   "mood": "outro",
+   "gap": 0.75,
+   "amb": "morning",
+   "amb_gain": 0.1,
+   "shots": [
+    {
+     "id": "s61",
+     "p": "Two neighbours, an old man and a woman of fifty in a red-bordered sari, chest-up, smiling down into an open square wicker basket on a low stool, village courtyard, evening light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "cy": 0.2,
+     "crop_fy": 0.1,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    },
+    {
+     "id": "s61b",
+     "p": "One pair of plain brown leather sandals on a doorstep, a little heap of pale sand spilled from one of them, morning light",
+     "chars": [],
+     "move": "push",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "title": "১৫০ বছর আগে বাঙালি পুরী যেতো কীভাবে?",
+  "comment": "আপনি পুরী থেকে কী নিয়ে ফেরেন? মহাপ্রসাদ, খাজা, নাকি চটির ভিতরে একমুঠো বালি? 😄",
+  "tags": [
+   "পুরী",
+   "পুরী যাত্রা",
+   "সেকালের পুরী যাত্রা",
+   "জগন্নাথ",
+   "জগন্নাথ মন্দির",
+   "পুরী ভ্রমণ",
+   "ট্রেনের আগে পুরী",
+   "সেকালের গল্প",
+   "বাংলার ইতিহাস",
+   "অজানা ইতিহাস",
+   "নবীনচন্দ্র সেন",
+   "সারদাসুন্দরী দেবী",
+   "কেশবচন্দ্র সেন",
+   "পালকি",
+   "গরুর গাড়ি",
+   "puri jagannath",
+   "puri history bengali",
+   "bengali history",
+   "bangla itihas",
+   "golpo janla",
+   "গল্পজানলা"
+  ],
+  "description": "১৫০ বছর আগের এক ভোর। মা আর মেয়ে পুরী যাচ্ছেন পালকিতে বসে, আর সেই পালকি যাচ্ছে জাহাজে চেপে! কিন্তু সে তো ক'জনের কপালে। বেশির ভাগ মানুষ যেতেন হেঁটে, আর তাঁদের মধ্যে ছ'জনে অন্তত পাঁচজনই মেয়ে।\n\nএত কষ্টের পথে এত মেয়ে কেন? উত্তরটা শুনুন শেষে, এক মায়ের নিজের মুখে। তার আগে ট্রেনের আগের পুরীর পথে একটু ঘুরে আসুন: যাত্রী ধরার সেথো, ছইয়ের ফুটোয় চোখ, বৈতরণীর নৌকো আর আমবাগানের রান্নাঘর।\n\nCHAPTERS\n\nRELATED\n\n📚 তথ্যসূত্র: নবীনচন্দ্র সেন (আমার জীবন, তৃতীয় ভাগ), কেশবজননী দেবী সারদাসুন্দরীর আত্মকথা (১৮৯২ সালে বলা, ১৯১৩ সালে ছাপা), W. W. Hunter (Orissa, ১৮৭২), David B. Smith (Report on Pilgrimage to Juggernauth, ১৮৬৮; সোমপ্রকাশের চিঠির অনুবাদ এখানেই আছে), Puri District Gazetteer, Balasore District Gazetteer, Hansard (১৮৮৮), রবীন্দ্রনাথ ঠাকুর (সিন্ধুতরঙ্গ, মানসী)।\n\nদ্রষ্টব্য: দুটি পরিবারের কথা তাঁদের নিজেদের স্মৃতিকথা থেকে নেওয়া। সারদাসুন্দরী সাল লেখেননি, \"বছর পঁচিশ আগে\" আমাদের হিসেব। মেয়েরা কেন এত বেশি যেতেন, তার উত্তরটা কয়েকটা পুরোনো লেখা মিলিয়ে আমাদের ধারণা, প্রমাণিত সত্য নয়। হাঁটা যাত্রীর সংখ্যা এক সাহেবের চোখে দেখা আন্দাজ, সব প্রদেশের যাত্রী মিলিয়ে।\n\nআপনি পুরী থেকে কী নিয়ে ফেরেন? মহাপ্রসাদ, খাজা, নাকি চটির ভিতরে একমুঠো বালি? কমেন্টে লিখুন।\nSUBSCRIBE\n\nHow did Bengalis travel to Puri 150 years ago, before the train? In 1877 a poet's family sat in palanquins on the deck of a steamer. Most pilgrims walked some 300 miles, and most of them were women. A Bengali history documentary told from two real memoirs.\n\nছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার (AI) সাহায্যে তৈরি। ছবিগুলো কল্পনায় আঁকা।\n#পুরী #জগন্নাথ #বাংলারইতিহাস #সেকালেরগল্প #পুরীযাত্রা #গল্পজানলা"
+ },
+ "short": {
+  "scenes": [
+   0,
+   1,
+   2
+  ],
+  "title": "পালকি চেপে জাহাজে, জাহাজে চেপে পুরী! ১৫০ বছর আগের কথা 😲"
+ },
+ "extra_shorts": [],
+ "prompt_mode": "lean",
+ "night_spots": [
+  "owl"
+ ]
+}
