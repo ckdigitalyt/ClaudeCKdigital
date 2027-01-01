@@ -644,3 +644,11 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - End card: soap and picnic still carried the old line. The default is now the owner's line; read the end card in every review.
 - Wedding feast after 7 days: 20,705 impressions, 4.8% clicked, 3,146 views, about 30% watched. Home feed gave 96% of the views.
 - Winter night: clicks fine (4.6-4.9%) but only 15-19% watched, half of the kitchen film (34-37%). Look at its opening and pace.
+
+## 1 January 2027: what the finished groom's party film showed that the single pictures had not
+- Every picture had passed at full size, yet the built film cut heads off in nine shots (also in the opening shot), because `cy` was set low
+  for a pot or a snake. Run `framing.py` on all shots BEFORE the build and look at the first and last frame of each; a person in the picture
+  decides the crop, the object comes second.
+- Objects need counting too: a pair of scissors had three finger rings, a hookah had two stems, two snakes touching looked like one with two heads.
+- Signature removal: crop the edge away. Copying ground over it once copied a piece of arm and made a third arm. Look at every retouched picture again.
+- The animated birds (thick black strokes) are off: crude on a painted sky.

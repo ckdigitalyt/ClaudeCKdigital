@@ -70,10 +70,11 @@
       0.5,
       0.55
      ],
-     "cy": 0.6,
-     "crop_fy": 0.7,
+     "cy": 0.25,
+     "crop_fy": 0.1,
      "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
-     "w": 1.6
+     "w": 1.6,
+     "zoom": 1.0
     },
     {
      "id": "s01b",
@@ -266,8 +267,8 @@
       0.5,
       0.5
      ],
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.4,
+     "crop_fy": 0.5,
      "place": "In front of a mud-walled thatched village house in Bengal, India, 1870, late afternoon, soft grey-blue sky",
      "w": 0.9,
      "props": [
@@ -276,7 +277,7 @@
     },
     {
      "id": "s03c",
-     "p": "Low still life: one pair of old black iron scissors lies half inside a fold of plain white handwoven cotton cloth on a dark wooden bench, the two round handles and part of the blades clearly visible, a brass oil lamp behind",
+     "p": "Low still life: one small pair of plain old black iron scissors, closed, lies flat on a folded plain white handwoven cotton cloth on a dark wooden table, exactly two round finger rings side by side at the left end and two straight blades at the right end, seen clearly from above; plain dark wall behind",
      "chars": [],
      "move": "push",
      "focus": [
@@ -689,12 +690,12 @@
      "chars": [],
      "move": "push",
      "focus": [
-      0.5,
-      0.4
+      0.55,
+      0.36
      ],
-     "zoom": 1.5,
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "zoom": 1.4,
+     "cy": 0.3,
+     "crop_fy": 0.4,
      "w": 1.0
     }
    ]
@@ -776,8 +777,8 @@
       0.45
      ],
      "zoom": 1.3,
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.35,
+     "crop_fy": 0.4,
      "w": 1.1
     }
    ]
@@ -900,8 +901,8 @@
       0.45
      ],
      "zoom": 1.2,
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.35,
+     "crop_fy": 0.4,
      "w": 1.0
     }
    ]
@@ -1048,7 +1049,7 @@
     },
     {
      "id": "s21b",
-     "p": "Low still life: one old coconut-shell hookah with a small clay bowl and a wooden stem stands on a white floor sheet beside a round white bolster, thin blue smoke curling up",
+     "p": "Low still life on a white cotton floor sheet: one simple old Bengali hookah, a round dark brown coconut shell with one straight upright black wooden stem and one small clay bowl on top, glowing coals in the bowl and one thin wisp of smoke rising from it; beside it one long round white bolster pillow; a plain dark brick wall behind in warm lamplight",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1057,7 +1058,7 @@
      ],
      "cy": 0.75,
      "crop_fy": 0.8,
-     "place": "A brick-built family house in the old town of Shantipur, Bengal, India, 1870, evening, warm light of small open oil lamps, plain lime-washed walls",
+     "place": "Inside an old brick house in Bengal, India, 1875, evening, warm lamplight",
      "w": 0.9
     }
    ]
@@ -1145,8 +1146,8 @@
       0.5,
       0.5
      ],
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.25,
+     "crop_fy": 0.2,
      "place": "The seashore of Lanka in the ancient epic Ramayana, imagined, soft evening light, flat sand",
      "w": 1.2,
      "props": [
@@ -1540,12 +1541,12 @@
      "chars": [],
      "move": "push",
      "focus": [
-      0.32,
-      0.33
+      0.28,
+      0.5
      ],
-     "zoom": 1.6,
-     "cy": 0.2,
-     "crop_fy": 0.1,
+     "zoom": 1.5,
+     "cy": 0.45,
+     "crop_fy": 0.3,
      "w": 0.6
     }
    ]
@@ -1767,8 +1768,8 @@
       0.5,
       0.55
      ],
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.15,
+     "crop_fy": 0.1,
      "place": "A mud-walled village courtyard in Bengal, India, 1865, bright soft daylight",
      "w": 1.0
     }
@@ -1792,8 +1793,8 @@
       0.33
      ],
      "zoom": 1.4,
-     "cy": 0.2,
-     "crop_fy": 0.1,
+     "cy": 0.5,
+     "crop_fy": 0.5,
      "w": 0.9
     },
     {
@@ -1899,8 +1900,8 @@
       0.5,
       0.5
      ],
-     "cy": 0.55,
-     "crop_fy": 0.6,
+     "cy": 0.25,
+     "crop_fy": 0.15,
      "place": "Inside a plain mud-walled guest room of a thatched house in a Bengal village, India, 1825, a warm early summer evening, one small open clay saucer lamp with a bare flame, smooth brown mud walls, a bare earth floor",
      "w": 1.1
     },
@@ -1939,17 +1940,17 @@
      "chars": [],
      "move": "push",
      "focus": [
-      0.32,
-      0.62
+      0.2,
+      0.75
      ],
-     "zoom": 1.4,
-     "cy": 0.6,
-     "crop_fy": 0.7,
+     "zoom": 1.7,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "w": 0.9
     },
     {
      "id": "s42b",
-     "p": "Low view along a bare earth floor, seen from a little distance: one broken red earthen pot lies on its side; two very thin long plain brown snakes, slim as ropes, glide away from it in loose wavy lines across the floor, far apart from each other, small narrow heads in front, warm lamplight from the left",
+     "p": "Low view along a bare earth floor in a dim mud room: one round red earthen pot lies on its side in the middle; one single thin plain brown snake, slim as a rope, glides away across the floor on the left, and one other single thin plain brown snake glides away far on the right, wide bare floor between them; warm lamplight",
      "chars": [],
      "move": "push",
      "focus": [
@@ -2096,12 +2097,12 @@
      "chars": [],
      "move": "push",
      "focus": [
-      0.34,
-      0.6
+      0.2,
+      0.75
      ],
-     "zoom": 1.6,
-     "cy": 0.6,
-     "crop_fy": 0.7,
+     "zoom": 1.85,
+     "cy": 0.95,
+     "crop_fy": 1.0,
      "w": 0.9
     }
    ]
@@ -2163,8 +2164,8 @@
       0.5,
       0.5
      ],
-     "cy": 0.6,
-     "crop_fy": 0.6,
+     "cy": 0.1,
+     "crop_fy": 0,
      "place": "Flat green rural Bengal, India, 1825, early summer daylight, a low line of trees far away",
      "w": 1.1
     }
