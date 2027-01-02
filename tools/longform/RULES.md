@@ -82,6 +82,8 @@ These lines replace every older plan that alternates ghost stories and history (
 - **Look at every shot as the film crops it, not only at the painting; the build now refuses without it (`mark_reviewed.py NAME --framing`, 1 Jan)** (31 Dec: the quinine tube was cut off and a bare wall stayed): the named thing
   must be inside the frame of the built video.
 - Count arms and hands of every person. Two each, joined to their own shoulders.
+- **Backgrounds get their own look** (2 Jan 2027: an electric pole with wires in a street of 1850 had passed). Run `background_sheets.py EPISODE DIR OUT`
+  and check every sheet for poles, wires, aerials, hills, tyre treads and modern clothes on far people BEFORE `mark_reviewed.py`.
 - **Counting is written down and enforced** (owner, 31 Dec 2026: a six-toed foot reached them). Make the views with `zoom_sheets.py`
   (one picture with people per view, then a `--crops` sheet of every hand and foot) and mark with the counts:
   `mark_reviewed.py EP s10=h5,h4,f3/h5`. No count, no build. Four pictures per sheet is only for the side-by-side set review.
