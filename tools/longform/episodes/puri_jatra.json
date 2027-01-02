@@ -1393,7 +1393,7 @@
    "shots": [
     {
      "id": "s35",
-     "p": "The young wife, chest-up, in soft cooking smoke, a small content smile, the cream cloth screen and mango leaves behind her",
+     "p": "Remove the low brown island far away in the sea on the right: only flat blue sea and open sky up to the horizon there. Keep the smiling woman and everything else exactly the same",
      "chars": [
       "BOU"
      ],
@@ -1404,7 +1404,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours"
+     "place": "The flat coast of Orissa, India, 1877, palm and mango trees, muted natural colours",
+     "edit_of": "tools/longform/edit_src/puri_jatra/s35_bg.jpg"
     },
     {
      "id": "s35b",
@@ -1785,7 +1786,7 @@
     },
     {
      "id": "s44b",
-     "p": "The widow mother seen from the chest up, hurrying forward in bright light, her sari blown back a little by the wind, eyes shining with tears of joy, a soft open smile",
+     "p": "Remove the two small blurred people walking in the background on the left and the one on the right: an empty sandy road and green bushes there. Keep the smiling woman and everything else exactly the same",
      "chars": [
       "SARADA"
      ],
@@ -1797,7 +1798,8 @@
      "cy": 0.0,
      "crop_fy": 0.0,
      "place": "Puri, Orissa, India, 1850, a wide sandy road, palm trees, soft bright daylight",
-     "zoom": 1.25
+     "zoom": 1.25,
+     "edit_of": "tools/longform/edit_src/puri_jatra/s44b_bg.jpg"
     }
    ]
   },
@@ -2316,7 +2318,7 @@
    "shots": [
     {
      "id": "s58",
-     "p": "The merry aunt, chest-up, a teasing smile, head tilted, the brick steps of the river landing soft behind her",
+     "p": "Remove the two men who stand in the background on the left, one in yellow clothes and a hat on the steps and one in the dark doorway: bare brick steps and an empty dark doorway there. Keep the smiling woman and everything else exactly the same",
      "chars": [
       "KHURI"
      ],
@@ -2327,7 +2329,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light"
+     "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light",
+     "edit_of": "tools/longform/edit_src/puri_jatra/s58_bg.jpg"
     },
     {
      "id": "s58b",

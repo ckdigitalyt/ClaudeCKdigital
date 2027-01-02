@@ -13,7 +13,7 @@ What it checks, and why each is here:
             changed since. On 28 Dec the picnic video went public with a lorry that changed shape in every scene,
             European-looking faces and men with bindis: single pictures had passed, the set had not.
   framing   every shot was looked at as the film crops it, on framing.py's sheets, against FRAMING_CHECKS.
-  cards     the end card is in the video, and the title card unless the episode sets "no_title_card".
+  cards     the end card is in the video, and the title card unless the episode is a documentary or sets "no_title_card".
   video     1920x1080, an audio track, not silent, and long enough for its format.
 """
 from __future__ import annotations
@@ -137,7 +137,8 @@ def check_cards(ep: dict, out: Path) -> list[str]:
     fails = []
     if not any(o.get("style") == "endcard" for o in spec.get("overlays", [])):
         fails.append("cards: no end card")
-    if not ep.get("no_title_card") and not spec.get("card_t"):
+    # a documentary opens straight inside its scene: no pause, no title card (2 Jan 2027: this stopped a finished 75-minute build)
+    if not ep.get("no_title_card") and ep.get("format") != "documentary" and not spec.get("card_t"):
         fails.append("cards: no title card (set \"no_title_card\": true in the episode to allow that)")
     return fails
 

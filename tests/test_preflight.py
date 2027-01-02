@@ -41,6 +41,7 @@ def test_cards(tmp_path):
     (tmp_path / "render.json").write_text(json.dumps(spec))
     assert preflight.check_cards({}, tmp_path)
     assert preflight.check_cards({"no_title_card": True}, tmp_path) == []
+    assert preflight.check_cards({"format": "documentary"}, tmp_path) == []
     (tmp_path / "render.json").write_text(json.dumps({"overlays": [], "card_t": [3, 6]}))
     assert preflight.check_cards({}, tmp_path) == ["cards: no end card"]
 

@@ -660,3 +660,8 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - The painter cannot straighten a bent pole by being asked (two tries failed). Take a straight stretch and lay it in by hand.
 - An edit that removes a mark can make a face 15 years younger. For one dot, paint it out by hand and keep the face.
 - Take `thumb_art` out of the episode once the thumbnail is finished: unused drafts count as unreviewed pictures and stop the build.
+- **Backgrounds (found in the finished Puri film):** a street of 1850 had an electric pole with wires, the walkers' road two more poles, a roof an
+  aerial, two landscapes a ridge like hills, and blurred people behind a face wore trousers and a hat. Every one had passed "full size". New
+  step: `python tools/longform/background_sheets.py EPISODE PICTURE_DIR OUT` enlarges the sky, horizon and far street of every outdoor
+  picture; look at each sheet for poles, wires, aerials, hills, tyre treads and modern clothes before marking the pictures reviewed.
+- A documentary no longer needs a title card: that one setting stopped the upload after a complete 75-minute render.
