@@ -52,7 +52,7 @@
    "shots": [
     {
      "id": "s01",
-     "p": "Change the man in the opening into a young Bengali wife of about twenty, round soft face, white sari with a broad red border drawn over her hair, small red bindi, looking out at the sea with quiet wonder. Behind the palanquin roof add one tall black ship's funnel with a little smoke against the sky. Keep the dark wooden palanquin, the ship's rail, the sea and the painting style exactly",
+     "p": "Remove the black tower with smoke that stands in the sea, so that there is only open calm sea and sky behind the ship's rail; keep everything else exactly the same",
      "chars": [
       "BOU"
      ],
@@ -64,7 +64,7 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water",
-     "edit_of": "tools/longform/edit_src/puri_jatra/s02.jpg"
+     "edit_of": "tools/longform/edit_src/puri_jatra/s01_b.jpg"
     },
     {
      "id": "s01b",
@@ -167,7 +167,7 @@
     },
     {
      "id": "s03b",
-     "p": "Change only the man in the opening into a Bengali mother-in-law of about fifty, calm curious face, cream sari with a blue border drawn over her hair, looking out. Keep the dark wooden palanquin, the ship's rail, the sea and the painting style exactly",
+     "p": "Remove the red mark from the woman's forehead and remove her necklace: smooth plain forehead, bare neck; keep everything else exactly the same",
      "chars": [
       "SHASHURI"
      ],
@@ -179,7 +179,7 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "On the plank deck of an old steamer, the coast of Bengal, India, 1877, soft pale dawn light, muted grey-blue sky and calm water",
-     "edit_of": "tools/longform/edit_src/puri_jatra/s02.jpg"
+     "edit_of": "tools/longform/edit_src/puri_jatra/s03b_b.jpg"
     }
    ]
   },
@@ -536,7 +536,7 @@
    "shots": [
     {
      "id": "s12",
-     "p": "The pilgrim guide seen from the chest up under his big round palm-leaf umbrella, a sly cheerful smile with closed reddish lips, one eyebrow raised. The front half of his head is shaved bald, black hair only on the back half. Mud huts soft behind him",
+     "p": "Remove the green ball from the man's cheek: smooth brown skin there, the cheek only a little round; keep everything else exactly the same",
      "chars": [
       "SETHO"
      ],
@@ -547,7 +547,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch"
+     "place": "A village in flat rural Bengal, India, 1868, smooth mud walls, straw thatch",
+     "edit_of": "tools/longform/edit_src/puri_jatra/s12_b.jpg"
     },
     {
      "id": "s12b",
@@ -779,7 +780,7 @@
    "shots": [
     {
      "id": "s19",
-     "p": "Side view, close: one dark wooden palanquin hangs from a long thick bamboo pole, its floor high above the road. Two strong men in white dhotis carry the front end of the pole on their shoulders and two carry the back end, walking in step, seen from the side; big trees and morning dust behind",
+     "p": "Remove the man who stands inside the palanquin, with his legs below it. The palanquin is a closed dark wooden box hanging high above the road, nobody and nothing under it; keep everything else exactly the same",
      "chars": [],
      "move": "pull",
      "focus": [
@@ -788,7 +789,8 @@
      ],
      "cy": 0.5,
      "crop_fy": 0.5,
-     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees",
+     "edit_of": "tools/longform/edit_src/puri_jatra/s19_b.jpg"
     }
    ]
   },
@@ -1248,7 +1250,7 @@
    "shots": [
     {
      "id": "s32",
-     "p": "One laughing woman of about fifty seen from the chest up, sitting high among thick green branches, a completely plain white sari drawn over her hair and ears and round both arms, plain pale sky behind her",
+     "p": "Remove the bracelets from both wrists of the woman: bare wrists; keep everything else exactly the same",
      "chars": [],
      "move": "push",
      "focus": [
@@ -1257,7 +1259,8 @@
      ],
      "cy": 0.2,
      "crop_fy": 0.1,
-     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees"
+     "place": "The old pilgrim road through flat green Bengal and Orissa, India, 1850, big roadside trees, muted natural colours, the horizon one low line of trees",
+     "edit_of": "tools/longform/edit_src/puri_jatra/s32_b.jpg"
     },
     {
      "id": "s32b",
@@ -2244,7 +2247,7 @@
     },
     {
      "id": "s56b",
-     "p": "Change only the white cloth on the left into the boy's mother: a Bengali woman of thirty, her hair covered by her plain white sari, her cheek resting against the boy's head, her eyes closed, a tender tearful smile. Keep the boy, the background and the painting style exactly",
+     "p": "Draw the woman's plain white cotton sari up over her head so that it covers her hair, and remove the thin chain from her neck. She is a tired mother of thirty-five with a few fine lines on her face; keep everything else exactly the same",
      "chars": [
       "SARADA"
      ],
@@ -2256,7 +2259,7 @@
      "cy": 0.2,
      "crop_fy": 0.1,
      "place": "The river bank at old Kalighat, Calcutta, India, 1850, brick steps, country boats, soft morning light",
-     "edit_of": "tools/longform/edit_src/puri_jatra/s57b.jpg"
+     "edit_of": "tools/longform/edit_src/puri_jatra/s56b_b.jpg"
     }
    ]
   },
@@ -2499,5 +2502,26 @@
  "prompt_mode": "lean",
  "night_spots": [
   "owl"
+ ],
+ "thumb_art": [
+  {
+   "id": "t1",
+   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
+   "chars": [
+    "BOU"
+   ],
+   "props": [
+    "PALKI"
+   ],
+   "p": "On the wooden deck of an old steamer one large dark wooden palanquin stands on the right, three quarters of the picture high, seen close from the side. In its wide open side window the poet's young wife leans forward, her face large and clear in the morning light, looking out to the left with wide wondering eyes, lips closed. Behind the palanquin rises the ship's tall black funnel with grey smoke. On the left the ship's rail, calm grey-blue water and a plain pale sky, Bengal, 1877"
+  },
+  {
+   "id": "t2",
+   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
+   "chars": [
+    "BOU"
+   ],
+   "p": "The long plank deck of an old black steamer at sea, 1877. On the right, close and very large, a dark wooden Bengali palanquin, a closed box on short feet with one long straight bamboo pole; the young wife sits inside and looks out of its open side, seen from the chest up, face large and bright, eyes wide with wonder. In the left half, smaller, the steamer's tall black funnel pours dark smoke over the deck, a few pilgrims in white sit far back by the rail, calm grey-blue sea and plain pale sky"
+  }
  ]
 }
