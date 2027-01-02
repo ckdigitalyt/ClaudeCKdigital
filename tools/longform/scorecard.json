@@ -74,7 +74,15 @@
    "views7": 40,
    "hold30": 60,
    "why": "runner is a weak theme (median 600 views on similar channels) and our last four history videos got 150-520 impressions in the first two days; written 29 Dec before release"
-  }
+  },
+  "day2": {
+   "impressions": 387,
+   "ctr": 4.7,
+   "views": 83,
+   "watched": 24,
+   "note": "29-30 Dec (52 at 5.8%, 335 at 4.5%), YouTube daily files; 82 of 83 views came from the home and subscriptions feeds"
+  },
+  "watch_note": "Clicks met the forecast, impressions are on the way to it. About 24% watched: below the kitchen film (28-39%), above the winter night (11-21%). The drawn style did not hold people better (one video, a guess)."
  },
  "saban_shampoo": {
   "topic": "bathing without soap 150 years ago",
