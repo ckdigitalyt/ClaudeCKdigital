@@ -2503,33 +2503,5 @@
  "prompt_mode": "lean",
  "night_spots": [
   "owl"
- ],
- "thumb_art": [
-  {
-   "id": "t3",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
-   "edit_of": "tools/longform/edit_src/puri_jatra/t1.jpg",
-   "p": "Move the camera much closer to the young woman: the palanquin fills the right two thirds of the picture and its open window is twice as large, with her head and shoulders filling it, her face large, clear and brightly lit by soft morning light, looking out to the left with wide wondering eyes, lips closed. On the left keep the ship's tall black funnel with smoke, smaller and further away, the calm grey-blue water and the pale sky. Nothing lies under the palanquin and no lamp or hook hangs on it. Keep the faded film look"
-  },
-  {
-   "id": "t4",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
-   "chars": [
-    "BOU"
-   ],
-   "p": "Close view on the deck of an old steamer, 1877. The dark weathered wooden side of a Bengali palanquin fills the right two thirds of the picture. In its large square open window, filling it, the head and shoulders of the poet's young wife, her face very large and brightly lit by soft morning light, looking out to the left with wide wondering eyes, lips closed; one thick bamboo pole runs out of the palanquin towards the left. In the left third, far behind, the ship's tall black funnel with grey smoke, the rail and calm grey-blue water under a plain pale sky"
-  },
-  {
-   "id": "t5",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
-   "edit_of": "tools/longform/edit_src/puri_jatra/t4.jpg",
-   "p": "Make the bamboo pole perfectly straight and level, thick, running from the palanquin to the left edge of the picture. Replace the river bank, the trees and the grass with open calm grey-blue sea and a plain pale sky. Everything stands on the plank deck of one steamer with a tall black smoking funnel; keep the young woman, her face, her sari and the dark wooden palanquin exactly the same"
-  },
-  {
-   "id": "t6",
-   "style": "Real colour film photograph, a still from a beautifully shot 1970s Bengali period film, 35mm lens, gentle faded muted film tones, soft pale grey-blue morning light, natural skin with fine lifelike detail, every face in crisp sharp focus",
-   "edit_of": "tools/longform/edit_src/puri_jatra/t4.jpg",
-   "p": "Remove the bent bamboo pole completely. Replace the trees, grass and river bank with open calm grey-blue sea to the horizon. Keep the tall black funnel with smoke and the wooden deck with the brass pots; keep the young woman, her face, her sari and the dark wooden palanquin exactly the same"
-  }
  ]
 }
