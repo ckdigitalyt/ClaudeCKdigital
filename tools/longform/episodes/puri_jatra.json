@@ -780,18 +780,19 @@
    "shots": [
     {
      "id": "s19",
-     "p": "Remove the man who stands inside the palanquin, with his legs below it. The palanquin is a closed dark wooden box hanging high above the road, nobody and nothing under it; keep everything else exactly the same",
+     "p": "A long row of five dark wooden palanquins stands on the ground along the side of a straight earth road, one behind the other into the distance, each on four short wooden feet with one long straight bamboo pole, doors shut. On the grass beside them many palanquin bearers in white dhotis and white head cloths sit resting, small, seen from behind, early morning mist",
      "chars": [],
-     "move": "push",
+     "props": [
+      "PALKI"
+     ],
+     "move": "pan_right",
      "focus": [
       0.5,
-      0.4
+      0.55
      ],
-     "cy": 0.3,
-     "crop_fy": 0.0,
-     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees",
-     "edit_of": "tools/longform/edit_src/puri_jatra/s19_b.jpg",
-     "zoom": 1.1
+     "cy": 0.6,
+     "crop_fy": 0.5,
+     "place": "The old pilgrim road through flat green Bengal, India, 1850, muted natural colours, the horizon one low line of trees"
     }
    ]
   },
