@@ -652,3 +652,10 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Objects need counting too: a pair of scissors had three finger rings, a hookah had two stems, two snakes touching looked like one with two heads.
 - Signature removal: crop the edge away. Copying ground over it once copied a piece of arm and made a third arm. Look at every retouched picture again.
 - The animated birds (thick black strokes) are off: crude on a painted sky.
+
+## 2 January 2027: Puri pictures, day-2 result of the runner
+- Runner after two days: 387 impressions, 4.7% clicked, 83 views, about 24% watched. Title and picture do their job; the film does not hold people.
+  Three films in a row (feast 30%, winter 11-21%, runner 24%) lose viewers, so the next experiment belongs to the first minute, not the thumbnail.
+- Steamer cabins: a palanquin without its carrying pole reads as a ship's cabin. Show one straight bamboo pole in every picture that must say "palki".
+- The painter cannot straighten a bent pole by being asked (two tries failed). Take a straight stretch and lay it in by hand.
+- An edit that removes a mark can make a face 15 years younger. For one dot, paint it out by hand and keep the face.

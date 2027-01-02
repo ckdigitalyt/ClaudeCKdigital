@@ -68,6 +68,30 @@
   "s32": "b603361a h5,h3",
   "s56b": "9bc9dc61 -/-"
  },
+ "_framing": {
+  "sha": "e48a5bbd4dbf513982b36d2f614f7b309e78a0bc",
+  "passed": [
+   "foreheads",
+   "heads",
+   "holds",
+   "parts",
+   "subject"
+  ]
+ },
+ "_set": {
+  "sha": "7661d3d8876f5fd877abb79fcb443e0f057fd203",
+  "passed": [
+   "clothes",
+   "faces",
+   "feeling",
+   "food",
+   "hands",
+   "place",
+   "strangers",
+   "text",
+   "vehicles"
+  ]
+ },
  "s01": "57f960bd1977e24ac9da32f6c275164b3436d23d",
  "s01b": "207b1d285fe41cbe848e0e42cf854ab0315dceae",
  "s02": "e20a267c33a3b9a7e01c18c97e40ed52326682a7",
