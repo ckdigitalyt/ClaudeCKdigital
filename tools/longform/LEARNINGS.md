@@ -659,3 +659,4 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
 - Steamer cabins: a palanquin without its carrying pole reads as a ship's cabin. Show one straight bamboo pole in every picture that must say "palki".
 - The painter cannot straighten a bent pole by being asked (two tries failed). Take a straight stretch and lay it in by hand.
 - An edit that removes a mark can make a face 15 years younger. For one dot, paint it out by hand and keep the face.
+- Take `thumb_art` out of the episode once the thumbnail is finished: unused drafts count as unreviewed pictures and stop the build.
