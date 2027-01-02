@@ -127,3 +127,5 @@ ElevenLabs voice, every picture reviewed, end card and title card, 1920x1080 wit
 check uploads nothing; fix the cause, never the check.
 - Automatic jobs paint, voice and build only names in `tools/longform/owner_ok.txt`: add a name once its title, thumbnail and script reviews
   have passed (owner, 29 Dec; before that it needed their yes for each video). `greenlit.txt` is the script review.
+
+- **vidIQ (owner, 2 Jan 2027: "You don't need to ask approval every time before accessing vidiq"):** use it without asking. Free tools are allowed in `.claude/settings.json`; the credit limits stay.
