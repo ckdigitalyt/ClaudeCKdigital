@@ -64,14 +64,14 @@
   "s01": "57f960bd -",
   "s03b": "fb260763 -",
   "s12": "7b17c53f h4",
-  "s19": "b86ed3c1 h4,h4/h4,h3/h2",
+  "s19": "d95decf0 far",
   "s32": "b603361a h5,h3",
   "s56b": "9bc9dc61 -/-",
   "s15b": "09c52be6 far",
   "s22b": "5c8769bd far"
  },
  "_framing": {
-  "sha": "e48a5bbd4dbf513982b36d2f614f7b309e78a0bc",
+  "sha": "233c8d5789ef206aaa0870e6940d800063930335",
   "passed": [
    "foreheads",
    "heads",
@@ -81,7 +81,7 @@
   ]
  },
  "_set": {
-  "sha": "7661d3d8876f5fd877abb79fcb443e0f057fd203",
+  "sha": "39f4b05f1400add770374723f7e26ed01d985d17",
   "passed": [
    "clothes",
    "faces",
@@ -130,7 +130,7 @@
  "s17": "7137adc0f15bc4f9bb7e793912df5cd7f971f303",
  "s18": "7291d754f6c7d6316776eb986d2e59487491abea",
  "s18b": "8d9f38feac4358175ed1bc2c62d844376a09ba7b",
- "s19": "b86ed3c15bcedd91f9e34b0b6e4071113a2639fe",
+ "s19": "d95decf0a2937ee77b4ab6fda77babb0f4ba42fb",
  "s20": "0f5465fbb899882349f4e14c6f0d5cf36c602df9",
  "s20b": "77590595f3075dd292d4e25b6cb1511020868237",
  "s21": "dcac8bd542b2f3521f93225152e5a8b07d86c4a5",

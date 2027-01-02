@@ -665,3 +665,6 @@ Sample: 10 searches in our field, top-viewed AND newest. Views are today's total
   step: `python tools/longform/background_sheets.py EPISODE PICTURE_DIR OUT` enlarges the sky, horizon and far street of every outdoor
   picture; look at each sheet for poles, wires, aerials, hills, tyre treads and modern clothes before marking the pictures reviewed.
 - A documentary no longer needs a title card: that one setting stopped the upload after a complete 75-minute render.
+- 2 Jan 2027, second pass over the Puri backgrounds (half-size strips, four pictures a sheet): 8 more faults in pictures already marked reviewed: hills (2), an island,
+  cables on house walls, modern passers-by (2), red in a widow's parting, a pole through a face. An edit repaint shifts or bends trunks by a few pixels, so paste only
+  the repaired area and keep the original trunks, poles and people on top.
